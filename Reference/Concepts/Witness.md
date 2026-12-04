@@ -1,0 +1,1 @@
+**Witness** · An actual case offered to establish that something is possible. Since whatever is actual is possible, exhibiting one settles the possibility; the witness does that work by occurring, not by being described ([[2.2 Cartesian Certainty|§2.2]]). A witness is always a case or an event, never a person.

@@ -1,0 +1,11 @@
+> [!argument]
+> **The ground fails its own preconditions** · *The Transcendental Inversion*
+>
+> 1. **A ground of intelligibility must be determinate enough to be that ground rather than another—or rather than nothing.** The ground need not be understood by us, but it must have content of its own if the claim is about a subject at all.
+> 1. **The strict withdrawal description denies temporality, spatiality, substantiality, and every order, difference, bearing, or analogue of them that could distinguish its alleged subject.**
+> 1. **No determinate thing remains to perform the grounding role.** The description fixes neither one subject rather than another nor a subject rather than ∅, the withdrawal of every structured state ([[2.7 Nothing to Consider#2.7.1 Null State (∅)|§2.7.1]]).
+> 1. **∴ The strict withdrawal description fixes no possible ground of intelligibility.** ∅ is not a possible state, so removing every condition of determinacy cannot identify a subject that grounds anything ([[2.7 Nothing to Consider#2.7.2 Incoherence of ∅|§2.7.2]]).
+>
+> *Scope.* The line applies to a description withdrawing all three conditions while refusing every replacement articulation, and on nothing weaker. Three things aren’t declared empty: a determinate atemporal ground, an analogical account that states what its proportion preserves, and a proposal on which modal truths follow from what the ground is. Any such referent is already placed as Nature’s structure or modal standing, as dependent on what it grounds, or as a configuration of Nature where it does concrete work ([[No unconditioned ground]], [[2.9 The Whole Line#2.9.2 Exclusivity of Nature|§2.9.2]]; [[No Unconditioned Essence]], [[7.2.1 The Source of Possibility|§7.2.1]]). That placement is applied to particular descriptions in [[10.2.1 Divine Simplicity|§10.2.1]], [[10.4 What the Rivals Carried|§10.4]], and [[11.10 What Remains of God|§11.10]]. The conclusion converges with *[[The contentless God has no referent]]* without depending on it: the strict-withdrawal premise and the conclusion run on [[2.7 Nothing to Consider|§2.7]] directly, so nothing here is borrowed from Chapter 11.
+
+Stated at [§10.1.3 — 10.1.3 The Transcendental Argument for God](../../10.%20Rival%20Ultimates/10.1.3%20The%20Transcendental%20Argument%20for%20God.md).

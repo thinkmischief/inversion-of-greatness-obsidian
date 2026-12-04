@@ -1,0 +1,1 @@
+**Field** · *Concept.* The physical realization of S ↔ Φ—substance does not occur without spatial extent. Established in [[4.5 Binding of the Conditions|§4.5]]. *Not to be confused with* the complete range of real possibility (Capacity) or a body’s modal field (Modal Field).

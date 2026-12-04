@@ -1,0 +1,12 @@
+> [!dissolution]
+> **The reflexive petition does not discriminate** · *Dissolution*
+>
+> As described here, when petition asks the addressee to disclose themselves, the practice supplies no discriminating test of the addressee’s existence or responsiveness. Its success condition is a change in the petitioner, which the transactive and petitioner-only readings both predict, with no specified difference in how often or in what form. Its failures are unregistered, since people characteristically leave the practice when the failures befall them. And the explanations for those failures are available whatever the outcome. The practice may be recommended on other grounds and may be undertaken sincerely. As practiced, it cannot supply the discrimination its conditional framing appears to offer. A controlled test could, if it specified distinct outcomes; the practice isn’t one. Held to the promise at full strength, that every sincere seeker finds, the practice does discriminate, and the result goes against the promise.
+>
+> **Dissolves:** the use of conditional or exploratory petition as evidence for or against the existence or responsiveness of the one petitioned
+>
+> *Scope.* The dissolution concerns the evidential use of the practice, not its permissibility, its value to the petitioner, or whether any petition is answered. It doesn’t claim that people are insincere, or mistaken about their own histories, when they report arriving by the route.
+>
+> **Depends on:** [[The Explanatory Burden]] ([[12. Exodus|Chapter 12]])
+
+Stated at [§12.3.2 — 12.3.2 Prayer](../../12.%20Exodus/12.3.2%20Prayer.md).

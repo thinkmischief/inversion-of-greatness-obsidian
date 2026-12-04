@@ -1,0 +1,1 @@
+**Being** · *Concept.* Occupying. To be a philosopher is to occupy the place of someone who asks questions; to have been somewhere is to have occupied it at another time. *Being* names what the verb does, not a further thing the occupant is. Existence is the occupying every other occupying needs ([[1.5 Being|§1.5]]).

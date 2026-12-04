@@ -1,0 +1,1 @@
+**Maximal-Compression Boundary** · *Boundary class.* The law-fixed class (the bounce) toward which compression dominance can carry the totality and at which the classical singular description fails. It is the sole boundary in the cycle vocabulary; a model-specific $H=0$ crossing is a technical point within the dominance crossover, not a second boundary.

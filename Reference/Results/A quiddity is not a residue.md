@@ -1,0 +1,8 @@
+> [!theorem]
+> **A quiddity is not a residue** · *Theorem*
+>
+> Offered as a positive ground of concrete role-occupancy, a quiddity faces a fork. If it positively individuates one realizer from another, that individuator belongs to their complete differentiating structure, and the profile that omitted it was incomplete. If no positive individuator is supplied, the proposal is brute numerical nonidentity rather than a further categorical ground. Real difference in every plurality preserves that nonidentity as determinate difference ([[Any plurality has real difference]]); a stronger theorem excludes it as a complete account of concrete individuation: [[What tells things apart is structure]]. The proposition therefore does not refute categorical character. It answers primitive identity on the account of existence in §1.5, which the Univocity of Existence defends, rather than from neutral ground: its holder counts occupants apart from their work, adding to that account a count it doesn’t make (the Concrete Individuation Fork, [[2.4 Constitutive Requirement#2.4.8 What Tells Things Apart|§2.4.8]]). It establishes that a *positive* categorical individuator cannot both do individuating work and remain absent from the complete structure.
+>
+> **Depends on:** [[Any plurality has real difference]] and [[What tells things apart is structure]] ([[2.4 Constitutive Requirement#2.4.8 What Tells Things Apart|§2.4.8]])
+
+Stated at [§2.8.4 — What Could Remain Alongside Nature?](../../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.4%20What%20Could%20Remain%20Alongside%20Nature?).

@@ -1,0 +1,1 @@
+**Doxastic** · “Of belief” (from Greek *doxa*, opinion); concerning what a mind can hold or what the evidence permits, as opposed to what is possible in fact. Kept apart from *alethic* modality throughout ([[1.2 Modal Status|§1.2]]).

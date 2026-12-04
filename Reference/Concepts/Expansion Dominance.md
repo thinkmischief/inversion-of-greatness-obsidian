@@ -1,0 +1,1 @@
+**Expansion Dominance** · *Regime.* A coarse-grained interval in which totality-scale expansion is the prevailing trend. Local convergence goes on throughout it. Inflation is a sub-regime of expansion dominance, not its synonym or its opposite to convergence.

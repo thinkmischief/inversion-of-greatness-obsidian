@@ -1,0 +1,9 @@
+# Each reader's own files: never part of the book, never touched by an update.
+My Notes/
+My Research/
+
+# Obsidian's per-reader state: layout, open tabs, reading settings.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/*/data.json
+.trash/

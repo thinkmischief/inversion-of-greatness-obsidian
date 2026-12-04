@@ -1,0 +1,1 @@
+**Distinction** · *Concept.* One of the three structural requirements of change (alongside succession and exchange). Specified by S (spatiality) as change requires it ([[1.4 Three Conditions#1.4.2 Space|§1.4.2]]).

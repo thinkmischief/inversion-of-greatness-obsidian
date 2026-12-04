@@ -1,0 +1,1 @@
+**Theodicy** · *Concept.* An attempt to explain why God actually permits the evil the world contains. A defense argues that such evil could coexist with a good and powerful God by giving a possible reason for permitting it. The theodicies are engaged in [[12.5 Theodicies|§12.5]].

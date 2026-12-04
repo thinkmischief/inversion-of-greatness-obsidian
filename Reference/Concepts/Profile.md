@@ -1,0 +1,1 @@
+**Profile** · A specified pattern—mathematical, physical, or structural—given by its elements and the conditions that define it. A profile is what a realization realizes; that a profile has a realization, and that a consequence follows from it, are separate questions ([[3.5 Formal and Physical Realization|§3.5]]).

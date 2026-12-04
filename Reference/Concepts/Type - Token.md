@@ -1,0 +1,1 @@
+**Type / Token** · *Definition.* Type: a structural pattern. Token: an instance of the pattern. The structural argument fixes the type; tokens are the locus at which novelty enters Reality ([[4.7 Cosmic History|§4.7]]).

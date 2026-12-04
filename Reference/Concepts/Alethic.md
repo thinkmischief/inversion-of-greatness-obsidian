@@ -1,0 +1,1 @@
+**Alethic** · “Of truth” (from Greek *alētheia*); concerning what is possible or necessary in fact, independent of any mind’s reach. *Real possibility*, in [[1.2 Modal Status|§1.2]], is alethic. Kept apart from *doxastic* modality throughout ([[1.2 Modal Status|§1.2]]).

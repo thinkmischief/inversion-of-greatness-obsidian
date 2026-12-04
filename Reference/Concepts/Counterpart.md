@@ -1,0 +1,1 @@
+**Counterpart** · *Concept.* In Lewis’s account of possible worlds, the individual in another world that stands in for this one when one asks what could have been true of it. A counterpart resembles the original rather than being it.

@@ -1,0 +1,1 @@
+***analogia entis*** · “Analogy of being” (Latin); the scholastic doctrine that creaturely terms apply to God by proportionate likeness, rather than in the same sense as they apply to creatures or in no shared sense at all.

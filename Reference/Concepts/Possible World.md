@@ -1,0 +1,1 @@
+**Possible World** · *Concept.* A complete and consistent way the world could be. Possibility is a feature of Reality here, not an external accessibility relation; possible worlds are alternative configurations of the structural medium, not separate substances.

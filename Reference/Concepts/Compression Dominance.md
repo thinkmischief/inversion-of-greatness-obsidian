@@ -1,0 +1,1 @@
+**Compression Dominance** · *Regime.* A coarse-grained interval in which totality-scale contraction is the prevailing trend, entered through a continuous expansion–compression dominance crossover and continuing toward the bounce. It is not a claim that every local system begins contracting at one global instant.

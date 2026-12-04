@@ -1,0 +1,8 @@
+> [!diagnostic]
+> **The not-otherwise is what is in place** · *Diagnostic*
+>
+> Before *necessary* substantively applies to anything, its subject has to be a coordinate of the alternation the operator ranges over. If a candidate is defined as a constituent of the modal structure rather than as a value within it, it isn’t yet a candidate for the modal verb. The alternation itself requires differentiation among alternatives, modal relations among them, and a domain or bearer of modal content, and calling those three roles space, time, and substance is a substantive identification resting on separate arguments rather than a reading off the roles. Two results then follow negatively and hold on their own: read as the bare negation of dependence, aseity doesn’t perform the grounding the doctrine assigns it, and agent-authored modality faces a presupposition problem. The claim isn’t that nothing else is invariant, but that any invariant entity is an occupant of the conditions, an abstraction of Nature, Nature’s own structure or modal standing, or dependent on what it is said to ground. If someone holds that a ground differs from that structure only by subsisting, that person gives up what [[10.2.2 Via Negativa|§10.2.2]] sets out. There is no invariant ground beside or behind the field to choose between.
+>
+> **Depends on:** [[Possible change and the three conditions are one fact]] ([[2.6 Triconditionality of Nature#2.6.6 Modal Identity|§2.6.6]]); [[Reality is Nature]] ([[2.8 Reality–Nature Identity|§2.8]]); [[To exist is to occupy time, space, and substance]] and [[No unconditioned ground]] ([[2.9 The Whole Line#2.9.2 Exclusivity of Nature|§2.9.2]])
+
+Stated at [§11.3.1 — 11.3.1 Necessity](../../11.%20Reclaiming%20Greatness/11.3.1%20Necessity.md).

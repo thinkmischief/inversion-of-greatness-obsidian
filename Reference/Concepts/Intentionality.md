@@ -1,0 +1,1 @@
+**Intentionality** · *Concept.* Aboutness: the feature a thought, perception, or sign has of being *of* or *about* something beyond itself. A technical term, not a matter of doing something on purpose.

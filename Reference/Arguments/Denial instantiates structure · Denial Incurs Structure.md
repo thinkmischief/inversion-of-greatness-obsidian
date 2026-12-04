@@ -1,0 +1,11 @@
+> [!argument]
+> **Denial instantiates structure** · *Denial Incurs Structure*
+>
+> 1. Any denial of □(T ∧ S ∧ Φ) is a propositional act.
+> 1. The denial comes after a state in which it had yet to be made (O). That earlier state is the predecessor premise from [[2.2 Cartesian Certainty|§2.2]]. The act singles out the claim it denies (D), and a thinker or an utterance bears the denial (B).
+> 1. Any denial of □(T ∧ S ∧ Φ) instantiates order, difference, and bearing in the act of denying: ordered enactment (O), distinction (D), and bearing (B).
+> 1. This holds in every world where a denial is so much as formulated (no principle of sufficient reason assumed).
+> 1. A world with no denier is untouched by the performative argument. Its silence doesn’t imply that it lacks any condition, and a denier-free world cannot be identified with ∅ merely from the absence of a tokened denial.
+> 1. ∴ The line establishes O, D, and B wherever a denial or inference is performed—not time, space, and substance as the proof needs them, which Chapter 2 supplies ([[2.4 Constitutive Requirement|§2.4]]) and whose uneven recovery is mapped in [[3.3 Triconditional Necessity - No Structureless Way Out#3.3.7 Uneven Overdetermination|§3.3.7]]. Cross-world necessity isn’t the act’s to supply: it is the Chapter 2 result (*Possibility and impossibility never vary*, [[2.1 The S5 Pipeline#2.1.6 Necessary Possibility|§2.1.6]], with the result that change requires time, space, and substance, [[2.4 Constitutive Requirement|§2.4]]), whose silent-world reach the reverse-lift analysis ([[3.6 What the Convergence Shows#3.6.4 No Reverse Lift|§3.6.4]]) records rather than re-derives.
+
+Stated at [§3.3.1 — Denial Runs on Structure](../../3.%20Convergence/3.3%20Triconditional%20Necessity%20-%20No%20Structureless%20Way%20Out.md#3.3.1%20Denial%20Runs%20on%20Structure).
