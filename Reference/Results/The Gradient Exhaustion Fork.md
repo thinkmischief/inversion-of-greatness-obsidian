@@ -10,7 +10,3 @@
 > The fork establishes no ordered cycle by itself.
 
 Stated at [§4.6.5 — Conclusions](../../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions).
-
-## Glossary
-
-*Disjunction.* Endless productive macroscopic change requires an unbounded effective gradient range, infinitely fine physically distinguishable productive novelty within a bounded range, or repeated or continuous occupancy of a bounded productive macrocondition whose gradients are internally maintained or renewed. The third limb includes stationary nonequilibrium maintenance and is already functional phase recurrence, not necessarily contraction or return to the bounce. Earned in [[4.6 Singularity#4.6.5 Conclusions|§4.6.5]].

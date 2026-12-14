@@ -9,6 +9,6 @@
 >
 > Without the relevant stake there is no courage in that same sense. The name *virtue* doesn’t settle whether the resulting creaturely good justifies the imposed suffering; that is a further question.
 >
-> **Depends on:** [[Being heard needs a hearer]] ([[11.3.4 Impassibility|§11.3.4]])
+> **Depends on:** [[Reference/Results/Being heard needs a hearer|DGN 9]]
 
 Stated at [§12.5.3 — 12.5.3 Soul-Making Theodicy](../../12.%20Exodus/12.5.3%20Soul-Making%20Theodicy.md).

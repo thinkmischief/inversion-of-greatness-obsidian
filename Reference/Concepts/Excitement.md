@@ -1,0 +1,1 @@
+**Excitement** · *Concept.* The charge play releases: modal pressure gathering on the pull side, felt from inside as it builds and as it goes. The same arousal registers as excitement inside a frame its subject holds as safe, and as fear with the frame gone. Rest is the recharge, and play the release. Established in [[5.16 Play|§5.16]].

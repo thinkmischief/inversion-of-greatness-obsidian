@@ -1,0 +1,2678 @@
+{
+  "scheme": "[kind tag] [position among boxes of that kind, in book order]",
+  "rule": "Theorems, lemmas and corollaries keep their preprint labels. Assigned book codes are kept; a new box takes the next number of its kind; a removed box retires its code. --renumber reassigns every code in book order.",
+  "tags": {
+    "Premise": "PRE",
+    "Constitutive Premise": "PRE",
+    "Definition": "DEF",
+    "Condition": "CON",
+    "Proposition": "PRO",
+    "Principle": "PRI",
+    "Identification": "IDN",
+    "Right": "RGT",
+    "Disjunction": "DSJ",
+    "Diagnostic": "DGN",
+    "Conditional Diagnostic": "DGN",
+    "Dissolution": "DSL",
+    "Argument": "ARG"
+  },
+  "aliases": {
+    "Bilateral Frame": "A constraint both allows and rules out",
+    "Capacity Constitution": "Capacity is the structure that allows a change",
+    "Modal Stability": "Fixed Capacity",
+    "Reality’s having no beyond": "Reality",
+    "Ordered Succession": "Time is ordered succession",
+    "Relational Distinctness": "Space is relational distinctness",
+    "Cross-Interval Persistence": "Substance is cross-interval persistence",
+    "no first moment": "Time has no first moment"
+  },
+  "entries": [
+    {
+      "code": "DEF 1",
+      "name": "Reality",
+      "kind": "Definition",
+      "section": "1.1"
+    },
+    {
+      "code": "DEF 2",
+      "name": "Possibility",
+      "kind": "Definition",
+      "section": "1.2"
+    },
+    {
+      "code": "DEF 3",
+      "name": "Impossibility",
+      "kind": "Definition",
+      "section": "1.2"
+    },
+    {
+      "code": "DEF 4",
+      "name": "Necessity",
+      "kind": "Definition",
+      "section": "1.2"
+    },
+    {
+      "code": "DEF 5",
+      "name": "Contingency",
+      "kind": "Definition",
+      "section": "1.2"
+    },
+    {
+      "code": "DEF 6",
+      "name": "Actuality",
+      "kind": "Definition",
+      "section": "1.2"
+    },
+    {
+      "code": "DEF 7",
+      "name": "Change",
+      "kind": "Definition",
+      "section": "1.3"
+    },
+    {
+      "code": "CON 1",
+      "name": "Temporality",
+      "kind": "Condition",
+      "section": "1.4"
+    },
+    {
+      "code": "CON 2",
+      "name": "Spatiality",
+      "kind": "Condition",
+      "section": "1.4"
+    },
+    {
+      "code": "CON 3",
+      "name": "Substantiality",
+      "kind": "Condition",
+      "section": "1.4"
+    },
+    {
+      "code": "DEF 8",
+      "name": "Nature",
+      "kind": "Definition",
+      "section": "1.4"
+    },
+    {
+      "code": "DEF 9",
+      "name": "Existence",
+      "kind": "Definition",
+      "section": "1.5"
+    },
+    {
+      "code": "DEF 10",
+      "name": "Constitution",
+      "kind": "Definition",
+      "section": "1.5"
+    },
+    {
+      "code": "DEF 11",
+      "name": "Entailment",
+      "kind": "Definition",
+      "section": "1.5"
+    },
+    {
+      "code": "DEF 12",
+      "name": "Grounding",
+      "kind": "Definition",
+      "section": "1.5"
+    },
+    {
+      "code": "DEF 13",
+      "name": "Persistence",
+      "kind": "Definition",
+      "section": "1.5"
+    },
+    {
+      "code": "DEF 14",
+      "name": "Concrete",
+      "kind": "Definition",
+      "section": "1.5"
+    },
+    {
+      "code": "ARG 1",
+      "name": "Simplified Preview",
+      "kind": "Argument",
+      "section": "2"
+    },
+    {
+      "code": "DEF 15",
+      "name": "Modal Notation",
+      "kind": "Definition",
+      "section": "2.1"
+    },
+    {
+      "code": "PRI 1",
+      "name": "A constraint both allows and rules out",
+      "kind": "Principle",
+      "section": "2.1"
+    },
+    {
+      "code": "ARG 2",
+      "name": "The Positive Direction",
+      "kind": "Argument",
+      "section": "2.1"
+    },
+    {
+      "code": "ARG 3",
+      "name": "The Negative Direction",
+      "kind": "Argument",
+      "section": "2.1"
+    },
+    {
+      "code": "ARG 4",
+      "name": "Fixed Capacity",
+      "kind": "Argument",
+      "section": "2.1"
+    },
+    {
+      "code": "PRO 1",
+      "name": "A possibility doesn’t lapse when its occasion passes",
+      "kind": "Proposition",
+      "section": "2.1"
+    },
+    {
+      "code": "PRE 1",
+      "name": "Change is really possible",
+      "kind": "Premise",
+      "section": "2.2"
+    },
+    {
+      "code": "ARG 5",
+      "name": "The Lift",
+      "kind": "Argument",
+      "section": "2.3"
+    },
+    {
+      "code": "PRI 2",
+      "name": "Capacity is the structure that allows a change",
+      "kind": "Principle",
+      "section": "2.4"
+    },
+    {
+      "code": "PRE 2",
+      "name": "Time is ordered succession",
+      "kind": "Constitutive Premise",
+      "section": "2.4"
+    },
+    {
+      "code": "ARG 6",
+      "name": "The Temporality Reductio",
+      "kind": "Argument",
+      "section": "2.4"
+    },
+    {
+      "code": "PRE 3",
+      "name": "Space is relational distinctness",
+      "kind": "Constitutive Premise",
+      "section": "2.4"
+    },
+    {
+      "code": "PRE 4",
+      "name": "Movement is really possible",
+      "kind": "Premise",
+      "section": "2.4"
+    },
+    {
+      "code": "ARG 7",
+      "name": "From Displacement",
+      "kind": "Argument",
+      "section": "2.4"
+    },
+    {
+      "code": "ARG 8",
+      "name": "The Spatiality Reductio",
+      "kind": "Argument",
+      "section": "2.4"
+    },
+    {
+      "code": "PRE 5",
+      "name": "Substance is cross-interval persistence",
+      "kind": "Constitutive Premise",
+      "section": "2.4"
+    },
+    {
+      "code": "ARG 9",
+      "name": "The Substantiality Reductio",
+      "kind": "Argument",
+      "section": "2.4"
+    },
+    {
+      "code": "DSJ 1",
+      "name": "The Onset Fork",
+      "kind": "Disjunction",
+      "section": "2.4"
+    },
+    {
+      "code": "PRO 2",
+      "name": "Change needs time, space, and substance in any physical theory",
+      "kind": "Proposition",
+      "section": "2.4"
+    },
+    {
+      "code": "ARG 10",
+      "name": "From Movement",
+      "kind": "Argument",
+      "section": "2.4"
+    },
+    {
+      "code": "ARG 11",
+      "name": "The Concrete Individuation Fork",
+      "kind": "Argument",
+      "section": "2.4"
+    },
+    {
+      "code": "DSL 1",
+      "name": "A frozen world has no history",
+      "kind": "Dissolution",
+      "section": "2.4"
+    },
+    {
+      "code": "DSL 2",
+      "name": "The conditions cannot be universally masked",
+      "kind": "Dissolution",
+      "section": "2.4"
+    },
+    {
+      "code": "DSL 3",
+      "name": "Change has no hidden essence",
+      "kind": "Dissolution",
+      "section": "2.4"
+    },
+    {
+      "code": "PRI 3",
+      "name": "Necessary co-extension is uninformative",
+      "kind": "Principle",
+      "section": "2.6"
+    },
+    {
+      "code": "PRO 3",
+      "name": "Whatever grounds an experience has its structure, encodes it, or sustains another",
+      "kind": "Proposition",
+      "section": "2.6"
+    },
+    {
+      "code": "PRI 4",
+      "name": "A condition needs a role and an opposite",
+      "kind": "Principle",
+      "section": "2.6"
+    },
+    {
+      "code": "ARG 12",
+      "name": "The Nature of Anything",
+      "kind": "Argument",
+      "section": "2.6"
+    },
+    {
+      "code": "DSL 4",
+      "name": "Describing a thing’s conditions describes its essence",
+      "kind": "Dissolution",
+      "section": "2.6"
+    },
+    {
+      "code": "DEF 16",
+      "name": "Absolute Absence",
+      "kind": "Definition",
+      "section": "2.7"
+    },
+    {
+      "code": "ARG 13",
+      "name": "The Modal Form",
+      "kind": "Argument",
+      "section": "2.7"
+    },
+    {
+      "code": "ARG 14",
+      "name": "The Temporal Form",
+      "kind": "Argument",
+      "section": "2.7"
+    },
+    {
+      "code": "DSL 5",
+      "name": "Nothing isn’t an alternative to something",
+      "kind": "Dissolution",
+      "section": "2.7"
+    },
+    {
+      "code": "DGN 1",
+      "name": "The Absolute Absence reductio needs two further premises",
+      "kind": "Conditional Diagnostic",
+      "section": "2.7"
+    },
+    {
+      "code": "ARG 15",
+      "name": "Conditional Form",
+      "kind": "Argument",
+      "section": "2.7"
+    },
+    {
+      "code": "ARG 16",
+      "name": "The Abstract Object Fork",
+      "kind": "Argument",
+      "section": "2.8"
+    },
+    {
+      "code": "DSL 6",
+      "name": "Mathematics fits Nature because it describes Nature",
+      "kind": "Dissolution",
+      "section": "2.8"
+    },
+    {
+      "code": "PRI 5",
+      "name": "Every difference is a difference in something",
+      "kind": "Principle",
+      "section": "2.8"
+    },
+    {
+      "code": "ARG 17",
+      "name": "The Univocity of Existence",
+      "kind": "Argument",
+      "section": "2.8"
+    },
+    {
+      "code": "ARG 18",
+      "name": "The Concreteness Fork",
+      "kind": "Argument",
+      "section": "2.8"
+    },
+    {
+      "code": "DSJ 2",
+      "name": "Nothing differs by nothing",
+      "kind": "Disjunction",
+      "section": "2.8"
+    },
+    {
+      "code": "PRO 4",
+      "name": "Nature’s basic laws are built in, not imposed",
+      "kind": "Proposition",
+      "section": "2.9"
+    },
+    {
+      "code": "PRO 5",
+      "name": "Necessity permits contingency",
+      "kind": "Proposition",
+      "section": "2.9"
+    },
+    {
+      "code": "ARG 19",
+      "name": "Substantiality Is Not Fundamental",
+      "kind": "Argument",
+      "section": "2.9"
+    },
+    {
+      "code": "PRI 6",
+      "name": "Logic is grounded in Reality",
+      "kind": "Principle",
+      "section": "2.11"
+    },
+    {
+      "code": "ARG 20",
+      "name": "The Ground Is Not Exempt",
+      "kind": "Argument",
+      "section": "3.1"
+    },
+    {
+      "code": "ARG 21",
+      "name": "The Changeless-Ground Dilemma",
+      "kind": "Argument",
+      "section": "3.1"
+    },
+    {
+      "code": "ARG 22",
+      "name": "Capacity Cannot Switch On",
+      "kind": "Argument",
+      "section": "3.1"
+    },
+    {
+      "code": "DGN 2",
+      "name": "A proposed ground matches Nature, does nothing, or owes an account",
+      "kind": "Diagnostic",
+      "section": "3.1"
+    },
+    {
+      "code": "ARG 23",
+      "name": "Something Is the Case",
+      "kind": "Argument",
+      "section": "3.2"
+    },
+    {
+      "code": "ARG 24",
+      "name": "No Bare Possibilities",
+      "kind": "Argument",
+      "section": "3.2"
+    },
+    {
+      "code": "ARG 25",
+      "name": "This Rather Than That",
+      "kind": "Argument",
+      "section": "3.2"
+    },
+    {
+      "code": "ARG 26",
+      "name": "The Bare-Simples Constraint",
+      "kind": "Argument",
+      "section": "3.2"
+    },
+    {
+      "code": "ARG 27",
+      "name": "The Possibility Pole",
+      "kind": "Argument",
+      "section": "3.2"
+    },
+    {
+      "code": "ARG 28",
+      "name": "The Necessity Pole",
+      "kind": "Argument",
+      "section": "3.2"
+    },
+    {
+      "code": "ARG 29",
+      "name": "One Complete Boundary",
+      "kind": "Argument",
+      "section": "3.2"
+    },
+    {
+      "code": "ARG 30",
+      "name": "A Real Constraint",
+      "kind": "Argument",
+      "section": "3.2"
+    },
+    {
+      "code": "ARG 31",
+      "name": "The No-World Reductio",
+      "kind": "Argument",
+      "section": "3.2"
+    },
+    {
+      "code": "ARG 32",
+      "name": "Denial Incurs Structure",
+      "kind": "Argument",
+      "section": "3.3"
+    },
+    {
+      "code": "PRE 6",
+      "name": "Attention crosses a real separation",
+      "kind": "Constitutive Premise",
+      "section": "3.3"
+    },
+    {
+      "code": "ARG 33",
+      "name": "From Reflection",
+      "kind": "Argument",
+      "section": "3.3"
+    },
+    {
+      "code": "ARG 34",
+      "name": "The Negation Trap",
+      "kind": "Argument",
+      "section": "3.3"
+    },
+    {
+      "code": "ARG 35",
+      "name": "The Fictionalist Test",
+      "kind": "Argument",
+      "section": "3.3"
+    },
+    {
+      "code": "ARG 36",
+      "name": "The Conceivability Trap",
+      "kind": "Argument",
+      "section": "3.3"
+    },
+    {
+      "code": "ARG 37",
+      "name": "The Impossibility Test",
+      "kind": "Argument",
+      "section": "3.3"
+    },
+    {
+      "code": "ARG 38",
+      "name": "No Outside",
+      "kind": "Argument",
+      "section": "3.4"
+    },
+    {
+      "code": "ARG 39",
+      "name": "The Job and Its Holder",
+      "kind": "Argument",
+      "section": "3.4"
+    },
+    {
+      "code": "ARG 40",
+      "name": "The Residue Dilemma",
+      "kind": "Argument",
+      "section": "3.4"
+    },
+    {
+      "code": "ARG 41",
+      "name": "The Grounding Trilemma",
+      "kind": "Argument",
+      "section": "3.4"
+    },
+    {
+      "code": "ARG 42",
+      "name": "What Every Realization Keeps",
+      "kind": "Argument",
+      "section": "3.5"
+    },
+    {
+      "code": "ARG 43",
+      "name": "Selection Presupposes Availability",
+      "kind": "Argument",
+      "section": "3.5"
+    },
+    {
+      "code": "ARG 44",
+      "name": "The Reverse-Lift Diagnostic",
+      "kind": "Argument",
+      "section": "3.6"
+    },
+    {
+      "code": "PRO 6",
+      "name": "Time needs one-way order and passage",
+      "kind": "Proposition",
+      "section": "4.2"
+    },
+    {
+      "code": "PRO 7",
+      "name": "Time has no first moment",
+      "kind": "Proposition",
+      "section": "4.2"
+    },
+    {
+      "code": "PRO 8",
+      "name": "Space needs extension and relation",
+      "kind": "Proposition",
+      "section": "4.3"
+    },
+    {
+      "code": "PRO 9",
+      "name": "Substance is a role, not a kind of stuff",
+      "kind": "Proposition",
+      "section": "4.4"
+    },
+    {
+      "code": "PRO 10",
+      "name": "Any working physics of change describes time, space, and substance",
+      "kind": "Proposition",
+      "section": "4.5"
+    },
+    {
+      "code": "ARG 45",
+      "name": "The Three Changes",
+      "kind": "Argument",
+      "section": "4.5"
+    },
+    {
+      "code": "PRE 7",
+      "name": "Every contingent fact is explained within Nature",
+      "kind": "Premise",
+      "section": "4.6"
+    },
+    {
+      "code": "DSJ 3",
+      "name": "The First-State Dilemma",
+      "kind": "Disjunction",
+      "section": "4.6"
+    },
+    {
+      "code": "DSJ 4",
+      "name": "The Last-State Dilemma",
+      "kind": "Disjunction",
+      "section": "4.6"
+    },
+    {
+      "code": "PRO 11",
+      "name": "Nothing lies before time, outside space, or beyond substance",
+      "kind": "Proposition",
+      "section": "4.6"
+    },
+    {
+      "code": "PRO 12",
+      "name": "The Big Bang is not a beginning of time",
+      "kind": "Proposition",
+      "section": "4.6"
+    },
+    {
+      "code": "DSJ 5",
+      "name": "The Gradient Exhaustion Fork",
+      "kind": "Disjunction",
+      "section": "4.6"
+    },
+    {
+      "code": "PRE 8",
+      "name": "Productive change always comes again",
+      "kind": "Premise",
+      "section": "4.6"
+    },
+    {
+      "code": "PRE 9",
+      "name": "Without renewal, productive change runs out",
+      "kind": "Premise",
+      "section": "4.6"
+    },
+    {
+      "code": "PRO 13",
+      "name": "No past-eternal phase",
+      "kind": "Proposition",
+      "section": "4.6"
+    },
+    {
+      "code": "PRO 14",
+      "name": "A contraction came before the bounce",
+      "kind": "Proposition",
+      "section": "4.6"
+    },
+    {
+      "code": "PRE 10",
+      "name": "Every expansion slows to a turn in finite time",
+      "kind": "Premise",
+      "section": "4.6"
+    },
+    {
+      "code": "PRE 11",
+      "name": "Every squeeze packs everything to the same limit",
+      "kind": "Premise",
+      "section": "4.6"
+    },
+    {
+      "code": "DEF 17",
+      "name": "Phase-Configuration Identity",
+      "kind": "Definition",
+      "section": "4.6"
+    },
+    {
+      "code": "PRO 15",
+      "name": "The whole has finitely many phases, each with one successor",
+      "kind": "Proposition",
+      "section": "4.6"
+    },
+    {
+      "code": "PRO 16",
+      "name": "Every state of the whole is expanding, contracting, or bouncing",
+      "kind": "Proposition",
+      "section": "4.6"
+    },
+    {
+      "code": "PRE 12",
+      "name": "Each phase comes from the one before it",
+      "kind": "Premise",
+      "section": "4.6"
+    },
+    {
+      "code": "DSJ 6",
+      "name": "The Far-Future Partition",
+      "kind": "Disjunction",
+      "section": "4.6"
+    },
+    {
+      "code": "DSJ 7",
+      "name": "The Far-Past Partition",
+      "kind": "Disjunction",
+      "section": "4.6"
+    },
+    {
+      "code": "DEF 18",
+      "name": "Life",
+      "kind": "Definition",
+      "section": "4.8"
+    },
+    {
+      "code": "PRO 17",
+      "name": "Life is a structure, not a chemistry",
+      "kind": "Proposition",
+      "section": "4.8"
+    },
+    {
+      "code": "PRO 18",
+      "name": "Open options weighted by stakes exert pressure",
+      "kind": "Proposition",
+      "section": "5"
+    },
+    {
+      "code": "PRO 19",
+      "name": "No complete duplicate without feeling",
+      "kind": "Proposition",
+      "section": "5.1"
+    },
+    {
+      "code": "PRO 20",
+      "name": "Nothing is felt without a difference held over time",
+      "kind": "Proposition",
+      "section": "5.1"
+    },
+    {
+      "code": "PRO 21",
+      "name": "Selection cannot have shaped a feeling that does nothing",
+      "kind": "Proposition",
+      "section": "5.1"
+    },
+    {
+      "code": "ARG 46",
+      "name": "Whose Standard",
+      "kind": "Argument",
+      "section": "5.1"
+    },
+    {
+      "code": "IDN 1",
+      "name": "Consciousness",
+      "kind": "Identification",
+      "section": "5.1"
+    },
+    {
+      "code": "PRO 22",
+      "name": "If feeling is the operation itself, the hard problem counts one operation twice",
+      "kind": "Proposition",
+      "section": "5.1"
+    },
+    {
+      "code": "IDN 2",
+      "name": "Drive",
+      "kind": "Identification",
+      "section": "5.2"
+    },
+    {
+      "code": "IDN 3",
+      "name": "Feeling",
+      "kind": "Identification",
+      "section": "5.3"
+    },
+    {
+      "code": "IDN 4",
+      "name": "Knowledge",
+      "kind": "Identification",
+      "section": "5.4"
+    },
+    {
+      "code": "PRO 23",
+      "name": "The gap is a difference in standpoint",
+      "kind": "Proposition",
+      "section": "5.4"
+    },
+    {
+      "code": "IDN 5",
+      "name": "Imagination",
+      "kind": "Identification",
+      "section": "5.5"
+    },
+    {
+      "code": "IDN 6",
+      "name": "Reasoning",
+      "kind": "Identification",
+      "section": "5.6"
+    },
+    {
+      "code": "IDN 7",
+      "name": "Identity",
+      "kind": "Identification",
+      "section": "5.7"
+    },
+    {
+      "code": "IDN 8",
+      "name": "Sexuality",
+      "kind": "Identification",
+      "section": "5.8"
+    },
+    {
+      "code": "PRO 24",
+      "name": "Registration precedes transfer",
+      "kind": "Proposition",
+      "section": "5.8"
+    },
+    {
+      "code": "IDN 9",
+      "name": "Mortality",
+      "kind": "Identification",
+      "section": "5.9"
+    },
+    {
+      "code": "PRO 25",
+      "name": "A death ends a life, not what it passed on",
+      "kind": "Proposition",
+      "section": "5.9"
+    },
+    {
+      "code": "IDN 10",
+      "name": "Meaning",
+      "kind": "Identification",
+      "section": "5.10"
+    },
+    {
+      "code": "IDN 11",
+      "name": "Will",
+      "kind": "Identification",
+      "section": "5.11"
+    },
+    {
+      "code": "IDN 12",
+      "name": "Language",
+      "kind": "Identification",
+      "section": "5.12"
+    },
+    {
+      "code": "IDN 13",
+      "name": "Technology",
+      "kind": "Identification",
+      "section": "5.13"
+    },
+    {
+      "code": "IDN 14",
+      "name": "Morality",
+      "kind": "Identification",
+      "section": "5.14"
+    },
+    {
+      "code": "PRO 26",
+      "name": "Wrong",
+      "kind": "Proposition",
+      "section": "5.14"
+    },
+    {
+      "code": "ARG 47",
+      "name": "The Claim Turned Back",
+      "kind": "Argument",
+      "section": "5.14"
+    },
+    {
+      "code": "PRO 27",
+      "name": "Whoever forces a choice among harms answers for it",
+      "kind": "Proposition",
+      "section": "5.14"
+    },
+    {
+      "code": "PRO 28",
+      "name": "Consent must be informed, free, competent, specific, and revocable",
+      "kind": "Proposition",
+      "section": "5.14"
+    },
+    {
+      "code": "IDN 15",
+      "name": "Art",
+      "kind": "Identification",
+      "section": "5.15"
+    },
+    {
+      "code": "IDN 16",
+      "name": "Play",
+      "kind": "Identification",
+      "section": "5.16"
+    },
+    {
+      "code": "IDN 17",
+      "name": "Spirituality",
+      "kind": "Identification",
+      "section": "5.17"
+    },
+    {
+      "code": "PRO 29",
+      "name": "An option is open only if it is within reach and mapped",
+      "kind": "Proposition",
+      "section": "6"
+    },
+    {
+      "code": "PRO 30",
+      "name": "Justified authority counts the kind",
+      "kind": "Proposition",
+      "section": "6"
+    },
+    {
+      "code": "PRO 31",
+      "name": "Authority answers to those it binds",
+      "kind": "Proposition",
+      "section": "6"
+    },
+    {
+      "code": "PRO 32",
+      "name": "Formal liberty is not secured liberty",
+      "kind": "Proposition",
+      "section": "6"
+    },
+    {
+      "code": "PRO 33",
+      "name": "No one’s foundation is traded for others’ gains above it",
+      "kind": "Proposition",
+      "section": "6"
+    },
+    {
+      "code": "DEF 19",
+      "name": "Institutional Bearer",
+      "kind": "Definition",
+      "section": "6"
+    },
+    {
+      "code": "PRO 34",
+      "name": "Those who share conditions have reason to sustain them",
+      "kind": "Proposition",
+      "section": "6"
+    },
+    {
+      "code": "PRO 35",
+      "name": "Whoever sets the rules owes the foundation first",
+      "kind": "Proposition",
+      "section": "6"
+    },
+    {
+      "code": "PRI 7",
+      "name": "Distinct lives can share one foundation they all keep up",
+      "kind": "Principle",
+      "section": "6"
+    },
+    {
+      "code": "DEF 20",
+      "name": "Subsistence",
+      "kind": "Definition",
+      "section": "6"
+    },
+    {
+      "code": "PRO 36",
+      "name": "An offered exit can’t stand in for the foundation owed",
+      "kind": "Proposition",
+      "section": "6.1"
+    },
+    {
+      "code": "RGT 1",
+      "name": "Right to Life",
+      "kind": "Right",
+      "section": "6.1"
+    },
+    {
+      "code": "PRO 37",
+      "name": "Government’s central work is keeping people able to take part",
+      "kind": "Proposition",
+      "section": "6.1"
+    },
+    {
+      "code": "DEF 21",
+      "name": "Consent as Right Modifier",
+      "kind": "Definition",
+      "section": "6.1"
+    },
+    {
+      "code": "PRO 38",
+      "name": "Duty does not confer authority",
+      "kind": "Proposition",
+      "section": "6.1"
+    },
+    {
+      "code": "RGT 2",
+      "name": "Belonging",
+      "kind": "Right",
+      "section": "6.2"
+    },
+    {
+      "code": "RGT 3",
+      "name": "Representation",
+      "kind": "Right",
+      "section": "6.3"
+    },
+    {
+      "code": "PRI 8",
+      "name": "Everyone has equal standing over the rules that bind them",
+      "kind": "Principle",
+      "section": "6.3"
+    },
+    {
+      "code": "ARG 48",
+      "name": "First-Person Evidence",
+      "kind": "Argument",
+      "section": "6.3"
+    },
+    {
+      "code": "ARG 49",
+      "name": "The Weighting Regress",
+      "kind": "Argument",
+      "section": "6.3"
+    },
+    {
+      "code": "ARG 50",
+      "name": "Pairwise Majority",
+      "kind": "Argument",
+      "section": "6.3"
+    },
+    {
+      "code": "ARG 51",
+      "name": "Protective Separation",
+      "kind": "Argument",
+      "section": "6.3"
+    },
+    {
+      "code": "RGT 4",
+      "name": "Information",
+      "kind": "Right",
+      "section": "6.4"
+    },
+    {
+      "code": "RGT 5",
+      "name": "Right to Subsistence",
+      "kind": "Right",
+      "section": "6.5"
+    },
+    {
+      "code": "ARG 52",
+      "name": "Benefit Owes Upkeep",
+      "kind": "Argument",
+      "section": "6.5"
+    },
+    {
+      "code": "RGT 6",
+      "name": "Environment",
+      "kind": "Right",
+      "section": "6.6"
+    },
+    {
+      "code": "PRO 39",
+      "name": "Extraction bears the burden",
+      "kind": "Proposition",
+      "section": "6.7"
+    },
+    {
+      "code": "RGT 7",
+      "name": "Housing",
+      "kind": "Right",
+      "section": "6.8"
+    },
+    {
+      "code": "RGT 8",
+      "name": "Education",
+      "kind": "Right",
+      "section": "6.9"
+    },
+    {
+      "code": "RGT 9",
+      "name": "Healthcare",
+      "kind": "Right",
+      "section": "6.10"
+    },
+    {
+      "code": "RGT 10",
+      "name": "Protection",
+      "kind": "Right",
+      "section": "6.11"
+    },
+    {
+      "code": "PRO 40",
+      "name": "A real surrender ends the license to use force",
+      "kind": "Proposition",
+      "section": "6.11"
+    },
+    {
+      "code": "RGT 11",
+      "name": "Fair Trial",
+      "kind": "Right",
+      "section": "6.12"
+    },
+    {
+      "code": "RGT 12",
+      "name": "Justice",
+      "kind": "Right",
+      "section": "6.13"
+    },
+    {
+      "code": "PRO 41",
+      "name": "Responsibility needs reasons understood and conduct controlled",
+      "kind": "Proposition",
+      "section": "6.13"
+    },
+    {
+      "code": "PRO 42",
+      "name": "Diminished capacity never lowers a person’s worth",
+      "kind": "Proposition",
+      "section": "6.13"
+    },
+    {
+      "code": "PRO 43",
+      "name": "Democratic institutions keep correcting the shared picture",
+      "kind": "Proposition",
+      "section": "6.14"
+    },
+    {
+      "code": "DSJ 8",
+      "name": "The Self-Application Fork",
+      "kind": "Disjunction",
+      "section": "7.1"
+    },
+    {
+      "code": "DSL 7",
+      "name": "No Twin Earth can be built for the conditions",
+      "kind": "Dissolution",
+      "section": "7.1.1"
+    },
+    {
+      "code": "DSL 8",
+      "name": "With no surplus feature, the conditions can’t diverge from their roles",
+      "kind": "Dissolution",
+      "section": "7.1.2"
+    },
+    {
+      "code": "PRO 44",
+      "name": "Role-specifications admit no substitution",
+      "kind": "Proposition",
+      "section": "7.1.3"
+    },
+    {
+      "code": "ARG 53",
+      "name": "The Quinean Inversion",
+      "kind": "Argument",
+      "section": "7.1.3"
+    },
+    {
+      "code": "PRO 45",
+      "name": "The level does not match",
+      "kind": "Proposition",
+      "section": "7.1.4"
+    },
+    {
+      "code": "PRO 46",
+      "name": "Expressing modal talk still runs on the conditions",
+      "kind": "Proposition",
+      "section": "7.1.5"
+    },
+    {
+      "code": "PRO 47",
+      "name": "By deflationism’s own measure, the structural roles are objective",
+      "kind": "Proposition",
+      "section": "7.1.6"
+    },
+    {
+      "code": "DSL 9",
+      "name": "A claim with no contrast to absence is constitutive, not confused",
+      "kind": "Dissolution",
+      "section": "7.1.7"
+    },
+    {
+      "code": "DSJ 9",
+      "name": "The Modal Trilemma",
+      "kind": "Disjunction",
+      "section": "7.2.1"
+    },
+    {
+      "code": "PRO 48",
+      "name": "No candidate’s modal status alone explains what is possible",
+      "kind": "Proposition",
+      "section": "7.2.1"
+    },
+    {
+      "code": "DSJ 10",
+      "name": "Bruteness isn’t variation",
+      "kind": "Disjunction",
+      "section": "7.2.1"
+    },
+    {
+      "code": "DSJ 11",
+      "name": "Whatever makes possibility vary is necessary",
+      "kind": "Disjunction",
+      "section": "7.2.1"
+    },
+    {
+      "code": "PRO 49",
+      "name": "No non-configurational remainder",
+      "kind": "Proposition",
+      "section": "7.2.1"
+    },
+    {
+      "code": "PRO 50",
+      "name": "Dispositionalism rests necessary possibility on an absence, not a power",
+      "kind": "Proposition",
+      "section": "7.2.2"
+    },
+    {
+      "code": "PRO 51",
+      "name": "No exit for the powers base",
+      "kind": "Proposition",
+      "section": "7.2.2"
+    },
+    {
+      "code": "PRO 52",
+      "name": "Lewis’s worlds are concrete, but what relates them is not",
+      "kind": "Proposition",
+      "section": "7.2.3"
+    },
+    {
+      "code": "PRO 53",
+      "name": "Actuality is conferred, not contained",
+      "kind": "Proposition",
+      "section": "7.2.4"
+    },
+    {
+      "code": "PRO 54",
+      "name": "Recombination can’t supply its own limits",
+      "kind": "Proposition",
+      "section": "7.2.5"
+    },
+    {
+      "code": "PRO 55",
+      "name": "The fiction owes non-fictional resources",
+      "kind": "Proposition",
+      "section": "7.2.6"
+    },
+    {
+      "code": "PRO 56",
+      "name": "Existing necessarily isn’t being instantiated everywhere",
+      "kind": "Proposition",
+      "section": "7.2.7"
+    },
+    {
+      "code": "PRO 57",
+      "name": "Humeanism either misses necessity or concedes it",
+      "kind": "Proposition",
+      "section": "7.2.8"
+    },
+    {
+      "code": "ARG 54",
+      "name": "Answering the Relative-Modality Form",
+      "kind": "Argument",
+      "section": "7.3.1"
+    },
+    {
+      "code": "PRI 9",
+      "name": "Only a self-contradiction proves impossibility",
+      "kind": "Principle",
+      "section": "7.3.2"
+    },
+    {
+      "code": "PRO 58",
+      "name": "The chain stops at the individual",
+      "kind": "Proposition",
+      "section": "7.3.3"
+    },
+    {
+      "code": "PRO 59",
+      "name": "The chain populates what it means to fragment",
+      "kind": "Proposition",
+      "section": "7.3.3"
+    },
+    {
+      "code": "DSL 10",
+      "name": "Impressiveness is not potency",
+      "kind": "Dissolution",
+      "section": "7.3.4"
+    },
+    {
+      "code": "PRO 60",
+      "name": "Resumption requires a bearer",
+      "kind": "Proposition",
+      "section": "8.1.1"
+    },
+    {
+      "code": "PRO 61",
+      "name": "The analogy runs on time",
+      "kind": "Proposition",
+      "section": "8.1.2"
+    },
+    {
+      "code": "PRO 62",
+      "name": "Appearance is not a beyond",
+      "kind": "Proposition",
+      "section": "8.1.3"
+    },
+    {
+      "code": "PRO 63",
+      "name": "Specification is not obtaining",
+      "kind": "Proposition",
+      "section": "8.1.3"
+    },
+    {
+      "code": "DSL 11",
+      "name": "The block is static only in a sense that costs nothing",
+      "kind": "Dissolution",
+      "section": "8.1.4"
+    },
+    {
+      "code": "ARG 55",
+      "name": "The Platonic Inversion",
+      "kind": "Argument",
+      "section": "8.1.5"
+    },
+    {
+      "code": "PRO 64",
+      "name": "A determinate Form is not structureless",
+      "kind": "Proposition",
+      "section": "8.1.5"
+    },
+    {
+      "code": "ARG 56",
+      "name": "Answering Sparse Platonism",
+      "kind": "Argument",
+      "section": "8.1.5"
+    },
+    {
+      "code": "ARG 57",
+      "name": "The Neo-Fregean Route",
+      "kind": "Argument",
+      "section": "8.1.5"
+    },
+    {
+      "code": "ARG 58",
+      "name": "The Full-Blooded Route",
+      "kind": "Argument",
+      "section": "8.1.5"
+    },
+    {
+      "code": "DSL 12",
+      "name": "The PSR route to an outside ground dissolves before it starts",
+      "kind": "Dissolution",
+      "section": "8.2.1"
+    },
+    {
+      "code": "PRO 65",
+      "name": "A self-grounding God still needs conditions for grounding",
+      "kind": "Proposition",
+      "section": "8.2.1"
+    },
+    {
+      "code": "PRO 66",
+      "name": "The mosaic bears its pattern",
+      "kind": "Proposition",
+      "section": "8.2.2"
+    },
+    {
+      "code": "PRO 67",
+      "name": "A regularity can be known before any of its instances",
+      "kind": "Proposition",
+      "section": "8.2.2"
+    },
+    {
+      "code": "PRO 68",
+      "name": "Information is descriptive",
+      "kind": "Proposition",
+      "section": "8.2.3"
+    },
+    {
+      "code": "PRO 69",
+      "name": "The bare existential underdetermines",
+      "kind": "Proposition",
+      "section": "8.2.4"
+    },
+    {
+      "code": "PRO 70",
+      "name": "Possibility is not actualization",
+      "kind": "Proposition",
+      "section": "8.2.5"
+    },
+    {
+      "code": "PRO 71",
+      "name": "Temporary intrinsics asks how continuity holds, not whether",
+      "kind": "Proposition",
+      "section": "8.3.1"
+    },
+    {
+      "code": "PRO 72",
+      "name": "Momentarism’s evidence concerns the self-model, not the bearer",
+      "kind": "Proposition",
+      "section": "8.3.2"
+    },
+    {
+      "code": "PRO 73",
+      "name": "Theories of substance fill the role, not replace it",
+      "kind": "Proposition",
+      "section": "8.3.3"
+    },
+    {
+      "code": "PRO 74",
+      "name": "The roles attach to arrangements, composed or not",
+      "kind": "Proposition",
+      "section": "8.3.4"
+    },
+    {
+      "code": "PRO 75",
+      "name": "A label is not a distance",
+      "kind": "Proposition",
+      "section": "8.3.5"
+    },
+    {
+      "code": "PRO 76",
+      "name": "The intuition would occur anyway",
+      "kind": "Proposition",
+      "section": "9.1"
+    },
+    {
+      "code": "PRO 77",
+      "name": "The conditions bind the representing, not the represented",
+      "kind": "Proposition",
+      "section": "9.2"
+    },
+    {
+      "code": "PRO 78",
+      "name": "No bridge on the identity branch",
+      "kind": "Proposition",
+      "section": "9.3"
+    },
+    {
+      "code": "PRO 79",
+      "name": "Categorical character is the bearer’s",
+      "kind": "Proposition",
+      "section": "9.3"
+    },
+    {
+      "code": "PRO 80",
+      "name": "A subject at the ground posits more",
+      "kind": "Proposition",
+      "section": "9.4"
+    },
+    {
+      "code": "ARG 59",
+      "name": "The Idealist Inversion",
+      "kind": "Argument",
+      "section": "9.5"
+    },
+    {
+      "code": "PRO 81",
+      "name": "The substrate must differentiate too",
+      "kind": "Proposition",
+      "section": "9.5"
+    },
+    {
+      "code": "PRO 82",
+      "name": "Idealism owes an account of its fundamental",
+      "kind": "Proposition",
+      "section": "9.5"
+    },
+    {
+      "code": "PRO 83",
+      "name": "Prehension carries the past forward, as bearing does",
+      "kind": "Proposition",
+      "section": "9.6"
+    },
+    {
+      "code": "PRO 84",
+      "name": "Quantum results refine how the roles are filled",
+      "kind": "Proposition",
+      "section": "9.7"
+    },
+    {
+      "code": "PRO 85",
+      "name": "The mathematician is inside",
+      "kind": "Proposition",
+      "section": "9.8"
+    },
+    {
+      "code": "PRO 86",
+      "name": "A mathematical universe is the same ground in other words",
+      "kind": "Proposition",
+      "section": "9.9"
+    },
+    {
+      "code": "PRO 87",
+      "name": "Structural realism converges without closing the dispute",
+      "kind": "Proposition",
+      "section": "9.10"
+    },
+    {
+      "code": "PRO 88",
+      "name": "The ontological argument never earns its possibility premise",
+      "kind": "Proposition",
+      "section": "10.1.1"
+    },
+    {
+      "code": "ARG 60",
+      "name": "Answering the Modal Ontological Argument",
+      "kind": "Argument",
+      "section": "10.1.1"
+    },
+    {
+      "code": "ARG 61",
+      "name": "The Ontological Inversion",
+      "kind": "Argument",
+      "section": "10.1.1"
+    },
+    {
+      "code": "PRO 89",
+      "name": "No rescue by changing the modal logic",
+      "kind": "Proposition",
+      "section": "10.1.1"
+    },
+    {
+      "code": "DSJ 12",
+      "name": "The Creation Fork",
+      "kind": "Disjunction",
+      "section": "10.1.2"
+    },
+    {
+      "code": "PRO 90",
+      "name": "Laws of logic describe; they don’t command",
+      "kind": "Proposition",
+      "section": "10.1.3"
+    },
+    {
+      "code": "DSJ 13",
+      "name": "The Three Grounds Trilemma",
+      "kind": "Disjunction",
+      "section": "10.1.3"
+    },
+    {
+      "code": "PRO 91",
+      "name": "An omniscient ground has nothing left to come to understand",
+      "kind": "Proposition",
+      "section": "10.1.3"
+    },
+    {
+      "code": "ARG 62",
+      "name": "The Transcendental Inversion",
+      "kind": "Argument",
+      "section": "10.1.3"
+    },
+    {
+      "code": "DSJ 14",
+      "name": "The Nothing-to-Know Problem",
+      "kind": "Disjunction",
+      "section": "10.1.3"
+    },
+    {
+      "code": "DSJ 15",
+      "name": "Determination is not a limit",
+      "kind": "Disjunction",
+      "section": "10.1.4"
+    },
+    {
+      "code": "PRO 92",
+      "name": "Necessary in itself is not necessary for something",
+      "kind": "Proposition",
+      "section": "10.1.4"
+    },
+    {
+      "code": "ARG 63",
+      "name": "The Cosmological Inversion",
+      "kind": "Argument",
+      "section": "10.1.5"
+    },
+    {
+      "code": "DSJ 16",
+      "name": "The Reaper-Cause Dilemma",
+      "kind": "Disjunction",
+      "section": "10.1.5"
+    },
+    {
+      "code": "DSJ 17",
+      "name": "The Timeless Choice Problem",
+      "kind": "Disjunction",
+      "section": "10.1.5"
+    },
+    {
+      "code": "PRO 93",
+      "name": "A boundary is not an outside",
+      "kind": "Proposition",
+      "section": "10.1.5"
+    },
+    {
+      "code": "PRO 94",
+      "name": "The whole isn’t a further contingent thing",
+      "kind": "Proposition",
+      "section": "10.1.5"
+    },
+    {
+      "code": "DSL 13",
+      "name": "Nothing is exempted from the PSR at its terminus",
+      "kind": "Dissolution",
+      "section": "10.1.5"
+    },
+    {
+      "code": "DSJ 18",
+      "name": "The Sustenance Fork",
+      "kind": "Disjunction",
+      "section": "10.1.5"
+    },
+    {
+      "code": "PRO 95",
+      "name": "Logical priority keeps the asymmetry it was meant to replace",
+      "kind": "Proposition",
+      "section": "10.1.5"
+    },
+    {
+      "code": "DSJ 19",
+      "name": "The Divine Causation Trilemma",
+      "kind": "Disjunction",
+      "section": "10.1.6"
+    },
+    {
+      "code": "PRO 96",
+      "name": "Continuation is not becoming",
+      "kind": "Proposition",
+      "section": "10.1.6"
+    },
+    {
+      "code": "PRO 97",
+      "name": "Necessity passes to the condition, not the persister",
+      "kind": "Proposition",
+      "section": "10.1.6"
+    },
+    {
+      "code": "PRO 98",
+      "name": "The maximum inherits the scale",
+      "kind": "Proposition",
+      "section": "10.1.7"
+    },
+    {
+      "code": "PRO 99",
+      "name": "Occam’s Razor can’t weigh structure against its absence",
+      "kind": "Proposition",
+      "section": "10.1.8"
+    },
+    {
+      "code": "PRO 100",
+      "name": "Parsimony cannot weigh its own standard",
+      "kind": "Proposition",
+      "section": "10.1.8"
+    },
+    {
+      "code": "PRO 101",
+      "name": "Probability rides on modality",
+      "kind": "Proposition",
+      "section": "10.1.9"
+    },
+    {
+      "code": "DSJ 20",
+      "name": "The Discoverability Fork",
+      "kind": "Disjunction",
+      "section": "10.1.9"
+    },
+    {
+      "code": "DSJ 21",
+      "name": "The Law-Free Condition Fork",
+      "kind": "Disjunction",
+      "section": "10.1.9"
+    },
+    {
+      "code": "DSJ 22",
+      "name": "The Any-Tuning Problem",
+      "kind": "Disjunction",
+      "section": "10.1.9"
+    },
+    {
+      "code": "DSJ 23",
+      "name": "The Hell Is Fine Problem",
+      "kind": "Disjunction",
+      "section": "10.1.9"
+    },
+    {
+      "code": "DSJ 24",
+      "name": "The Better-World Fork",
+      "kind": "Disjunction",
+      "section": "10.1.9"
+    },
+    {
+      "code": "DGN 3",
+      "name": "An omnipotent design should succeed at its purpose",
+      "kind": "Diagnostic",
+      "section": "10.1.9"
+    },
+    {
+      "code": "DSJ 25",
+      "name": "The Tuning Fork",
+      "kind": "Disjunction",
+      "section": "10.1.9"
+    },
+    {
+      "code": "DSJ 26",
+      "name": "The Inside-Out Dilemma",
+      "kind": "Disjunction",
+      "section": "10.1.10"
+    },
+    {
+      "code": "DSJ 27",
+      "name": "The Divine Harmony Trilemma",
+      "kind": "Disjunction",
+      "section": "10.1.10"
+    },
+    {
+      "code": "PRO 102",
+      "name": "Local contrast does not establish universal design",
+      "kind": "Proposition",
+      "section": "10.1.11"
+    },
+    {
+      "code": "DGN 4",
+      "name": "Entropy is not the Fall",
+      "kind": "Diagnostic",
+      "section": "10.1.11"
+    },
+    {
+      "code": "PRO 103",
+      "name": "Moral facts are real, but their ground is not a will",
+      "kind": "Proposition",
+      "section": "10.1.12"
+    },
+    {
+      "code": "DSJ 28",
+      "name": "What the Command Tracks",
+      "kind": "Disjunction",
+      "section": "10.1.12"
+    },
+    {
+      "code": "PRO 104",
+      "name": "A commanding will cannot be had for free",
+      "kind": "Proposition",
+      "section": "10.1.12"
+    },
+    {
+      "code": "DSJ 29",
+      "name": "The Obligation Problem",
+      "kind": "Disjunction",
+      "section": "10.1.12"
+    },
+    {
+      "code": "DSJ 30",
+      "name": "The Wrong Problem",
+      "kind": "Disjunction",
+      "section": "10.1.12"
+    },
+    {
+      "code": "DSJ 31",
+      "name": "The Global Census Problem",
+      "kind": "Disjunction",
+      "section": "10.1.13"
+    },
+    {
+      "code": "PRO 105",
+      "name": "The explanatory connection is available",
+      "kind": "Proposition",
+      "section": "10.1.13"
+    },
+    {
+      "code": "DSJ 32",
+      "name": "The Debunking Counterfactual Fork",
+      "kind": "Disjunction",
+      "section": "10.1.13"
+    },
+    {
+      "code": "DSJ 33",
+      "name": "The Mathematical Tracking Fork",
+      "kind": "Disjunction",
+      "section": "10.1.13"
+    },
+    {
+      "code": "DSJ 34",
+      "name": "The Bodyguard Problem",
+      "kind": "Disjunction",
+      "section": "10.1.13"
+    },
+    {
+      "code": "DSJ 35",
+      "name": "The Moral Recoil Problem",
+      "kind": "Disjunction",
+      "section": "10.1.13"
+    },
+    {
+      "code": "DSJ 36",
+      "name": "The Self-Reported Repair Problem",
+      "kind": "Disjunction",
+      "section": "10.1.13"
+    },
+    {
+      "code": "PRO 106",
+      "name": "The bypass presupposes what it bypasses",
+      "kind": "Proposition",
+      "section": "10.1.14"
+    },
+    {
+      "code": "PRO 107",
+      "name": "Resonance absorbs the aesthetic surprise",
+      "kind": "Proposition",
+      "section": "10.1.15"
+    },
+    {
+      "code": "DSJ 37",
+      "name": "The Aesthetic Faculty Fork",
+      "kind": "Disjunction",
+      "section": "10.1.15"
+    },
+    {
+      "code": "DSJ 38",
+      "name": "The Composer’s Contact Burden",
+      "kind": "Disjunction",
+      "section": "10.1.15"
+    },
+    {
+      "code": "PRO 108",
+      "name": "What draws is what kills",
+      "kind": "Proposition",
+      "section": "10.1.15"
+    },
+    {
+      "code": "DGN 5",
+      "name": "The tradition warns against the inference",
+      "kind": "Diagnostic",
+      "section": "10.1.15"
+    },
+    {
+      "code": "PRO 109",
+      "name": "The outcome alone does not identify its cause",
+      "kind": "Proposition",
+      "section": "10.1.16"
+    },
+    {
+      "code": "DSJ 39",
+      "name": "The Natural-Reach Fork",
+      "kind": "Disjunction",
+      "section": "10.1.16"
+    },
+    {
+      "code": "PRO 110",
+      "name": "Beating each rival is not beating them all",
+      "kind": "Proposition",
+      "section": "10.1.16"
+    },
+    {
+      "code": "PRO 111",
+      "name": "Both halves must be earned",
+      "kind": "Proposition",
+      "section": "10.1.16"
+    },
+    {
+      "code": "DSJ 40",
+      "name": "The Concreteness Ceiling",
+      "kind": "Disjunction",
+      "section": "10.1.16"
+    },
+    {
+      "code": "DSJ 41",
+      "name": "Three concessions for active power",
+      "kind": "Disjunction",
+      "section": "10.2.1"
+    },
+    {
+      "code": "PRO 112",
+      "name": "One unchanging act discriminates nothing",
+      "kind": "Proposition",
+      "section": "10.2.1"
+    },
+    {
+      "code": "PRO 113",
+      "name": "The way-predicate is not declinable",
+      "kind": "Proposition",
+      "section": "10.2.1"
+    },
+    {
+      "code": "DSJ 42",
+      "name": "No Third Option Between Contrastive and Empty",
+      "kind": "Disjunction",
+      "section": "10.2.1"
+    },
+    {
+      "code": "PRO 114",
+      "name": "Subsistens owes what it subtracts",
+      "kind": "Proposition",
+      "section": "10.2.2"
+    },
+    {
+      "code": "PRO 115",
+      "name": "Subsistence is Nature’s too",
+      "kind": "Proposition",
+      "section": "10.2.2"
+    },
+    {
+      "code": "PRO 116",
+      "name": "Co-presence is not yet response",
+      "kind": "Proposition",
+      "section": "10.2.3"
+    },
+    {
+      "code": "PRO 117",
+      "name": "Renaming the ground does not keep the word’s work",
+      "kind": "Proposition",
+      "section": "10.3.1"
+    },
+    {
+      "code": "DSJ 43",
+      "name": "Silence or Speech, Not Both",
+      "kind": "Disjunction",
+      "section": "10.3.2"
+    },
+    {
+      "code": "PRO 118",
+      "name": "Two poles make one God only through ordered dependence",
+      "kind": "Proposition",
+      "section": "10.3.3"
+    },
+    {
+      "code": "PRO 119",
+      "name": "No corner is empty of structure",
+      "kind": "Proposition",
+      "section": "10.3.4"
+    },
+    {
+      "code": "DSJ 44",
+      "name": "The Value-Contribution Fork",
+      "kind": "Disjunction",
+      "section": "10.3.5"
+    },
+    {
+      "code": "DSJ 45",
+      "name": "Grounding-Contact Trilemma",
+      "kind": "Disjunction",
+      "section": "10.4"
+    },
+    {
+      "code": "DSJ 46",
+      "name": "The Unselected Disjunct",
+      "kind": "Disjunction",
+      "section": "10.4"
+    },
+    {
+      "code": "DEF 22",
+      "name": "Greatness",
+      "kind": "Definition",
+      "section": "11.1"
+    },
+    {
+      "code": "DSJ 47",
+      "name": "The Discriminating-Content Burden",
+      "kind": "Disjunction",
+      "section": "11.2.1"
+    },
+    {
+      "code": "DGN 6",
+      "name": "Cardinality presupposes distinguishability",
+      "kind": "Diagnostic",
+      "section": "11.2.2"
+    },
+    {
+      "code": "DSJ 48",
+      "name": "Unboundedness requires a dimension",
+      "kind": "Disjunction",
+      "section": "11.2.3"
+    },
+    {
+      "code": "DSJ 49",
+      "name": "Maximizing leaves no bearer",
+      "kind": "Disjunction",
+      "section": "11.2.4"
+    },
+    {
+      "code": "DGN 7",
+      "name": "The not-otherwise is what is in place",
+      "kind": "Diagnostic",
+      "section": "11.3.1"
+    },
+    {
+      "code": "DSJ 50",
+      "name": "Timeless or Everlasting",
+      "kind": "Disjunction",
+      "section": "11.3.2"
+    },
+    {
+      "code": "DSJ 51",
+      "name": "Eternal life owes its all-at-once",
+      "kind": "Disjunction",
+      "section": "11.3.2"
+    },
+    {
+      "code": "DSJ 52",
+      "name": "Acting Without Changing",
+      "kind": "Disjunction",
+      "section": "11.3.3"
+    },
+    {
+      "code": "DGN 8",
+      "name": "“Unchanging” names three claims with three burdens",
+      "kind": "Diagnostic",
+      "section": "11.3.3"
+    },
+    {
+      "code": "DGN 9",
+      "name": "Being heard needs a hearer",
+      "kind": "Diagnostic",
+      "section": "11.3.4"
+    },
+    {
+      "code": "DGN 10",
+      "name": "Awareness needs a by and an of",
+      "kind": "Diagnostic",
+      "section": "11.4.1"
+    },
+    {
+      "code": "DSJ 53",
+      "name": "The Foreknowledge Problem",
+      "kind": "Disjunction",
+      "section": "11.4.2"
+    },
+    {
+      "code": "DSJ 54",
+      "name": "Nothing Left for Nature",
+      "kind": "Disjunction",
+      "section": "11.4.2"
+    },
+    {
+      "code": "ARG 64",
+      "name": "Closing the Loop",
+      "kind": "Argument",
+      "section": "11.4.2"
+    },
+    {
+      "code": "DSJ 55",
+      "name": "The scope sits in the known",
+      "kind": "Disjunction",
+      "section": "11.4.2"
+    },
+    {
+      "code": "DSJ 56",
+      "name": "Set-apartness is a relation before it is a perfection",
+      "kind": "Disjunction",
+      "section": "11.5.1"
+    },
+    {
+      "code": "DSJ 57",
+      "name": "The Blessedness Trilemma",
+      "kind": "Disjunction",
+      "section": "11.5.2"
+    },
+    {
+      "code": "DSJ 58",
+      "name": "Operation must be tellable from standing",
+      "kind": "Disjunction",
+      "section": "11.6"
+    },
+    {
+      "code": "DSJ 59",
+      "name": "The Creation Trilemma",
+      "kind": "Disjunction",
+      "section": "11.7.1"
+    },
+    {
+      "code": "DSJ 60",
+      "name": "The Eternal-Truths Dilemma",
+      "kind": "Disjunction",
+      "section": "11.7.1"
+    },
+    {
+      "code": "DGN 11",
+      "name": "Using power makes this happen, not that",
+      "kind": "Diagnostic",
+      "section": "11.7.1"
+    },
+    {
+      "code": "DSJ 61",
+      "name": "The Causal-Role Dilemma",
+      "kind": "Disjunction",
+      "section": "11.7.2"
+    },
+    {
+      "code": "DSJ 62",
+      "name": "The Creator-Relation Trilemma",
+      "kind": "Disjunction",
+      "section": "11.7.2"
+    },
+    {
+      "code": "DGN 12",
+      "name": "Pure act owes an agency-making difference",
+      "kind": "Diagnostic",
+      "section": "11.7.2"
+    },
+    {
+      "code": "DGN 13",
+      "name": "To respond is to be affected by the other",
+      "kind": "Diagnostic",
+      "section": "11.7.3"
+    },
+    {
+      "code": "DSJ 63",
+      "name": "The Decree Trilemma",
+      "kind": "Disjunction",
+      "section": "11.7.4"
+    },
+    {
+      "code": "DGN 14",
+      "name": "Governing requires a domain",
+      "kind": "Diagnostic",
+      "section": "11.7.4"
+    },
+    {
+      "code": "DSJ 64",
+      "name": "The Present Trilemma",
+      "kind": "Disjunction",
+      "section": "11.8.1"
+    },
+    {
+      "code": "DGN 15",
+      "name": "The at of presence is positional",
+      "kind": "Diagnostic",
+      "section": "11.8.1"
+    },
+    {
+      "code": "DSJ 65",
+      "name": "The Immanence Dilemma",
+      "kind": "Disjunction",
+      "section": "11.8.2"
+    },
+    {
+      "code": "DGN 16",
+      "name": "Devotional relation runs both ways",
+      "kind": "Diagnostic",
+      "section": "11.8.2"
+    },
+    {
+      "code": "DSJ 66",
+      "name": "The Sense of the Word",
+      "kind": "Disjunction",
+      "section": "11.8.3"
+    },
+    {
+      "code": "DGN 17",
+      "name": "Analogy enlists the structure it was built to avoid",
+      "kind": "Diagnostic",
+      "section": "11.8.3"
+    },
+    {
+      "code": "DGN 18",
+      "name": "Historical revelation provides uneven public evidence",
+      "kind": "Diagnostic",
+      "section": "11.8.4"
+    },
+    {
+      "code": "DSJ 67",
+      "name": "One Act, Two Stances",
+      "kind": "Disjunction",
+      "section": "11.9.1"
+    },
+    {
+      "code": "DGN 19",
+      "name": "A God who acts morally incurs the conditions of acting",
+      "kind": "Diagnostic",
+      "section": "11.9.1"
+    },
+    {
+      "code": "DSJ 68",
+      "name": "The Missing Party Problem",
+      "kind": "Disjunction",
+      "section": "11.9.2"
+    },
+    {
+      "code": "PRO 120",
+      "name": "Every atonement model drops the act guilt needs",
+      "kind": "Proposition",
+      "section": "11.9.2"
+    },
+    {
+      "code": "DSJ 69",
+      "name": "Culpability Without Action",
+      "kind": "Disjunction",
+      "section": "11.9.2"
+    },
+    {
+      "code": "DSJ 70",
+      "name": "One Justice Across the Covenants",
+      "kind": "Disjunction",
+      "section": "11.9.2"
+    },
+    {
+      "code": "DSJ 71",
+      "name": "The Accident of Birth",
+      "kind": "Disjunction",
+      "section": "11.9.2"
+    },
+    {
+      "code": "DGN 20",
+      "name": "Justice owes its standard",
+      "kind": "Diagnostic",
+      "section": "11.9.2"
+    },
+    {
+      "code": "ARG 65",
+      "name": "The Conditions Route",
+      "kind": "Argument",
+      "section": "11.10"
+    },
+    {
+      "code": "ARG 66",
+      "name": "The Creator Dilemma",
+      "kind": "Argument",
+      "section": "11.10"
+    },
+    {
+      "code": "PRO 121",
+      "name": "No anonymous defeat",
+      "kind": "Proposition",
+      "section": "11.10"
+    },
+    {
+      "code": "DSJ 72",
+      "name": "The Predicate-Content Dilemma",
+      "kind": "Disjunction",
+      "section": "11.10"
+    },
+    {
+      "code": "PRI 10",
+      "name": "A reply that fits every outcome explains none",
+      "kind": "Principle",
+      "section": "12"
+    },
+    {
+      "code": "DSJ 73",
+      "name": "The Doctrine-of-Creation Fork",
+      "kind": "Disjunction",
+      "section": "12.1.1"
+    },
+    {
+      "code": "DSJ 74",
+      "name": "The Age-Old Problem",
+      "kind": "Disjunction",
+      "section": "12.1.2"
+    },
+    {
+      "code": "DSJ 75",
+      "name": "The Global Flood Problem",
+      "kind": "Disjunction",
+      "section": "12.1.2"
+    },
+    {
+      "code": "DSJ 76",
+      "name": "The Babel–Mission Problem",
+      "kind": "Disjunction",
+      "section": "12.1.2"
+    },
+    {
+      "code": "PRO 122",
+      "name": "No break where the image would have to sit",
+      "kind": "Proposition",
+      "section": "12.1.3"
+    },
+    {
+      "code": "DSJ 77",
+      "name": "The Image-Bearing Problem",
+      "kind": "Disjunction",
+      "section": "12.1.3"
+    },
+    {
+      "code": "DSJ 78",
+      "name": "The Adversary’s Wage",
+      "kind": "Disjunction",
+      "section": "12.1.4"
+    },
+    {
+      "code": "DSJ 79",
+      "name": "The Edenic Competence Trilemma",
+      "kind": "Disjunction",
+      "section": "12.1.4"
+    },
+    {
+      "code": "DSL 14",
+      "name": "A necessary fall leaves only the designer to answer",
+      "kind": "Dissolution",
+      "section": "12.1.4"
+    },
+    {
+      "code": "DGN 21",
+      "name": "A fall needs a mechanism: transformation, trigger, or secondary cause",
+      "kind": "Diagnostic",
+      "section": "12.1.4"
+    },
+    {
+      "code": "DSJ 80",
+      "name": "The Fall-Event Fork",
+      "kind": "Disjunction",
+      "section": "12.1.4"
+    },
+    {
+      "code": "DSJ 81",
+      "name": "The Inheritance Problem",
+      "kind": "Disjunction",
+      "section": "12.1.5"
+    },
+    {
+      "code": "DSJ 82",
+      "name": "No branch keeps all three",
+      "kind": "Disjunction",
+      "section": "12.1.6"
+    },
+    {
+      "code": "PRO 123",
+      "name": "A redirected debt is not a remitted one",
+      "kind": "Proposition",
+      "section": "12.1.7"
+    },
+    {
+      "code": "DSJ 83",
+      "name": "The Atonement Diagnosis Problem",
+      "kind": "Disjunction",
+      "section": "12.1.7"
+    },
+    {
+      "code": "DGN 22",
+      "name": "A doctrine of salvation must say what saves, how, and whom",
+      "kind": "Diagnostic",
+      "section": "12.1.8"
+    },
+    {
+      "code": "DSJ 84",
+      "name": "The Exposure-Risk Problem",
+      "kind": "Disjunction",
+      "section": "12.1.8"
+    },
+    {
+      "code": "DSJ 85",
+      "name": "The Capacity-or-Status Fork",
+      "kind": "Disjunction",
+      "section": "12.1.8"
+    },
+    {
+      "code": "DSJ 86",
+      "name": "The Foretold–Told-For Problem",
+      "kind": "Disjunction",
+      "section": "12.2.1"
+    },
+    {
+      "code": "DSJ 87",
+      "name": "The Trinitarian Distinction Fork",
+      "kind": "Disjunction",
+      "section": "12.2.2"
+    },
+    {
+      "code": "DSJ 88",
+      "name": "The Incarnation Identity Fork",
+      "kind": "Disjunction",
+      "section": "12.2.3"
+    },
+    {
+      "code": "DGN 23",
+      "name": "A resurrection claim must name who raises, how, and who returns",
+      "kind": "Diagnostic",
+      "section": "12.2.4"
+    },
+    {
+      "code": "DSJ 89",
+      "name": "The Living After Living Problem",
+      "kind": "Disjunction",
+      "section": "12.2.5"
+    },
+    {
+      "code": "DSJ 90",
+      "name": "The No Apparent Future Problem",
+      "kind": "Disjunction",
+      "section": "12.2.6"
+    },
+    {
+      "code": "DSJ 91",
+      "name": "The Chosen History Problem",
+      "kind": "Disjunction",
+      "section": "12.3.1"
+    },
+    {
+      "code": "DSL 15",
+      "name": "The reflexive petition does not discriminate",
+      "kind": "Dissolution",
+      "section": "12.3.2"
+    },
+    {
+      "code": "DSJ 92",
+      "name": "The Asking Problem",
+      "kind": "Disjunction",
+      "section": "12.3.2"
+    },
+    {
+      "code": "DSJ 93",
+      "name": "The Sign–Source Dilemma",
+      "kind": "Disjunction",
+      "section": "12.3.3"
+    },
+    {
+      "code": "DSJ 94",
+      "name": "The Delivery Tradeoff",
+      "kind": "Disjunction",
+      "section": "12.3.4"
+    },
+    {
+      "code": "DSJ 95",
+      "name": "The Fulfillment Timing Problem",
+      "kind": "Disjunction",
+      "section": "12.3.5"
+    },
+    {
+      "code": "DSJ 96",
+      "name": "The Uniform Requirement Problem",
+      "kind": "Disjunction",
+      "section": "12.3.6"
+    },
+    {
+      "code": "DSJ 97",
+      "name": "The Witness Protection Problem",
+      "kind": "Disjunction",
+      "section": "12.3.6"
+    },
+    {
+      "code": "DSL 16",
+      "name": "Calibration cannot be used twice",
+      "kind": "Dissolution",
+      "section": "12.3.6"
+    },
+    {
+      "code": "DSL 17",
+      "name": "The trust analogy equivocates",
+      "kind": "Dissolution",
+      "section": "12.3.7"
+    },
+    {
+      "code": "DSJ 98",
+      "name": "The Chain-of-Custody Problem",
+      "kind": "Disjunction",
+      "section": "12.3.7"
+    },
+    {
+      "code": "DSL 18",
+      "name": "Faith discriminates nothing",
+      "kind": "Dissolution",
+      "section": "12.3.7"
+    },
+    {
+      "code": "PRO 124",
+      "name": "Belief can’t be commanded as a condition of salvation",
+      "kind": "Proposition",
+      "section": "12.3.7"
+    },
+    {
+      "code": "DSJ 99",
+      "name": "The Faith-Condition Problem",
+      "kind": "Disjunction",
+      "section": "12.3.7"
+    },
+    {
+      "code": "DGN 24",
+      "name": "A saving message must pass four tests",
+      "kind": "Diagnostic",
+      "section": "12.3.8"
+    },
+    {
+      "code": "DSL 19",
+      "name": "Historicity does not propagate",
+      "kind": "Dissolution",
+      "section": "12.3.8"
+    },
+    {
+      "code": "DGN 25",
+      "name": "A moral gap needs a specified bridge before it points to God",
+      "kind": "Diagnostic",
+      "section": "12.3.9"
+    },
+    {
+      "code": "DSJ 100",
+      "name": "The Moral Credit Problem",
+      "kind": "Disjunction",
+      "section": "12.3.10"
+    },
+    {
+      "code": "DGN 26",
+      "name": "A command account must separate goodness from obligation",
+      "kind": "Diagnostic",
+      "section": "12.3.11"
+    },
+    {
+      "code": "DGN 27",
+      "name": "Divine punishment must be specified before it is called just",
+      "kind": "Diagnostic",
+      "section": "12.3.12"
+    },
+    {
+      "code": "DSJ 101",
+      "name": "The Ark-or-Exit Problem",
+      "kind": "Disjunction",
+      "section": "12.3.12"
+    },
+    {
+      "code": "DSJ 102",
+      "name": "The Two Penitents Problem",
+      "kind": "Disjunction",
+      "section": "12.3.12"
+    },
+    {
+      "code": "DSJ 103",
+      "name": "The Tuned-for-Hell Problem",
+      "kind": "Disjunction",
+      "section": "12.3.12"
+    },
+    {
+      "code": "DSJ 104",
+      "name": "The Law Fork",
+      "kind": "Disjunction",
+      "section": "12.4.1"
+    },
+    {
+      "code": "PRO 125",
+      "name": "A duty-bearer need not have designed the harm",
+      "kind": "Proposition",
+      "section": "12.4.1"
+    },
+    {
+      "code": "DSJ 105",
+      "name": "The Whose-Law Problem",
+      "kind": "Disjunction",
+      "section": "12.4.2"
+    },
+    {
+      "code": "PRO 126",
+      "name": "Captivity rules out consent",
+      "kind": "Proposition",
+      "section": "12.4.3"
+    },
+    {
+      "code": "DSJ 106",
+      "name": "The Conquest Texts Problem",
+      "kind": "Disjunction",
+      "section": "12.4.3"
+    },
+    {
+      "code": "DGN 28",
+      "name": "A greater good must be named before it justifies suffering",
+      "kind": "Diagnostic",
+      "section": "12.5.1"
+    },
+    {
+      "code": "PRE 13",
+      "name": "The Bridge Premises",
+      "kind": "Premise",
+      "section": "12.5.1"
+    },
+    {
+      "code": "DSJ 107",
+      "name": "The Salvation-Count Fork",
+      "kind": "Disjunction",
+      "section": "12.5.1"
+    },
+    {
+      "code": "DSJ 108",
+      "name": "The Grim Reaping Problem",
+      "kind": "Disjunction",
+      "section": "12.5.1"
+    },
+    {
+      "code": "DSJ 109",
+      "name": "The Victimless-Agency Dilemma",
+      "kind": "Disjunction",
+      "section": "12.5.2"
+    },
+    {
+      "code": "DSJ 110",
+      "name": "The Free-Will Defense Fork",
+      "kind": "Disjunction",
+      "section": "12.5.2"
+    },
+    {
+      "code": "DSJ 111",
+      "name": "The Earned-Virtue Problem",
+      "kind": "Disjunction",
+      "section": "12.5.3"
+    },
+    {
+      "code": "PRO 127",
+      "name": "No scarcity excuse for an omnipotent duty-bearer",
+      "kind": "Proposition",
+      "section": "12.5.3"
+    },
+    {
+      "code": "DSJ 112",
+      "name": "No Stakes, No Courage",
+      "kind": "Disjunction",
+      "section": "12.5.3"
+    },
+    {
+      "code": "DSJ 113",
+      "name": "The Soul-Making Problem",
+      "kind": "Disjunction",
+      "section": "12.5.3"
+    },
+    {
+      "code": "DSJ 114",
+      "name": "The Redemption Authorization Problem",
+      "kind": "Disjunction",
+      "section": "12.5.4"
+    },
+    {
+      "code": "DSJ 115",
+      "name": "The One-Way Darkness Trilemma",
+      "kind": "Disjunction",
+      "section": "12.5.5"
+    },
+    {
+      "code": "PRO 128",
+      "name": "A mirrorable defense discriminates nothing",
+      "kind": "Proposition",
+      "section": "12.5.6"
+    },
+    {
+      "code": "DSJ 116",
+      "name": "The Beatitude Loophole Problem",
+      "kind": "Disjunction",
+      "section": "12.6.1"
+    },
+    {
+      "code": "PRO 129",
+      "name": "No one could consent to a trial that risks final loss",
+      "kind": "Proposition",
+      "section": "12.6.1"
+    },
+    {
+      "code": "DSJ 117",
+      "name": "The Irrevocable Loss Problem",
+      "kind": "Disjunction",
+      "section": "12.6.2"
+    },
+    {
+      "code": "PRO 130",
+      "name": "Guaranteed recovery is not irrevocable loss",
+      "kind": "Proposition",
+      "section": "12.6.2"
+    },
+    {
+      "code": "DSJ 118",
+      "name": "The Purpose Problem",
+      "kind": "Disjunction",
+      "section": "12.7"
+    },
+    {
+      "code": "PRI 11",
+      "name": "Every reply must be carried through",
+      "kind": "Principle",
+      "section": "12.8"
+    },
+    {
+      "code": "PRO 131",
+      "name": "Decoration is not derivation",
+      "kind": "Proposition",
+      "section": "A"
+    },
+    {
+      "code": "PRO 132",
+      "name": "One bearer or one transition leaves no ambiguity",
+      "kind": "Proposition",
+      "section": "A"
+    }
+  ],
+  "retired": []
+}

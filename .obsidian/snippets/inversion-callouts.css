@@ -30,7 +30,7 @@
 	--callout-icon: anchor;
 }
 .callout[data-callout="principle"] {
-	--callout-color: 107, 107, 107;
+	--callout-color: 0, 123, 94;
 	--callout-icon: compass;
 }
 .callout[data-callout="argument"] {
@@ -83,7 +83,7 @@ body.theme-dark .callout[data-callout="theorem"] { --callout-color: 178, 145, 84
 body.theme-dark .callout[data-callout="lemma"] { --callout-color: 162, 137, 196; }
 body.theme-dark .callout[data-callout="corollary"] { --callout-color: 75, 165, 182; }
 body.theme-dark .callout[data-callout="premise"] { --callout-color: 167, 169, 172; }
-body.theme-dark .callout[data-callout="principle"] { --callout-color: 167, 169, 172; }
+body.theme-dark .callout[data-callout="principle"] { --callout-color: 86, 168, 145; }
 body.theme-dark .callout[data-callout="argument"] { --callout-color: 167, 169, 172; }
 body.theme-dark .callout[data-callout="identification"] { --callout-color: 120, 164, 112; }
 body.theme-dark .callout[data-callout="right"] { --callout-color: 198, 132, 107; }

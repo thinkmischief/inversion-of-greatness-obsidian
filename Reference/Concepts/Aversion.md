@@ -1,0 +1,1 @@
+**Aversion** · *Concept.* How strongly a being is pushed away from a particular possibility: the push pole of drive, anchored by death, and reaching at depth to the suffering of others. Established in [[5.2 Drive|§5.2]].

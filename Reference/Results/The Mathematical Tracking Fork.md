@@ -8,6 +8,6 @@
 >
 > Structural mathematics needs no divine calibration. Only the independent-realm reading leaves an access problem, and a divine calibrator inherits that problem rather than solving it. The dilemma doesn’t establish nominalism, validate every axiom or intuition, or reduce pure mathematics to current physical application. It separates the structural mathematics for which the argument supplies an access relation from robust Platonism, where the access problem remains open.
 >
-> **Dependency routes:** structural route: the Abstracta Fork ([[2.8 Reality–Nature Identity|§2.8]]), [[The nature of anything within Nature is a feature of Nature]] ([[2.6 Triconditionality of Nature#2.6.12 Conditioned-Nature|§2.6.12]]), and [[Whatever realizes a structure carries its theorems]] ([[3.5 Formal and Physical Realization|§3.5]]); separate-realm route: the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] ([[2.4 Constitutive Requirement|§2.4]])
+> **Dependency routes:** structural route: the Abstract Object Fork ([[2.8 Reality–Nature Identity|§2.8]]), [[Reference/Results/The nature of anything within Nature is a feature of Nature|THM 15]], and [[Reference/Results/Whatever realizes a structure carries its theorems|THM 28]]; separate-realm route: the theorem that [[Reference/Results/Concrete work incurs the conditions|THM 5]]
 
 Stated at [§10.1.13 — 10.1.13 Non-Skepticism and Moral Knowledge](../../10.%20Rival%20Ultimates/10.1.13%20Non-Skepticism%20and%20Moral%20Knowledge.md).

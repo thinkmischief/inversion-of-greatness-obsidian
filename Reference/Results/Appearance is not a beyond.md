@@ -5,6 +5,6 @@
 >
 > *Scope.* This does not infer that the represented object has the structure of the representing act, settle the nature of the proposed ground, or show that every appearance is veridical. It closes strict temporal unreality and strict monism only as claims about Reality as a whole.
 >
-> **Depends on:** the absence of anything beyond Reality ([[1.1 Reality|§1.1]]), [[Change is really possible]] ([[2.2 Cartesian Certainty|§2.2]]), and [[Articulation Closure]] ([[3.3 Triconditional Necessity - No Structureless Way Out#3.3.7 Uneven Overdetermination|§3.3.7]])
+> **Depends on:** the absence of anything beyond Reality ([[1.1 Reality|§1.1]]), [[Reference/Results/Change is really possible|PRE 1]], and [[Reference/Results/No counterexample to structure is free of structure|THM 27]]
 
 Stated at [§8.1.3 — 8.1.3 The Unreality of Time](../../8.%20Metaphysics/8.1.3%20The%20Unreality%20of%20Time.md).

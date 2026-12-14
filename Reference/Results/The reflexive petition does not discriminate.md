@@ -7,6 +7,6 @@
 >
 > *Scope.* The dissolution concerns the evidential use of the practice, not its permissibility, its value to the petitioner, or whether any petition is answered. It doesn’t claim that people are insincere, or mistaken about their own histories, when they report arriving by the route.
 >
-> **Depends on:** [[The Explanatory Burden]] ([[12. Exodus|Chapter 12]])
+> **Depends on:** [[Reference/Results/A reply that fits every outcome explains none|PRI 10]] ([[12. Exodus|Chapter 12]])
 
 Stated at [§12.3.2 — 12.3.2 Prayer](../../12.%20Exodus/12.3.2%20Prayer.md).

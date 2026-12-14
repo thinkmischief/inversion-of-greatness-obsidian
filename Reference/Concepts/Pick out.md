@@ -1,1 +1,1 @@
-**Pick out** · Said of a term: to refer to, to have as what it names. *Reality* picks out the whole within which anything is real; this is a claim about what the word names, not about a selection made among alternatives.
+**Pick out** · *Concept.* Said of a term: to refer to, to have as what it names. *Reality* picks out the whole within which anything is real; this is a claim about what the word names, not about a selection made among alternatives.

@@ -3,7 +3,7 @@
 >
 > Whatever Reality doesn’t have the capacity for (¬◇P).
 
-Stated at [§1.2.2 — Impossibility](../../1.%20Groundwork/1.2%20Modal%20Status.md#1.2.2%20Impossibility).
+Stated at [§1.2.1 — Possibility and Impossibility](../../1.%20Groundwork/1.2%20Modal%20Status.md#1.2.1%20Possibility%20and%20Impossibility).
 
 ## Glossary
 

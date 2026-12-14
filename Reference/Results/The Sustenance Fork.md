@@ -8,6 +8,6 @@
 >
 > Necessarily sustaining some order supplies no third status for this particular relation: it is still necessary or contingent. Structural necessity likewise does not by itself necessitate a particular configuration. In question is the sufficient relation to this effect, not necessary existence or creator-status taken alone.
 >
-> **Depends on:** [[Constitutive Grounding Non-Propagation]] ([[8.2.5 The Modal Collapse Objection|§8.2.5]]); [[The Timeless Choice Problem]] ([[10.1.5 The Cosmological Argument|§10.1.5]])
+> **Depends on:** [[Reference/Results/Possible change and its conditions are one fact|LEM 11]]; [[Reference/Results/The Timeless Choice Problem|DSJ 17]]
 
-Stated at [§10.1.5 — 10.1.5 The Cosmological Argument](../../10.%20Rival%20Ultimates/10.1.5%20The%20Cosmological%20Argument.md).
+Stated at [§10.1.5 — 10.1.5 Cosmological Arguments](../../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md).

@@ -8,6 +8,6 @@
 >
 > On the argument’s stronger reading, which removes only arbitrary limits and keeps maximal positive respects <sup>[[Bibliography#^ref-rasmussen2019|1]]</sup>, the foundation keeps its determinacy and the first horn applies. Either way the maximal foundation is no ground beyond structure: it is structure, or it is nothing.
 >
-> **Depends on:** [[Nothing never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Incoherence of ∅|§2.7.2]])
+> **Depends on:** [[Reference/Results/Nothing never was and never could be|THM 16]]
 
 Stated at [§10.1.4 — 10.1.4 The Necessary Foundation Argument](../../10.%20Rival%20Ultimates/10.1.4%20The%20Necessary%20Foundation%20Argument.md).

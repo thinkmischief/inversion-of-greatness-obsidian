@@ -12,6 +12,8 @@
 >
 > **Applies to:** any account of the Fall that keeps agent-indexed culpability (Ezek 18:20; Qur’an 17:15) and holds that Adam’s guilt passes to his descendants.
 >
-> Each route carries consequences, liability, or a verdict; none makes the descendant the one who acted, which any transfer of guilt requires ([[Guilt does not travel]]). No account keeps an originating act, transmitted guilt, and a design innocent of the rupture together: the second fails whatever is said of the first and the third, and an account can keep it only by giving up the agent-indexing it retains. If an account passes on a condition without guilt, as the ancestral-sin branch of [[12.1.5 Original Sin|§12.1.5]] does, the disjunction doesn’t reach it; that account owes the justice of imposing that condition, which belongs to [[12.4.1 Teleological Evil|§12.4.1]] and [[12.5.3 Soul-Making Theodicy|§12.5.3]].
+> Each route carries consequences, liability, or a verdict; none makes the descendant the one who acted, which any transfer of guilt requires ([[Guilt does not travel]]). No account keeps an originating act, transmitted guilt, and a design innocent of the rupture together: the second fails whatever is said of the first and the third, and an account can keep it only by giving up the agent-indexing it retains.
+>
+> If an account passes on a condition without guilt, as the ancestral-sin branch of [[12.1.5 Original Sin|§12.1.5]] does, the disjunction doesn’t reach it; that account owes the justice of imposing that condition, which belongs to [[12.4.1 Teleological Evil|§12.4.1]] and [[12.5.3 Soul-Making Theodicy|§12.5.3]].
 
 Stated at [§12.1.6 — 12.1.6 Inherited Guilt](../../12.%20Exodus/12.1.6%20Inherited%20Guilt.md).

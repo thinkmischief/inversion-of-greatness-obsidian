@@ -8,6 +8,6 @@
 >
 > Neither branch yields design from discoverability alone: the local fit is discounted by the field it was picked from, and the global claim waits on a measure fixed in advance. The dilemma doesn’t deny the reported physical sensitivity or reduce inquiry to observer selection. It separates local signal enhancement from the wider claim that the universe is tuned for scientific discovery.
 >
-> **Dependency routes:** both routes: [[Possibility precedes probability]] ([[2.9 The Whole Line#2.9.5 Possibility Precedes Probability|§2.9.5]]); global-discoverability route: [[A coordinated network can have an epistemic capacity no member has alone]] ([[5.4 Knowledge|§5.4]])
+> **Dependency routes:** both routes: [[Reference/Results/Possibility precedes probability|THM 24]]; global-discoverability route: [[Reference/Results/A coordinated network can have an epistemic capacity no member has alone|THM 56]]
 
 Stated at [§10.1.9 — 10.1.9 The Fine-Tuning Argument](../../10.%20Rival%20Ultimates/10.1.9%20The%20Fine-Tuning%20Argument.md).

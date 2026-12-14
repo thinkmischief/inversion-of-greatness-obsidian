@@ -1,1 +1,1 @@
-**Productive Causation** · *Concept.* *See* Efficient Causation. The two expressions are used for the causal role in which a source brings about a concrete effect, as distinct from constitution, form, purpose, and non-causal grounding ([[2.4 Constitutive Requirement|§2.4]]).
+**Productive Causation** · *Concept.* *See* Efficient Causation. The two expressions are used for the causal role in which a source brings about a concrete effect, as distinct from constitution, form, purpose, and non-causal grounding ([[2.4 What Change Needs|§2.4]]).

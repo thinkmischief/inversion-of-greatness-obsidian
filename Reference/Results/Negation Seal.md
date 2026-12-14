@@ -8,6 +8,6 @@
 >
 > No third onset is available.
 >
-> **Depends on:** [[No condition can begin from its own absence]] ([[2.4 Constitutive Requirement#2.4.4 No Onset from Absence|§2.4.4]])
+> **Depends on:** [[Reference/Results/No condition can begin from its own absence|LEM 2]]
 
-Stated at [§2.4.4 — No Onset from Absence](../../2.%20The%20Argument/2.4%20Constitutive%20Requirement.md#2.4.4%20No%20Onset%20from%20Absence).
+Stated at [§2.4.4 — Nothing Starts from Nothing](../../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.4%20Nothing%20Starts%20from%20Nothing).

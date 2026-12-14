@@ -10,6 +10,6 @@
 >
 > *Scope.* Premise 4 is defended, not derived. A functionalist may hold that a standard belongs to a system through its causal role alone, but a causal role counts as succeeding or failing only against an outcome someone specifies, so that standard is a given one (premise 3). Origin isn’t the test: selection gave the organism its standards as surely as a builder gives a machine its goals. The organism’s standards track the conditions of its own continued production, which accounts for the link between valence and fitness. A necessary condition is all that follows. Nothing follows about whether every living closure registers its condition, or whether registration is felt. If a built system came to exist by its own activity, it would meet the condition whatever its material.
 >
-> **Depends on:** [[Life]] ([[4.8 Life|§4.8]]) and [[Living Directionality]] (above)
+> **Depends on:** [[Reference/Definitions/Life|DEF 18]] and [[Reference/Results/Life regulates toward its own continuation|THM 53]]
 
 Stated at [§5.1 — 5.1 Consciousness](../../5.%20Expanding%20the%20Field/5.1%20Consciousness.md).

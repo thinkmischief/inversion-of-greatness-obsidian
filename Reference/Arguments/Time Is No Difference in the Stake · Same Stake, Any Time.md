@@ -9,6 +9,6 @@
 >
 > *Scope.* Uncertainty still counts: if a harm may not occur, it is weighed at its likelihood, and evidence fixes what future stakes will be. Bare distance in time does not discount; a pure preference for the present is the position the argument excludes. The argument says nothing about how many people should exist or whether bringing more into existence is better; it concerns the conditions whoever exists will meet.
 >
-> **Depends on:** [[Justified authority counts the kind]] ([[6. Maximum Possibility|Chapter 6]]); *[[A claim against harm recognizes that similar harm to others gives reasons]]* ([[5.14 Morality#5.14.3 Predictions|§5.14.3]])
+> **Depends on:** [[Reference/Results/Justified authority counts the kind|PRO 30]] ([[6. Maximum Possibility|Chapter 6]]); *[[Reference/Arguments/A claim against harm recognizes that similar harm to others gives reasons · The Claim Turned Back|ARG 47]]* ([[5.14 Morality#5.14.3 Predictions|§5.14.3]])
 
-Stated at [§6.6 — 6.6 Environment](../../6.%20Maximum%20Possibility/6.5%20Environment.md).
+Stated at [§6.6 — 6.6 Environment](../../6.%20Maximum%20Possibility/6.6%20Environment.md).

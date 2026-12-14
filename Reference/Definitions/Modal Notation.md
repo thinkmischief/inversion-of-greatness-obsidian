@@ -1,12 +1,13 @@
 > [!definition]
 > **Modal Notation** · *Definition*
 >
-> Let R be Reality, the one whole. For any proposition P:
+> Let R be Reality, the one whole. For any claim P:
 >
-> - ◇P means that P belongs to the complete range R has the capacity to admit.
-> - □P means ¬◇¬P: R has no capacity for P’s failure.
-> - Reality’s range is the whole of it: every P for which ◇P.
+> - ◇P, *possibly P*: Reality has the capacity for P.
+> - □P, *necessarily P*: Reality has no capacity for P to fail. In symbols, ¬◇¬P: *not possibly not P*.
+> - Reality’s range is every P that is possible.
+> - An *evaluation* is one way Reality could be: *under every evaluation* means however Reality could be.
 >
-> R names Reality throughout. Kripke semantics often writes the accessibility relation as R; here it is written Acc.
+> In formulas such as N = R, R names Reality; in sentences the boxes write it out. Kripke semantics often writes the accessibility relation as R; here it is written Acc.
 
-Stated at [§2.1 — 2.1 The S5 Pipeline](../../2.%20The%20Argument/2.1%20The%20S5%20Pipeline.md).
+Stated at [§2.1 — 2.1 The S5 Bottleneck](../../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md).

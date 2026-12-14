@@ -1,4 +1,4 @@
-# The Inversion of Greatness: reader vault
+# The Inversion of Greatness: Obsidian Edition
 
 The whole book as an [Obsidian](https://obsidian.md) vault, laid out for reading and research: a contents panel, search led by the Glossary, Index, named results and symbols, side-by-side reference pages, margin notes of your own, and every named result's dependencies one click away.
 
@@ -16,17 +16,19 @@ The website edition is at [inversionofgreatness.org](https://inversionofgreatnes
 - **Left:** the Contents. Chapters fold; the section you are reading is highlighted.
 - **Middle:** the book. Each numbered section is a page, and the rest of its chapter loads below as you scroll. **‹ ›** move between sections; **Aa** sets text size, column width, typeface and line spacing.
 - **Right:** search across the book and its back matter. Glossary entries, named results, symbols and Index places come first; every passing mention is folded underneath. Type a box type (*lemmas*, *theorems*) to list every box of that type.
-- **Reference pages** (Glossary, Index, Symbols, Bibliography, named results) open in a column beside the book, never over it.
+- **Back matter** (Symbols, Glossary, Results, Footnotes, Bibliography, Index) and named results open in a column beside the book, never over it. The Footnotes page gathers every footnote in the book, by section.
 
 ## Notes and research
 
-- Hover a passage and press **+** in the margin to write a note. Notes are saved as ordinary files in `My Notes/`, show in the margin beside their passage, and are found by search and by the notes list.
+- Hover a passage and press **+** in the margin to write a note. Notes are saved as ordinary files in `My Notes/`, show in the margin beside their passage, and are found by search.
+- The **Notebook** holds every note, your own free-standing ones too. Any named result can be saved to it as a note.
 - Open a named result's card in search to see what it **rests on**, what **rests on it**, and its **whole chain**.
-- Every named result has a stable ID (for example `IoG-184`), shown on its card. Cite results by ID; IDs never change or get reused.
+- Every box carries a short code in book order, such as `THM 4` or `PRE 2`, and each item a box depends on shows its code; hover a code to see that box. Search accepts codes (`THM 4`, `thm4`).
+- Every named result also has a stable ID (for example `IoG-184`), shown on its card. Cite results by ID; IDs never change or get reused, while codes follow book order and can change between editions.
 
 ## Updating
 
-Each release replaces the book's files. Your notes (`My Notes/`), anything you add under `My Research/`, and your Obsidian settings are never part of this repository, so an update leaves them alone. With Git, `git pull`; otherwise download the new ZIP and copy your `My Notes/` folder across.
+The top of Home shows the book's edition and the reader's version. When a new edition is released, it shows **Update to** and the version. One click replaces the book's changed files only. A page you changed yourself (a translation, say) is never overwritten: the new edition's page goes beside it in `My Research/`, with a list of what changed. Your notes (`My Notes/`), anything under `My Research/`, and your Obsidian settings are never touched, and margin notes follow their paragraph when it was reworded. With Git, `git pull` works too.
 
 ## Licence
 
@@ -34,4 +36,4 @@ The book's text is licensed CC BY-NC 4.0, the reader plugin's code MIT, and the 
 
 ## Corrections
 
-Found an error or a broken link? Open an issue here, or write to contact@inversionofgreatness.org.
+Found an error or a broken link? Open an issue here, or write to review@inversionofgreatness.org.

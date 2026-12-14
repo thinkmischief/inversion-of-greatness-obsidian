@@ -6,6 +6,8 @@ This is a pre-release, not yet a numbered edition. A concept DOI identifies the 
 
 This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0). You are free to share and adapt the material for noncommercial purposes, provided you give appropriate credit, link to the license, and indicate whether changes were made. Commercial use is reserved to the author. To view a copy of this license, visit [https://creativecommons.org/licenses/by-nc/4.0/](https://creativecommons.org/licenses/by-nc/4.0/).
 
+Translations are welcome. Anyone may translate the book, in whole or in part, under the license above: credit the original, link to the license, mark the work as a translation, and keep it noncommercial. The Obsidian edition is plain text that any reader can edit, which makes it a ready starting point. A good translation, released under the same license, can become a language edition with its own repository on GitHub, open to other contributors.
+
 Source files and build tooling are licensed under the MIT License; the full license text is distributed with the project’s source files, available from [https://inversionofgreatness.org](https://inversionofgreatness.org/).
 
 Scripture quotations are from the New Revised Standard Version Updated Edition (NRSVUE) unless otherwise noted, and are cited by the standard abbreviations for the biblical books.

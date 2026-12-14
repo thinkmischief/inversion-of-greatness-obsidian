@@ -3,8 +3,8 @@
 >
 > If an operation is witnessed as actual, it is really possible, and its possibility holds from every evaluation. Reality’s capacity for the operation is therefore necessary.
 >
-> The lift applies to the operation, never to its content. An imagined case, a feared end or a questioned beyond isn’t made possible by being imagined, feared or questioned; only the imagining, the fearing and the questioning are.
+> This holds for the operation, never for its content. Imagining a dragon makes imagining possible, not dragons. A feared end or a questioned beyond gains nothing by being feared or questioned; only the fearing and the questioning are made possible.
 >
-> **Depends on:** [[Change is really possible]] ([[2.2 Cartesian Certainty|§2.2]]) and the necessary possibility of what is actual ([[2.1 The S5 Pipeline#2.1.6 Necessary Possibility|§2.1.6]])
+> **Depends on:** [[Reference/Results/Change is really possible|PRE 1]] and the necessary possibility of what is actual ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]])
 
-Stated at [[5.17 Synthesis|§5.17 Synthesis]].
+Stated at [§5.18 — 5.18 Synthesis](../../5.%20Expanding%20the%20Field/5.18%20Synthesis.md).

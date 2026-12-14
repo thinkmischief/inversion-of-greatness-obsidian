@@ -3,8 +3,8 @@
 >
 > Whose law is it, and what authority does it keep?
 >
-> - **If the law is God’s ideal will,** the permitted harm is attributed directly to the divine legislator and can’t be assigned solely to creaturely misuse ([[The Command-Authority Specification]], [[12.3.11 Divine Command Theory|§12.3.11]]).
-> - **If it is an accommodation of an entrenched practice,** the defender must identify the restrained evil, name the best feasible rule available within the claimed constraints, state the moral standard by which the temporary permission counts as an improvement, and state what the victims of the rule were left to bear, which is the burden of [[The Greater-Good Specification Test]] ([[12.5.1 Greatest Good|§12.5.1]]).
+> - **If the law is God’s ideal will,** the permitted harm is attributed directly to the divine legislator and can’t be assigned solely to creaturely misuse ([[A command account must separate goodness from obligation|The Command-Authority Specification]], [[12.3.11 Divine Command Theory|§12.3.11]]).
+> - **If it is an accommodation of an entrenched practice,** the defender must identify the restrained evil, name the best feasible rule available within the claimed constraints, state the moral standard by which the temporary permission counts as an improvement, and state what the victims of the rule were left to bear, which is the burden of [[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]] ([[12.5.1 Greatest Good|§12.5.1]]).
 > - **If it is a rule later corrected by progressive revelation,** the earlier statute wasn’t the final moral norm and may not be cited as one elsewhere.
 > - **If it is culturally conditioned human legislation attributed to God,** divine legislative authorship recedes, but the text surrenders the direct-revelation claim used to authenticate it.
 >

@@ -8,6 +8,6 @@
 >
 > Both relocations restore what was withdrawn or lose the content. In the respect the structural account secures, only one thing is bounded by nothing outside: the conditions within which bound and measure are defined.
 >
-> **Depends on:** [[The Discriminating-Content Burden]] ([[11.2.1 Simplicity|§11.2.1]]) and [[Nothing never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Incoherence of ∅|§2.7.2]])
+> **Depends on:** [[Reference/Results/The Discriminating-Content Burden|DSJ 47]] and [[Reference/Results/Nothing never was and never could be|THM 16]]
 
 Stated at [§11.2.3 — 11.2.3 Infinity](../../11.%20Reclaiming%20Greatness/11.2.3%20Infinity.md).

@@ -5,6 +5,6 @@
 >
 > *Scope.* The result fixes which side of the animal-agriculture dispute carries the argumentative load, not a threshold, a diet, or a policy. Those remain implementation questions, addressed through the other four results and through [[6.7 Agriculture#6.7.1 The Debate|§6.7.1]]–[[6.7 Agriculture#6.7.5 Conclusions|§6.7.5]].
 >
-> **Depends on:** [[Life]] ([[4.8 Life|§4.8]]), [[Consciousness]] ([[5.1 Consciousness|§5.1]]), [[Morality]] ([[5.14 Morality|§5.14]]), and [[The Political Commitments]] ([[6. Maximum Possibility|Chapter 6]])
+> **Depends on:** [[Reference/Definitions/Life|DEF 18]], [[Reference/Definitions/Consciousness|IDN 1]], [[Reference/Definitions/Morality|IDN 14]], and [[Reference/Results/Politics owes equal standing, the foundation first, and duties by role|THM 68]] ([[6. Maximum Possibility|Chapter 6]])
 
-Stated at [§6.7.2 — The Requirement](../../6.%20Maximum%20Possibility/6.6%20Agriculture.md#6.7.2%20The%20Requirement).
+Stated at [§6.7.2 — Requirements](../../6.%20Maximum%20Possibility/6.7%20Agriculture.md#6.7.2%20Requirements).

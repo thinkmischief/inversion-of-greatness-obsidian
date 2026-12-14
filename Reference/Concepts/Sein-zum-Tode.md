@@ -1,1 +1,1 @@
-***Sein-zum-Tode*** · Heidegger’s “being-toward-death.”
+***Sein-zum-Tode*** · *Concept.* Heidegger’s “being-toward-death.”

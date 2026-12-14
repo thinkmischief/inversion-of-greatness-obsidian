@@ -1,11 +1,11 @@
 > [!disjunction]
 > **The Capacity-or-Status Fork** · *Disjunction*
 >
-> When an account condemns failure to make a saving response, does personal culpability for that failure require the relevant understanding, control, and opportunity at the time?
+> When an account condemns a person for failing to make a saving response, does blame for that failure need the understanding, control, and chance to respond at the time?
 >
-> - **If those conditions remain necessary,** their actual absence blocks an inference from failure alone to new personal culpability. Earlier capacity does not supply present capacity. If responsibility is traced to an earlier culpable act, it must be established separately.
-> - **If they are not necessary,** the account must identify and defend another basis of liability, such as an earlier culpable act, inherited liability, or a saving status not dependent on present response. Current inability cannot do the explanatory work of voluntary refusal.
+> - **If it does,** a missing response alone can’t show new blame where those were really absent. Having the capacity earlier doesn’t supply it *now*. If blame is traced to an earlier wrong act, that act has to be shown on its own.
+> - **If it doesn’t,** the account has to name and defend another ground of blame: an earlier wrong act, guilt passed down, or a standing that doesn’t wait on a present response. Being unable now can’t stand in for a *free* refusal.
 >
-> The fork fixes the basis of liability; it does not determine the person’s final destination. Exemption from new personal blame neither erases earlier responsibility nor supplies a guarantee of salvation.
+> The fork settles the ground of blame, not where the person ends up. Being spared new blame neither erases earlier responsibility nor guarantees salvation.
 
 Stated at [§12.1.8 — 12.1.8 Salvation](../../12.%20Exodus/12.1.8%20Salvation.md).

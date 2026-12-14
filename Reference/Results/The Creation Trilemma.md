@@ -4,8 +4,8 @@
 > If one simple, unchanged act produces contingent rather than necessitated effects, what grounds which possible terminus obtains?
 >
 > - **If different termini answer to different content in the divine intention or act,** strict simplicity has admitted differentiation.
-> - **If nothing on the divine side grounds which terminus obtains,** the selection is brute and gives up contrastive explanation. As a selecting act that issues in a created order, it does concrete work and incurs the conditions at the act ([[2.4 Constitutive Requirement|§2.4]]); atemporal and doing none, it is structure ([[2.9 The Whole Line#2.9.2 Exclusivity of Nature|§2.9.2]]).
-> - **If there are no genuine alternatives,** the necessary act fixes its terminus and modal collapse follows.
+> - **If nothing on the divine side grounds which terminus obtains,** the selection is brute and gives up contrastive explanation. As a selecting act that issues in a created order, it does concrete work and incurs the conditions at the act ([[2.4 What Change Needs|§2.4]]); atemporal and doing none, it is structure ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]).
+> - **If there are no real alternatives,** the necessary act fixes its terminus and modal collapse follows.
 >
 > The earned result isn’t that Pure Act is verbally incapable of action. Active power with contingent effects forces strict Pure Act into differentiation, modal collapse, or a brute selection that stands within the conditions.
 

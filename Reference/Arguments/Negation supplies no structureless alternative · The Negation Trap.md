@@ -1,7 +1,7 @@
 > [!argument]
 > **Negation supplies no structureless alternative** · *The Negation Trap*
 >
-> 1. Sequential negation of T, S, Φ proceeds by successive operations. Negating their conjunction, ¬(T ∧ S ∧ Φ), denies at least one condition, not necessarily all three. Absolute structural absence is the separate target of the backstop, [[3.2 Triconditional Necessity - The Floor Beneath It#3.2.6 The Null-State Reductio|§3.2.6]].
+> 1. Sequential negation of T, S, Φ proceeds by successive operations. Negating their conjunction, ¬(T ∧ S ∧ Φ), denies at least one condition, not necessarily all three. Absolute structural absence is the separate target of the backstop, [[3.2 Triconditional Necessity - All the Way Down#3.2.6 Subtract Everything|§3.2.6]].
 > 1. Successive operations instantiate O (one negation follows another).
 > 1. Distinguishing what is negated from what remains instantiates D.
 > 1. Sustaining the negating act across the sequence instantiates B.

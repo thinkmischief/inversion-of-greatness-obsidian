@@ -8,6 +8,6 @@
 >
 > Either way the argument doesn’t reach an ultimate protector: the local branch drops its premise, and the global branch can certify no one until the warrant it was meant to supply is secured some other way. The dilemma doesn’t settle the dispute between internalist and externalist theories of warrant, assign a measure to observers, or establish radical skepticism. It identifies the further premise required to move from possible deception to an ultimate epistemic protector.
 >
-> **Dependency routes:** local-warrant branch: [[Knowledge]] ([[5.4 Knowledge|§5.4]]); global-distribution branch: [[Possibility precedes probability]] ([[2.9 The Whole Line#2.9.5 Possibility Precedes Probability|§2.9.5]])
+> **Dependency routes:** local-warrant branch: [[Reference/Definitions/Knowledge|IDN 4]]; global-distribution branch: [[Reference/Results/Possibility precedes probability|THM 24]]
 
 Stated at [§10.1.13 — 10.1.13 Non-Skepticism and Moral Knowledge](../../10.%20Rival%20Ultimates/10.1.13%20Non-Skepticism%20and%20Moral%20Knowledge.md).

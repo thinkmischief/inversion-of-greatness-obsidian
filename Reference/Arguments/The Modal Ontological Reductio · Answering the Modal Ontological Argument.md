@@ -11,4 +11,4 @@
 >
 > *Scope.* This refutes the fully withdrawn conjunction, not the thinner maximal-greatness predicate on its own.
 
-Stated at [§10.1.1 — 10.1.1 The Modal Ontological Argument](../../10.%20Rival%20Ultimates/10.1.1%20The%20Modal%20Ontological%20Argument.md).
+Stated at [§10.1.1 — 10.1.1 Ontological Arguments](../../10.%20Rival%20Ultimates/10.1.1%20Ontological%20Arguments.md).

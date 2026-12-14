@@ -12,6 +12,6 @@
 >
 > A mixed theory inherits every burden of the mechanisms it combines. No branch may borrow the penal model’s satisfaction language after leaving its transfer, or a non-penal model’s immunity while still claiming that punishment was paid.
 >
-> **Depends on:** [[Guilt does not travel]] ([[12.1.6 Inherited Guilt|§12.1.6]]), on the penal and imputation-dependent branches only
+> **Depends on:** [[Reference/Results/Guilt does not travel|THM 77]], on the penal and imputation-dependent branches only
 
 Stated at [§12.1.7 — 12.1.7 Atonement](../../12.%20Exodus/12.1.7%20Atonement.md).

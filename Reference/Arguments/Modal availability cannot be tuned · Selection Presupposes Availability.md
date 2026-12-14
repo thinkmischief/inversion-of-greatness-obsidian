@@ -8,4 +8,4 @@
 >
 > *Scope.* A selector may still explain why one already available profile is actual rather than another. It cannot, as selector, explain the availability of the alternatives among which it selects.
 
-Stated at [§3.5 — 3.5 Formal and Physical Realization](../../3.%20Convergence/3.5%20Formal%20and%20Physical%20Realization.md).
+Stated at [§3.5 — 3.5 What Math and Physics Confirm](../../3.%20Convergence/3.5%20What%20Math%20and%20Physics%20Confirm.md).

@@ -5,6 +5,6 @@
 >
 > *Status: this applies to the inference from beauty’s pervasiveness to a benevolent aesthetic intention, not on whether beauty is real or valuable, and it is not a version of the problem of natural evil, which is engaged on its own grounds elsewhere. It addresses the indicative version of the argument and is not offered as reaching the capacity version, which the second reply takes up. A defender may fold predation into a wider theodicy; the point here is that doing so surrenders the aesthetic argument’s advantage of being the easier case.*
 >
-> **Depends on:** [[Art]] ([[5.15 Art|§5.15]])
+> **Depends on:** [[Reference/Definitions/Art|IDN 15]]
 
 Stated at [§10.1.15 — 10.1.15 The Argument from Beauty](../../10.%20Rival%20Ultimates/10.1.15%20The%20Argument%20from%20Beauty.md).

@@ -5,6 +5,6 @@
 >
 > *Status: Drive identifies stakes and aversions; the moral binding force comes from the equal-standing/reciprocity bridge, which every claimant has already recognized, not from aversion alone. This is a substantive normative account defended by its fit across welfare, agency, relational, and standing cases. It is not a corollary of the modal proof.*
 >
-> **Depends on:** [[Morality]] ([[5.14 Morality|§5.14]]) and [[Drive]] ([[5.2 Drive|§5.2]])
+> **Depends on:** [[Reference/Definitions/Morality|IDN 14]] and [[Reference/Definitions/Drive|IDN 2]]
 
 Stated at [§5.14 — 5.14 Morality](../../5.%20Expanding%20the%20Field/5.14%20Morality.md).

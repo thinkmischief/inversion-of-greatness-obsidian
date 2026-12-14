@@ -5,6 +5,6 @@
 >
 > *Scope.* The result is about what theodicies can settle, not a demonstration that the world is indifferent: the result is conclusive for any defense that mirrors, and the symmetry argument does not by itself establish an indifferent creator. A defender may identify genuine asymmetries in value, agency, revelation, or the evidence; the standing demand is that such asymmetries be independently defended rather than assumed, since assuming them is what the challenge exists to expose.
 >
-> **Depends on:** [[The Explanatory Burden]] ([[12. Exodus|Chapter 12]])
+> **Depends on:** [[Reference/Results/A reply that fits every outcome explains none|PRI 10]] ([[12. Exodus|Chapter 12]])
 
 Stated at [§12.5.6 — 12.5.6 Evil God Redux](../../12.%20Exodus/12.5.6%20Evil%20God%20Redux.md).

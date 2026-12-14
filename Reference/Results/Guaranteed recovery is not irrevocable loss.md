@@ -5,6 +5,6 @@
 >
 > *Scope.* The claim is comparative on a single named axis, not a general ranking of the passion against other acts, and it does not hold that the cross was no sacrifice. Irreversibility is the measure the comparison isolates; if a theology declines that measure, it declines the comparison with it, and owes an account of what greatest then means.
 >
-> **Depends on:** [[The Irrevocable Loss Problem]] (above); the doctrine’s own promise of resurrection. Compare [[Mortality]] ([[5.9 Mortality|§5.9]]), which the proposition doesn’t rely on.
+> **Depends on:** [[Reference/Results/The Irrevocable Loss Problem|DSJ 117]]; the doctrine’s own promise of resurrection. Compare [[Reference/Definitions/Mortality|IDN 9]], which the proposition doesn’t rely on.
 
 Stated at [§12.6.2 — 12.6.2 The Greatest Sacrifice](../../12.%20Exodus/12.6.2%20The%20Greatest%20Sacrifice.md).

@@ -1,0 +1,13 @@
+> [!disjunction]
+> **Acting Without Changing** · *Disjunction*
+>
+> Suppose a strictly immutable God brings about a changing world. Is creation a change?
+>
+> - **If it is,** something must undergo it. God cannot change, and before creation nothing else exists to be changed.
+> - **If it is not** (*creatio non est mutatio*, pure dependence on an invariant will), free creation still allows a God-alone world, which either excludes change (contradicting the necessary possibility of change, [[2.3 Necessary Possibility of Change|§2.3]]; [[3. Convergence/3.1 Necessary Possibility of Change - Stress-Tested#3.1.3 Whatever the Ground, It Has to Be Possible|§3.1.3]]) or presupposes it ([[2.4 What Change Needs|§2.4]]) while leaving one invariant cause to yield creation in one case and none in the other ([[10.2.1 Divine Simplicity|§10.2.1]]). Once creatures exist, a relation-invariant God holds at most one fixed eternal act rather than any shift from withholding to intervening.
+>
+> Neither branch explains how change begins from a strictly immutable source or how a relation-invariant agent changes anything inside history.
+>
+> **Depends on:** [[Reference/Results/Change is necessarily possible|THM 3]]; [[Reference/Results/Change requires time, space, and substance|THM 4]]; [[Reference/Results/Three concessions for active power|DSJ 41]]
+
+Stated at [§11.3.3 — 11.3.3 Immutability](../../11.%20Reclaiming%20Greatness/11.3.3%20Immutability.md).

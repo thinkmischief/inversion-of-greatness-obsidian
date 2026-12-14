@@ -5,6 +5,6 @@
 >
 > **Dissolves:** the assumption that establishing historicity secures any distinct message-load the retained set assigns
 >
-> **Depends on:** [[The Four Insufficiencies]] ([[12.3.8 The Four Insufficiencies|§12.3.8]])
+> **Depends on:** [[Reference/Results/A saving message must pass four tests|DGN 24]]
 
 Stated at [§12.3.8 — 12.3.8 The Four Insufficiencies](../../12.%20Exodus/12.3.8%20The%20Four%20Insufficiencies.md).

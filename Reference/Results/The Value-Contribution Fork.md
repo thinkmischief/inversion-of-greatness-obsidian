@@ -9,6 +9,6 @@
 >
 > No branch places goodness before Reality. The trilemma doesn’t decide whether stance-independent value facts exist, whether a value–actuality relation can explain, whether this configuration is favored, or whether axiarchism outranks theism. It identifies the work assigned to goodness and distinguishes an internal impersonal principle from a personal extension.
 >
-> **Dependency routes:** descriptive route: none; dispositional route: [[The Identity of the Totality]] ([[4.9 Synthesis|§4.9]]) and [[Possibility precedes probability]] ([[2.9 The Whole Line#2.9.5 Possibility Precedes Probability|§2.9.5]]); chooser route: [[Grounding requires differentiated terms]] ([[3. Convergence/3.1 Necessary Possibility of Change - Stress-Tested|§3.1]]) and the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] ([[2.4 Constitutive Requirement|§2.4]])
+> **Dependency routes:** descriptive route: none; dispositional route: [[Reference/Results/Reality, Nature, and the universe are one|THM 51]] and [[Reference/Results/Possibility precedes probability|THM 24]]; chooser route: [[Reference/Results/Grounding requires differentiated terms|THM 25]] and the theorem that [[Reference/Results/Concrete work incurs the conditions|THM 5]]
 
 Stated at [§10.3.5 — 10.3.5 Axiarchism](../../10.%20Rival%20Ultimates/10.3.5%20Axiarchism.md).

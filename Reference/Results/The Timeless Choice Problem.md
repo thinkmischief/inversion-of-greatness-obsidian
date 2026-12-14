@@ -8,6 +8,6 @@
 >
 > A transition presupposes succession; no transition either leaves the contingency unexplained or loses it. The dilemma concerns a timeless, immutable agent’s choosing to produce a contingent beginning, not whether a first cause would be personal or whether every relation of eternal dependence is incoherent.
 >
-> **Depends on:** [[Grounding requires differentiated terms]] ([[3. Convergence/3.1 Necessary Possibility of Change - Stress-Tested|§3.1]])
+> **Depends on:** [[Reference/Results/Grounding requires differentiated terms|THM 25]]
 
-Stated at [§10.1.5 — 10.1.5 The Cosmological Argument](../../10.%20Rival%20Ultimates/10.1.5%20The%20Cosmological%20Argument.md).
+Stated at [§10.1.5 — 10.1.5 Cosmological Arguments](../../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md).

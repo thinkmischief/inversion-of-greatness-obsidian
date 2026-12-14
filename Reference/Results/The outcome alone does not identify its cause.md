@@ -5,6 +5,6 @@
 >
 > *Scope.* The proposition concerns identification of a token cause from a shared outcome-type. It does not assign probabilities, deny that a cumulative case can discriminate among causes, or infer natural causation from natural possibility.
 >
-> **Depends on:** [[Possibility and impossibility never vary]] ([[2.1 The S5 Pipeline#2.1.6 Necessary Possibility|§2.1.6]])
+> **Depends on:** [[Reference/Results/Possibility and impossibility never vary|THM 2]]
 
 Stated at [§10.1.16 — 10.1.16 Religious Experience and Miracles](../../10.%20Rival%20Ultimates/10.1.16%20Religious%20Experience%20and%20Miracles.md).

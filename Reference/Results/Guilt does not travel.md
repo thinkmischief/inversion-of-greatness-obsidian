@@ -8,7 +8,3 @@
 > **Depends on:** the distinction between culpability and consequence, the agent-indexing criterion examined here, and the retained scriptural commitments (Ezek 18:20; Qur’an 17:15 for the Islamic comparison).
 
 Stated at [§12.1.6 — 12.1.6 Inherited Guilt](../../12.%20Exodus/12.1.6%20Inherited%20Guilt.md).
-
-## Glossary
-
-*Theorem.* Culpability is blameworthiness indexed to the bearer whose act it evaluates. Consequence, inherited condition, remedial responsibility, corporate answerability and harm may all cross relations between persons; culpability does not cross merely because one of those does. Earned in [[12.1.6 Inherited Guilt|§12.1.6]].

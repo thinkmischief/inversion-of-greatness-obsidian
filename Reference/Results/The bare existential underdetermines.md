@@ -5,6 +5,6 @@
 >
 > The argument *to* □∃x x is granted to be silent on which content satisfies the nonemptiness claim. The project decides whether the silence is a virtue: for an argument aiming at a minimal, widely acceptable conclusion it may be exactly the point, and the only claim here is that the conclusion leaves this question unanswered.
 >
-> **Depends on:** [[Nature is necessary]] ([[2.9 The Whole Line#2.9.1 Necessity of Nature|§2.9.1]])
+> **Depends on:** [[Reference/Results/Nature is necessary|THM 19]]
 
-Stated at [§8.2.4 — 8.2.4 Pizzi's Impossibility of Nothingness](../../8.%20Metaphysics/8.2.4%20Pizzi's%20Impossibility%20of%20Nothingness.md).
+Stated at [§8.2.4 — 8.2.4 Pizzi’s Impossibility of Nothingness](../../8.%20Metaphysics/8.2.4%20Pizzi's%20Impossibility%20of%20Nothingness.md).

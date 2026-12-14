@@ -1,0 +1,1 @@
+**Attraction** · *Concept.* How strongly a being is drawn toward a particular possibility: the pull pole of drive, reaching from food and shelter at the shallow end to kin, understanding, meaning, art, and play at depth. Established in [[5.2 Drive|§5.2]].

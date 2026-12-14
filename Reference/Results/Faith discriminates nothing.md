@@ -5,6 +5,6 @@
 >
 > **Dissolves:** faith as an independent public ground for belief; an externalist warrant is left standing but settles nothing between them; no disputant can check it
 >
-> **Depends on:** [[The Explanatory Burden]] ([[12. Exodus|Chapter 12]])
+> **Depends on:** [[Reference/Results/A reply that fits every outcome explains none|PRI 10]] ([[12. Exodus|Chapter 12]])
 
 Stated at [§12.3.7 — 12.3.7 Faith and Belief](../../12.%20Exodus/12.3.7%20Faith%20and%20Belief.md).

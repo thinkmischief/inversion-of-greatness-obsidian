@@ -1,1 +1,1 @@
-***meditatio mortis*** · The meditative practice of contemplating death (Latin).
+***meditatio mortis*** · *Concept.* The meditative practice of contemplating death (Latin).
