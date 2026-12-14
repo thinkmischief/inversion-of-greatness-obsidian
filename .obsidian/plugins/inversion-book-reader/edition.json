@@ -1,6 +1,6 @@
 {
  "edition": "v0.3.0",
- "reader": "1.0.0",
+ "reader": "1.0.1",
  "repository": "thinkmischief/inversion-of-greatness-obsidian",
  "files": {
   ".obsidian/app.json": "743cdc0ab151aab89ea342034af138333dfb1702",
@@ -10,10 +10,10 @@
   ".obsidian/graph.json": "ce29ed951cba7fce2af98abeb26a23aac70a94ad",
   ".obsidian/plugins/inversion-book-reader/book-codes.json": "64e1348e91e136d041124da828455e37dc5043a8",
   ".obsidian/plugins/inversion-book-reader/ids.json": "63a4d8f42d31b26f60bd71fe51e5b65a8d689af5",
-  ".obsidian/plugins/inversion-book-reader/main.js": "a55049175195b0d040ead16228a9e4b9a066ef97",
-  ".obsidian/plugins/inversion-book-reader/manifest.json": "353b0b90c421d9a93afe890dcd1f70275716eec4",
+  ".obsidian/plugins/inversion-book-reader/main.js": "03727fa0ba716ae0642e3a1df15eb1f1c3cf4831",
+  ".obsidian/plugins/inversion-book-reader/manifest.json": "18b4849fcdc109479194e741151ea2f1b79604b8",
   ".obsidian/plugins/inversion-book-reader/preprint-result-labels.json": "8b33670e3f2993e1f0d0b706d8f7aefef879789d",
-  ".obsidian/plugins/inversion-book-reader/styles.css": "581d733f74f73bc11d98ef489de6ecf86c58b814",
+  ".obsidian/plugins/inversion-book-reader/styles.css": "527b59b132f1a85e934549b466bd1990cbe3a439",
   ".obsidian/snippets/inversion-callouts.css": "d8c5971258d45574b887a2a52c57d706c9bad0d2",
   "0. Front Matter/Copyright.md": "20cb24863d9a7ece1805ecb261e5568415af1577",
   "0. Front Matter/Introduction.md": "abf6ed5ea44bb11d45eca8a691d836e88b3f0b93",

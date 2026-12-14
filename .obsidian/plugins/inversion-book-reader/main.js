@@ -1,6 +1,6 @@
 'use strict';
 
-const { Component, ItemView, MarkdownRenderer, MarkdownView, Modal, Notice, Plugin, TFile, addIcon, requestUrl, setIcon } = require('obsidian');
+const { Component, ItemView, MarkdownRenderer, MarkdownView, Menu, Modal, Notice, Plugin, TFile, addIcon, requestUrl, setIcon } = require('obsidian');
 // Margin notes (author, 2026-12-11): a line running the full height, lines of text beside it.
 const MARGIN_ICON = 'inversion-margin-notes';
 // The Boxes button (author, 2026-12-12: a box with lines in it, like the book's own boxes).
@@ -1103,13 +1103,18 @@ class ContentsView extends ItemView {
       tool('notebook-pen', 'Notebook', () => void this.reader.openNotebook());
       if (resources.length) tool('compass', 'Companion', () => void this.reader.openCompanion());
       this.reader.buildReadingControls(bar.createDiv({ cls: 'inversion-look-switch inversion-toc-look', attr: { role: 'group', 'aria-label': 'Reading look' } }));
+      // Version (author, 2026-12-14): the book's edition and the reader's version, and the update.
+      // Lit in the accent colour whenever GitHub has a newer edition, wherever the reader is.
+      const version = tool('tag', this.reader.newEdition ? 'Update' : 'Version', event => this.reader.versionMenu(event));
+      version.addClass('is-version');
+      if (this.reader.newEdition) version.addClass('is-new');
     }
     // The cycle is reached from the side ribbon and from the end of §4.6, not the contents (author, 2026-12-12).
     if (this.reader.newEdition) {
       const update = this.tree.createDiv({ cls: 'inversion-toc-list inversion-toc-home' })
         .createDiv({ cls: 'inversion-toc-item depth-0' }).createDiv({ cls: 'inversion-toc-row' });
       update.createSpan({ cls: 'inversion-toc-toggle' });
-      const link = update.createEl('a', { cls: 'inversion-toc-link inversion-toc-update', text: `Update to ${this.reader.newEdition}`, href: '#' });
+      const link = update.createEl('a', { cls: 'inversion-toc-link inversion-toc-update', text: `Update to ${this.reader.newLabel}`, href: '#' });
       link.addEventListener('click', event => { event.preventDefault(); this.reader.confirmUpdate(); });
     }
     const parts = parseContents(raw, this.reader.resolveWikiTarget);
@@ -3499,14 +3504,26 @@ class InversionBookReader extends Plugin {
       const reply = await requestUrl({ url: `https://api.github.com/repos/${local.repository}/releases/latest`, headers: { Accept: 'application/vnd.github+json' }, throw: false });
       if (reply.status !== 200) return;
       latest = reply.json && reply.json.tag_name;
-      await this.saveSettings({ editionChecked: Date.now(), latestEdition: latest });
+      let latestInfo = null;
+      if (latest) {
+        const raw = `https://raw.githubusercontent.com/${local.repository}/${encodeURIComponent(latest)}/.obsidian/plugins/${this.manifest.id}/${EDITION_FILE}`;
+        const file = await requestUrl({ url: raw, throw: false });
+        if (file.status === 200) { try { const j = JSON.parse(file.text); latestInfo = { edition: j.edition, reader: j.reader }; } catch {} }
+      }
+      await this.saveSettings({ editionChecked: Date.now(), latestEdition: latest, latestInfo });
+      prior.latestInfo = latestInfo;
     }
-    this.newEdition = latest && isNewerEdition(latest, local.edition) ? latest : null;
+    const info = prior.latestInfo || null;
+    const newBook = info ? isNewerEdition(info.edition, local.edition) : isNewerEdition(latest, local.edition);
+    const newReader = !!(info && info.reader && isNewerEdition(info.reader, this.manifest.version));
+    this.newEdition = latest && (newBook || newReader) ? latest : null;
+    // What the reader sees: the number that moved, never the release's address.
+    this.newLabel = !this.newEdition ? '' : [newBook ? `Book ${info ? info.edition : latest}` : '', newReader ? `Reader ${info.reader}` : ''].filter(Boolean).join(' · ');
     this.drawEditionLines();
     if (!this.newEdition) return;
     this.app.workspace.getLeavesOfType(CONTENTS_VIEW).forEach(leaf => { if (leaf.view instanceof ContentsView) void leaf.view.render(); });
     if (prior.editionAnnounced !== this.newEdition) {
-      new Notice(`A new edition is out (${this.newEdition}). Update it from Contents.`, 10000);
+      new Notice(`An update is out: ${this.newLabel}`, 10000);
       await this.saveSettings({ editionAnnounced: this.newEdition });
     }
   }
@@ -3522,6 +3539,8 @@ class InversionBookReader extends Plugin {
     const host = view.contentEl.querySelector('.markdown-reading-view .markdown-preview-sizer');
     if (!host) return;
     host.querySelectorAll(':scope .inversion-edition-line').forEach(el => el.remove());
+    // The versions now live in the Contents bar (author, 2026-12-14); Home draws nothing.
+    if (host) return;
     if (!this.edition || !this.edition.edition || !view.file || view.file.path !== homePage(this.app.vault)) return;
     // A box at the top of Home (author, 2026-12-14): the book's edition, the reader's version, and one
     // button that brings both up to the latest release on GitHub.
@@ -3551,11 +3570,27 @@ class InversionBookReader extends Plugin {
     }
   }
 
+  versionMenu(event) {
+    const menu = new Menu();
+    const edition = this.edition && this.edition.edition ? `v${String(this.edition.edition).replace(/^v/iu, '')}` : '';
+    if (edition) menu.addItem(item => item.setTitle(`Book ${edition}`).setIcon('book-open').setDisabled(true));
+    menu.addItem(item => item.setTitle(`Reader ${this.manifest.version}`).setIcon('puzzle').setDisabled(true));
+    if (edition) {
+      menu.addSeparator();
+      if (this.newEdition) menu.addItem(item => item.setTitle(`Update to ${this.newLabel}`).setIcon('download').onClick(() => this.confirmUpdate()));
+      else menu.addItem(item => item.setTitle('Check for updates').setIcon('refresh-cw').onClick(async () => {
+        await this.checkEdition(true).catch(error => console.error(TITLE, error));
+        if (!this.newEdition) new Notice('Up to date');
+      }));
+    }
+    menu.showAtMouseEvent(event);
+  }
+
   confirmUpdate() {
     const tag = this.newEdition;
     if (!tag) return;
     const modal = new Modal(this.app);
-    modal.titleEl.setText(`Update to ${tag}`);
+    modal.titleEl.setText(`Update to ${this.newLabel || tag}`);
     modal.contentEl.createEl('p', { text: 'The book’s pages are replaced with the new edition. Your notes stay as they are, and so does any page you changed yourself: its new version goes beside it.' });
     const row = modal.contentEl.createDiv({ cls: 'modal-button-container' });
     row.createEl('button', { text: 'Not now' }).addEventListener('click', () => modal.close());
@@ -3658,7 +3693,7 @@ class InversionBookReader extends Plugin {
       notice.hide();
       this.app.workspace.getLeavesOfType(CONTENTS_VIEW).forEach(leaf => { if (leaf.view instanceof ContentsView) void leaf.view.render(); });
       const yours = kept.length ? ` Your own versions of ${kept.length} page${kept.length === 1 ? '' : 's'} stayed; the new ones are in ${besideFolder}.` : '';
-      new Notice(`Updated to ${tag}.${yours}${pluginChanged ? ' Restart Obsidian to finish.' : ''}`, 12000);
+      new Notice(`Updated to ${[remote.edition && `Book ${remote.edition}`, remote.reader && `Reader ${remote.reader}`].filter(Boolean).join(' · ')}.${yours}${pluginChanged ? ' Restart Obsidian to finish.' : ''}`, 12000);
     } finally {
       this.updating = false;
     }

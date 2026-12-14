@@ -28,7 +28,7 @@ The website edition is at [inversionofgreatness.org](https://inversionofgreatnes
 
 ## Updating
 
-The top of Home shows the book's edition and the reader's version. When a new edition is released, it shows **Update to** and the version. One click replaces the book's changed files only. A page you changed yourself (a translation, say) is never overwritten: the new edition's page goes beside it in `My Research/`, with a list of what changed. Your notes (`My Notes/`), anything under `My Research/`, and your Obsidian settings are never touched, and margin notes follow their paragraph when it was reworded. With Git, `git pull` works too.
+The **Version** button above the Contents shows the book's edition and the reader's version, and lights up when an update is out; its menu offers **Update**. One click replaces the book's changed files only. A page you changed yourself (a translation, say) is never overwritten: the new edition's page goes beside it in `My Research/`, with a list of what changed. Your notes (`My Notes/`), anything under `My Research/`, and your Obsidian settings are never touched, and margin notes follow their paragraph when it was reworded. With Git, `git pull` works too.
 
 ## Licence
 
