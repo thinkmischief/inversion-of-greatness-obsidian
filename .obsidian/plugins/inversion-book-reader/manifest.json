@@ -1,7 +1,7 @@
 {
   "id": "inversion-book-reader",
   "name": "The Inversion of Greatness",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.7.2",
   "description": "Reading layout and offline book search for the standalone reader vault.",
   "author": "Procyon",

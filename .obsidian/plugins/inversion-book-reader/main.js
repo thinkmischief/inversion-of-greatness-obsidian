@@ -32,10 +32,11 @@ const RESOURCE_NOTES = [
   // The menu says Outline; the page itself is titled The Shape of Reality (author, 2026-12-11).
   ['Outline', 'Outline.md'],
   ['Summary', '0. Front Matter/Summary.md'],
-  ['Bill of Rights', 'Bill of Rights.md'],
-  ['Reading Companion', 'Reading Companion.md'],
   ['Reading the Boxes', 'Reading the Boxes.md'],
+  ['Bill of Rights', 'Bill of Rights.md'],
 ];
+// Reading companions: what a reader keeps open beside the argument to follow it (author, 2026-12-14).
+const COMPANIONS = new Set(['Outline', 'Summary']);
 // The page that explains the boxes shows the book's first box of each kind it names (author, 2026-12-11).
 const BOX_GUIDE = 'Reading the Boxes.md';
 const BOX_KINDS = ['theorem', 'proposition', 'corollary', 'lemma', 'identification', 'right', 'dissolution', 'definition',
@@ -1059,7 +1060,7 @@ class ContentsView extends ItemView {
     });
     this.registerEvent(this.app.workspace.on('file-open', file => this.mark(file && file.path)));
     const refreshDrafts = file => {
-      if (this.reader.authorWriting && file && /^15\. Back Matter\/Drafts\//u.test(file.path)) {
+      if (this.reader.authorWriting && file && /^(15\. Back Matter\/Drafts|Site)\//u.test(file.path)) {
         void this.render().catch(error => console.error(TITLE, error));
       }
     };
@@ -1101,7 +1102,7 @@ class ContentsView extends ItemView {
       const home = this.app.vault.getAbstractFileByPath(homePage(this.app.vault));
       if (home instanceof TFile) tool('home', 'Home', () => void this.reader.openPage(home.path, 0, ''));
       tool('notebook-pen', 'Notebook', () => void this.reader.openNotebook());
-      if (resources.length) tool('compass', 'Companion', () => void this.reader.openCompanion());
+      if (resources.length) tool('book-marked', 'Resources', () => void this.reader.openCompanion());
       this.reader.buildReadingControls(bar.createDiv({ cls: 'inversion-look-switch inversion-toc-look', attr: { role: 'group', 'aria-label': 'Reading look' } }));
       // Version (author, 2026-12-14): the book's edition and the reader's version, and the update.
       // Lit in the accent colour whenever GitHub has a newer edition, wherever the reader is.
@@ -1110,13 +1111,7 @@ class ContentsView extends ItemView {
       if (this.reader.newEdition) version.addClass('is-new');
     }
     // The cycle is reached from the side ribbon and from the end of §4.6, not the contents (author, 2026-12-12).
-    if (this.reader.newEdition) {
-      const update = this.tree.createDiv({ cls: 'inversion-toc-list inversion-toc-home' })
-        .createDiv({ cls: 'inversion-toc-item depth-0' }).createDiv({ cls: 'inversion-toc-row' });
-      update.createSpan({ cls: 'inversion-toc-toggle' });
-      const link = update.createEl('a', { cls: 'inversion-toc-link inversion-toc-update', text: `Update to ${this.reader.newLabel}`, href: '#' });
-      link.addEventListener('click', event => { event.preventDefault(); this.reader.confirmUpdate(); });
-    }
+    // An update shows only on the Version button (author, 2026-12-14: one sign, not two).
     const parts = parseContents(raw, this.reader.resolveWikiTarget);
     {
       const notes = { label: 'Footnotes', path: NOTES_PAGE, heading: '', children: [] };
@@ -1159,6 +1154,24 @@ class ContentsView extends ItemView {
         for (const draft of drafts) {
           this.addItem(list, { label: draft.basename, path: draft.path, heading: '', children: [] }, 0, null);
         }
+      }
+    }
+    // Writing vault only (author, 2026-12-14): the website's own pages (Home and Site/), one click to
+    // open and edit, named as the website names them.
+    if (this.reader.authorWriting && typeof this.app.vault.getFiles === 'function') {
+      const named = file => {
+        const front = (this.app.metadataCache.getFileCache(file) || {}).frontmatter || {};
+        return String(front.title || file.basename);
+      };
+      const pages = this.app.vault.getFiles()
+        .filter(f => /^Site\/[^/]+\.md$/u.test(f.path))
+        .sort((a, b) => named(a).localeCompare(named(b)));
+      const home = this.app.vault.getAbstractFileByPath(homePage(this.app.vault));
+      if (home instanceof TFile) pages.unshift(home);
+      if (pages.length) {
+        this.tree.createDiv({ cls: 'inversion-toc-part', text: 'Website' });
+        const list = this.tree.createDiv({ cls: 'inversion-toc-list' });
+        for (const page of pages) this.addItem(list, { label: named(page), path: page.path, heading: '', children: [] }, 0, null);
       }
     }
     const active = this.app.workspace.getActiveFile();
@@ -1710,8 +1723,8 @@ const COMPANION_ICONS = { 'Summary': 'align-left', 'Outline': 'list-tree', 'Bill
 class CompanionView extends ItemView {
   constructor(leaf, reader) { super(leaf); this.reader = reader; }
   getViewType() { return COMPANION_VIEW; }
-  getDisplayText() { return 'Companion'; }
-  getIcon() { return 'compass'; }
+  getDisplayText() { return 'Resources'; }
+  getIcon() { return 'book-marked'; }
   async onOpen() {
     this.contentEl.empty();
     this.contentEl.addClass('inversion-companion');
@@ -2355,13 +2368,24 @@ class SearchView extends ItemView {
       // The label leads the row in its box colour (author, 2026-12-12); a type without labels shows its short name.
       const short = shownLabel(hit.preprintLabel) || hit.bookCode || RESULT_SHORT[resultType(hit)] || '';
       if (short) {
-        head.prepend(head.createSpan({ cls: 'inversion-book-line-code' + (hit.preprintLabel || hit.bookCode ? '' : ' is-type'), text: short }));
+        const chip = head.createSpan({ cls: 'inversion-book-line-code' + (hit.preprintLabel || hit.bookCode ? '' : ' is-type'), text: short });
+        head.prepend(chip);
+        // The code copies the result: its code, name and statement (author, 2026-12-14: two buttons, not three).
+        if (hit.preprintLabel || hit.bookCode) {
+          chip.addClass('is-copy-chip');
+          chip.setAttr('aria-label', 'Copy');
+          chip.addEventListener('click', event => {
+            event.stopPropagation();
+            const statement = (hit.full || hit.snippet || '').trim();
+            void navigator.clipboard.writeText(`${short} ${hit.label}` + (statement ? `: ${statement}` : '')).then(() => new Notice('Copied'));
+          });
+        }
         card.addClass('has-code');
       }
       const excerpt = card.querySelector(':scope > .inversion-book-excerpt');
       // The code on the row already says what kind it is: the opened text starts with the statement (author, 2026-12-14).
       if (excerpt) box.appendChild(excerpt);
-      // Copy and Save as note sit in a row of their own at the bottom right of the opened text (author, 2026-12-14).
+      // Go to and Save as note sit in a row of their own at the bottom right of the opened text (author, 2026-12-14).
       const ids = card.querySelectorAll(':scope > .inversion-book-id');
       if (ids.length) { const row = box.createDiv({ cls: 'inversion-book-line-actions' }); for (const id of ids) row.appendChild(id); }
     } else {
@@ -2465,15 +2489,6 @@ class SearchView extends ItemView {
     }
     const code = shownLabel(hit.preprintLabel) || hit.bookCode;
     if (code) {
-      // A copy button, not a code chip (author, 2026-12-14): copies the code, the name and the statement.
-      const tag = card.createEl('button', { cls: 'inversion-book-id is-copy', attr: { 'aria-label': 'Copy' } });
-      setIcon(tag, 'copy');
-      tag.addEventListener('click', event => {
-        event.stopPropagation();
-        const statement = (hit.full || hit.snippet || '').trim();
-        const text = `${code} ${hit.label}` + (statement ? `: ${statement}` : '');
-        void navigator.clipboard.writeText(text).then(() => { setIcon(tag, 'check'); window.setTimeout(() => setIcon(tag, 'copy'), 1200); });
-      });
       // Go to (author, 2026-12-14): the box itself in the book, read from the card's "Stated at" line.
       if (hit.kind === 'reference' && hit.path) {
         const go = card.createEl('button', { cls: 'inversion-book-id is-copy is-go', attr: { 'aria-label': 'Go to' } });
@@ -3518,7 +3533,7 @@ class InversionBookReader extends Plugin {
     const newReader = !!(info && info.reader && isNewerEdition(info.reader, this.manifest.version));
     this.newEdition = latest && (newBook || newReader) ? latest : null;
     // What the reader sees: the number that moved, never the release's address.
-    this.newLabel = !this.newEdition ? '' : [newBook ? `Book ${info ? info.edition : latest}` : '', newReader ? `Reader ${info.reader}` : ''].filter(Boolean).join(' · ');
+    this.newLabel = !this.newEdition ? '' : [newBook ? `Book ${info ? info.edition : latest}` : '', newReader ? `Obsidian Edition ${info.reader}` : ''].filter(Boolean).join(' · ');
     this.drawEditionLines();
     if (!this.newEdition) return;
     this.app.workspace.getLeavesOfType(CONTENTS_VIEW).forEach(leaf => { if (leaf.view instanceof ContentsView) void leaf.view.render(); });
@@ -3538,8 +3553,15 @@ class InversionBookReader extends Plugin {
     if (!(view instanceof MarkdownView) || !view.contentEl) return;
     const host = view.contentEl.querySelector('.markdown-reading-view .markdown-preview-sizer');
     if (!host) return;
-    host.querySelectorAll(':scope .inversion-edition-line').forEach(el => el.remove());
-    // The versions now live in the Contents bar (author, 2026-12-14); Home draws nothing.
+    host.querySelectorAll(':scope .inversion-edition-line, :scope .inversion-home-title').forEach(el => el.remove());
+    // The versions live in the Contents bar (author, 2026-12-14). Home opens under the book's title,
+    // large and centred, as the website's Home does, in place of the page name.
+    if (!view.file || view.file.path !== homePage(this.app.vault)) return;
+    const title = createDiv({ cls: 'inversion-home-title' });
+    title.createDiv({ cls: 'inversion-home-title-main', text: 'The Inversion of Greatness' });
+    title.createDiv({ cls: 'inversion-home-subtitle', text: 'From the Nature of Necessity to Maximum Possibility' });
+    const top = host.querySelector(':scope > .mod-header');
+    if (top) top.after(title); else host.prepend(title);
     if (host) return;
     if (!this.edition || !this.edition.edition || !view.file || view.file.path !== homePage(this.app.vault)) return;
     // A box at the top of Home (author, 2026-12-14): the book's edition, the reader's version, and one
@@ -3573,8 +3595,17 @@ class InversionBookReader extends Plugin {
   versionMenu(event) {
     const menu = new Menu();
     const edition = this.edition && this.edition.edition ? `v${String(this.edition.edition).replace(/^v/iu, '')}` : '';
-    if (edition) menu.addItem(item => item.setTitle(`Book ${edition}`).setIcon('book-open').setDisabled(true));
-    menu.addItem(item => item.setTitle(`Reader ${this.manifest.version}`).setIcon('puzzle').setDisabled(true));
+    let book = edition;
+    if (!book && this.authorWriting) {
+      // The writing vault (author, 2026-12-14): both numbers, the book's read from website/data/release.json.
+      try {
+        const base = this.app.vault.adapter.getBasePath ? this.app.vault.adapter.getBasePath() : this.app.vault.adapter.basePath;
+        const release = JSON.parse(require('fs').readFileSync(require('path').join(base, '..', 'website', 'data', 'release.json'), 'utf8'));
+        book = `v${String(release.version || '').replace(/^v/iu, '')}`;
+      } catch (error) { console.error(TITLE, error); }
+    }
+    if (book) menu.addItem(item => item.setTitle(`Book ${book}`).setIcon('book-open').setDisabled(true));
+    menu.addItem(item => item.setTitle(`Obsidian Edition ${this.manifest.version}`).setIcon('puzzle').setDisabled(true));
     if (edition) {
       menu.addSeparator();
       if (this.newEdition) menu.addItem(item => item.setTitle(`Update to ${this.newLabel}`).setIcon('download').onClick(() => this.confirmUpdate()));
@@ -3693,7 +3724,7 @@ class InversionBookReader extends Plugin {
       notice.hide();
       this.app.workspace.getLeavesOfType(CONTENTS_VIEW).forEach(leaf => { if (leaf.view instanceof ContentsView) void leaf.view.render(); });
       const yours = kept.length ? ` Your own versions of ${kept.length} page${kept.length === 1 ? '' : 's'} stayed; the new ones are in ${besideFolder}.` : '';
-      new Notice(`Updated to ${[remote.edition && `Book ${remote.edition}`, remote.reader && `Reader ${remote.reader}`].filter(Boolean).join(' · ')}.${yours}${pluginChanged ? ' Restart Obsidian to finish.' : ''}`, 12000);
+      new Notice(`Updated to ${[remote.edition && `Book ${remote.edition}`, remote.reader && `Obsidian Edition ${remote.reader}`].filter(Boolean).join(' · ')}.${yours}${pluginChanged ? ' Restart Obsidian to finish.' : ''}`, 12000);
     } finally {
       this.updating = false;
     }
@@ -4696,7 +4727,12 @@ class InversionBookReader extends Plugin {
     header.toggleClass('has-book-crumb', true);
     const tabs = createDiv({ cls: 'inversion-backmatter-tabs is-companion', attr: { role: 'tablist' } });
     header.insertBefore(tabs, header.querySelector('.view-actions'));
-    for (const item of resourceNotes(this.app.vault, this.authorWriting)) {
+    // First the Resources page itself, then the companions (author, 2026-12-14).
+    const home = tabs.createEl('button', { cls: 'inversion-backmatter-tab', attr: { role: 'tab', 'aria-label': 'Resources', 'aria-selected': String(!active) } });
+    setIcon(home, 'book-marked');
+    home.toggleClass('is-active', !active);
+    home.addEventListener('click', () => { if (active) void leaf.setViewState({ type: COMPANION_VIEW, active: true }); });
+    for (const item of resourceNotes(this.app.vault, this.authorWriting).filter(item => COMPANIONS.has(item.label))) {
       const on = item.path === active;
       const tab = tabs.createEl('button', { cls: 'inversion-backmatter-tab', attr: { role: 'tab', 'aria-label': item.label, 'aria-selected': String(on) } });
       setIcon(tab, COMPANION_ICONS[item.label] || 'file-text');

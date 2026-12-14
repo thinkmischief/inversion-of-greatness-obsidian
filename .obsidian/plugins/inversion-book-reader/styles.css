@@ -2105,5 +2105,20 @@ body.inversion-book-reader .inversion-notebook-card > button.inversion-note-corn
 body.inversion-book-reader .inversion-notebook-card > button.inversion-note-corner svg { width: 15px; height: 15px; }
 
 /* Version in the Contents bar: lit in the accent colour when a new edition is out (author, 2026-12-14). */
-body.inversion-book-reader .inversion-toc-tool.is-version.is-new { color: var(--book-accent); background: color-mix(in srgb, var(--book-accent) 16%, transparent); }
-body.inversion-book-reader .inversion-toc-tool.is-version.is-new:hover { background: color-mix(in srgb, var(--book-accent) 26%, transparent); }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-bar button.inversion-toc-tool.is-version.is-new { color: var(--book-accent); background: color-mix(in srgb, var(--book-accent) 22%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--book-accent) 70%, transparent); }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-bar button.inversion-toc-tool.is-version.is-new:hover { background: color-mix(in srgb, var(--book-accent) 32%, transparent); }
+
+/* Home's title, as on the website (author, 2026-12-14): the book's name, large and centred with
+   generous space around it; the page name "Home" gives way to it. */
+body.inversion-book-reader .inversion-home-title {
+  font-family: var(--book-reading-font, var(--book-font)); font-size: 2.25em; font-weight: 700; line-height: 1.2;
+  text-align: center; color: var(--book-heading); padding: 2.2em 0 1.9em;
+}
+body.inversion-book-reader .markdown-preview-sizer:has(> .inversion-home-title) > .mod-header .inline-title { display: none; }
+
+/* The subtitle under Home's title, as on the website (author, 2026-12-14). */
+body.inversion-book-reader .inversion-home-subtitle { margin-top: 0.55em; font-size: 0.49em; font-weight: 600; line-height: 1.4; color: var(--book-heading); }
+
+/* A result's code copies it (author, 2026-12-14). */
+body.inversion-book-reader .inversion-book-line-code.is-copy-chip { cursor: copy; border-radius: 3px; }
+body.inversion-book-reader .inversion-book-line-code.is-copy-chip:hover { background: var(--book-hover); }
