@@ -36,6 +36,14 @@ Each symbol below says what it means, how to read it aloud, and shows it at work
 
 **$\models$** · *Semantic consequence* · $M\models Q$ says that every admissible realization of the profile $M$ satisfies $Q$: anything that fits the pattern $M$ also makes $Q$ true. If $M$ is *a two-sided coin*, then $M \models$ *each flip lands on one side*. Here $M$ names a profile, a class of structures fixed by its elements and relations, so the sign is used for consequence over that class, as in $T\models Q$ for a theory, not for satisfaction by one model. It is not a further modal operator. *First use: [§3.5](../3.%20Convergence/3.5%20What%20Math%20and%20Physics%20Confirm.md).*
 
+**$\neq$** · *Is not (non-identity)* · $x \neq y$ says $x$ and $y$ are two, not one. Read it *x is not y*. *Here* $\neq$ *there* states one fact: the two places are different. *First use: [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md).*
+
+**$\notin$** · *Is not a member of* · $x \notin A$ says $x$ is not among the members of $A$. Read it *x is not in A*. *First use: [§3.2](../3.%20Convergence/3.2%20Time%2C%20Space%2C%20and%20Substance%20-%20All%20the%20Way%20Down.md).*
+
+**$\vdash$** · *Yields (derivation)* · $P \vdash Q$ says $Q$ follows from $P$ by the book's rules. Read it *P yields Q*. $\Box(\mathrm{T} \land \mathrm{S} \land \Phi) \vdash \Box\Diamond\mathrm{C}$: the necessity of the conditions yields the necessary possibility of change. *First use: [§3.6](../3.%20Convergence/3.6%20What%20the%20Convergence%20Shows.md).*
+
+**$\blacksquare$** · *End of proof* · Marks the point where a proof is complete. *First use: [§10.4](../10.%20Rival%20Ultimates/10.4%20What%20the%20Rivals%20Carried.md).*
+
 ## Variables
 
 **$P, Q$** · *Propositional variables* · Schematic propositional variables, ranging over contentful claims. *First use: [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md).*
@@ -163,6 +171,26 @@ These symbols retain established meanings within the indicated technical example
 **$F, G, m_1, m_2, r$** · *Newtonian symbols* · Force, the gravitational constant, two masses, and their separation in $F = Gm_1m_2/r^2$. Italic $F$ and $G$ retain their conventional physical meanings locally; they aren’t upright $\mathrm{F}$ or $\mathrm{G}$. *First use: [§4.6.3](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.3%20Predictions).*
 
 **$M_{\mathrm{SR}}, E, E_0, p, m, c$** · *Special-relativistic example* · $M_{\mathrm{SR}}$ is the locally specified special-relativistic profile; $E$ is energy, $E_0$ rest energy, $p$ momentum, $m$ invariant mass, and $c$ invariant speed in $E^2=p^2c^2+m^2c^4$. The roman subscript is a descriptive abbreviation; the physical symbols retain their standard meanings. *First use: [§3.5](../3.%20Convergence/3.5%20What%20Math%20and%20Physics%20Confirm.md).*
+
+**$\infty$** · *Infinity* · Without end. $[t_0, \infty)$ is a stretch of time from $t_0$ onward with no last moment; $|\mathcal{P}| < \infty$ says a set has finitely many members. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
+
+**$\rho,\ P,\ \pi$** · *Expansion-equation symbols* · In $\dot H = 4\pi G(\rho + P)$, $\rho$ is the total energy density, $P$ the pressure, and $\pi$ the circle constant. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
+
+**$\int_{t_0}^{t_1}$** · *Integral* · The total of a quantity accumulated from $t_0$ to $t_1$. $\int_{t_0}^{t_1} A(t)\,dt > H(t_0)$ says the slowing built up over that stretch exceeds the starting expansion rate. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
+
+**$\sigma$** · *Standard deviation (significance)* · How far a measurement sits from a model's prediction, in units of its uncertainty: 3σ is a strong signal, 1.4σ a weak one. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
+
+**ΛCDM** · *Standard cosmological model* · The model with a constant dark-energy term (Λ) and cold dark matter. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
+
+**$\Omega,\ \Omega'$, $\supsetneq$** · *Model expansion* · $\Omega' \supsetneq \Omega$ says the model $\Omega'$ contains everything in $\Omega$ and more. *In [§2.9](../2.%20The%20Argument/2.9%20Together.md).*
+
+**$\Delta$** · *Any theory* · A placeholder for any theory that describes change, in the argument that time, space, and substance hold whatever the framework. *In [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md).*
+
+**$\omega$-sequence** · *Natural-number structure* · Any infinite sequence ordered like the natural numbers, with a first element and a next element after every element. *In [§8.1.5](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.5%20Platonism).*
+
+**$\Longrightarrow$** · *Metalogical implication* · Used between two statements about models: if the left holds, the right does. *In [§3.5](../3.%20Convergence/3.5%20What%20Math%20and%20Physics%20Confirm.md).*
+
+**$\leq,\ \cup,\ \setminus$** · *Order and set operations* · $\leq$ is *at most*; $A \cup B$ is everything in $A$ or $B$; $A \setminus B$ is what is in $A$ but not in $B$. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md) and Appendix F.*
 
 
 ← [Appendix F: What the Program Has Proved](../14.%20Appendices/Appendix%20F%20-%20What%20the%20Program%20Has%20Proved.md) | [Glossary](Glossary.md) →

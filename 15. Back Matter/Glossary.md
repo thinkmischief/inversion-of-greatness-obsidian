@@ -92,11 +92,15 @@
 
 **Efficient Causation** · *Concept.* Productive causation: one event or agent brings about a concrete effect. Whether this is ultimately regular succession or real production is left open, but any proposed efficient operation is concrete work and incurs the conditions at its operation or contact. Distinguished from material, formal, and final causation, and from metaphysical grounding. Established in [§1.5.5](../1.%20Groundwork/1.5%20Being.md#1.5.5%20Causation); scoped in [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md).
 
+**Eminence** · *Concept.* A ground said to lie beyond being: not nothing, but above every determinate thing. If it marks something determinate, it brings back order, difference, and bearing under a new name; if it marks nothing, it is Absolute Absence. Engaged in [§10.2.1](../10.%20Rival%20Ultimates/10.2.1%20Divine%20Simplicity.md).
+
 **Encoding Dilemma** · *Proposition.* Whatever grounds a live experience has its structure, encodes it, or keeps it going. Each way, the ground does work in time, space, and substance. It reaches a critic who rejects both the theorem that each condition brings the other two and the grounding-priority premise. It holds for grounds of actual, ongoing experience, not a frozen record. Established in [§2.6.7](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.7%20Read%20as%20Law); applied in [§3.3.6](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.6%20What%20Lies%20Behind%20Experience%3F) to the simulation, Cartesian-demon and Boltzmann-brain hypotheses.
 
 **Entailment** · *Concept.* One claim guarantees another: *P entails Q* means there is no way for P to be true while Q is false. *Entails* carries the modal-metaphysical reading throughout (no possible world in which P obtains and Q fails) unless the context is explicitly formal-logical. *See also* Necessity. Established in [§1.5.3](../1.%20Groundwork/1.5%20Being.md#1.5.3%20Inference).
 
 **Euclidean Axiom** · *Principle.* In standard modal logic, the S5 axiom that what is possible is necessarily possible: ◇P → □◇P. The argument doesn’t assume it. It derives a stronger theorem, that possibility and impossibility never vary, from Reality’s having no beyond ([§2.1.3](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.3%20The%20Room%2C%20Not%20What%20Fills%20It), [§2.1.5](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.5%20Necessary%20Possibility)). *See* Possibility and impossibility never vary.
+
+**Evaluation-Invariance** · *Concept.* Because ◇P, inclusion in Reality’s one complete range, carries no evaluation index, it holds at every real evaluation or at none. Line 3 of the Cogito-to-S5 Pipeline in [§2.1.5](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.5%20Necessary%20Possibility).
 
 **Exchange** · *Concept.* One of the three structural requirements of change. Specified by Φ (substantiality) ([§1.4.3](../1.%20Groundwork/1.4%20Three%20Conditions.md#1.4.3%20Substance)).
 
@@ -164,6 +168,8 @@
 
 **Live Possibility** · *Concept.* A possibility within a person’s reach and mapping: accessed, not merely real. It extends James’s *live option* by adding reach. Every live possibility is real, but not every real one is live; arrangements change which possibilities are live for whom, never what is possible ([§2.1](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md)). *Not to be confused with* the complete range of real possibility (Capacity). *See also* The Two Axes of Participation; Maximum Possibility.
 
+**Logical possibility** · *Concept.* What is consistent: what the laws of logic alone allow. Whether it is the same as real possibility is asked in [§1.2.1](../1.%20Groundwork/1.2%20Modal%20Status.md#1.2.1%20Possibility%20and%20Impossibility). *See also* Nomological possibility.
+
 ***maranasati*** · *Concept.* The Theravada Buddhist meditation on death (Pali).
 
 **Material Cause** · *Concept.* That out of which something is made or constituted. A material-causal explanation identifies a constituent basis; it does not by itself assert productive transmission. Distinguished from efficient, formal, and final causation. Scoped in [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md) and applied to divine causality in [§11.7.2](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality).
@@ -212,6 +218,8 @@
 
 **Movement is really possible** · *Premise.* Change of position: one thing at a position and afterwards at another, having crossed what lay between (formal variable M). Movement is really possible (◇M), because displacement occurs and what is actual is possible; M is a species of C, so ◇M entails ◇C. The premise is empirical on purpose: soundness needs a true premise, not an indubitable one, and actual displacement supplies it. It is the main witness for □◇C and gives the first derivation of Change requires time, space, and substance ([§2.4.6](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.6%20From%20Movement)). Aquinas’s broader premise of motion does not alone entail ◇M. Established in [§2.4.2](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.2%20Here%20and%20There%20Need%20Space).
 
+**Natural evil** · *Concept.* The literature’s usual name for teleological evil: suffering seated in the design of the world, such as predation, disease, and decay, rather than in the misuse of a freedom within it. Engaged in [§12.4.1](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.1%20Teleological%20Evil).
+
 **Nature** · *Definition.* The three conditions at work: time, space, and substance. No one of the three works without the other two. A structure, not a proposition, not a collection of natural things, and not a framework Reality happens to have. Defined in [§1.4.4](../1.%20Groundwork/1.4%20Three%20Conditions.md#1.4.4%20Triconditional%20Structure). Earned after it: the three hold of necessity, □(T ∧ S ∧ Φ); Reality is Nature ([§2.8](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md)); and Nature is necessary, the structure in virtue of which Reality is possible at all ([§2.9.1](../2.%20The%20Argument/2.9%20Together.md#2.9.1%20Necessity%20of%20Nature)). *See also* Reality is Nature.
 
 **Necessity** · *Definition.* Whatever a given capacity requires. What is necessary does not lapse: there is no configuration with a square circle, no configuration with 2 + 2 = 5. Necessity can attach to possibility itself: □◇P is true just when the permission does not lapse in any configuration. Necessary *for* something is a necessary condition, relative to what it is for; the proof moves the three conditions from necessary *for* change to necessary, period ([§2.5](../2.%20The%20Argument/2.5%20Triconditional%20Necessity.md)). Established in [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md).
@@ -221,6 +229,8 @@
 ***noesis noeseos noesis*** · “Thought thinking itself” (Greek); Aristotle’s description of the *Prime Mover* in *Metaphysics* XII.
 
 **Noumenal** · “Of the thing in itself” (Kant, from Greek *nooumenon*, what is thought); concerning things as they are apart from how they appear in experience.
+
+**Nomological possibility** · *Concept.* What a given set of physical laws allows. It matches real possibility only if those laws capture all the relevant constraints ([§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md)). *See also* Logical possibility.
 
 **Obtain** · *Concept.* Said of a state of affairs: to be the case. “If that condition obtains” means *if that is how things are*. It does not mean *acquire*.
 
@@ -262,6 +272,8 @@
 
 **Principle of Sufficient Reason (PSR)** · *Principle.* Every fact has an explanation. Framed as structure versus nothing, the demand dissolves: ∅ is no coherent alternative, so Nature needs no reason outside itself, and any outside explanation would itself be a state ([§2.7](../2.%20The%20Argument/2.7%20Nothing%20to%20Consider.md)). The contingency route to an outside ground dissolves before it starts ([*The PSR route to an outside ground dissolves before it starts*](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.1%20The%20Principle%20of%20Sufficient%20Reason)). Pruss’s version, from the conjunction of contingent facts, is met inside Nature, since no selector stands outside the totality. Explaining contingent events within Nature is a further commitment, adopted and defended rather than derived from the modal proof; The First-State Dilemma draws on it in [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md). Examined in [§8.2.1](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.1%20The%20Principle%20of%20Sufficient%20Reason).
 
+**Pro tanto** · *Concept.* Counting for something, and able to be outweighed. A pro tanto evil is genuinely bad, but calling it that stops short of a verdict on the whole. Used in [§12.5.5](../12.%20Exodus/12.5%20Theodicies.md#12.5.5%20Skeptical%20Theism).
+
 **Probability** · *Concept.* A measure assigning values in [0, 1] to the events of a sample space. It sorts what is already in the running; it doesn’t decide what could be ([§1.2.1](../1.%20Groundwork/1.2%20Modal%20Status.md#1.2.1%20Possibility%20and%20Impossibility)). Positive objective chance presupposes real possibility and never manufactures it; credence doesn’t entail it; and sampling within a model never by itself shows a larger one ([*Possibility precedes probability*](../2.%20The%20Argument/2.9%20Together.md#2.9.5%20Possibility%20Precedes%20Probability), [§2.9.5](../2.%20The%20Argument/2.9%20Together.md#2.9.5%20Possibility%20Precedes%20Probability)). Every probability is conditional on the modal structure that fixes the sample space: asked within the frame, not of it.
 
 **Productive Causation** · *Concept.* *See* Efficient Causation. The two expressions are used for the causal role in which a source brings about a concrete effect, as distinct from constitution, form, purpose, and non-causal grounding ([§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md)).
@@ -302,6 +314,8 @@
 
 ***simpliciter*** · “Without qualification” (Latin); said of something held outright rather than relative to a time, a perspective, or a condition. *Necessary simpliciter* contrasts with necessary given some configuration ([§2.9](../2.%20The%20Argument/2.9%20Together.md)); *yellow simpliciter* contrasts with yellow-at-a-time ([§8.3.1](../8.%20Metaphysics/8.3%20Objects%2C%20Parts%2C%20and%20Identity.md#8.3.1%20The%20Problem%20of%20Temporary%20Intrinsics)).
 
+**Sensus plenior** · *Concept.* A fuller sense present in a text’s words and intended by its divine author, though not accessible to the human writer who wrote them. Engaged in [§12.3.5](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.5%20Prophecy).
+
 ***Soziale Marktwirtschaft*** · *Concept.* The German social market economy, invoked in the political application of the framework.
 
 **Sexuality** · *Identification.* One differentiation of drive’s attraction-pole. In lineages whose biological makeup includes sexual reproduction, the possibility of coupling across distinct organisms shapes this embodied and self-modeled register. At sufficient depth it is registered from inside as attraction, desire, orientation, embodied coupling, and sexual identity, including configurations in which sexual attraction is minimal, absent, or conditional. No reproductive aim is imposed on any individual subject or expression. Established in [§5.8](../5.%20Expanding%20the%20Field/5.8%20Sexuality.md).
@@ -323,6 +337,8 @@
 **Subsistence** · *Definition.* Members of a society subsist together when they share the work and resources that secure what each person needs to live and take part. This is explanatory shorthand for that maintained political relation, not an inference from etymology and not a claim that a society is literally an organism or a single subject. Distinct from **Subsistent Grounding**, the metaphysical result the political term rhymes with rather than restates. Established at the Chapter 6 chapter root; paired with Mutual Sustenance.
 
 **Substance** · *Bearer.* What bears substantiality (Φ) in Reality: the persisting carrier that actually runs through change, holding what is carried unbroken across transitions. Whether it also transmits by productive causation is a question about what fills the role; the modal derivations don’t claim productive causation. Chapter 1 introduces substance alongside time and space; Chapter 2 specifies its structural role as substantiality (Φ). Established in [§1.4](../1.%20Groundwork/1.4%20Three%20Conditions.md).
+
+**Substantial logic** · *Concept.* The book’s name for formal work on substance (formal ontology, mereology, and logic with identity), beside temporal logic for time and spatial logic for space. Named in [§2.10](../2.%20The%20Argument/2.10%20Neighbors.md).
 
 **Substantiality** · *Condition.* The condition that makes exchange possible: whatever it takes for one state to genuinely carry something into the next, rather than lapsing while an unrelated successor arrives. Its carrying shows *distinctness* (what interacts isn’t identical), *holding* (the carrier is genuinely there), and *persistence* (the carrier remains through the transition it carries). Substance is what things occupy, and the one bearer: time and space bear nothing. Whether the carrier also transmits by productive causation is a question about what fills the role, which the modal derivations don’t draw on ([§4.4](../4.%20Nature%20Alone/4.4%20Substance.md)). Its necessity, □Φ, is earned in [§2.5](../2.%20The%20Argument/2.5%20Triconditional%20Necessity.md). Formal variable Φ. Defined in [§1.4](../1.%20Groundwork/1.4%20Three%20Conditions.md); established in [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md).
 
@@ -369,6 +385,8 @@
 **Valenced** · *Concept.* Carrying a positive or negative feel: pleasant or unpleasant, good or bad.
 
 **via negativa** · “The negative way” (Latin); apophatic theology, defining God by what God is not.
+
+**Veridical** · *Concept.* Presenting something really there, rather than manufacturing it. The contrast is with illusion, simulation, or a wholly mental episode, not with error in general ([§3.3.1](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.1%20Saying%20No%20Takes%20Structure)).
 
 **Weight (of a represented possibility)** · *Definition.* How strongly a possibility draws a being toward it or pushes it away (attraction or aversion), and how the being holds it: as possible, impossible, necessary, contingent, or actual. Weights are often inherited through the modal network rather than computed firsthand and can therefore be mistaken. Correction and convergence raise accuracy by bringing a representation’s weight into line with the modal structure. Defined in Chapter 5 and developed in [§5.2](../5.%20Expanding%20the%20Field/5.2%20Drive.md) and [§5.4](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md).
 

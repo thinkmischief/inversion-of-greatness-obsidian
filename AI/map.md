@@ -201,7 +201,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 
 - **Bibliography** (`15. Back Matter/Bibliography.md`): 1829\.
 - **Glossary** (`15. Back Matter/Glossary.md`): Absolute Absence · Definition.
-- **Index** (`15. Back Matter/Index.md`): A-theory of time, §4.2.1, §4.2.2, §11.3.2; see also B-theory of time; Presentism
+- **Index** (`15. Back Matter/Index.md`): Albert, David Z., §4.2.3, §4.6.5, §8.1.2
 - **Notes** (`15. Back Matter/Notes.md`): 5.
 - **Results** (`15. Back Matter/Results.md`): Reality either has the capacity for something, or it doesn’t · C1p · Corollary · §2.1.1
 - **Symbols** (`15. Back Matter/Symbols.md`): The notation used throughout the argument, collected for reference.

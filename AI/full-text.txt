@@ -86,7 +86,7 @@ as the book's stated limit.
 
 ## You hold a fragment
 
-This file totals about 1,088,214 words, more than any current context
+This file totals about 1,088,921 words, more than any current context
 window. Unless told otherwise, assume you hold part of it, and say which
 passages you can actually inspect; retrieve more as needed. You can assess a
 single inference without reading the whole book, provided you examine the
@@ -266,8 +266,8 @@ meaningfully higher than shown, especially for Chapter 2 and the two maps.
   Appendix D: Empirical Predictions                  9,585      13k
   Appendix E: The Mathematical Research Program      2,062       3k
   Appendix F: What the Program Has Proved            2,081       3k
-  Symbols                                            3,573       5k
-  Glossary                                          10,373      14k
+  Symbols                                            3,981       5k
+  Glossary                                          10,672      14k
   Dependency map (part 7)                          134,109     178k
   Reference map (part 8)                            15,522      21k
 ```
@@ -27777,6 +27777,14 @@ Each symbol below says what it means, how to read it aloud, and shows it at work
 
 **$\models$** · *Semantic consequence* · $M\models Q$ says that every admissible realization of the profile $M$ satisfies $Q$: anything that fits the pattern $M$ also makes $Q$ true. If $M$ is *a two-sided coin*, then $M \models$ *each flip lands on one side*. Here $M$ names a profile, a class of structures fixed by its elements and relations, so the sign is used for consequence over that class, as in $T\models Q$ for a theory, not for satisfaction by one model. It is not a further modal operator. *First use: §3.5.*
 
+**$\neq$** · *Is not (non-identity)* · $x \neq y$ says $x$ and $y$ are two, not one. Read it *x is not y*. *Here* $\neq$ *there* states one fact: the two places are different. *First use: §2.4.*
+
+**$\notin$** · *Is not a member of* · $x \notin A$ says $x$ is not among the members of $A$. Read it *x is not in A*. *First use: §3.2.*
+
+**$\vdash$** · *Yields (derivation)* · $P \vdash Q$ says $Q$ follows from $P$ by the book's rules. Read it *P yields Q*. $\Box(\mathrm{T} \land \mathrm{S} \land \Phi) \vdash \Box\Diamond\mathrm{C}$: the necessity of the conditions yields the necessary possibility of change. *First use: §3.6.*
+
+**$\blacksquare$** · *End of proof* · Marks the point where a proof is complete. *First use: §10.4.*
+
 ## Variables
 
 **$P, Q$** · *Propositional variables* · Schematic propositional variables, ranging over contentful claims. *First use: §1.2.*
@@ -27905,6 +27913,26 @@ These symbols retain established meanings within the indicated technical example
 
 **$M_{\mathrm{SR}}, E, E_0, p, m, c$** · *Special-relativistic example* · $M_{\mathrm{SR}}$ is the locally specified special-relativistic profile; $E$ is energy, $E_0$ rest energy, $p$ momentum, $m$ invariant mass, and $c$ invariant speed in $E^2=p^2c^2+m^2c^4$. The roman subscript is a descriptive abbreviation; the physical symbols retain their standard meanings. *First use: §3.5.*
 
+**$\infty$** · *Infinity* · Without end. $[t_0, \infty)$ is a stretch of time from $t_0$ onward with no last moment; $|\mathcal{P}| < \infty$ says a set has finitely many members. *In §4.6.*
+
+**$\rho,\ P,\ \pi$** · *Expansion-equation symbols* · In $\dot H = 4\pi G(\rho + P)$, $\rho$ is the total energy density, $P$ the pressure, and $\pi$ the circle constant. *In §4.6.*
+
+**$\int_{t_0}^{t_1}$** · *Integral* · The total of a quantity accumulated from $t_0$ to $t_1$. $\int_{t_0}^{t_1} A(t)\,dt > H(t_0)$ says the slowing built up over that stretch exceeds the starting expansion rate. *In §4.6.*
+
+**$\sigma$** · *Standard deviation (significance)* · How far a measurement sits from a model's prediction, in units of its uncertainty: 3σ is a strong signal, 1.4σ a weak one. *In §4.6.*
+
+**ΛCDM** · *Standard cosmological model* · The model with a constant dark-energy term (Λ) and cold dark matter. *In §4.6.*
+
+**$\Omega,\ \Omega'$, $\supsetneq$** · *Model expansion* · $\Omega' \supsetneq \Omega$ says the model $\Omega'$ contains everything in $\Omega$ and more. *In §2.9.*
+
+**$\Delta$** · *Any theory* · A placeholder for any theory that describes change, in the argument that time, space, and substance hold whatever the framework. *In §2.4.*
+
+**$\omega$-sequence** · *Natural-number structure* · Any infinite sequence ordered like the natural numbers, with a first element and a next element after every element. *In §8.1.5.*
+
+**$\Longrightarrow$** · *Metalogical implication* · Used between two statements about models: if the left holds, the right does. *In §3.5.*
+
+**$\leq,\ \cup,\ \setminus$** · *Order and set operations* · $\leq$ is *at most*; $A \cup B$ is everything in $A$ or $B$; $A \setminus B$ is what is in $A$ but not in $B$. *In §4.6 and Appendix F.*
+
 
 
 # Glossary
@@ -28003,11 +28031,15 @@ These symbols retain established meanings within the indicated technical example
 
 **Efficient Causation** · *Concept.* Productive causation: one event or agent brings about a concrete effect. Whether this is ultimately regular succession or real production is left open, but any proposed efficient operation is concrete work and incurs the conditions at its operation or contact. Distinguished from material, formal, and final causation, and from metaphysical grounding. Established in §1.5.5; scoped in §2.4.
 
+**Eminence** · *Concept.* A ground said to lie beyond being: not nothing, but above every determinate thing. If it marks something determinate, it brings back order, difference, and bearing under a new name; if it marks nothing, it is Absolute Absence. Engaged in §10.2.1.
+
 **Encoding Dilemma** · *Proposition.* Whatever grounds a live experience has its structure, encodes it, or keeps it going. Each way, the ground does work in time, space, and substance. It reaches a critic who rejects both the theorem that each condition brings the other two and the grounding-priority premise. It holds for grounds of actual, ongoing experience, not a frozen record. Established in §2.6.7; applied in §3.3.6 to the simulation, Cartesian-demon and Boltzmann-brain hypotheses.
 
 **Entailment** · *Concept.* One claim guarantees another: *P entails Q* means there is no way for P to be true while Q is false. *Entails* carries the modal-metaphysical reading throughout (no possible world in which P obtains and Q fails) unless the context is explicitly formal-logical. *See also* Necessity. Established in §1.5.3.
 
 **Euclidean Axiom** · *Principle.* In standard modal logic, the S5 axiom that what is possible is necessarily possible: ◇P → □◇P. The argument doesn’t assume it. It derives a stronger theorem, that possibility and impossibility never vary, from Reality’s having no beyond (§2.1.3, §2.1.5). *See* Possibility and impossibility never vary.
+
+**Evaluation-Invariance** · *Concept.* Because ◇P, inclusion in Reality’s one complete range, carries no evaluation index, it holds at every real evaluation or at none. Line 3 of the Cogito-to-S5 Pipeline in §2.1.5.
 
 **Exchange** · *Concept.* One of the three structural requirements of change. Specified by Φ (substantiality) (§1.4.3).
 
@@ -28075,6 +28107,8 @@ These symbols retain established meanings within the indicated technical example
 
 **Live Possibility** · *Concept.* A possibility within a person’s reach and mapping: accessed, not merely real. It extends James’s *live option* by adding reach. Every live possibility is real, but not every real one is live; arrangements change which possibilities are live for whom, never what is possible (§2.1). *Not to be confused with* the complete range of real possibility (Capacity). *See also* The Two Axes of Participation; Maximum Possibility.
 
+**Logical possibility** · *Concept.* What is consistent: what the laws of logic alone allow. Whether it is the same as real possibility is asked in §1.2.1. *See also* Nomological possibility.
+
 ***maranasati*** · *Concept.* The Theravada Buddhist meditation on death (Pali).
 
 **Material Cause** · *Concept.* That out of which something is made or constituted. A material-causal explanation identifies a constituent basis; it does not by itself assert productive transmission. Distinguished from efficient, formal, and final causation. Scoped in §2.4 and applied to divine causality in §11.7.2.
@@ -28123,6 +28157,8 @@ These symbols retain established meanings within the indicated technical example
 
 **Movement is really possible** · *Premise.* Change of position: one thing at a position and afterwards at another, having crossed what lay between (formal variable M). Movement is really possible (◇M), because displacement occurs and what is actual is possible; M is a species of C, so ◇M entails ◇C. The premise is empirical on purpose: soundness needs a true premise, not an indubitable one, and actual displacement supplies it. It is the main witness for □◇C and gives the first derivation of Change requires time, space, and substance (§2.4.6). Aquinas’s broader premise of motion does not alone entail ◇M. Established in §2.4.2.
 
+**Natural evil** · *Concept.* The literature’s usual name for teleological evil: suffering seated in the design of the world, such as predation, disease, and decay, rather than in the misuse of a freedom within it. Engaged in §12.4.1.
+
 **Nature** · *Definition.* The three conditions at work: time, space, and substance. No one of the three works without the other two. A structure, not a proposition, not a collection of natural things, and not a framework Reality happens to have. Defined in §1.4.4. Earned after it: the three hold of necessity, □(T ∧ S ∧ Φ); Reality is Nature (§2.8); and Nature is necessary, the structure in virtue of which Reality is possible at all (§2.9.1). *See also* Reality is Nature.
 
 **Necessity** · *Definition.* Whatever a given capacity requires. What is necessary does not lapse: there is no configuration with a square circle, no configuration with 2 + 2 = 5. Necessity can attach to possibility itself: □◇P is true just when the permission does not lapse in any configuration. Necessary *for* something is a necessary condition, relative to what it is for; the proof moves the three conditions from necessary *for* change to necessary, period (§2.5). Established in §1.2.
@@ -28132,6 +28168,8 @@ These symbols retain established meanings within the indicated technical example
 ***noesis noeseos noesis*** · “Thought thinking itself” (Greek); Aristotle’s description of the *Prime Mover* in *Metaphysics* XII.
 
 **Noumenal** · “Of the thing in itself” (Kant, from Greek *nooumenon*, what is thought); concerning things as they are apart from how they appear in experience.
+
+**Nomological possibility** · *Concept.* What a given set of physical laws allows. It matches real possibility only if those laws capture all the relevant constraints (§5.6). *See also* Logical possibility.
 
 **Obtain** · *Concept.* Said of a state of affairs: to be the case. “If that condition obtains” means *if that is how things are*. It does not mean *acquire*.
 
@@ -28173,6 +28211,8 @@ These symbols retain established meanings within the indicated technical example
 
 **Principle of Sufficient Reason (PSR)** · *Principle.* Every fact has an explanation. Framed as structure versus nothing, the demand dissolves: ∅ is no coherent alternative, so Nature needs no reason outside itself, and any outside explanation would itself be a state (§2.7). The contingency route to an outside ground dissolves before it starts (*The PSR route to an outside ground dissolves before it starts*). Pruss’s version, from the conjunction of contingent facts, is met inside Nature, since no selector stands outside the totality. Explaining contingent events within Nature is a further commitment, adopted and defended rather than derived from the modal proof; The First-State Dilemma draws on it in §4.6. Examined in §8.2.1.
 
+**Pro tanto** · *Concept.* Counting for something, and able to be outweighed. A pro tanto evil is genuinely bad, but calling it that stops short of a verdict on the whole. Used in §12.5.5.
+
 **Probability** · *Concept.* A measure assigning values in [0, 1] to the events of a sample space. It sorts what is already in the running; it doesn’t decide what could be (§1.2.1). Positive objective chance presupposes real possibility and never manufactures it; credence doesn’t entail it; and sampling within a model never by itself shows a larger one (*Possibility precedes probability*, §2.9.5). Every probability is conditional on the modal structure that fixes the sample space: asked within the frame, not of it.
 
 **Productive Causation** · *Concept.* *See* Efficient Causation. The two expressions are used for the causal role in which a source brings about a concrete effect, as distinct from constitution, form, purpose, and non-causal grounding (§2.4).
@@ -28213,6 +28253,8 @@ These symbols retain established meanings within the indicated technical example
 
 ***simpliciter*** · “Without qualification” (Latin); said of something held outright rather than relative to a time, a perspective, or a condition. *Necessary simpliciter* contrasts with necessary given some configuration (§2.9); *yellow simpliciter* contrasts with yellow-at-a-time (§8.3.1).
 
+**Sensus plenior** · *Concept.* A fuller sense present in a text’s words and intended by its divine author, though not accessible to the human writer who wrote them. Engaged in §12.3.5.
+
 ***Soziale Marktwirtschaft*** · *Concept.* The German social market economy, invoked in the political application of the framework.
 
 **Sexuality** · *Identification.* One differentiation of drive’s attraction-pole. In lineages whose biological makeup includes sexual reproduction, the possibility of coupling across distinct organisms shapes this embodied and self-modeled register. At sufficient depth it is registered from inside as attraction, desire, orientation, embodied coupling, and sexual identity, including configurations in which sexual attraction is minimal, absent, or conditional. No reproductive aim is imposed on any individual subject or expression. Established in §5.8.
@@ -28234,6 +28276,8 @@ These symbols retain established meanings within the indicated technical example
 **Subsistence** · *Definition.* Members of a society subsist together when they share the work and resources that secure what each person needs to live and take part. This is explanatory shorthand for that maintained political relation, not an inference from etymology and not a claim that a society is literally an organism or a single subject. Distinct from **Subsistent Grounding**, the metaphysical result the political term rhymes with rather than restates. Established at the Chapter 6 chapter root; paired with Mutual Sustenance.
 
 **Substance** · *Bearer.* What bears substantiality (Φ) in Reality: the persisting carrier that actually runs through change, holding what is carried unbroken across transitions. Whether it also transmits by productive causation is a question about what fills the role; the modal derivations don’t claim productive causation. Chapter 1 introduces substance alongside time and space; Chapter 2 specifies its structural role as substantiality (Φ). Established in §1.4.
+
+**Substantial logic** · *Concept.* The book’s name for formal work on substance (formal ontology, mereology, and logic with identity), beside temporal logic for time and spatial logic for space. Named in §2.10.
 
 **Substantiality** · *Condition.* The condition that makes exchange possible: whatever it takes for one state to genuinely carry something into the next, rather than lapsing while an unrelated successor arrives. Its carrying shows *distinctness* (what interacts isn’t identical), *holding* (the carrier is genuinely there), and *persistence* (the carrier remains through the transition it carries). Substance is what things occupy, and the one bearer: time and space bear nothing. Whether the carrier also transmits by productive causation is a question about what fills the role, which the modal derivations don’t draw on (§4.4). Its necessity, □Φ, is earned in §2.5. Formal variable Φ. Defined in §1.4; established in §2.4.
 
@@ -28280,6 +28324,8 @@ These symbols retain established meanings within the indicated technical example
 **Valenced** · *Concept.* Carrying a positive or negative feel: pleasant or unpleasant, good or bad.
 
 **via negativa** · “The negative way” (Latin); apophatic theology, defining God by what God is not.
+
+**Veridical** · *Concept.* Presenting something really there, rather than manufacturing it. The contrast is with illusion, simulation, or a wholly mental episode, not with error in general (§3.3.1).
 
 **Weight (of a represented possibility)** · *Definition.* How strongly a possibility draws a being toward it or pushes it away (attraction or aversion), and how the being holds it: as possible, impossible, necessary, contingent, or actual. Weights are often inherited through the modal network rather than computed firsthand and can therefore be mistaken. Correction and convergence raise accuracy by bringing a representation’s weight into line with the modal structure. Defined in Chapter 5 and developed in §5.2 and §5.4.
 

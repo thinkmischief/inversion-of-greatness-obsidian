@@ -2506,7 +2506,28 @@ class SearchView extends ItemView {
           for (const step of decodeURIComponent(stated[1]).split('/')) {
             if (step === '..') parts.pop(); else if (step && step !== '.') parts.push(step);
           }
-          void this.reader.openPage(parts.join('/'), 0, stated[2] ? decodeURIComponent(stated[2]) : '');
+          let target = parts.join('/');
+          let heading = stated[2] ? decodeURIComponent(stated[2]) : '';
+          // Subsections merged into their section page (Chapters 7, 8, 11, 12): open the section page at
+          // the subsection heading (Neon audit 2026-12-14: Go to missed 166 cards).
+          if (!(this.app.vault.getAbstractFileByPath(target) instanceof TFile)) {
+            const name = target.split('/').pop().replace(/\.md$/u, '');
+            const key = (name.match(/^(Appendix [A-Z]|[\d.]+)\s/u) || [])[1] || '';
+            const folder = target.split('/').slice(0, -1).join('/');
+            const keyOf = f => (f.basename.match(/^(Appendix [A-Z]|[\d.]+)\s/u) || [])[1] || '';
+            const page = key && this.app.vault.getMarkdownFiles()
+              .filter(f => f.parent?.path === folder && keyOf(f) && (key === keyOf(f) || key.startsWith(keyOf(f) + '.')))
+              .sort((x, y) => keyOf(y).length - keyOf(x).length)[0];
+            if (page) {
+              target = page.path;
+              const heads = this.app.metadataCache.getFileCache(page)?.headings || [];
+              if (!heads.some(x => x.heading === heading)) {
+                const h = keyOf(page) !== key && heads.find(x => x.heading.startsWith(key + ' '));
+                heading = h ? h.heading : '';
+              }
+            }
+          }
+          void this.reader.openPage(target, 0, heading);
         });
       }
       // Beside it, a note button (author, 2026-12-14): the result goes straight into the Notebook as a
