@@ -624,6 +624,8 @@ Euclidean Axiom, [§2.1.5](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md
 
 Eudaimonia, [§5.10.3](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.3%20Predictions)
 
+Euthanasia, [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.1%20The%20Debate), [§6.10.1](../6.%20Maximum%20Possibility/6.10%20Healthcare.md#6.10.1%20The%20Debate), [§6.10.4](../6.%20Maximum%20Possibility/6.10%20Healthcare.md#6.10.4%20Evidence); *see also* Mortality
+
 Euthyphro dilemma, [§10.1.12](../10.%20Rival%20Ultimates/10.1.12%20The%20Moral%20Argument.md) ([*What the Command Tracks*](../10.%20Rival%20Ultimates/10.1.12%20The%20Moral%20Argument.md)), [§11.2.4](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.4%20Perfection), [§11.9.1](../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.1%20Benevolence)
 
 Evaluation-Invariance, [§2.1.5](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.5%20Necessary%20Possibility), Appendix A, Appendix B; *see also* Possibility and impossibility never vary; Reality either has the capacity for something, or it doesn’t

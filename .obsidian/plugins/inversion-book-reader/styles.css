@@ -2122,3 +2122,17 @@ body.inversion-book-reader .inversion-home-subtitle { margin-top: 0.55em; font-s
 /* A result's code copies it (author, 2026-12-14). */
 body.inversion-book-reader .inversion-book-line-code.is-copy-chip { cursor: copy; border-radius: 3px; }
 body.inversion-book-reader .inversion-book-line-code.is-copy-chip:hover { background: var(--book-hover); }
+
+/* ---------- Index entries and Sections in a search as lined rows, like the results (author, 2026-12-14) ---------- */
+.inversion-book-group.is-compact:has(> .inversion-book-card.is-index.is-line) { gap: 0; }
+body.inversion-book-reader .inversion-book-results .inversion-book-card.is-index.is-line,
+body.inversion-book-reader .inversion-book-results .inversion-book-card.is-index.is-line:hover {
+  padding: 9px 4px; border: 0; border-radius: 0; background: transparent; box-shadow: none; border-bottom: var(--book-dotted);
+}
+.inversion-book-group.is-sections { gap: 0; }
+body.inversion-book-reader .inversion-book-results .inversion-book-group.is-sections > button.inversion-book-row,
+body.inversion-book-reader .inversion-book-results .inversion-book-group.is-sections > button.inversion-book-row:is(:hover, :focus-visible) {
+  padding: 9px 4px; border-radius: 0; background: transparent; border-bottom: var(--book-dotted);
+}
+body.inversion-book-reader .inversion-book-results .inversion-book-group.is-sections > button.inversion-book-row:is(:hover, :focus-visible) .inversion-book-row-label { color: var(--book-accent); }
+/* ---------- end Index and Sections rows ---------- */

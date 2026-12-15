@@ -132,7 +132,8 @@ const HOME = [[BOXES_ICON, 'Results', 'results'], ['book-open', 'Glossary', 'glo
 // The panel's kinds (author, 2026-12-12): buttons under the search box. One at a time: a click lists
 // every entry of that kind, and a search looks only there. None chosen, the panel gathers every kind
 // from the section being read, with the reader's notes.
-const PANEL_KINDS = [['results', 'Results', BOXES_ICON], ['glossary', 'Glossary', 'book-open'], ['symbol', 'Symbols', 'sigma']];
+// Index beside the other lists (author, 2026-12-14).
+const PANEL_KINDS = [['results', 'Results', BOXES_ICON], ['glossary', 'Glossary', 'book-open'], ['symbol', 'Symbols', 'sigma'], ['index', 'Index', 'list-ordered']];
 // The Boxes list: the named results; the argument boxes are read where they stand (author, 2026-12-13).
 const BOX_FOLDERS = new Set(['Result']);
 const inSearchList = (block, kind) => kind === 'results'
@@ -2098,8 +2099,10 @@ class SearchView extends ItemView {
     // Search once typing pauses, not on every keystroke.
     this.registerDomEvent(this.input, 'input', () => {
       box.toggleClass('has-text', Boolean(this.input.value));
-      // A kind's list stays open while typing: the search looks within it.
+      // Typing searches the whole book, whichever list was open (author, 2026-12-14: a search should
+      // never miss because a button was on).
       window.clearTimeout(this.pending);
+      if (this.filter && this.input.value.trim()) { this.setFilter(''); return; }
       this.pending = window.setTimeout(() => void this.refresh(), 140);
     });
     this.registerDomEvent(this.input, 'keydown', event => {
@@ -2765,6 +2768,7 @@ class SearchView extends ItemView {
       }
       if (sections.length) {
         const el = group('Sections');
+        el.addClass('is-sections');
         for (const hit of sections) {
           const button = el.createEl('button', { cls: 'inversion-book-row' });
           button.createSpan({ cls: 'inversion-book-row-label', text: hit.label });
