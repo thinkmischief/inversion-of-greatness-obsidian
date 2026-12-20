@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Change requires time, space, and substance|THM 4]]
 
-Stated at [§11.8.2 — 11.8.2 Relatability](../../11.%20Reclaiming%20Greatness/11.8.2%20Relatability.md).
+Stated at [§11.8.2 — 11.8.2 Relatability](../../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.2%20Relatability).

@@ -1,8 +1,8 @@
 > [!argument]
 > **No Way Possible** · *The Conditions Route*
 >
-> 1. **To be possible is to have a determinate way to be.** ◇P ↔ ∃w Way(P,w) (*[[Possible means there is a way]]*, [[3.2 Triconditional Necessity - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]).
-> 1. **Every determinate way to be presupposes at least distinction, and order and bearing wherever the way is directed or realized ([[3.2 Triconditional Necessity - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]).**
+> 1. **To be possible is to have a determinate way to be.** ◇P ↔ ∃w Way(P,w) (*[[Possible means there is a way]]*, [[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]).
+> 1. **Every determinate way to be presupposes at least distinction, and order and bearing wherever the way is directed or realized ([[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]).**
 > 1. **God’s existence presupposes none of those conditions.**
 > 1. **∴ God has no determinate way to be.** ¬∃w Way(G,w).
 > 1. **∴ God, so defined, is impossible.** ¬◇G.

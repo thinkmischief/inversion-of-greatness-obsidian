@@ -5,4 +5,4 @@
 >
 > **Dissolves:** an independent 2D wedge after no-surplus is established
 
-Stated at [§7.1.2 — 7.1.2 Two-Dimensional Semantics](../../7.%20Modality/7.1.2%20Two-Dimensional%20Semantics.md).
+Stated at [§7.1.2 — 7.1.2 Two-Dimensional Semantics](../../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md#7.1.2%20Two-Dimensional%20Semantics).

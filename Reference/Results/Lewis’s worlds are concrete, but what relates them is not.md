@@ -7,4 +7,4 @@
 >
 > **Depends on:** [[Reference/Results/What tells things apart is structure|THM 7]]; the seam comparison is diagnostic support
 
-Stated at [§7.2.3 — 7.2.3 Modal Realism](../../7.%20Modality/7.2.3%20Modal%20Realism.md).
+Stated at [§7.2.3 — 7.2.3 Modal Realism](../../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.3%20Modal%20Realism).

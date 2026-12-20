@@ -17,7 +17,7 @@
     "Argument": "ARG"
   },
   "aliases": {
-    "Bilateral Frame": "A constraint both allows and rules out",
+    "Bilateral Frame": "A constraint allows some changes and rules out others",
     "Capacity Constitution": "Capacity is the structure that allows a change",
     "Modal Stability": "Fixed Capacity",
     "Reality’s having no beyond": "Reality",
@@ -25,6 +25,22 @@
     "Relational Distinctness": "Space is relational distinctness",
     "Cross-Interval Persistence": "Substance is cross-interval persistence",
     "no first moment": "Time has no first moment"
+  },
+  "dependencyTargets": {
+    "Bilateral Frame": "Results/A constraint allows some changes and rules out others",
+    "Capacity Constitution": "Results/Capacity is the structure that allows a change",
+    "Change is really possible": "Results/Change is really possible",
+    "Ordered Succession": "Results/Time is ordered succession",
+    "Relational Distinctness": "Results/Space is relational distinctness",
+    "Cross-Interval Persistence": "Results/Substance is cross-interval persistence",
+    "The Temporality Reductio": "Arguments/Change requires time, space, and substance · The Temporality Reductio",
+    "The Spatiality Reductio": "Arguments/Change requires time, space, and substance · The Spatiality Reductio",
+    "The Substantiality Reductio": "Arguments/Change requires time, space, and substance · The Substantiality Reductio",
+    "The Concrete Individuation Fork": "Arguments/What tells things apart is structure · The Concrete Individuation Fork",
+    "The Univocity of Existence": "Arguments/Existence has one sense · The Univocity of Existence",
+    "The Abstract Object Fork": "Arguments/No independent abstract realm · The Abstract Object Fork",
+    "The Concreteness Fork": "Arguments/Univocal Existence · The Concreteness Fork",
+    "No Independent Abstract Realm": "Results/No independent abstract realm"
   },
   "entries": [
     {
@@ -137,13 +153,13 @@
     },
     {
       "code": "DEF 15",
-      "name": "Modal Notation",
+      "name": "Symbols for Possibility and Necessity",
       "kind": "Definition",
       "section": "2.1"
     },
     {
       "code": "PRI 1",
-      "name": "A constraint both allows and rules out",
+      "name": "A constraint allows some changes and rules out others",
       "kind": "Principle",
       "section": "2.1"
     },
@@ -156,6 +172,12 @@
     {
       "code": "ARG 3",
       "name": "The Negative Direction",
+      "kind": "Argument",
+      "section": "2.1"
+    },
+    {
+      "code": "ARG 70",
+      "name": "The S5 Bottleneck",
       "kind": "Argument",
       "section": "2.1"
     },
@@ -280,9 +302,21 @@
       "section": "2.4"
     },
     {
+      "code": "ARG 71",
+      "name": "Lines 1–5 of the Cogito-to-S5 Pipeline",
+      "kind": "Argument",
+      "section": "2.5"
+    },
+    {
       "code": "PRI 3",
       "name": "Necessary co-extension is uninformative",
       "kind": "Principle",
+      "section": "2.6"
+    },
+    {
+      "code": "ARG 72",
+      "name": "The Ground’s Instantiation",
+      "kind": "Argument",
       "section": "2.6"
     },
     {
@@ -376,10 +410,22 @@
       "section": "2.8"
     },
     {
+      "code": "ARG 73",
+      "name": "Line 8 of the Cogito-to-S5 Pipeline",
+      "kind": "Argument",
+      "section": "2.8"
+    },
+    {
       "code": "DSJ 2",
       "name": "Nothing differs by nothing",
       "kind": "Disjunction",
       "section": "2.8"
+    },
+    {
+      "code": "ARG 74",
+      "name": "The Cogito-to-S5 Pipeline",
+      "kind": "Argument",
+      "section": "2.9"
     },
     {
       "code": "PRO 4",
@@ -450,6 +496,12 @@
     {
       "code": "ARG 26",
       "name": "The Bare-Simples Constraint",
+      "kind": "Argument",
+      "section": "3.2"
+    },
+    {
+      "code": "ARG 75",
+      "name": "What “Possible” Means",
       "kind": "Argument",
       "section": "3.2"
     },
@@ -911,7 +963,7 @@
     },
     {
       "code": "PRO 30",
-      "name": "Justified authority counts the kind",
+      "name": "Justified authority counts similar stakes alike",
       "kind": "Proposition",
       "section": "6"
     },
@@ -947,7 +999,7 @@
     },
     {
       "code": "PRO 35",
-      "name": "Whoever sets the rules owes the foundation first",
+      "name": "Shared institutions owe the foundation first",
       "kind": "Proposition",
       "section": "6"
     },
@@ -1024,6 +1076,24 @@
       "section": "6.3"
     },
     {
+      "code": "ARG 67",
+      "name": "Bound Alike, Weighed Alike",
+      "kind": "Argument",
+      "section": "6.3"
+    },
+    {
+      "code": "ARG 68",
+      "name": "Reasons, Hearing, Review",
+      "kind": "Argument",
+      "section": "6.3"
+    },
+    {
+      "code": "ARG 69",
+      "name": "Screen, Then Count",
+      "kind": "Argument",
+      "section": "6.3"
+    },
+    {
       "code": "ARG 50",
       "name": "Pairwise Majority",
       "kind": "Argument",
@@ -1057,6 +1127,12 @@
       "code": "RGT 6",
       "name": "Environment",
       "kind": "Right",
+      "section": "6.6"
+    },
+    {
+      "code": "ARG 76",
+      "name": "Same Stake, Any Time",
+      "kind": "Argument",
       "section": "6.6"
     },
     {
@@ -1157,7 +1233,7 @@
     },
     {
       "code": "PRO 45",
-      "name": "The level does not match",
+      "name": "Convention can’t reach the level where necessity is claimed",
       "kind": "Proposition",
       "section": "7.1.4"
     },
@@ -1277,7 +1353,7 @@
     },
     {
       "code": "PRO 59",
-      "name": "The chain populates what it means to fragment",
+      "name": "The chain fills the range it was meant to split",
       "kind": "Proposition",
       "section": "7.3.3"
     },
@@ -1336,14 +1412,32 @@
       "section": "8.1.5"
     },
     {
+      "code": "ARG 77",
+      "name": "The Gödelian Route",
+      "kind": "Argument",
+      "section": "8.1.5"
+    },
+    {
       "code": "ARG 57",
       "name": "The Neo-Fregean Route",
       "kind": "Argument",
       "section": "8.1.5"
     },
     {
+      "code": "ARG 78",
+      "name": "The Quine–Putnam Route",
+      "kind": "Argument",
+      "section": "8.1.5"
+    },
+    {
       "code": "ARG 58",
       "name": "The Full-Blooded Route",
+      "kind": "Argument",
+      "section": "8.1.5"
+    },
+    {
+      "code": "ARG 79",
+      "name": "The S5 Parity",
       "kind": "Argument",
       "section": "8.1.5"
     },
@@ -1379,7 +1473,7 @@
     },
     {
       "code": "PRO 69",
-      "name": "The bare existential underdetermines",
+      "name": "That something necessarily exists doesn’t say what",
       "kind": "Proposition",
       "section": "8.2.4"
     },
@@ -1445,7 +1539,7 @@
     },
     {
       "code": "PRO 80",
-      "name": "A subject at the ground posits more",
+      "name": "A subject at the ground posits more than the structure does",
       "kind": "Proposition",
       "section": "9.4"
     },
@@ -1889,7 +1983,7 @@
     },
     {
       "code": "PRO 114",
-      "name": "Subsistens owes what it subtracts",
+      "name": "Subsisting being can’t subtract substance and still be a ground",
       "kind": "Proposition",
       "section": "10.2.2"
     },
@@ -1979,7 +2073,7 @@
     },
     {
       "code": "DGN 7",
-      "name": "The not-otherwise is what is in place",
+      "name": "What makes the comparison possible isn’t one of the things compared",
       "kind": "Diagnostic",
       "section": "11.3.1"
     },
@@ -1991,7 +2085,7 @@
     },
     {
       "code": "DSJ 51",
-      "name": "Eternal life owes its all-at-once",
+      "name": "A timeless life must say what living all at once means",
       "kind": "Disjunction",
       "section": "11.3.2"
     },
@@ -2039,7 +2133,7 @@
     },
     {
       "code": "DSJ 55",
-      "name": "The scope sits in the known",
+      "name": "The order belongs to what is known, not to the knower",
       "kind": "Disjunction",
       "section": "11.4.2"
     },
@@ -2123,7 +2217,7 @@
     },
     {
       "code": "DGN 15",
-      "name": "The at of presence is positional",
+      "name": "Presence at a place is a matter of position",
       "kind": "Diagnostic",
       "section": "11.8.1"
     },
@@ -2471,7 +2565,7 @@
     },
     {
       "code": "DSL 19",
-      "name": "Historicity does not propagate",
+      "name": "A real event doesn’t bring its own report to everyone",
       "kind": "Dissolution",
       "section": "12.3.8"
     },

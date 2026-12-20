@@ -12,4 +12,4 @@
 >
 > **Depends on:** [[Reference/Results/The Bridge Premises|PRE 13]]; [[Reference/Results/The No Apparent Future Problem|DSJ 90]]; [[Reference/Results/A doctrine of salvation must say what saves, how, and whom|DGN 22]]
 
-Stated at [§12.5.1 — 12.5.1 Greatest Good](../../12.%20Exodus/12.5.1%20Greatest%20Good.md).
+Stated at [§12.5.1 — 12.5.1 Greatest Good](../../12.%20Exodus/12.5%20Theodicies.md#12.5.1%20Greatest%20Good).

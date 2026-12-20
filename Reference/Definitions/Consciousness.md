@@ -1,7 +1,11 @@
 > [!identification]
 > **Consciousness** · *Identification*
 >
-> Consciousness is actual in at least the present first-person episode, and every such episode is temporally ordered, differentiates content, and is concretely borne. Consciousness is what sufficiently integrated self-producing life is like from within: at minimum, a bounded organism’s integrated registration of its own condition in relation to its environment, where differences bear positively or negatively on it and can alter its conduct. Depth varies along discrimination, temporal reach, flexible integration, and reflective self-awareness, as a branching profile rather than a ladder.
+> The present first-person episode establishes at least one actual case of consciousness. Every such episode unfolds in time, differentiates content, and has a concrete bearer.
+>
+> On the account proposed here, consciousness is what sufficiently integrated, self-producing life is like from within. At a minimum, a bounded organism integrates what it registers about its own condition in relation to its environment. Those differences count for or against its continuation and can alter what it does next.
+>
+> Discrimination, temporal reach, flexible integration, and reflective self-awareness can vary in degree. Together they form a branching profile.
 >
 > *Status: the first-person witness and the structural constraint are strict, and so is the result that no duplicate complete in every respect that feeling depends on lacks it; whether a functional duplicate is that complete is the identity question. The identity is abductive, warranted by biological continuity, multiple realization, explanatory economy, and the fit between feeling and fitness that selection explains only if feeling makes a difference.*
 >

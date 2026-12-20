@@ -8,6 +8,6 @@
 >
 > By the Difference Principle, and on the doctrine’s own commitments because a positive existential has a *fundamentum in re* ([[10.2.1 Divine Simplicity|§10.2.1]]), there is no positive content that is neither.
 >
-> **Depends on:** [[Reference/Results/Nothing never was and never could be|THM 16]]; the Difference Principle ([[2.8 Reality–Nature Identity|§2.8]]); the truthmaker premise ([[10.2.1 Divine Simplicity|§10.2.1]])
+> **Depends on:** [[Reference/Results/Nothing never was and never could be|THM 16]]; the [[Difference Principle]] ([[2.8 Reality–Nature Identity|§2.8]]); the truthmaker premise ([[10.2.1 Divine Simplicity|§10.2.1]])
 
 Stated at [§10.2.1 — 10.2.1 Divine Simplicity](../../10.%20Rival%20Ultimates/10.2.1%20Divine%20Simplicity.md).

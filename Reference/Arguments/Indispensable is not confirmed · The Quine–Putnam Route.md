@@ -11,4 +11,4 @@
 >
 > **Depends on:** contrastive confirmation (premise 1); [[Reference/Results/Whatever realizes a structure carries its theorems|THM 28]]; [[Reference/Results/No independent abstract realm|COR 9]]
 
-Stated at [§8.1.5 — 8.1.5 Platonism](../../8.%20Metaphysics/8.1.5%20Platonism.md).
+Stated at [§8.1.5 — 8.1.5 Platonism](../../8.%20Metaphysics/8.1%20Time,%20Change,%20and%20the%20Changeless.md#8.1.5%20Platonism).

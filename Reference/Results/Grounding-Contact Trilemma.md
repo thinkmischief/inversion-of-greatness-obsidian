@@ -4,7 +4,7 @@
 > What does an ultimate ground supply that Nature doesn’t already?
 >
 > - **If it supplies only abstract or atemporal grounding content,** then it is an abstract structure within Nature, not a ground beyond it. If it is invoked to explain concrete actuality, it either depends on the configurations it was meant to ground or is Nature’s own structure or modal standing ([[No unconditioned ground]], [[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]).
-> - **If it is concrete, or does concrete work,** then it is T, S, and Φ in determinate operation. Neither route adds an independently constituted item to Nature.
+> - **If it is concrete, or does concrete work,** then it is time, space, and substance (T, S, and Φ) in determinate operation. Neither route adds an independently constituted item to Nature.
 > - **If it supplies neither determinate content nor a determinate grounding relation,** then it supplies no ground at all.
 >
 > The direct Thomist identification of classical *ipsum esse subsistens* with □(T ∧ S ∧ Φ) cannot be sustained while the classical type-level denials remain intact. Retaining determinate analogical content yields an internal abstract-grounding proposal, not a second source behind Nature. Dropping the denials yields a revised aspect of Nature.

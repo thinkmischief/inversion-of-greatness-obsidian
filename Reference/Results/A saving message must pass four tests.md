@@ -14,4 +14,4 @@
 >
 > **Depends on:** [[Reference/Results/A doctrine of salvation must say what saves, how, and whom|DGN 22]]; [[Reference/Results/The Delivery Tradeoff|DSJ 94]]
 
-Stated at [§12.3.8 — 12.3.8 The Four Insufficiencies](../../12.%20Exodus/12.3.8%20The%20Four%20Insufficiencies.md).
+Stated at [§12.3.8 — 12.3.8 The Four Insufficiencies](../../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.8%20The%20Four%20Insufficiencies).

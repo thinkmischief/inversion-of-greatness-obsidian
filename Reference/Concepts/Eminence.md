@@ -1,0 +1,1 @@
+**Eminence** · *Concept.* A ground said to lie beyond being: not nothing, but above every determinate thing. If it marks something determinate, it brings back order, difference, and bearing under a new name; if it marks nothing, it is Absolute Absence. Engaged in [[10.2.1 Divine Simplicity|§10.2.1]].

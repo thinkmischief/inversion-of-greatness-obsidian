@@ -15,4 +15,4 @@
 >
 > **Depends on:** [[Reference/Results/A reply that fits every outcome explains none|PRI 10]] ([[12. Exodus|Chapter 12]])
 
-Stated at [§12.3.9 — 12.3.9 The Moral Gap](../../12.%20Exodus/12.3.9%20The%20Moral%20Gap.md).
+Stated at [§12.3.9 — 12.3.9 The Moral Gap](../../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.9%20The%20Moral%20Gap).

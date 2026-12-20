@@ -15,4 +15,4 @@
 >
 > **Depends on:** [[Reference/Results/A God who acts morally incurs the conditions of acting|DGN 19]]
 
-Stated at [§11.9.2 — 11.9.2 Righteousness](../../11.%20Reclaiming%20Greatness/11.9.2%20Righteousness.md).
+Stated at [§11.9.2 — 11.9.2 Righteousness](../../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.2%20Righteousness).

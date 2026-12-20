@@ -6,10 +6,10 @@
 > - **If the recipients are outside God and had to exist,** then they are as necessary as God is.
 > - **If they are outside God but might never have existed,** then being just by nature has to be told apart from ever actually doing justice.
 > - **If they are inside God,** then one divine person is owed something by another, and that has to be made out.
-> - **If no one is owed, because *justice* now names a character or a standard,** then something still has to carry that standard to an actual verdict.
+> - **If no one is owed, because *justice* names a character or a standard,** then something still has to carry that standard to an actual verdict.
 >
 > Those four exhaust whether anyone is owed, who they are, and whether they had to exist. None of them is incoherent, and each owes what its branch names.
 >
 > **Depends on:** [[Reference/Results/Space is relational distinctness|PRE 3]] and [[Reference/Results/Necessity permits contingency|PRO 5]]
 
-Stated at [§11.9.2 — 11.9.2 Righteousness](../../11.%20Reclaiming%20Greatness/11.9.2%20Righteousness.md).
+Stated at [§11.9.2 — 11.9.2 Righteousness](../../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.2%20Righteousness).

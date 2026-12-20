@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/To be in Nature is to be time, space, and substance at work|THM 13]]
 
-Stated at [§8.3.3 — 8.3.3 Bundle and Trope Theory](../../8.%20Metaphysics/8.3.3%20Bundle%20and%20Trope%20Theory.md).
+Stated at [§8.3.3 — 8.3.3 Bundle and Trope Theory](../../8.%20Metaphysics/8.3%20Objects,%20Parts,%20and%20Identity.md#8.3.3%20Bundle%20and%20Trope%20Theory).

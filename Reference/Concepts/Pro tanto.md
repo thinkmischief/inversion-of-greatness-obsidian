@@ -1,0 +1,1 @@
+**Pro tanto** · *Concept.* Counting for something, and able to be outweighed. A pro tanto evil is genuinely bad, but calling it that stops short of a verdict on the whole. Used in [[12.5 Theodicies#12.5.5 Skeptical Theism|§12.5.5]].

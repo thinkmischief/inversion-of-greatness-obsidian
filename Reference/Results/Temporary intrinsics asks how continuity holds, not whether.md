@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Nature is time, space, and substance|THM 14]]; [[Reference/Results/Concrete work incurs the conditions|THM 5]], with [[Reference/Results/Each condition brings the other two|THM 12]] and [[Reference/Results/Formal descriptions depend on operative work|COR 6]]
 
-Stated at [§8.3.1 — 8.3.1 The Problem of Temporary Intrinsics](../../8.%20Metaphysics/8.3.1%20The%20Problem%20of%20Temporary%20Intrinsics.md).
+Stated at [§8.3.1 — 8.3.1 The Problem of Temporary Intrinsics](../../8.%20Metaphysics/8.3%20Objects,%20Parts,%20and%20Identity.md#8.3.1%20The%20Problem%20of%20Temporary%20Intrinsics).

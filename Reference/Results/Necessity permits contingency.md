@@ -1,9 +1,9 @@
 > [!proposition]
 > **Necessity permits contingency** · *Proposition*
 >
-> The necessity of the structural conditions does not compete with contingency; it is the condition without which contingency could not obtain at all. Where contingency is independently established, □(T ∧ S ∧ Φ) ∧ (◇p ∧ ◇¬p) is consistent, and it is the formal statement of a necessary modal structure hosting contingent configurations: Reality retains the conditions that constitute its modal structure under every evaluation, while which configuration is enacted is left open by the theorem rather than settled by it.
+> The necessity of the structural conditions does not compete with contingency; it is the condition without which contingency could not obtain at all. Where contingency is independently established, □(T ∧ S ∧ Φ) ∧ (◇p ∧ ◇¬p) is consistent. It is the formal statement of a necessary modal structure hosting contingent configurations: Reality retains the conditions that constitute its modal structure under every evaluation, while which configuration is enacted is left open by the theorem rather than settled by it.
 >
-> The second conjunct is not supplied by the stage theorem, which proves no alternative complete history. A modal structure with no necessary stage has no room in which any play, fixed or open, could occur, so the fear that a necessary ground rules out contingency inverts: it is the one thing that could not rule it out, because it is what contingency stands on.
+> The second conjunct is not supplied by the stage theorem, which proves no alternative complete history. A modal structure with no necessary stage has no capacity for any play, fixed or open, so the fear that a necessary ground rules out contingency inverts: it is the one thing that could not rule it out, because it is what contingency stands on.
 >
 > **Depends on:** [[Reference/Results/Time, space, and substance are necessary|THM 9]] and [[Reference/Definitions/Contingency|DEF 5]]
 

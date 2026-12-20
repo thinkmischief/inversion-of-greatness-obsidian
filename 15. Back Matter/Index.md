@@ -1,13 +1,3 @@
-Albert, David Z., [§4.2.3](../4.%20Nature%20Alone/4.2%20Time.md#4.2.3%20Predictions), [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), [§8.1.2](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.2%20Emergent%20Time)
-
-Almheiri, A., [§4.4.5](../4.%20Nature%20Alone/4.4%20Substance.md#4.4.5%20Conclusions), [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
-
-Artworld, [§5.15.1](../5.%20Expanding%20the%20Field/5.15%20Art.md#5.15.1%20The%20Debate), Glossary
-
-Ashtekar, A., [§4.6.1](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.1%20The%20Debate), [§4.6.3](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.3%20Predictions), [§4.6.4](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.4%20Evidence), [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
-
-Aspect, A., [§4.7.4](../4.%20Nature%20Alone/4.7%20Cosmic%20History.md#4.7.4%20Evidence), [§9.7](../9.%20Physics%20and%20Mind/9.7%20Non-Locality%2C%20Branching%2C%20and%20the%20Particle%20Concept.md), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
-
 A-theory of time, [§4.2.1](../4.%20Nature%20Alone/4.2%20Time.md#4.2.1%20The%20Debate), [§4.2.2](../4.%20Nature%20Alone/4.2%20Time.md#4.2.2%20Requirements), [§11.3.2](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.2%20Eternity); *see also* B-theory of time; Presentism
 
 Abduction, [§5.6.1](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.1%20The%20Debate), [§5.6.3](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.3%20Predictions), [§5.6.4](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.4%20Evidence)
@@ -32,7 +22,7 @@ Accuracy (of a modal field), [§5](../5.%20Expanding%20the%20Field/5.%20Expandin
 
 Actor-network theory, [§5.13.1](../5.%20Expanding%20the%20Field/5.13%20Technology.md#5.13.1%20The%20Debate)
 
-Actuality, [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md), Glossary
+[Actuality](../1.%20Groundwork/1.2%20Modal%20Status.md), [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md), Glossary
 
 *Actus essendi*, [§11.2.1](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.1%20Simplicity)
 
@@ -66,11 +56,15 @@ AI-generated art, [§5.15.1](../5.%20Expanding%20the%20Field/5.15%20Art.md#5.15.
 
 Al-Ghazali, [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§11.2.1](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.1%20Simplicity), [§11.2.2](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.2%20Unity), [§11.7.1](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.1%20Omnipotence)
 
+Albert, David Z., [§4.2.3](../4.%20Nature%20Alone/4.2%20Time.md#4.2.3%20Predictions), [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), [§8.1.2](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.2%20Emergent%20Time)
+
 Alcatraz, [§6.13](../6.%20Maximum%20Possibility/6.13%20Justice.md)
 
 Allison, Dale C., [§11.8.4](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.4%20Revelation), [§12.2.4](../12.%20Exodus/12.2%20Messiah%20and%20Judgment.md#12.2.4%20The%20Resurrection)
 
 Allport, Gordon W., [§6.2](../6.%20Maximum%20Possibility/6.2%20Belonging.md); [§6.2.2](../6.%20Maximum%20Possibility/6.2%20Belonging.md#6.2.2%20Requirements); [§6.2.4](../6.%20Maximum%20Possibility/6.2%20Belonging.md#6.2.4%20Evidence)
+
+Almheiri, A., [§4.4.5](../4.%20Nature%20Alone/4.4%20Substance.md#4.4.5%20Conclusions), [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
 
 Alston, William, [§5.17](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md), [§5.17.1](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.1%20The%20Debate), [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md)
 
@@ -100,13 +94,17 @@ Appraisal theory, [§5.3.1](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3
 
 Aquinas, Thomas, [§2.7.1](../2.%20The%20Argument/2.7%20Nothing%20to%20Consider.md#2.7.1%20Absolute%20Absence%20%28%E2%88%85%29), [§2.9.4](../2.%20The%20Argument/2.9%20Together.md#2.9.4%20Necessity%20Precedes%20Contingency), [§5.4.5](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md#5.4.5%20Conclusions), [§5.8.5](../5.%20Expanding%20the%20Field/5.8%20Sexuality.md#5.8.5%20Conclusions), [§5.11.1](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.1%20The%20Debate), [§5.17.5](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.5%20Conclusions), [§7.4](../7.%20Modality/7.4%20What%20the%20Rivals%20Carried.md), [§8](../8.%20Metaphysics/8.%20Metaphysics.md), [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§10.1.6](../10.%20Rival%20Ultimates/10.1.6%20The%20Divine%20Conservation%20Argument.md), [§10.1.7](../10.%20Rival%20Ultimates/10.1.7%20The%20Degrees%20of%20Perfection%20Argument.md), [§10.2.1](../10.%20Rival%20Ultimates/10.2.1%20Divine%20Simplicity.md), [§10.2.2](../10.%20Rival%20Ultimates/10.2.2%20Via%20Negativa.md), [§10.2.3](../10.%20Rival%20Ultimates/10.2.3%20The%20Changeless%20Ground.md), [§11.2.1](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.1%20Simplicity), [§11.2.2](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.2%20Unity), [§11.2.3](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.3%20Infinity), [§11.2.4](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.4%20Perfection), [§11.3.1](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.1%20Necessity), [§11.3.2](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.2%20Eternity), [§11.4.2](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.2%20Omniscience), [§11.5.2](../11.%20Reclaiming%20Greatness/11.5%20Intrinsic%20Value.md#11.5.2%20Beatitude), [§11.6](../11.%20Reclaiming%20Greatness/11.6%20Life.md), [§11.7.1](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.1%20Omnipotence), [§11.7.2](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality), [§11.7.3](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.3%20Interaction), [§11.8.3](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.3%20Describability), [§11.8.4](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.4%20Revelation), [§11.9.2](../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.2%20Righteousness), [§12.1.1](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.1%20Creation), [§12.1.3](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.3%20Imago%20Dei), [§12.4.1](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.1%20Teleological%20Evil), [§12.5.1](../12.%20Exodus/12.5%20Theodicies.md#12.5.1%20Greatest%20Good)
 
+Archimedes, [§3.4.4](../3.%20Convergence/3.4%20Reality%20Is%20Nature%20-%20Nothing%20Left%20Over.md#3.4.4%20No%20Ground%20from%20Outside)
+
+Archytas, [§4.3.1](../4.%20Nature%20Alone/4.3%20Space.md#4.3.1%20The%20Debate)
+
 Argument from contingency, [§8.2.1](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.1%20The%20Principle%20of%20Sufficient%20Reason), [§10.1.4](../10.%20Rival%20Ultimates/10.1.4%20The%20Necessary%20Foundation%20Argument.md); *see also* Contingency; Principle of Sufficient Reason (PSR); Rasmussen
 
 Argument from Logical Laws, [§10.1.3](../10.%20Rival%20Ultimates/10.1.3%20The%20Transcendental%20Argument%20for%20God.md)
 
 Aristotle, [§2.6.11](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.11%20No%20Fourth%20Condition), [§4.4.2](../4.%20Nature%20Alone/4.4%20Substance.md#4.4.2%20Requirements), [§5.3.4](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.4%20Evidence), [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md), [§5.6.1](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.1%20The%20Debate), [§5.10.3](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.3%20Predictions), [§5.11.1](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.1%20The%20Debate), [§5.11.5](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.5%20Conclusions), [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§8.1.2](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.2%20Emergent%20Time), [§8.1.4](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.4%20Block%20Universe), [§11.4.1](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.1%20Awareness), [§11.5.2](../11.%20Reclaiming%20Greatness/11.5%20Intrinsic%20Value.md#11.5.2%20Beatitude), [§11.7.2](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality), [§11.8.4](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.4%20Revelation), [§11.9.2](../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.2%20Righteousness)
 
-Ark-or-Exit Problem, [§12.3.12](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.12%20Divine%20Punishment); *see also* Flood (Genesis); Noah
+[Ark-or-Exit Problem](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.12%20Divine%20Punishment), [§12.3.12](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.12%20Divine%20Punishment); *see also* Flood (Genesis); Noah
 
 Arminianism, [§11.7.4](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.4%20Sovereignty)
 
@@ -116,7 +114,9 @@ Armstrong, David M., [§7.2.3](../7.%20Modality/7.2%20The%20Grounds%20of%20Modal
 
 Arrow of time, [§4.2.3](../4.%20Nature%20Alone/4.2%20Time.md#4.2.3%20Predictions), [§4.2.4](../4.%20Nature%20Alone/4.2%20Time.md#4.2.4%20Evidence)
 
-Art, [§5.15](../5.%20Expanding%20the%20Field/5.15%20Art.md)
+[Art](../5.%20Expanding%20the%20Field/5.15%20Art.md), [§5.15](../5.%20Expanding%20the%20Field/5.15%20Art.md)
+
+Artworld, [§5.15.1](../5.%20Expanding%20the%20Field/5.15%20Art.md#5.15.1%20The%20Debate), Glossary
 
 Asad, Talal, [§5.17.1](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.1%20The%20Debate)
 
@@ -124,7 +124,11 @@ Aseity, [§11.1](../11.%20Reclaiming%20Greatness/11.1%20Greatness.md), [§11.10]
 
 Ash’arism, [§11.7.1](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.1%20Omnipotence), [§11.9.1](../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.1%20Benevolence)
 
+Ashtekar, A., [§4.6.1](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.1%20The%20Debate), [§4.6.3](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.3%20Predictions), [§4.6.4](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.4%20Evidence), [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
+
 Aspatial existence (¬S), [§11.1](../11.%20Reclaiming%20Greatness/11.1%20Greatness.md), [§11.8.1](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.1%20Presence), [§11.10](../11.%20Reclaiming%20Greatness/11.10%20What%20Remains%20of%20God.md), Appendix B item 20; *see also* Atemporality (¬T); Insubstantiality (¬Φ); No Supernature; Space
+
+Aspect, A., [§4.7.4](../4.%20Nature%20Alone/4.7%20Cosmic%20History.md#4.7.4%20Evidence), [§9.7](../9.%20Physics%20and%20Mind/9.7%20Non-Locality%2C%20Branching%2C%20and%20the%20Particle%20Concept.md), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
 
 Atemporality (¬T), [§11.1](../11.%20Reclaiming%20Greatness/11.1%20Greatness.md), [§11.3.2](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.2%20Eternity), [§11.4.2](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.2%20Omniscience), [§11.10](../11.%20Reclaiming%20Greatness/11.10%20What%20Remains%20of%20God.md), Appendix B item 20; *see also* Aspatial existence (¬S); Insubstantiality (¬Φ); No Supernature; Time
 
@@ -158,38 +162,6 @@ Axial age, [§5.17](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md), [§
 
 Ayer, A. J., [§7.1.4](../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md#7.1.4%20Modal%20Conventionalism), [§8.1.1](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.1%20Shoemaker%E2%80%99s%20Time%20Without%20Change), [§11.10.4](../11.%20Reclaiming%20Greatness/11.10%20What%20Remains%20of%20God.md#11.10.4%20Two%20Projects)
 
-Barbour, Julian, [§2.2.4](../2.%20The%20Argument/2.2%20Cartesian%20Certainty.md#2.2.4%20Testing%20the%20Witness), [§8.1.2](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.2%20Emergent%20Time), [§10.2.3](../10.%20Rival%20Ultimates/10.2.3%20The%20Changeless%20Ground.md)
-
-Bateson, G., [§2.6.2](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.2%20Succession%E2%80%99s%20Two%20Conditions), [§5.16](../5.%20Expanding%20the%20Field/5.16%20Play.md), [§5.16.1](../5.%20Expanding%20the%20Field/5.16%20Play.md#5.16.1%20The%20Debate), [§8.2.3](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.3%20Information-Theoretic%20Foundationalism)
-
-Beauchamp, Tom L., [§5.11.4](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.4%20Evidence), [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§6.1.1](../6.%20Maximum%20Possibility/6.1%20Rights.md#6.1.1%20The%20Debate)
-
-Behe, Michael J., [§4.8.1](../4.%20Nature%20Alone/4.8%20Life.md#4.8.1%20The%20Debate), [§4.8.5](../4.%20Nature%20Alone/4.8%20Life.md#4.8.5%20Conclusions), [§10.1.11](../10.%20Rival%20Ultimates/10.1.11%20The%20Design%20Argument.md)
-
-Bekoff, Marc, [§5.3.5](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.5%20Conclusions), [§5.16.4](../5.%20Expanding%20the%20Field/5.16%20Play.md#5.16.4%20Evidence), [§6.7.2](../6.%20Maximum%20Possibility/6.7%20Agriculture.md#6.7.2%20Requirements)
-
-Benacerraf, Paul, [§2.6.12](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.12%20The%20Nature%20of%20X), [§2.8.1](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.1%20No%20Independent%20Abstract%20Realm), [§8.1.5](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.5%20Platonism), [§10.1.13](../10.%20Rival%20Ultimates/10.1.13%20Non-Skepticism%20and%20Moral%20Knowledge.md)
-
-Bender, Emily M., [§5.12.1](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.1%20The%20Debate), [§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions), [§5.13](../5.%20Expanding%20the%20Field/5.13%20Technology.md)
-
-Bioethics, [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.1%20The%20Debate), [§5.11.4](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.4%20Evidence), [§5.11.5](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.5%20Conclusions), [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§5.14.2](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.2%20Requirements); *see also* Euthanasia
-
-Borde, Arvind, [§4.6.1](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.1%20The%20Debate), [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§11.10.1](../11.%20Reclaiming%20Greatness/11.10%20What%20Remains%20of%20God.md#11.10.1%20How%20the%20Predicates%20Divide)
-
-Boroditsky, Lera, [§5.12.1](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.1%20The%20Debate), [§5.12.3](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.3%20Predictions), [§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions)
-
-Bowlby, John, [§6.7](../6.%20Maximum%20Possibility/6.7%20Agriculture.md), [§6.9.1](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.1%20The%20Debate), [§6.9.4](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.4%20Evidence)
-
-Brady, William J., [§6.4.2](../6.%20Maximum%20Possibility/6.4%20Information.md#6.4.2%20Requirements), [§6.4.4](../6.%20Maximum%20Possibility/6.4%20Information.md#6.4.4%20Evidence), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
-
-Brandenberger, R., [§4.6.1](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.1%20The%20Debate), [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
-
-Broom, Donald M., [§6.7.1](../6.%20Maximum%20Possibility/6.7%20Agriculture.md#6.7.1%20The%20Debate), [§6.7.2](../6.%20Maximum%20Possibility/6.7%20Agriculture.md#6.7.2%20Requirements), [§6.7.4](../6.%20Maximum%20Possibility/6.7%20Agriculture.md#6.7.4%20Evidence)
-
-Brower, Jeffrey E., [§10.2.1](../10.%20Rival%20Ultimates/10.2.1%20Divine%20Simplicity.md), [§11.2.1](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.1%20Simplicity), [§11.2.2](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.2%20Unity), [§12.2.2](../12.%20Exodus/12.2%20Messiah%20and%20Judgment.md#12.2.2%20The%20Trinity)
-
-Brown, D. E., [§5.8.4](../5.%20Expanding%20the%20Field/5.8%20Sexuality.md#5.8.4%20Evidence), [§5.14.4](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.4%20Evidence), [§5.15.4](../5.%20Expanding%20the%20Field/5.15%20Art.md#5.15.4%20Evidence)
-
 B-theory of time, [§4.2.1](../4.%20Nature%20Alone/4.2%20Time.md#4.2.1%20The%20Debate), [§4.2.2](../4.%20Nature%20Alone/4.2%20Time.md#4.2.2%20Requirements), [§11.3.2](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.2%20Eternity); *see also* A-theory of time; Block universe; Eternalism
 
 Babel, [§12.1.2](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.2%20Genesis%20as%20Primeval%20History)
@@ -200,7 +172,11 @@ Badness of death, [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5
 
 Bagdikian, Ben H., [§6.4.2](../6.%20Maximum%20Possibility/6.4%20Information.md#6.4.2%20Requirements)
 
+Baldwin, Thomas, [§2.7.3](../2.%20The%20Argument/2.7%20Nothing%20to%20Consider.md#2.7.3%20Why%20Something%20Rather%20Than%20Nothing%3F), [§3.2.6](../3.%20Convergence/3.2%20Time%2C%20Space%2C%20and%20Substance%20-%20All%20the%20Way%20Down.md#3.2.6%20Subtract%20Everything)
+
 Bañezian physical premotion, [§11.7.4](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.4%20Sovereignty)
+
+Barbour, Julian, [§2.2.4](../2.%20The%20Argument/2.2%20Cartesian%20Certainty.md#2.2.4%20Testing%20the%20Witness), [§8.1.2](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.2%20Emergent%20Time), [§10.2.3](../10.%20Rival%20Ultimates/10.2.3%20The%20Changeless%20Ground.md)
 
 Barcan Formula, [Appendix A](../14.%20Appendices/Appendix%20A%20-%20Modal%20Logic%20Primer.md); *see also* Necessitism
 
@@ -212,9 +188,13 @@ Barthian Christological election, [§11.7.4](../11.%20Reclaiming%20Greatness/11.
 
 Basic emotion theory, [§5.3.1](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.1%20The%20Debate)
 
+Bateson, G., [§2.6.2](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.2%20Succession%E2%80%99s%20Two%20Conditions), [§5.16](../5.%20Expanding%20the%20Field/5.16%20Play.md), [§5.16.1](../5.%20Expanding%20the%20Field/5.16%20Play.md#5.16.1%20The%20Debate), [§8.2.3](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.3%20Information-Theoretic%20Foundationalism)
+
 Bayesian epistemology, [§5.6.1](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.1%20The%20Debate)
 
 Beatitude (divine), [§11.5.2](../11.%20Reclaiming%20Greatness/11.5%20Intrinsic%20Value.md#11.5.2%20Beatitude)
+
+Beauchamp, Tom L., [§5.11.4](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.4%20Evidence), [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§6.1.1](../6.%20Maximum%20Possibility/6.1%20Rights.md#6.1.1%20The%20Debate)
 
 Beaudoin, John, [§10.1.6](../10.%20Rival%20Ultimates/10.1.6%20The%20Divine%20Conservation%20Argument.md)
 
@@ -226,19 +206,27 @@ Becker, Ernest, [§5.9](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§
 
 *Befindlichkeit*, [§5.3.4](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.4%20Evidence)
 
+Behe, Michael J., [§4.8.1](../4.%20Nature%20Alone/4.8%20Life.md#4.8.1%20The%20Debate), [§4.8.5](../4.%20Nature%20Alone/4.8%20Life.md#4.8.5%20Conclusions), [§10.1.11](../10.%20Rival%20Ultimates/10.1.11%20The%20Design%20Argument.md)
+
 Beitz, Charles R., [§6.11](../6.%20Maximum%20Possibility/6.11%20Defense.md)
+
+Bekoff, Marc, [§5.3.5](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.5%20Conclusions), [§5.16.4](../5.%20Expanding%20the%20Field/5.16%20Play.md#5.16.4%20Evidence), [§6.7.2](../6.%20Maximum%20Possibility/6.7%20Agriculture.md#6.7.2%20Requirements)
 
 Bell inequality, [§4.4.4](../4.%20Nature%20Alone/4.4%20Substance.md#4.4.4%20Evidence), [§9.7](../9.%20Physics%20and%20Mind/9.7%20Non-Locality%2C%20Branching%2C%20and%20the%20Particle%20Concept.md), Appendix D
 
 Bell, Clive, [§5.15.1](../5.%20Expanding%20the%20Field/5.15%20Art.md#5.15.1%20The%20Debate)
 
-Belonging, [§6.2](../6.%20Maximum%20Possibility/6.2%20Belonging.md), [§6.2.1](../6.%20Maximum%20Possibility/6.2%20Belonging.md#6.2.1%20The%20Debate)–[§6.2.5](../6.%20Maximum%20Possibility/6.2%20Belonging.md#6.2.5%20Conclusions)
+[Belonging](../6.%20Maximum%20Possibility/6.2%20Belonging.md), [§6.2](../6.%20Maximum%20Possibility/6.2%20Belonging.md), [§6.2.1](../6.%20Maximum%20Possibility/6.2%20Belonging.md#6.2.1%20The%20Debate)–[§6.2.5](../6.%20Maximum%20Possibility/6.2%20Belonging.md#6.2.5%20Conclusions)
+
+Benacerraf, Paul, [§2.6.12](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.12%20The%20Nature%20of%20X), [§2.8.1](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.1%20No%20Independent%20Abstract%20Realm), [§8.1.5](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.5%20Platonism), [§10.1.13](../10.%20Rival%20Ultimates/10.1.13%20Non-Skepticism%20and%20Moral%20Knowledge.md)
 
 *Bénard cells*, [§4.8](../4.%20Nature%20Alone/4.8%20Life.md), Appendix D
 
 Benardete paradoxes, [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md); [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md)
 
 Benatar, David, [§5.8](../5.%20Expanding%20the%20Field/5.8%20Sexuality.md), [§5.8.1](../5.%20Expanding%20the%20Field/5.8%20Sexuality.md#5.8.1%20The%20Debate), [§5.10.1](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.1%20The%20Debate), [§6.14](../6.%20Maximum%20Possibility/6.14%20Convergence.md)
+
+Bender, Emily M., [§5.12.1](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.1%20The%20Debate), [§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions), [§5.13](../5.%20Expanding%20the%20Field/5.13%20Technology.md)
 
 Benevolence (divine), [§11.9.1](../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.1%20Benevolence), Appendix B item 21, Appendix D, Glossary; *see also* Inversion
 
@@ -260,6 +248,8 @@ Best possible world, [§8.2.5](../8.%20Metaphysics/8.2%20Contingency%2C%20Necess
 
 Big Bang, [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md), [§4.7](../4.%20Nature%20Alone/4.7%20Cosmic%20History.md)
 
+Bioethics, [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.1%20The%20Debate), [§5.11.4](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.4%20Evidence), [§5.11.5](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.5%20Conclusions), [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§5.14.2](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.2%20Requirements); *see also* Euthanasia
+
 Bird, Alexander, [§5.4](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md)
 
 Black, Max, [§8.3.5](../8.%20Metaphysics/8.3%20Objects%2C%20Parts%2C%20and%20Identity.md#8.3.5%20Haecceitism)
@@ -276,11 +266,15 @@ Boltzmann, [§4.2.4](../4.%20Nature%20Alone/4.2%20Time.md#4.2.4%20Evidence), [§
 
 Boltzmann brains, [§3.3.6](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.6%20What%20Lies%20Behind%20Experience%3F); [§4.6.4](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.4%20Evidence)
 
+Borde, Arvind, [§4.6.1](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.1%20The%20Debate), [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§11.10.1](../11.%20Reclaiming%20Greatness/11.10%20What%20Remains%20of%20God.md#11.10.1%20How%20the%20Predicates%20Divide)
+
 Borde–Guth–Vilenkin theorem, [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md), [§4.7](../4.%20Nature%20Alone/4.7%20Cosmic%20History.md)
 
 Borden, Iain, [§6.2.2](../6.%20Maximum%20Possibility/6.2%20Belonging.md#6.2.2%20Requirements)
 
 Borgmann, Albert, [§5.13.1](../5.%20Expanding%20the%20Field/5.13%20Technology.md#5.13.1%20The%20Debate)
+
+Boroditsky, Lera, [§5.12.1](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.1%20The%20Debate), [§5.12.3](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.3%20Predictions), [§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions)
 
 Bostrom, Nick, [§3.3.6](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.6%20What%20Lies%20Behind%20Experience%3F), [§5.13.1](../5.%20Expanding%20the%20Field/5.13%20Technology.md#5.13.1%20The%20Debate), [§7](../7.%20Modality/7.%20Modality.md)
 
@@ -292,11 +286,17 @@ Bourdieu, Pierre, [§6.9.1](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9
 
 Bowen, Joshua, [§12.4.2](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.2%20Divinely%20Legislated%20Evil)
 
+Bowlby, John, [§6.7](../6.%20Maximum%20Possibility/6.7%20Agriculture.md), [§6.9.1](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.1%20The%20Debate), [§6.9.4](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.4%20Evidence)
+
 Boyd, Richard, [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§5.14.5](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.5%20Conclusions)
 
 Boyer, Pascal, [§5.17](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md), [§5.17.1](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.1%20The%20Debate), [§5.17.5](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.5%20Conclusions)
 
+Brady, William J., [§6.4.2](../6.%20Maximum%20Possibility/6.4%20Information.md#6.4.2%20Requirements), [§6.4.4](../6.%20Maximum%20Possibility/6.4%20Information.md#6.4.4%20Evidence), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
+
 Branas, Charles C., [§6.2.2](../6.%20Maximum%20Possibility/6.2%20Belonging.md#6.2.2%20Requirements)
+
+Brandenberger, R., [§4.6.1](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.1%20The%20Debate), [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
 
 Brandom, Robert, [§5.12.1](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.1%20The%20Debate), [§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions), [§7.1.5](../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md#7.1.5%20Modal%20Expressivism)
 
@@ -307,6 +307,12 @@ Brennan, Jason, [§6.3](../6.%20Maximum%20Possibility/6.3%20Representation.md)
 Brentano, Franz, [§3.3.4](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.4%20The%20Conceivability%20Trap), [§11.4.1](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.1%20Awareness)
 
 Brink, David, [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§5.14.5](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.5%20Conclusions)
+
+Broom, Donald M., [§6.7.1](../6.%20Maximum%20Possibility/6.7%20Agriculture.md#6.7.1%20The%20Debate), [§6.7.2](../6.%20Maximum%20Possibility/6.7%20Agriculture.md#6.7.2%20Requirements), [§6.7.4](../6.%20Maximum%20Possibility/6.7%20Agriculture.md#6.7.4%20Evidence)
+
+Brower, Jeffrey E., [§10.2.1](../10.%20Rival%20Ultimates/10.2.1%20Divine%20Simplicity.md), [§11.2.1](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.1%20Simplicity), [§11.2.2](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.2%20Unity), [§12.2.2](../12.%20Exodus/12.2%20Messiah%20and%20Judgment.md#12.2.2%20The%20Trinity)
+
+Brown, D. E., [§5.8.4](../5.%20Expanding%20the%20Field/5.8%20Sexuality.md#5.8.4%20Evidence), [§5.14.4](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.4%20Evidence), [§5.15.4](../5.%20Expanding%20the%20Field/5.15%20Art.md#5.15.4%20Evidence)
 
 Buchanan, James M., [§6.5](../6.%20Maximum%20Possibility/6.5%20Economy.md)
 
@@ -364,7 +370,7 @@ Cave, allegory of the (Plato), [§2.4.13](../2.%20The%20Argument/2.4%20What%20Ch
 
 Chalmers, David, [§1.2.1](../1.%20Groundwork/1.2%20Modal%20Status.md#1.2.1%20Possibility%20and%20Impossibility), [§2](../2.%20The%20Argument/2.%20The%20Argument.md), [§3.3.4](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.4%20The%20Conceivability%20Trap), [§5.3](../5.%20Expanding%20the%20Field/5.3%20Feeling.md), [§5.4](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md), [§5.4.1](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md#5.4.1%20The%20Debate), [§5.4.5](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md#5.4.5%20Conclusions), [§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions), [§5.13](../5.%20Expanding%20the%20Field/5.13%20Technology.md), [§5.13.5](../5.%20Expanding%20the%20Field/5.13%20Technology.md#5.13.5%20Conclusions), [§7.1.2](../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md#7.1.2%20Two-Dimensional%20Semantics), [§7.1.6](../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md#7.1.6%20Metaontological%20Deflationism), [§9.1](../9.%20Physics%20and%20Mind/9.1%20The%20Hard%20Problem.md), [§9.2](../9.%20Physics%20and%20Mind/9.2%20Eliminativism%20and%20Illusionism.md), [§9.3](../9.%20Physics%20and%20Mind/9.3%20Russellian%20Monism.md), [§9.4](../9.%20Physics%20and%20Mind/9.4%20Cosmopsychism.md), [§11.4.1](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.1%20Awareness); *see also* The Hard Problem; Russellian Monism
 
-Change, [§1.3](../1.%20Groundwork/1.3%20Change.md), [§2.1.3](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.3%20The%20Room%2C%20Not%20What%20Fills%20It), [§2.3](../2.%20The%20Argument/2.3%20Necessary%20Possibility%20of%20Change.md), [§2.4.1](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.1%20One%20Thing%20After%20Another%20Needs%20Time), [§2.6.6](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.6%20Read%20as%20Possibility), Glossary, [§3.1.2](../3.%20Convergence/3.1%20Change%20Is%20Necessarily%20Possible%20-%20From%20Every%20Angle.md#3.1.2%20It%20Was%20Capacity%20All%20Along)
+[Change](../1.%20Groundwork/1.3%20Change.md), [§1.3](../1.%20Groundwork/1.3%20Change.md), [§2.1.3](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.3%20The%20Room%2C%20Not%20What%20Fills%20It), [§2.3](../2.%20The%20Argument/2.3%20Necessary%20Possibility%20of%20Change.md), [§2.4.1](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.1%20One%20Thing%20After%20Another%20Needs%20Time), [§2.6.6](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.6%20Read%20as%20Possibility), Glossary, [§3.1.2](../3.%20Convergence/3.1%20Change%20Is%20Necessarily%20Possible%20-%20From%20Every%20Angle.md#3.1.2%20It%20Was%20Capacity%20All%20Along)
 
 Changeless Ground, [§10.2.3](../10.%20Rival%20Ultimates/10.2.3%20The%20Changeless%20Ground.md)
 
@@ -434,9 +440,9 @@ Concurrentism, [§10.1.6](../10.%20Rival%20Ultimates/10.1.6%20The%20Divine%20Con
 
 ↔ / → (conditionals), [Appendix A](../14.%20Appendices/Appendix%20A%20-%20Modal%20Logic%20Primer.md); *see also* Modal logic
 
-Conditional Closure, [§11.10.1](../11.%20Reclaiming%20Greatness/11.10%20What%20Remains%20of%20God.md#11.10.1%20How%20the%20Predicates%20Divide), [§11.10.2](../11.%20Reclaiming%20Greatness/11.10%20What%20Remains%20of%20God.md#11.10.2%20The%20Closing%20Theorems), [Appendix B](../14.%20Appendices/Appendix%20B%20-%20Summary%20of%20the%20Formal%20Proof.md), Glossary
+Conditional Closure, [§11.10.1](../11.%20Reclaiming%20Greatness/11.10%20What%20Remains%20of%20God.md#11.10.1%20How%20the%20Predicates%20Divide), [§11.10.2](../11.%20Reclaiming%20Greatness/11.10%20What%20Remains%20of%20God.md#11.10.2%20The%20Closing%20Theorems), [Appendix B](../14.%20Appendices/Appendix%20B%20-%20The%20Formal%20Proof.md), Glossary
 
-Consent as Right Modifier, [§6.1.2](../6.%20Maximum%20Possibility/6.1%20Rights.md#6.1.2%20Requirements), [§6.3.2](../6.%20Maximum%20Possibility/6.3%20Representation.md#6.3.2%20Requirements), [§12.4.3](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.3%20Divinely%20Commanded%20Evil), [Appendix C](../14.%20Appendices/Appendix%20C%20-%20Derivation%20Map.md), Glossary
+[Consent as Right Modifier](../6.%20Maximum%20Possibility/6.1%20Rights.md#6.1.2%20Requirements), [§6.1.2](../6.%20Maximum%20Possibility/6.1%20Rights.md#6.1.2%20Requirements), [§6.3.2](../6.%20Maximum%20Possibility/6.3%20Representation.md#6.3.2%20Requirements), [§12.4.3](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.3%20Divinely%20Commanded%20Evil), [Appendix C](../14.%20Appendices/Appendix%20C%20-%20Derivation%20Map.md), Glossary
 
 Conditions of Consent, [§5.14](../5.%20Expanding%20the%20Field/5.14%20Morality.md)
 
@@ -446,7 +452,7 @@ Consequentialism, [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#
 
 Conservation laws, [§4.4.3](../4.%20Nature%20Alone/4.4%20Substance.md#4.4.3%20Predictions), [§4.5.3](../4.%20Nature%20Alone/4.5%20Binding%20of%20the%20Conditions.md#4.5.3%20Conservation)
 
-Constitution, [§1.5.2](../1.%20Groundwork/1.5%20Being.md#1.5.2%20Constitution), Glossary
+[Constitution](../1.%20Groundwork/1.5%20Being.md#1.5.2%20Constitution), [§1.5.2](../1.%20Groundwork/1.5%20Being.md#1.5.2%20Constitution), Glossary
 
 Constitutive Requirement, [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md); *see also* Change requires time, space, and substance
 
@@ -454,7 +460,7 @@ Constructionism (emotion), [§5.3.1](../5.%20Expanding%20the%20Field/5.3%20Feeli
 
 Content externalism, [§5.4](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md), [§7.1.1](../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md#7.1.1%20Rigid%20Designation); *see also* Swampman
 
-Contingency, [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md), Glossary; *see also* Argument from contingency
+[Contingency](../1.%20Groundwork/1.2%20Modal%20Status.md), [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md), Glossary; *see also* Argument from contingency
 
 Contractualism, [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§5.14.5](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.5%20Conclusions)
 
@@ -558,15 +564,13 @@ Deontology, [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1
 
 Depth (of a modal field), [§5](../5.%20Expanding%20the%20Field/5.%20Expanding%20the%20Field.md), [§5.4](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md), [§5.11](../5.%20Expanding%20the%20Field/5.11%20Will.md), [§5.11.2](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.2%20Requirements), [§5.11.3](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.3%20Predictions), [§5.11.5](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.5%20Conclusions)
 
-Descartes, [§1.2.5](../1.%20Groundwork/1.2%20Modal%20Status.md#1.2.5%20Modal%20Grammar), [§2.2](../2.%20The%20Argument/2.2%20Cartesian%20Certainty.md), [§2.2.1](../2.%20The%20Argument/2.2%20Cartesian%20Certainty.md#2.2.1%20Change%20Is%20Actual), [§3.3.1](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.1%20Saying%20No%20Takes%20Structure), [§5.4.1](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md#5.4.1%20The%20Debate), [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md), [§5.6.1](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.1%20The%20Debate), [§10.1.3](../10.%20Rival%20Ultimates/10.1.3%20The%20Transcendental%20Argument%20for%20God.md), [§11.3.1](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.1%20Necessity), [§11.7.1](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.1%20Omnipotence), [§3.3.6](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.6%20What%20Lies%20Behind%20Experience%3F)
+Descartes, [§1.2.5](../1.%20Groundwork/1.2%20Modal%20Status.md#1.2.5%20Modal%20Grammar), [§2.2](../2.%20The%20Argument/2.2%20Cartesian%20Certainty.md), [§2.2.1](../2.%20The%20Argument/2.2%20Cartesian%20Certainty.md#2.2.1%20Change%20Is%20Actual), [§3.3.1](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.1%20Saying%20No%20Takes%20Structure), [§5.4.1](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md#5.4.1%20The%20Debate), [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md), [§5.6.1](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.1%20The%20Debate), [§10.1.3](../10.%20Rival%20Ultimates/10.1.3%20The%20Transcendental%20Argument%20for%20God.md), [§11.3.1](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.1%20Necessity), [§11.7.1](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.1%20Omnipotence), [§3.3.6](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.6%20What%20Lies%20Behind%20Experience%3F), [§11.7.3](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.3%20Interaction)
 
 Describability (divine), *see* Word (divine)
 
 Description (divine), *see* Word (divine)
 
 Design Argument, [§4.8](../4.%20Nature%20Alone/4.8%20Life.md), [§10.1.11](../10.%20Rival%20Ultimates/10.1.11%20The%20Design%20Argument.md); *see also* Fifth Way; Fine-tuning; Psychophysical harmony
-
-Design Argument, [§4.8](../4.%20Nature%20Alone/4.8%20Life.md), [§10.1.11](../10.%20Rival%20Ultimates/10.1.11%20The%20Design%20Argument.md)
 
 Determinism, [§5.11.1](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.1%20The%20Debate), [§5.11.5](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.5%20Conclusions)
 
@@ -614,9 +618,11 @@ Dretske, F. I., [§2.2.4](../2.%20The%20Argument/2.2%20Cartesian%20Certainty.md#
 
 Dreyfus, Hubert, [§5.4.4](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md#5.4.4%20Evidence), [§5.13.1](../5.%20Expanding%20the%20Field/5.13%20Technology.md#5.13.1%20The%20Debate)
 
-Drive, [§5.2](../5.%20Expanding%20the%20Field/5.2%20Drive.md), [§5.2.1](../5.%20Expanding%20the%20Field/5.2%20Drive.md#5.2.1%20The%20Debate)–[§5.2.5](../5.%20Expanding%20the%20Field/5.2%20Drive.md#5.2.5%20Conclusions)
+[Drive](../5.%20Expanding%20the%20Field/5.2%20Drive.md), [§5.2](../5.%20Expanding%20the%20Field/5.2%20Drive.md), [§5.2.1](../5.%20Expanding%20the%20Field/5.2%20Drive.md#5.2.1%20The%20Debate)–[§5.2.5](../5.%20Expanding%20the%20Field/5.2%20Drive.md#5.2.5%20Conclusions)
 
 Dual-process theory, [§5.6.1](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.1%20The%20Debate)
+
+Duchamp, Marcel, [§5.15.1](../5.%20Expanding%20the%20Field/5.15%20Art.md#5.15.1%20The%20Debate)
 
 Dunbar, Robin, [§5.12](../5.%20Expanding%20the%20Field/5.12%20Language.md)
 
@@ -634,7 +640,7 @@ Eckhart, Meister, [§5.17](../5.%20Expanding%20the%20Field/5.17%20Spirituality.m
 
 Economy, [§6.5](../6.%20Maximum%20Possibility/6.5%20Economy.md), [§6.5.1](../6.%20Maximum%20Possibility/6.5%20Economy.md#6.5.1%20The%20Debate)–[§6.5.5](../6.%20Maximum%20Possibility/6.5%20Economy.md#6.5.5%20Conclusions)
 
-Education, [§6.9](../6.%20Maximum%20Possibility/6.9%20Education.md), [§6.9.1](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.1%20The%20Debate)–[§6.9.5](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.5%20Conclusions)
+[Education](../6.%20Maximum%20Possibility/6.9%20Education.md), [§6.9](../6.%20Maximum%20Possibility/6.9%20Education.md), [§6.9.1](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.1%20The%20Debate)–[§6.9.5](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.5%20Conclusions)
 
 Edwards, Jonathan, [§11.7.4](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.4%20Sovereignty)
 
@@ -658,6 +664,8 @@ Eliade, Mircea, [§5.17.5](../5.%20Expanding%20the%20Field/5.17%20Spirituality.m
 
 Eliminativism, [§5.2.1](../5.%20Expanding%20the%20Field/5.2%20Drive.md#5.2.1%20The%20Debate), [§5.7.5](../5.%20Expanding%20the%20Field/5.7%20Identity.md#5.7.5%20Conclusions), [§9.2](../9.%20Physics%20and%20Mind/9.2%20Eliminativism%20and%20Illusionism.md)
 
+Elisabeth of Bohemia, [§10.1.10](../10.%20Rival%20Ultimates/10.1.10%20The%20Psychophysical%20Harmony%20Argument.md), [§11.7.3](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.3%20Interaction)
+
 Ellul, Jacques, [§5.13.1](../5.%20Expanding%20the%20Field/5.13%20Technology.md#5.13.1%20The%20Debate); *see also* Autonomy of technique
 
 Embedded deity, [§11.1](../11.%20Reclaiming%20Greatness/11.1%20Greatness.md), [§11.10](../11.%20Reclaiming%20Greatness/11.10%20What%20Remains%20of%20God.md), Glossary
@@ -672,7 +680,7 @@ Empathy, [§5.14](../5.%20Expanding%20the%20Field/5.14%20Morality.md), [§5.14.3
 
 Empirical predictions, Appendix D, [§4.2](../4.%20Nature%20Alone/4.2%20Time.md)–[§4.8](../4.%20Nature%20Alone/4.8%20Life.md)
 
-Encoding Dilemma, [§3.3.6](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.6%20What%20Lies%20Behind%20Experience%3F), [§9.5](../9.%20Physics%20and%20Mind/9.5%20Idealism.md), [§9.11](../9.%20Physics%20and%20Mind/9.11%20What%20the%20Rivals%20Carried.md), [Appendix B](../14.%20Appendices/Appendix%20B%20-%20Summary%20of%20the%20Formal%20Proof.md), Glossary
+Encoding Dilemma, [§3.3.6](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.6%20What%20Lies%20Behind%20Experience%3F), [§9.5](../9.%20Physics%20and%20Mind/9.5%20Idealism.md), [§9.11](../9.%20Physics%20and%20Mind/9.11%20What%20the%20Rivals%20Carried.md), [Appendix B](../14.%20Appendices/Appendix%20B%20-%20The%20Formal%20Proof.md), Glossary
 
 Enforcement, [§6.12](../6.%20Maximum%20Possibility/6.12%20Enforcement.md), [§6.12.1](../6.%20Maximum%20Possibility/6.12%20Enforcement.md#6.12.1%20The%20Debate)–[§6.12.5](../6.%20Maximum%20Possibility/6.12%20Enforcement.md#6.12.5%20Conclusions)
 
@@ -684,13 +692,13 @@ Enoch, David, [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14
 
 *Ens necessarium*, [§11.3.1](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.1%20Necessity)
 
-Entailment, [§1.5.3](../1.%20Groundwork/1.5%20Being.md#1.5.3%20Inference), Glossary
+[Entailment](../1.%20Groundwork/1.5%20Being.md#1.5.3%20Inference), [§1.5.3](../1.%20Groundwork/1.5%20Being.md#1.5.3%20Inference), Glossary
 
 Entropy, [§4.2.3](../4.%20Nature%20Alone/4.2%20Time.md#4.2.3%20Predictions), [§4.2.4](../4.%20Nature%20Alone/4.2%20Time.md#4.2.4%20Evidence)
 
-Environment, [§6.6](../6.%20Maximum%20Possibility/6.6%20Environment.md), [§6.6.1](../6.%20Maximum%20Possibility/6.6%20Environment.md#6.6.1%20The%20Debate)–[§6.6.5](../6.%20Maximum%20Possibility/6.6%20Environment.md#6.6.5%20Conclusions)
+[Environment](../6.%20Maximum%20Possibility/6.6%20Environment.md), [§6.6](../6.%20Maximum%20Possibility/6.6%20Environment.md), [§6.6.1](../6.%20Maximum%20Possibility/6.6%20Environment.md#6.6.1%20The%20Debate)–[§6.6.5](../6.%20Maximum%20Possibility/6.6%20Environment.md#6.6.5%20Conclusions)
 
-Epicurus, [§5.9](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.1%20The%20Debate), [§5.9.3](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.3%20Predictions), [§5.9.5](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.5%20Conclusions)
+Epicurus, [§5.9](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.1%20The%20Debate), [§5.9.3](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.3%20Predictions), [§5.9.5](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.5%20Conclusions), [§12.4](../12.%20Exodus/12.4%20Problems%20of%20Evil.md)
 
 Epistemic possibility, [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md)
 
@@ -716,7 +724,7 @@ Eudaimonia, [§5.10.3](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.3%
 
 Euthanasia, [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.1%20The%20Debate), [§6.10.1](../6.%20Maximum%20Possibility/6.10%20Healthcare.md#6.10.1%20The%20Debate), [§6.10.4](../6.%20Maximum%20Possibility/6.10%20Healthcare.md#6.10.4%20Evidence); *see also* Mortality
 
-Euthyphro dilemma, [§10.1.12](../10.%20Rival%20Ultimates/10.1.12%20The%20Moral%20Argument.md) ([*What the Command Tracks*](../10.%20Rival%20Ultimates/10.1.12%20The%20Moral%20Argument.md)), [§11.2.4](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.4%20Perfection), [§11.9.1](../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.1%20Benevolence)
+Euthyphro dilemma, [§10.1.12](../10.%20Rival%20Ultimates/10.1.12%20The%20Moral%20Argument.md) (*What the Command Tracks*), [§11.2.4](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.4%20Perfection), [§11.9.1](../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.1%20Benevolence)
 
 Evaluation-Invariance, [§2.1.5](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.5%20Necessary%20Possibility), Appendix A, Appendix B; *see also* Possibility and impossibility never vary; Reality either has the capacity for something, or it doesn’t
 
@@ -734,7 +742,7 @@ Exchange, [§1.3](../1.%20Groundwork/1.3%20Change.md), [§2.3](../2.%20The%20Arg
 
 Excitement and rest, [§6.2.2](../6.%20Maximum%20Possibility/6.2%20Belonging.md#6.2.2%20Requirements)
 
-Existence, [§1.5](../1.%20Groundwork/1.5%20Being.md), [§1.5.1](../1.%20Groundwork/1.5%20Being.md#1.5.1%20Existence%20and%20Instantiation); *see also* Univocal Existence; Univocity of Existence
+[Existence](../1.%20Groundwork/1.5%20Being.md), [§1.5](../1.%20Groundwork/1.5%20Being.md), [§1.5.1](../1.%20Groundwork/1.5%20Being.md#1.5.1%20Existence%20and%20Instantiation); *see also* Univocal Existence; Univocity of Existence
 
 Existential inertia, [§10.1.6](../10.%20Rival%20Ultimates/10.1.6%20The%20Divine%20Conservation%20Argument.md)
 
@@ -758,19 +766,19 @@ Fa, John E., [§6.6.2](../6.%20Maximum%20Possibility/6.6%20Environment.md#6.6.2%
 
 Fact of Nature, *see* Nature is time, space, and substance
 
-Fair Trial, [§6.12](../6.%20Maximum%20Possibility/6.12%20Enforcement.md)
+[Fair Trial](../6.%20Maximum%20Possibility/6.12%20Enforcement.md), [§6.12](../6.%20Maximum%20Possibility/6.12%20Enforcement.md)
 
 Fall, the, [§12.1.4](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.4%20The%20Fall)
 
 Fatalism, [§4.7](../4.%20Nature%20Alone/4.7%20Cosmic%20History.md), Appendix D
 
-Feeling, [§5.3](../5.%20Expanding%20the%20Field/5.3%20Feeling.md), [§5.3.1](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.1%20The%20Debate)–[§5.3.5](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.5%20Conclusions)
+[Feeling](../5.%20Expanding%20the%20Field/5.3%20Feeling.md), [§5.3](../5.%20Expanding%20the%20Field/5.3%20Feeling.md), [§5.3.1](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.1%20The%20Debate)–[§5.3.5](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.5%20Conclusions)
 
 Feinberg, Joel, [§6.4](../6.%20Maximum%20Possibility/6.4%20Information.md)
 
 Feser, Edward, [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§10.1.6](../10.%20Rival%20Ultimates/10.1.6%20The%20Divine%20Conservation%20Argument.md), [§10.1.7](../10.%20Rival%20Ultimates/10.1.7%20The%20Degrees%20of%20Perfection%20Argument.md), [§10.2.1](../10.%20Rival%20Ultimates/10.2.1%20Divine%20Simplicity.md)
 
-Fiberwise Determinacy Criterion, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md#the-leverage-gate)
+Fiberwise Determinacy Criterion, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20Mathematical%20Research%20Program.md#The%20leverage%20gate)
 
 Field, [§4.3](../4.%20Nature%20Alone/4.3%20Space.md), [§4.5.2](../4.%20Nature%20Alone/4.5%20Binding%20of%20the%20Conditions.md#4.5.2%20Field), Glossary
 
@@ -860,6 +868,8 @@ Frozen-world test, [§2.4.10](../2.%20The%20Argument/2.4%20What%20Change%20Needs
 
 Gadamer, Hans-Georg, [§5.10.1](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.1%20The%20Debate), [§5.15.1](../5.%20Expanding%20the%20Field/5.15%20Art.md#5.15.1%20The%20Debate), [§5.16.1](../5.%20Expanding%20the%20Field/5.16%20Play.md#5.16.1%20The%20Debate)
 
+Galileo, [§2.6.10](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.10%20Not%20Three%20Facts%20but%20One)
+
 Garland-Thomson, Rosemarie, [§6.10](../6.%20Maximum%20Possibility/6.10%20Healthcare.md)
 
 Garnett, Stephen T., [§6.6.2](../6.%20Maximum%20Possibility/6.6%20Environment.md#6.6.2%20Requirements), [§6.6.4](../6.%20Maximum%20Possibility/6.6%20Environment.md#6.6.4%20Evidence), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
@@ -918,9 +928,11 @@ Gossip, [§5.12](../5.%20Expanding%20the%20Field/5.12%20Language.md)
 
 Government Work, [§6.1](../6.%20Maximum%20Possibility/6.1%20Rights.md)
 
+Great Chain of Being, [§3.7](../3.%20Convergence/3.7%20The%20Inversion%20of%20Necessity.md)
+
 Great-making properties, [§11.1](../11.%20Reclaiming%20Greatness/11.1%20Greatness.md), [§11.2.4](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.4%20Perfection); *see also* Maximally Great Being (MGB); Perfection (divine)
 
-Greatness, [§11.1](../11.%20Reclaiming%20Greatness/11.1%20Greatness.md); *see also* Maximal greatness
+[Greatness](../11.%20Reclaiming%20Greatness/11.1%20Greatness.md), [§11.1](../11.%20Reclaiming%20Greatness/11.1%20Greatness.md); *see also* Maximal greatness
 
 Greenwald, Glenn, [§6.10.1](../6.%20Maximum%20Possibility/6.10%20Healthcare.md#6.10.1%20The%20Debate), [§6.10.2](../6.%20Maximum%20Possibility/6.10%20Healthcare.md#6.10.2%20Requirements), [§6.13.4](../6.%20Maximum%20Possibility/6.13%20Justice.md#6.13.4%20Evidence)
 
@@ -932,7 +944,7 @@ Grim Reaper paradox, [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md); [§10
 
 Grim, Patrick, [§11.4.2](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.2%20Omniscience); *see also* Cantorian argument against omniscience; Omniscience (divine)
 
-Grounding, [§1.5.4](../1.%20Groundwork/1.5%20Being.md#1.5.4%20Ground%20and%20Dependence), [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md), [§7.2.1](../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.1%20The%20Source%20of%20Possibility), [§10.1.4](../10.%20Rival%20Ultimates/10.1.4%20The%20Necessary%20Foundation%20Argument.md), [§11.7.2](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality), Glossary
+[Grounding](../1.%20Groundwork/1.5%20Being.md#1.5.4%20Ground%20and%20Dependence), [§1.5.4](../1.%20Groundwork/1.5%20Being.md#1.5.4%20Ground%20and%20Dependence), [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md), [§7.2.1](../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.1%20The%20Source%20of%20Possibility), [§10.1.4](../10.%20Rival%20Ultimates/10.1.4%20The%20Necessary%20Foundation%20Argument.md), [§11.7.2](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality), Glossary
 
 Growing block, [§4.2.1](../4.%20Nature%20Alone/4.2%20Time.md#4.2.1%20The%20Debate); *see also* Presentism; Eternalism
 
@@ -978,7 +990,7 @@ Haslanger, Sally, [§6.2.1](../6.%20Maximum%20Possibility/6.2%20Belonging.md#6.2
 
 Hauerwas, Stanley, [§§6.11](../6.%20Maximum%20Possibility/6.11%20Defense.md)–6.11.1.
 
-Hawking, [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md)
+Hawking, [§4.2.2](../4.%20Nature%20Alone/4.2%20Time.md#4.2.2%20Requirements), [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md), [§9.9](../9.%20Physics%20and%20Mind/9.9%20Mathematical%20Universe%20Hypothesis.md)
 
 Hawking points, [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md), Appendix D
 
@@ -986,7 +998,7 @@ Hayek, Friedrich A., [§6.5](../6.%20Maximum%20Possibility/6.5%20Economy.md), [�
 
 Healey, Richard, [§4.7.1](../4.%20Nature%20Alone/4.7%20Cosmic%20History.md#4.7.1%20The%20Debate), [§4.7.2](../4.%20Nature%20Alone/4.7%20Cosmic%20History.md#4.7.2%20Requirements), [§4.7.5](../4.%20Nature%20Alone/4.7%20Cosmic%20History.md#4.7.5%20Conclusions)
 
-Healthcare, [§6.10](../6.%20Maximum%20Possibility/6.10%20Healthcare.md), [§6.10.1](../6.%20Maximum%20Possibility/6.10%20Healthcare.md#6.10.1%20The%20Debate)–[§6.10.5](../6.%20Maximum%20Possibility/6.10%20Healthcare.md#6.10.5%20Conclusions)
+[Healthcare](../6.%20Maximum%20Possibility/6.10%20Healthcare.md), [§6.10](../6.%20Maximum%20Possibility/6.10%20Healthcare.md), [§6.10.1](../6.%20Maximum%20Possibility/6.10%20Healthcare.md#6.10.1%20The%20Debate)–[§6.10.5](../6.%20Maximum%20Possibility/6.10%20Healthcare.md#6.10.5%20Conclusions)
 
 Heckman, James J., [§6.9.1](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.1%20The%20Debate), [§6.9.2](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.2%20Requirements), [§6.9.4](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.4%20Evidence), [§6.13.2](../6.%20Maximum%20Possibility/6.13%20Justice.md#6.13.2%20Requirements)
 
@@ -1032,7 +1044,7 @@ Holographic principle, [§4.4.4](../4.%20Nature%20Alone/4.4%20Substance.md#4.4.4
 
 Hostile architecture, [§6.2](../6.%20Maximum%20Possibility/6.2%20Belonging.md); *see also* Housing First
 
-Housing, [§6.8](../6.%20Maximum%20Possibility/6.8%20Housing.md)
+[Housing](../6.%20Maximum%20Possibility/6.8%20Housing.md), [§6.8](../6.%20Maximum%20Possibility/6.8%20Housing.md)
 
 Housing First, [§6.8](../6.%20Maximum%20Possibility/6.8%20Housing.md), [§6.8.4](../6.%20Maximum%20Possibility/6.8%20Housing.md#6.8.4%20Evidence), [§6.10](../6.%20Maximum%20Possibility/6.10%20Healthcare.md), [§6.13](../6.%20Maximum%20Possibility/6.13%20Justice.md)
 
@@ -1048,7 +1060,7 @@ Hughes, David P., [§5.7](../5.%20Expanding%20the%20Field/5.7%20Identity.md), [�
 
 Huizinga, Johan, [§5.16.1](../5.%20Expanding%20the%20Field/5.16%20Play.md#5.16.1%20The%20Debate)
 
-Hume, [§1.5.5](../1.%20Groundwork/1.5%20Being.md#1.5.5%20Causation), [§2.6.11](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.11%20No%20Fourth%20Condition), [§5.3](../5.%20Expanding%20the%20Field/5.3%20Feeling.md), [§5.3.1](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.1%20The%20Debate), [§5.3.4](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.4%20Evidence), [§5.3.5](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.5%20Conclusions), [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md), [§5.6.1](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.1%20The%20Debate), [§5.10.1](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.1%20The%20Debate), [§5.11.1](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.1%20The%20Debate), [§5.14](../5.%20Expanding%20the%20Field/5.14%20Morality.md), [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§5.14.3](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.3%20Predictions), [§5.14.5](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.5%20Conclusions), Intro., [§8.2.1](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.1%20The%20Principle%20of%20Sufficient%20Reason), [§8.2.2](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.2%20Humean%20Contingency), [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§11.8.4](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.4%20Revelation), [§12.4.3](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.3%20Divinely%20Commanded%20Evil)
+Hume, [§1.5.5](../1.%20Groundwork/1.5%20Being.md#1.5.5%20Causation), [§2.6.11](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.11%20No%20Fourth%20Condition), [§5.3](../5.%20Expanding%20the%20Field/5.3%20Feeling.md), [§5.3.1](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.1%20The%20Debate), [§5.3.4](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.4%20Evidence), [§5.3.5](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.5%20Conclusions), [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md), [§5.6.1](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.1%20The%20Debate), [§5.10.1](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.1%20The%20Debate), [§5.11.1](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.1%20The%20Debate), [§5.14](../5.%20Expanding%20the%20Field/5.14%20Morality.md), [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§5.14.3](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.3%20Predictions), [§5.14.5](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.5%20Conclusions), Intro., [§8.2.1](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.1%20The%20Principle%20of%20Sufficient%20Reason), [§8.2.2](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.2%20Humean%20Contingency), [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§11.8.4](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.4%20Revelation), [§12.4](../12.%20Exodus/12.4%20Problems%20of%20Evil.md), [§12.4.3](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.3%20Divinely%20Commanded%20Evil)
 
 Humean Contingency, [§8.2.2](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.2%20Humean%20Contingency)
 
@@ -1056,7 +1068,7 @@ Husserl, [§3.3.6](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substanc
 
 Idealism, [§9.5](../9.%20Physics%20and%20Mind/9.5%20Idealism.md), [§11.1](../11.%20Reclaiming%20Greatness/11.1%20Greatness.md)
 
-Identity, [§5.7](../5.%20Expanding%20the%20Field/5.7%20Identity.md)
+[Identity](../5.%20Expanding%20the%20Field/5.7%20Identity.md), [§5.7](../5.%20Expanding%20the%20Field/5.7%20Identity.md)
 
 Identity (divine), *see* Simplicity (divine)
 
@@ -1076,7 +1088,7 @@ Illusionism, [§5.7.5](../5.%20Expanding%20the%20Field/5.7%20Identity.md#5.7.5%2
 
 Image of God, *see* Imago Dei
 
-Imagination, [§5.5](../5.%20Expanding%20the%20Field/5.5%20Imagination.md), [§5.5.1](../5.%20Expanding%20the%20Field/5.5%20Imagination.md#5.5.1%20The%20Debate)–[§5.5.5](../5.%20Expanding%20the%20Field/5.5%20Imagination.md#5.5.5%20Conclusions)
+[Imagination](../5.%20Expanding%20the%20Field/5.5%20Imagination.md), [§5.5](../5.%20Expanding%20the%20Field/5.5%20Imagination.md), [§5.5.1](../5.%20Expanding%20the%20Field/5.5%20Imagination.md#5.5.1%20The%20Debate)–[§5.5.5](../5.%20Expanding%20the%20Field/5.5%20Imagination.md#5.5.5%20Conclusions)
 
 Imago Dei, [§12.1.3](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.3%20Imago%20Dei); *see also* Image of God
 
@@ -1092,7 +1104,7 @@ Impermanence, [§5.9](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§5.
 
 Implementing the Framework, [§6.15](../6.%20Maximum%20Possibility/6.15%20Implementation.md)
 
-Impossibility, [§1.1](../1.%20Groundwork/1.1%20Reality.md), [§2.1](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md), [§2.2](../2.%20The%20Argument/2.2%20Cartesian%20Certainty.md); *see also* Possibility; Necessity
+[Impossibility](../1.%20Groundwork/1.1%20Reality.md), [§1.1](../1.%20Groundwork/1.1%20Reality.md), [§2.1](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md), [§2.2](../2.%20The%20Argument/2.2%20Cartesian%20Certainty.md); *see also* Possibility; Necessity
 
 Impossible Worlds, [§7.3.1](../7.%20Modality/7.3%20Modal%20Logic%20and%20Modal%20Knowledge.md#7.3.1%20Impossible%20Worlds%20and%20Relative%20Modality)
 
@@ -1108,7 +1120,7 @@ Induction, [§5.6.1](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.1%20
 
 Infinity (divine), [§11.2.3](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.3%20Infinity)
 
-Information, [§6.4](../6.%20Maximum%20Possibility/6.4%20Information.md), [§6.4.1](../6.%20Maximum%20Possibility/6.4%20Information.md#6.4.1%20The%20Debate)–[§6.4.5](../6.%20Maximum%20Possibility/6.4%20Information.md#6.4.5%20Conclusions)
+[Information](../6.%20Maximum%20Possibility/6.4%20Information.md), [§6.4](../6.%20Maximum%20Possibility/6.4%20Information.md), [§6.4.1](../6.%20Maximum%20Possibility/6.4%20Information.md#6.4.1%20The%20Debate)–[§6.4.5](../6.%20Maximum%20Possibility/6.4%20Information.md#6.4.5%20Conclusions)
 
 Information paradox, [§4.4.4](../4.%20Nature%20Alone/4.4%20Substance.md#4.4.4%20Evidence), Appendix D
 
@@ -1118,7 +1130,7 @@ Informed consent, [§5.11.4](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11
 
 Instantiation, [§1.5](../1.%20Groundwork/1.5%20Being.md), [§1.5.1](../1.%20Groundwork/1.5%20Being.md#1.5.1%20Existence%20and%20Instantiation); *see also* Existence
 
-Institutional Bearer, [§6](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md), [§6.3](../6.%20Maximum%20Possibility/6.3%20Representation.md), [§6.5](../6.%20Maximum%20Possibility/6.5%20Economy.md), [§6.12](../6.%20Maximum%20Possibility/6.12%20Enforcement.md), [§6.13](../6.%20Maximum%20Possibility/6.13%20Justice.md), [§6.15](../6.%20Maximum%20Possibility/6.15%20Implementation.md); *see also* Collective agency; Corporate responsibility
+[Institutional Bearer](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md), [§6](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md), [§6.3](../6.%20Maximum%20Possibility/6.3%20Representation.md), [§6.5](../6.%20Maximum%20Possibility/6.5%20Economy.md), [§6.12](../6.%20Maximum%20Possibility/6.12%20Enforcement.md), [§6.13](../6.%20Maximum%20Possibility/6.13%20Justice.md), [§6.15](../6.%20Maximum%20Possibility/6.15%20Implementation.md); *see also* Collective agency; Corporate responsibility
 
 Institutional theory of art, [§5.15.1](../5.%20Expanding%20the%20Field/5.15%20Art.md#5.15.1%20The%20Debate), [§5.15.5](../5.%20Expanding%20the%20Field/5.15%20Art.md#5.15.5%20Conclusions)
 
@@ -1148,6 +1160,8 @@ James, William, [§5.3.1](../5.%20Expanding%20the%20Field/5.3%20Feeling.md#5.3.1
 
 Jaubert, Jacques, [§5.17](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md), [§5.17.1](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.1%20The%20Debate), [§5.17.4](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.4%20Evidence)
 
+Johnson, Samuel, [§9.5](../9.%20Physics%20and%20Mind/9.5%20Idealism.md)
+
 Joint commitment, [§6](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md); *see also* Gilbert, Margaret; Institutional Bearer
 
 Jonas, Hans, [§5.14.3](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.3%20Predictions)
@@ -1158,7 +1172,7 @@ Judgment, final, [§12.2.6](../12.%20Exodus/12.2%20Messiah%20and%20Judgment.md#1
 
 Jurisdictional Dilemma, [§2.10](../2.%20The%20Argument/2.10%20Neighbors.md)
 
-Justice, [§6.13](../6.%20Maximum%20Possibility/6.13%20Justice.md), [§6.13.1](../6.%20Maximum%20Possibility/6.13%20Justice.md#6.13.1%20The%20Debate)–[§6.13.5](../6.%20Maximum%20Possibility/6.13%20Justice.md#6.13.5%20Conclusions)
+[Justice](../6.%20Maximum%20Possibility/6.13%20Justice.md), [§6.13](../6.%20Maximum%20Possibility/6.13%20Justice.md), [§6.13.1](../6.%20Maximum%20Possibility/6.13%20Justice.md#6.13.1%20The%20Debate)–[§6.13.5](../6.%20Maximum%20Possibility/6.13%20Justice.md#6.13.5%20Conclusions)
 
 Kaba, Mariame, [§6.12](../6.%20Maximum%20Possibility/6.12%20Enforcement.md), [§6.12.1](../6.%20Maximum%20Possibility/6.12%20Enforcement.md#6.12.1%20The%20Debate), [§6.13](../6.%20Maximum%20Possibility/6.13%20Justice.md), [§6.13.1](../6.%20Maximum%20Possibility/6.13%20Justice.md#6.13.1%20The%20Debate)
 
@@ -1180,7 +1194,7 @@ Kimmerer, Robin Wall, [§6.6](../6.%20Maximum%20Possibility/6.6%20Environment.md
 
 Klinenberg, Eric, [§§6.2.1](../6.%20Maximum%20Possibility/6.2%20Belonging.md#6.2.1%20The%20Debate)–6.2.4.
 
-Knowledge, [§5.4](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md)
+[Knowledge](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md), [§5.4](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md)
 
 Knowledge (divine), *see* Omniscience (divine)
 
@@ -1210,7 +1224,7 @@ Lane, N., [§4.8.1](../4.%20Nature%20Alone/4.8%20Life.md#4.8.1%20The%20Debate), 
 
 Langton, Rae, [§3.3.6](../3.%20Convergence/3.3%20Time%2C%20Space%2C%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.6%20What%20Lies%20Behind%20Experience%3F), [§9.5](../9.%20Physics%20and%20Mind/9.5%20Idealism.md)
 
-Language, [§5.12](../5.%20Expanding%20the%20Field/5.12%20Language.md), [§5.12.1](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.1%20The%20Debate)–[§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions)
+[Language](../5.%20Expanding%20the%20Field/5.12%20Language.md), [§5.12](../5.%20Expanding%20the%20Field/5.12%20Language.md), [§5.12.1](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.1%20The%20Debate)–[§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions)
 
 Laplacean determinism, [§4.7](../4.%20Nature%20Alone/4.7%20Cosmic%20History.md), Appendix D
 
@@ -1226,11 +1240,13 @@ LeDoux, Joseph E., [§5.2.5](../5.%20Expanding%20the%20Field/5.2%20Drive.md#5.2.
 
 Leftow, Brian, [§7.2.1](../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.1%20The%20Source%20of%20Possibility), [§8](../8.%20Metaphysics/8.%20Metaphysics.md), [§8.1.1](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.1%20Shoemaker%E2%80%99s%20Time%20Without%20Change), [§10.1.2](../10.%20Rival%20Ultimates/10.1.2%20The%20Modal-Grounding%20Argument.md), [§10.1.3](../10.%20Rival%20Ultimates/10.1.3%20The%20Transcendental%20Argument%20for%20God.md), [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§10.2.1](../10.%20Rival%20Ultimates/10.2.1%20Divine%20Simplicity.md), [§10.2.2](../10.%20Rival%20Ultimates/10.2.2%20Via%20Negativa.md), [§11.2.1](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.1%20Simplicity), [§11.2.2](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.2%20Unity), [§11.3.1](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.1%20Necessity), [§11.3.2](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.2%20Eternity), [§11.4.2](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.2%20Omniscience), [§11.7.1](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.1%20Omnipotence), [§11.7.2](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality), [§11.7.4](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.4%20Sovereignty), [§11.8.3](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.3%20Describability)
 
-Legacy, [§5.9](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§6.5](../6.%20Maximum%20Possibility/6.5%20Economy.md); *see also* Mortality; Grief; Inheritance; Spirituality
+[Legacy](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§5.9](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§6.5](../6.%20Maximum%20Possibility/6.5%20Economy.md); *see also* Mortality; Grief; Inheritance; Spirituality
 
 Legal personality, [§6.5](../6.%20Maximum%20Possibility/6.5%20Economy.md); *see also* Corporate responsibility; Institutional Bearer
 
 Leibniz, [§5.18](../5.%20Expanding%20the%20Field/5.18%20Synthesis.md), [§8.2.1](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.1%20The%20Principle%20of%20Sufficient%20Reason), [§8.2.5](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.5%20The%20Modal%20Collapse%20Objection), [§10.1.4](../10.%20Rival%20Ultimates/10.1.4%20The%20Necessary%20Foundation%20Argument.md), [§11.7.2](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality)
+
+Leslie, John, [§10.1.9](../10.%20Rival%20Ultimates/10.1.9%20The%20Fine-Tuning%20Argument.md), [§10.3.5](../10.%20Rival%20Ultimates/10.3.5%20Axiarchism.md)
 
 Leśniewski, Stanisław, [§2.11.1](../2.%20The%20Argument/2.11%20Three%20Logical%20Strata.md#2.11.1%20Three%20Distinct%20Logics); [§8.3.4](../8.%20Metaphysics/8.3%20Objects%2C%20Parts%2C%20and%20Identity.md#8.3.4%20Mereological%20Nihilism)
 
@@ -1250,7 +1266,7 @@ Libido, [§5.2](../5.%20Expanding%20the%20Field/5.2%20Drive.md), [§5.2.1](../5.
 
 Licona, Michael R., [§11.8.4](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.4%20Revelation), [§12.2.4](../12.%20Exodus/12.2%20Messiah%20and%20Judgment.md#12.2.4%20The%20Resurrection)
 
-Life, [§4.8](../4.%20Nature%20Alone/4.8%20Life.md), [§4.8.1](../4.%20Nature%20Alone/4.8%20Life.md#4.8.1%20The%20Debate)–[§4.8.5](../4.%20Nature%20Alone/4.8%20Life.md#4.8.5%20Conclusions); *see also* Consciousness
+[Life](../4.%20Nature%20Alone/4.8%20Life.md), [§4.8](../4.%20Nature%20Alone/4.8%20Life.md), [§4.8.1](../4.%20Nature%20Alone/4.8%20Life.md#4.8.1%20The%20Debate)–[§4.8.5](../4.%20Nature%20Alone/4.8%20Life.md#4.8.5%20Conclusions); *see also* Consciousness
 
 Life (divine), [§11.6](../11.%20Reclaiming%20Greatness/11.6%20Life.md)
 
@@ -1300,7 +1316,7 @@ MacAskill, William, [§5.13.1](../5.%20Expanding%20the%20Field/5.13%20Technology
 
 MacIntyre, Alasdair, [§5.7](../5.%20Expanding%20the%20Field/5.7%20Identity.md), [§5.7.1](../5.%20Expanding%20the%20Field/5.7%20Identity.md#5.7.1%20The%20Debate), [§5.10.1](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.1%20The%20Debate), [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate)
 
-Mackie, J. L., [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§5.14.5](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.5%20Conclusions), [§10.1.12](../10.%20Rival%20Ultimates/10.1.12%20The%20Moral%20Argument.md); *see also* Error theory
+Mackie, J. L., [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§5.14.5](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.5%20Conclusions), [§10.1.12](../10.%20Rival%20Ultimates/10.1.12%20The%20Moral%20Argument.md), [§12.5.2](../12.%20Exodus/12.5%20Theodicies.md#12.5.2%20Free-Will%20Theodicy); *see also* Error theory
 
 Maddy, Penelope, [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md), [§8.1.5](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.5%20Platonism)
 
@@ -1332,11 +1348,11 @@ Material cause, [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md), 
 
 mathematical cyclist, [§2.9.1](../2.%20The%20Argument/2.9%20Together.md#2.9.1%20Necessity%20of%20Nature)
 
-Mathematical research program, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md)
+Mathematical research program, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20Mathematical%20Research%20Program.md)
 
 Mathematical Universe Hypothesis, [§9.9](../9.%20Physics%20and%20Mind/9.9%20Mathematical%20Universe%20Hypothesis.md)
 
-Mathematics, [§4.1](../4.%20Nature%20Alone/4.1%20Four%20Methods%20Converge.md), [Appendix E](../14.%20Appendices/Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md), [Appendix F](../14.%20Appendices/Appendix%20F%20-%20What%20the%20Program%20Has%20Proved.md), [§3.5](../3.%20Convergence/3.5%20What%20Math%20and%20Physics%20Confirm.md)
+Mathematics, [§4.1](../4.%20Nature%20Alone/4.1%20Four%20Methods%20Converge.md), [Appendix E](../14.%20Appendices/Appendix%20E%20-%20Mathematical%20Research%20Program.md), [Appendix F](../14.%20Appendices/Appendix%20F%20-%20What%20the%20Program%20Has%20Proved.md), [§3.5](../3.%20Convergence/3.5%20What%20Math%20and%20Physics%20Confirm.md)
 
 Maturana, Humberto R., [§4.8](../4.%20Nature%20Alone/4.8%20Life.md); [§§4.8.1](../4.%20Nature%20Alone/4.8%20Life.md#4.8.1%20The%20Debate)–4.8.3.
 
@@ -1374,7 +1390,7 @@ McMahan, Jeff, [§§6.11](../6.%20Maximum%20Possibility/6.11%20Defense.md)–6.1
 
 McTaggart, J. M. E., [§2.6](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md), [§3.6.3](../3.%20Convergence/3.6%20What%20the%20Convergence%20Shows.md#3.6.3%20From%20Roles%20to%20Time%2C%20Space%2C%20and%20Substance), [§4.2.1](../4.%20Nature%20Alone/4.2%20Time.md#4.2.1%20The%20Debate), [§8.1.2](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.2%20Emergent%20Time), [§8.1.3](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.3%20The%20Unreality%20of%20Time), [§8.1.5](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.5%20Platonism)
 
-Meaning, [§5.10](../5.%20Expanding%20the%20Field/5.10%20Meaning.md), [§5.10.1](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.1%20The%20Debate)–[§5.10.5](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.5%20Conclusions)
+[Meaning](../5.%20Expanding%20the%20Field/5.10%20Meaning.md), [§5.10](../5.%20Expanding%20the%20Field/5.10%20Meaning.md), [§5.10.1](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.1%20The%20Debate)–[§5.10.5](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.5%20Conclusions)
 
 *Meditatio mortis*, [§5.9](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.1%20The%20Debate), [§5.9.4](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.4%20Evidence)
 
@@ -1496,7 +1512,7 @@ Moral relativism, [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#
 
 Moral status, [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§5.14.2](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.2%20Requirements)
 
-Morality, [§5.14](../5.%20Expanding%20the%20Field/5.14%20Morality.md), [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate)–[§5.14.5](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.5%20Conclusions)
+[Morality](../5.%20Expanding%20the%20Field/5.14%20Morality.md), [§5.14](../5.%20Expanding%20the%20Field/5.14%20Morality.md), [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate)–[§5.14.5](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.5%20Conclusions)
 
 Moreland, J. P., [§5.4](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md); [§12.3.4](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.4%20Scripture)–[§12.3.5](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.5%20Prophecy)
 
@@ -1504,7 +1520,7 @@ Morris, Thomas V., [§10.1.2](../10.%20Rival%20Ultimates/10.1.2%20The%20Modal-Gr
 
 Morriston, Wes, [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md)
 
-Mortality, [§5.9](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.1%20The%20Debate)–[§5.9.5](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.5%20Conclusions); *see also* *Sein-zum-Tode*
+[Mortality](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§5.9](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.1%20The%20Debate)–[§5.9.5](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.5%20Conclusions); *see also* *Sein-zum-Tode*
 
 Moss, Candida, [§12.2.4](../12.%20Exodus/12.2%20Messiah%20and%20Judgment.md#12.2.4%20The%20Resurrection)
 
@@ -1562,13 +1578,13 @@ Qualia, [§5.3](../5.%20Expanding%20the%20Field/5.3%20Feeling.md), [§9.1](../9.
 
 Raichle, Marcus E., [§5.7](../5.%20Expanding%20the%20Field/5.7%20Identity.md), [§5.7.1](../5.%20Expanding%20the%20Field/5.7%20Identity.md#5.7.1%20The%20Debate), [§5.9.4](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.4%20Evidence)
 
-Realizer, [§2.6.7](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.7%20Read%20as%20Law), [§9.7](../9.%20Physics%20and%20Mind/9.7%20Non-Locality%2C%20Branching%2C%20and%20the%20Particle%20Concept.md), [§9.10](../9.%20Physics%20and%20Mind/9.10%20Structural%20Realism.md), [Appendix B](../14.%20Appendices/Appendix%20B%20-%20Summary%20of%20the%20Formal%20Proof.md), Glossary
+Realizer, [§2.6.7](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.7%20Read%20as%20Law), [§9.7](../9.%20Physics%20and%20Mind/9.7%20Non-Locality%2C%20Branching%2C%20and%20the%20Particle%20Concept.md), [§9.10](../9.%20Physics%20and%20Mind/9.10%20Structural%20Realism.md), [Appendix B](../14.%20Appendices/Appendix%20B%20-%20The%20Formal%20Proof.md), Glossary
 
 Rogers, Katherin A., [§10.2.1](../10.%20Rival%20Ultimates/10.2.1%20Divine%20Simplicity.md), [§11.3.2](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.2%20Eternity), [§11.4.2](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.2%20Omniscience), [§11.7.2](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality)
 
 Rothbard, Murray N., [§6.5.1](../6.%20Maximum%20Possibility/6.5%20Economy.md#6.5.1%20The%20Debate), [§6.8.1](../6.%20Maximum%20Possibility/6.8%20Housing.md#6.8.1%20The%20Debate), [§6.9.1](../6.%20Maximum%20Possibility/6.9%20Education.md#6.9.1%20The%20Debate), [§6.12.1](../6.%20Maximum%20Possibility/6.12%20Enforcement.md#6.12.1%20The%20Debate)
 
-Rowe, William L., [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§10.3.5](../10.%20Rival%20Ultimates/10.3.5%20Axiarchism.md), [§11.7.2](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality), [§12.4.1](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.1%20Teleological%20Evil)
+Rowe, William L., [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§10.3.5](../10.%20Rival%20Ultimates/10.3.5%20Axiarchism.md), [§11.7.2](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality), [§12.4.1](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.1%20Teleological%20Evil), [§12.5.3](../12.%20Exodus/12.5%20Theodicies.md#12.5.3%20Soul-Making%20Theodicy)
 
 Sanders, John, [§8.2.5](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.5%20The%20Modal%20Collapse%20Objection), [§11.7.3](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.3%20Interaction), [§11.9.2](../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.2%20Righteousness), [§12.3.2](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.2%20Prayer), [§12.7](../12.%20Exodus/12.7%20What%20About%20a%20Novel%20God.md)
 
@@ -1616,7 +1632,7 @@ Natural Identity, *see* Nature is time, space, and substance
 
 Natural law, [§5.8.1](../5.%20Expanding%20the%20Field/5.8%20Sexuality.md#5.8.1%20The%20Debate), [§5.8.5](../5.%20Expanding%20the%20Field/5.8%20Sexuality.md#5.8.5%20Conclusions)
 
-Nature, [§1.4.4](../1.%20Groundwork/1.4%20Three%20Conditions.md#1.4.4%20Triconditional%20Structure), [§2.6](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md), [§2.8](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md), [§2.9.1](../2.%20The%20Argument/2.9%20Together.md#2.9.1%20Necessity%20of%20Nature), Glossary
+[Nature](../1.%20Groundwork/1.4%20Three%20Conditions.md#1.4.4%20Triconditional%20Structure), [§1.4.4](../1.%20Groundwork/1.4%20Three%20Conditions.md#1.4.4%20Triconditional%20Structure), [§2.6](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md), [§2.8](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md), [§2.9.1](../2.%20The%20Argument/2.9%20Together.md#2.9.1%20Necessity%20of%20Nature), Glossary
 
 Nature of Necessity, [§2.6.12](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.12%20The%20Nature%20of%20X), Results; *see also* Nature is necessary; The nature of anything within Nature is a feature of Nature
 
@@ -1626,7 +1642,7 @@ Necessary Foundation Argument, [§10.1.4](../10.%20Rival%20Ultimates/10.1.4%20Th
 
 Necessitism, [§7.2.7](../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.7%20Necessitism); *see also* Williamson, Timothy
 
-Necessity, [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md), [§2.1.5](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.5%20Necessary%20Possibility), [§2.3](../2.%20The%20Argument/2.3%20Necessary%20Possibility%20of%20Change.md), [§2.6](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md), Glossary; *see also* Modal logic; Possibility
+[Necessity](../1.%20Groundwork/1.2%20Modal%20Status.md), [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md), [§2.1.5](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.5%20Necessary%20Possibility), [§2.3](../2.%20The%20Argument/2.3%20Necessary%20Possibility%20of%20Change.md), [§2.6](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md), Glossary; *see also* Modal logic; Possibility
 
 Necessity (divine), [§11.3.1](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.1%20Necessity)
 
@@ -1642,11 +1658,11 @@ Nihilism, [§5.10](../5.%20Expanding%20the%20Field/5.10%20Meaning.md), [§5.10.1
 
 No Bare Plurality, [§2.4.2](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.2%20Here%20and%20There%20Need%20Space)
 
-No Contentless Outside Ground, [§3.4.4](../3.%20Convergence/3.4%20Reality%20Is%20Nature%20-%20Nothing%20Left%20Over.md#3.4.4%20No%20Ground%20from%20Outside), [§3.6.1](../3.%20Convergence/3.6%20What%20the%20Convergence%20Shows.md#3.6.1%20Stage%20by%20Stage), [§3.6.2](../3.%20Convergence/3.6%20What%20the%20Convergence%20Shows.md#3.6.2%20Why%20More%20Than%20One%20Route), Appendix C; *see also* No-Individuating-Surplus Criterion
+[No Contentless Outside Ground](../3.%20Convergence/3.4%20Reality%20Is%20Nature%20-%20Nothing%20Left%20Over.md#3.4.4%20No%20Ground%20from%20Outside), [§3.4.4](../3.%20Convergence/3.4%20Reality%20Is%20Nature%20-%20Nothing%20Left%20Over.md#3.4.4%20No%20Ground%20from%20Outside), [§3.6.1](../3.%20Convergence/3.6%20What%20the%20Convergence%20Shows.md#3.6.1%20Stage%20by%20Stage), [§3.6.2](../3.%20Convergence/3.6%20What%20the%20Convergence%20Shows.md#3.6.2%20Why%20More%20Than%20One%20Route), Appendix C; *see also* No-Individuating-Surplus Criterion
 
 No Exit, [§12.8](../12.%20Exodus/12.8%20No%20Exit.md)
 
-No-Individuating-Surplus Criterion, [§3.4.3](../3.%20Convergence/3.4%20Reality%20Is%20Nature%20-%20Nothing%20Left%20Over.md#3.4.3%20No%20Residue), [§3.6.1](../3.%20Convergence/3.6%20What%20the%20Convergence%20Shows.md#3.6.1%20Stage%20by%20Stage), [§7.2.5](../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.5%20Combinatorialism), [§7.4](../7.%20Modality/7.4%20What%20the%20Rivals%20Carried.md), [§9.3](../9.%20Physics%20and%20Mind/9.3%20Russellian%20Monism.md), Appendix C; *see also* Modal Identity
+[No-Individuating-Surplus Criterion](../3.%20Convergence/3.4%20Reality%20Is%20Nature%20-%20Nothing%20Left%20Over.md#3.4.3%20No%20Residue), [§3.4.3](../3.%20Convergence/3.4%20Reality%20Is%20Nature%20-%20Nothing%20Left%20Over.md#3.4.3%20No%20Residue), [§3.6.1](../3.%20Convergence/3.6%20What%20the%20Convergence%20Shows.md#3.6.1%20Stage%20by%20Stage), [§7.2.5](../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.5%20Combinatorialism), [§7.4](../7.%20Modality/7.4%20What%20the%20Rivals%20Carried.md), [§9.3](../9.%20Physics%20and%20Mind/9.3%20Russellian%20Monism.md), Appendix C; *see also* Modal Identity
 
 Noah, [§12.1.2](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.2%20Genesis%20as%20Primeval%20History), [§12.3.12](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.12%20Divine%20Punishment); *see also* Ark-or-Exit Problem; Flood (Genesis)
 
@@ -1694,7 +1710,7 @@ Omnipresence, [§11.8.1](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Co
 
 Omniscience (divine), [§11.4.2](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.2%20Omniscience)
 
-Omniscience is reflexive, [§11.4.2](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.2%20Omniscience)
+[Omniscience is reflexive](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.2%20Omniscience), [§11.4.2](../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.2%20Omniscience)
 
 Ontological argument, [§10.1.1](../10.%20Rival%20Ultimates/10.1.1%20Ontological%20Arguments.md), [§11.2.4](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.4%20Perfection), [§11.3.1](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.1%20Necessity); *see also* Modal Ontological Argument
 
@@ -1718,7 +1734,7 @@ Otto, Rudolf, [§5.17.1](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#
 
 Paine, Thomas, [§11.8.4](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.4%20Revelation)
 
-Pairwise descriptions, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md#what-the-pairwise-view-omits-exactly), [Appendix F](../14.%20Appendices/Appendix%20F%20-%20What%20the%20Program%20Has%20Proved.md#the-obstruction)
+Pairwise descriptions, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20Mathematical%20Research%20Program.md#What%20the%20pairwise%20view%20omits%2C%20exactly), [Appendix F](../14.%20Appendices/Appendix%20F%20-%20What%20the%20Program%20Has%20Proved.md#The%20obstruction)
 
 Paley, William, [§11.8.4](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.4%20Revelation)
 
@@ -1734,7 +1750,7 @@ Parasitic mind control, [§5.7](../5.%20Expanding%20the%20Field/5.7%20Identity.m
 
 Parfit, Derek, [§5.7](../5.%20Expanding%20the%20Field/5.7%20Identity.md), [§5.7.1](../5.%20Expanding%20the%20Field/5.7%20Identity.md#5.7.1%20The%20Debate), [§5.7.5](../5.%20Expanding%20the%20Field/5.7%20Identity.md#5.7.5%20Conclusions), [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.1%20The%20Debate), [§5.10.3](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.3%20Predictions), [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.1%20The%20Debate), [§5.14.5](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.5%20Conclusions)
 
-Pascal, Blaise, [§10.1.14](../10.%20Rival%20Ultimates/10.1.14%20Pascal%E2%80%99s%20Wager.md)
+Pascal, Blaise, [§10.1.14](../10.%20Rival%20Ultimates/10.1.14%20Pascal%E2%80%99s%20Wager.md), [§11.8.1](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.1%20Presence)
 
 Pascal’s Wager, [§10.1.14](../10.%20Rival%20Ultimates/10.1.14%20Pascal%E2%80%99s%20Wager.md)
 
@@ -1746,7 +1762,7 @@ Past Hypothesis, [§4.2.3](../4.%20Nature%20Alone/4.2%20Time.md#4.2.3%20Predicti
 
 Pawl, Timothy, [§11.3.3](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.3%20Immutability)
 
-Peirce, Charles Sanders, [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md), [§5.6.1](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.1%20The%20Debate), [§5.12.3](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.3%20Predictions)
+Peirce, Charles Sanders, [§3](../3.%20Convergence/3.%20Convergence.md), [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md), [§5.6.1](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md#5.6.1%20The%20Debate), [§5.12.3](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.3%20Predictions)
 
 Penal substitution, [§11.9.2](../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.2%20Righteousness), [§12.1.7](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.7%20Atonement); *see also* Atonement
 
@@ -1766,13 +1782,13 @@ Performative Self-Refutation, [§2.1.3](../2.%20The%20Argument/2.1%20The%20S5%20
 
 *Perichoresis*, [§11.2.1](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.1%20Simplicity)
 
-Persistence, [§1.3](../1.%20Groundwork/1.3%20Change.md), [§1.4](../1.%20Groundwork/1.4%20Three%20Conditions.md), [§1.5.6](../1.%20Groundwork/1.5%20Being.md#1.5.6%20Persistence), [§8](../8.%20Metaphysics/8.%20Metaphysics.md), Glossary
+[Persistence](../1.%20Groundwork/1.3%20Change.md), [§1.3](../1.%20Groundwork/1.3%20Change.md), [§1.4](../1.%20Groundwork/1.4%20Three%20Conditions.md), [§1.5.6](../1.%20Groundwork/1.5%20Being.md#1.5.6%20Persistence), [§8](../8.%20Metaphysics/8.%20Metaphysics.md), Glossary
 
 Personal identity, [§5.7](../5.%20Expanding%20the%20Field/5.7%20Identity.md), [§5.7.1](../5.%20Expanding%20the%20Field/5.7%20Identity.md#5.7.1%20The%20Debate), [§5.7.5](../5.%20Expanding%20the%20Field/5.7%20Identity.md#5.7.5%20Conclusions)
 
 Pettit, Philip, [§6.1](../6.%20Maximum%20Possibility/6.1%20Rights.md), [§6.3.1](../6.%20Maximum%20Possibility/6.3%20Representation.md#6.3.1%20The%20Debate), [§6.3.3](../6.%20Maximum%20Possibility/6.3%20Representation.md#6.3.3%20Predictions), [§6.15](../6.%20Maximum%20Possibility/6.15%20Implementation.md); *see also* Republicanism
 
-Phase-Configuration Identity, [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), Glossary; *see also* Metaphysically sufficient conditions bind necessarily; Phase-Configuration Propagation; Total Phase Quotient; The universe cycles
+[Phase-Configuration Identity](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions), Glossary; *see also* Metaphysically sufficient conditions bind necessarily; Phase-Configuration Propagation; Total Phase Quotient; The universe cycles
 
 Phenomenological Convergence, [§5.17.2](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.2%20Requirements), [§5.17.3](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.3%20Predictions); *see also* Spirituality
 
@@ -1800,13 +1816,13 @@ Plato, [§5.4.1](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md#5.4.1%20The%
 
 Platonism, [§2.8](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md), [§8.1.5](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.5%20Platonism); *see also* No Independent Abstract Realm
 
-Play, [§5.16](../5.%20Expanding%20the%20Field/5.16%20Play.md)
+[Play](../5.%20Expanding%20the%20Field/5.16%20Play.md), [§5.16](../5.%20Expanding%20the%20Field/5.16%20Play.md)
 
 Plotinus, [§10.3.2](../10.%20Rival%20Ultimates/10.3.2%20Neoplatonism.md), [§11.8.3](../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.3%20Describability)
 
 Polytheism, [§11.2.2](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.2%20Unity)
 
-Possibility, [§1.1](../1.%20Groundwork/1.1%20Reality.md), [§2.1](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md), [§2.1.3](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.3%20The%20Room%2C%20Not%20What%20Fills%20It), [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md), Glossary; *see also* Necessity; Impossibility; Modal logic
+[Possibility](../1.%20Groundwork/1.1%20Reality.md), [§1.1](../1.%20Groundwork/1.1%20Reality.md), [§2.1](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md), [§2.1.3](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.3%20The%20Room%2C%20Not%20What%20Fills%20It), [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md), Glossary; *see also* Necessity; Impossibility; Modal logic
 
 Possibility, sources of, [§7.2.1](../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.1%20The%20Source%20of%20Possibility), [§7.4](../7.%20Modality/7.4%20What%20the%20Rivals%20Carried.md), [§11.1](../11.%20Reclaiming%20Greatness/11.1%20Greatness.md), [§11.7.1](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.1%20Omnipotence), Glossary; *see also* Modal Exclusivity; Possibility and impossibility never vary
 
@@ -1848,7 +1864,7 @@ Principle of least action, [§4.5.4](../4.%20Nature%20Alone/4.5%20Binding%20of%2
 
 Principle of Sufficient Reason (PSR), [§2.7](../2.%20The%20Argument/2.7%20Nothing%20to%20Consider.md), [§2.7.3](../2.%20The%20Argument/2.7%20Nothing%20to%20Consider.md#2.7.3%20Why%20Something%20Rather%20Than%20Nothing%3F), [§8.2.1](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.1%20The%20Principle%20of%20Sufficient%20Reason), Glossary
 
-Prior, A. N., [§2.10](../2.%20The%20Argument/2.10%20Neighbors.md), [§11.3.3](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.3%20Immutability)
+Prior, A. N., [§2.10](../2.%20The%20Argument/2.10%20Neighbors.md), [§8.1.4](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.4%20Block%20Universe), [§11.3.3](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.3%20Immutability)
 
 Private language argument, [§5.12.1](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.1%20The%20Debate), [§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions)
 
@@ -1872,7 +1888,7 @@ Progressive revelation, [§12.3.10](../12.%20Exodus/12.3%20Divine%20Authority.md
 
 Propaganda, [§5.15.5](../5.%20Expanding%20the%20Field/5.15%20Art.md#5.15.5%20Conclusions)
 
-Protection, [§6.11](../6.%20Maximum%20Possibility/6.11%20Defense.md)
+[Protection](../6.%20Maximum%20Possibility/6.11%20Defense.md), [§6.11](../6.%20Maximum%20Possibility/6.11%20Defense.md)
 
 Providence, [§11.7.4](../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.4%20Sovereignty)
 
@@ -1900,7 +1916,7 @@ Quinean modal skepticism, [§7.1.3](../7.%20Modality/7.1%20Modal%20Semantics%20a
 
 Railton, Peter, [§5.14.5](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.5%20Conclusions)
 
-Rasmussen, Joshua, [§2.9.2](../2.%20The%20Argument/2.9%20Together.md#2.9.2%20Exclusivity%20of%20Nature), [§2.9.4](../2.%20The%20Argument/2.9%20Together.md#2.9.4%20Necessity%20Precedes%20Contingency), [§2.10](../2.%20The%20Argument/2.10%20Neighbors.md), [§4](../4.%20Nature%20Alone/4.%20Nature%20Alone.md), [§8.2.1](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.1%20The%20Principle%20of%20Sufficient%20Reason), [§8.2.4](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.4%20Pizzi%E2%80%99s%20Impossibility%20of%20Nothingness), [§8.2.5](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.5%20The%20Modal%20Collapse%20Objection), [§10.1.4](../10.%20Rival%20Ultimates/10.1.4%20The%20Necessary%20Foundation%20Argument.md), [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§11.2.1](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.1%20Simplicity), [§11.3.1](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.1%20Necessity); *see also* Argument from contingency
+Rasmussen, Joshua, [§2.9.2](../2.%20The%20Argument/2.9%20Together.md#2.9.2%20Exclusivity%20of%20Nature), [§2.9.4](../2.%20The%20Argument/2.9%20Together.md#2.9.4%20Necessity%20Precedes%20Contingency), [§2.10](../2.%20The%20Argument/2.10%20Neighbors.md), [§4](../4.%20Nature%20Alone/4.%20Nature%20Alone.md), [§8.2.1](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.1%20The%20Principle%20of%20Sufficient%20Reason), [§8.2.4](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.4%20Pizzi%E2%80%99s%20Impossibility%20of%20Nothingness), [§8.2.5](../8.%20Metaphysics/8.2%20Contingency%2C%20Necessity%2C%20and%20Nothingness.md#8.2.5%20The%20Modal%20Collapse%20Objection), [§10.1.4](../10.%20Rival%20Ultimates/10.1.4%20The%20Necessary%20Foundation%20Argument.md), [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md), [§11.3.1](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.1%20Necessity); *see also* Argument from contingency
 
 Rawls, John, [§6.4](../6.%20Maximum%20Possibility/6.4%20Information.md), [§6.13](../6.%20Maximum%20Possibility/6.13%20Justice.md), [§6.14](../6.%20Maximum%20Possibility/6.14%20Convergence.md)
 
@@ -1914,9 +1930,9 @@ Real / Reality, [§1.1](../1.%20Groundwork/1.1%20Reality.md), [§2.1](../2.%20Th
 
 Reality–Nature identity, [§2.8](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md), [§3.4](../3.%20Convergence/3.4%20Reality%20Is%20Nature%20-%20Nothing%20Left%20Over.md)
 
-Realizability (formal consistency and real possibility), [Appendix E](../14.%20Appendices/Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md#from-formal-consistency-to-real-possibility)
+Realizability (formal consistency and real possibility), [Appendix E](../14.%20Appendices/Appendix%20E%20-%20Mathematical%20Research%20Program.md#From%20formal%20consistency%20to%20real%20possibility)
 
-Reasoning, [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md)
+[Reasoning](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md), [§5.6](../5.%20Expanding%20the%20Field/5.6%20Reasoning.md)
 
 Reasons-responsiveness, [§5.11.1](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.1%20The%20Debate)
 
@@ -1950,7 +1966,7 @@ Religious naturalism, [§5.17.1](../5.%20Expanding%20the%20Field/5.17%20Spiritua
 
 Religious pluralism, [§5.17.1](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.1%20The%20Debate), [§5.17.5](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.5%20Conclusions), [§11.2.2](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.2%20Unity)
 
-Representation, [§6.3](../6.%20Maximum%20Possibility/6.3%20Representation.md), [§6.3.1](../6.%20Maximum%20Possibility/6.3%20Representation.md#6.3.1%20The%20Debate)–[§6.3.5](../6.%20Maximum%20Possibility/6.3%20Representation.md#6.3.5%20Conclusions)
+[Representation](../6.%20Maximum%20Possibility/6.3%20Representation.md), [§6.3](../6.%20Maximum%20Possibility/6.3%20Representation.md), [§6.3.1](../6.%20Maximum%20Possibility/6.3%20Representation.md#6.3.1%20The%20Debate)–[§6.3.5](../6.%20Maximum%20Possibility/6.3%20Representation.md#6.3.5%20Conclusions)
 
 Representation (of a possibility), [§5](../5.%20Expanding%20the%20Field/5.%20Expanding%20the%20Field.md), [§5.4](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md); *see also* Weight (of a represented possibility); Expression; Modal field; Modal structure
 
@@ -1968,9 +1984,9 @@ Ricoeur, Paul, [§5.7](../5.%20Expanding%20the%20Field/5.7%20Identity.md), [§5.
 
 Rietdijk, C. W., [§4.2.2](../4.%20Nature%20Alone/4.2%20Time.md#4.2.2%20Requirements), [§8.1.4](../8.%20Metaphysics/8.1%20Time%2C%20Change%2C%20and%20the%20Changeless.md#8.1.4%20Block%20Universe)
 
-Right to Life, [§6.1](../6.%20Maximum%20Possibility/6.1%20Rights.md)
+[Right to Life](../6.%20Maximum%20Possibility/6.1%20Rights.md), [§6.1](../6.%20Maximum%20Possibility/6.1%20Rights.md)
 
-Right to Subsistence, [§6.5](../6.%20Maximum%20Possibility/6.5%20Economy.md)
+[Right to Subsistence](../6.%20Maximum%20Possibility/6.5%20Economy.md), [§6.5](../6.%20Maximum%20Possibility/6.5%20Economy.md)
 
 Righteousness (divine), [§11.9.2](../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.2%20Righteousness)
 
@@ -1980,7 +1996,7 @@ Rigid Designation, [§7.1.1](../7.%20Modality/7.1%20Modal%20Semantics%20and%20It
 
 Rival ultimates, [§10.4](../10.%20Rival%20Ultimates/10.4%20What%20the%20Rivals%20Carried.md)
 
-Role-Faithful Three-Condition Reconstruction and Minimality, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md#the-three-condition-representation-target)
+Role-Faithful Three-Condition Reconstruction and Minimality, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20Mathematical%20Research%20Program.md#The%20three-condition%20representation%20target)
 
 Rorty, Richard, [§5.4.5](../5.%20Expanding%20the%20Field/5.4%20Knowledge.md#5.4.5%20Conclusions)
 
@@ -2034,7 +2050,7 @@ Scriptural conception of God, *see* Scriptural God
 
 Scriptural God, [§11.9.2](../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.2%20Righteousness), [§11.10](../11.%20Reclaiming%20Greatness/11.10%20What%20Remains%20of%20God.md), Glossary; *see also* Classical God; Revised God
 
-Searle, John, [§5.12.1](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.1%20The%20Debate), [§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions)
+Searle, John, [§3.5](../3.%20Convergence/3.5%20What%20Math%20and%20Physics%20Confirm.md), [§5.12.1](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.1%20The%20Debate), [§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions)
 
 Second law of thermodynamics, [§4.2.3](../4.%20Nature%20Alone/4.2%20Time.md#4.2.3%20Predictions), [§4.2.4](../4.%20Nature%20Alone/4.2%20Time.md#4.2.4%20Evidence)
 
@@ -2048,7 +2064,7 @@ Seeskin, Kenneth, [§10.2.2](../10.%20Rival%20Ultimates/10.2.2%20Via%20Negativa.
 
 *Sein-zum-Tode*, [§5.9](../5.%20Expanding%20the%20Field/5.9%20Mortality.md), [§5.9.1](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.1%20The%20Debate), [§5.9.4](../5.%20Expanding%20the%20Field/5.9%20Mortality.md#5.9.4%20Evidence)
 
-Self-Application Fork, [§7.1](../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md)
+[Self-Application Fork](../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md), [§7.1](../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md)
 
 Self-determination theory, [§5.10.4](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.4%20Points%20of%20Contact)
 
@@ -2062,7 +2078,7 @@ Sempiternity, [§11.3.2](../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20M
 
 Sen, Amartya, [§6.1](../6.%20Maximum%20Possibility/6.1%20Rights.md), [§6.5.1](../6.%20Maximum%20Possibility/6.5%20Economy.md#6.5.1%20The%20Debate), [§6.10](../6.%20Maximum%20Possibility/6.10%20Healthcare.md), [§6.15](../6.%20Maximum%20Possibility/6.15%20Implementation.md); *see also* Capabilities approach; Nussbaum
 
-Sexuality, [§5.8](../5.%20Expanding%20the%20Field/5.8%20Sexuality.md)
+[Sexuality](../5.%20Expanding%20the%20Field/5.8%20Sexuality.md), [§5.8](../5.%20Expanding%20the%20Field/5.8%20Sexuality.md)
 
 Shackel, Nicholas, [§10.1.5](../10.%20Rival%20Ultimates/10.1.5%20Cosmological%20Arguments.md)
 
@@ -2162,7 +2178,7 @@ Spinoza, [§2.9](../2.%20The%20Argument/2.9%20Together.md), [§4.1](../4.%20Natu
 
 Spinozist Pantheism, [§10.3.1](../10.%20Rival%20Ultimates/10.3.1%20Spinozist%20Pantheism.md)
 
-Spirituality, [§5.17](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md), [§5.17.1](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.1%20The%20Debate)–[§5.17.5](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.5%20Conclusions)
+[Spirituality](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md), [§5.17](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md), [§5.17.1](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.1%20The%20Debate)–[§5.17.5](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.5%20Conclusions)
 
 *Spiritus*, [§4.8](../4.%20Nature%20Alone/4.8%20Life.md), [§5.17.3](../5.%20Expanding%20the%20Field/5.17%20Spirituality.md#5.17.3%20Predictions)
 
@@ -2208,7 +2224,7 @@ Stump, Eleonore, [§5.11.1](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.
 
 Sublime, [§5.15](../5.%20Expanding%20the%20Field/5.15%20Art.md); *see also* Tragedy (aesthetics); Beauty
 
-Subsistence, [§6](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md); *see also* Substance; Substantiality; Subsistent Grounding
+[Subsistence](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md), [§6](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md); *see also* Substance; Substantiality; Subsistent Grounding
 
 Substance, [§1.3](../1.%20Groundwork/1.3%20Change.md), [§1.4](../1.%20Groundwork/1.4%20Three%20Conditions.md), [§2.5](../2.%20The%20Argument/2.5%20Triconditional%20Necessity.md), [§4.4](../4.%20Nature%20Alone/4.4%20Substance.md), [§4.4.1](../4.%20Nature%20Alone/4.4%20Substance.md#4.4.1%20The%20Debate)–[§4.4.5](../4.%20Nature%20Alone/4.4%20Substance.md#4.4.5%20Conclusions), Glossary Substantiality
 
@@ -2250,7 +2266,7 @@ Tarski, Alfred, [§2.11.1](../2.%20The%20Argument/2.11%20Three%20Logical%20Strat
 
 Taylor, Charles, [§5.10.1](../5.%20Expanding%20the%20Field/5.10%20Meaning.md#5.10.1%20The%20Debate)
 
-Technology, [§5.13](../5.%20Expanding%20the%20Field/5.13%20Technology.md), [§5.13.1](../5.%20Expanding%20the%20Field/5.13%20Technology.md#5.13.1%20The%20Debate)–[§5.13.5](../5.%20Expanding%20the%20Field/5.13%20Technology.md#5.13.5%20Conclusions)
+[Technology](../5.%20Expanding%20the%20Field/5.13%20Technology.md), [§5.13](../5.%20Expanding%20the%20Field/5.13%20Technology.md), [§5.13.1](../5.%20Expanding%20the%20Field/5.13%20Technology.md#5.13.1%20The%20Debate)–[§5.13.5](../5.%20Expanding%20the%20Field/5.13%20Technology.md#5.13.5%20Conclusions)
 
 Tegmark, Max, [§9.8](../9.%20Physics%20and%20Mind/9.8%20The%20Unreasonable%20Effectiveness%20of%20Mathematics.md); [§9.9](../9.%20Physics%20and%20Mind/9.9%20Mathematical%20Universe%20Hypothesis.md); [§9.10](../9.%20Physics%20and%20Mind/9.10%20Structural%20Realism.md)
 
@@ -2288,7 +2304,7 @@ Thomasson, Amie, [§7.1.6](../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%
 
 Three Conceptions of God, Glossary; *see* Classical God; Revised God; Scriptural God; *see also* Maximally Great Being; Perfect-Being Theology
 
-Three-Condition Definability Completeness, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md#beyond-representation-universality-and-definability)
+Three-Condition Definability Completeness, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20Mathematical%20Research%20Program.md#Beyond%20representation%3A%20universality%20and%20definability)
 
 Three Logical Strata, [§2.11](../2.%20The%20Argument/2.11%20Three%20Logical%20Strata.md), [§2.11.1](../2.%20The%20Argument/2.11%20Three%20Logical%20Strata.md#2.11.1%20Three%20Distinct%20Logics)–[§2.11.3](../2.%20The%20Argument/2.11%20Three%20Logical%20Strata.md#2.11.3%20A%20Claim%20About%20Logic%2C%20Not%20in%20It); *see also* Metalogical Position; Stratified Architecture
 
@@ -2340,7 +2356,7 @@ Type, [§4.7](../4.%20Nature%20Alone/4.7%20Cosmic%20History.md), Appendix D, Glo
 
 Unity (divine), [§11.2.2](../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.2%20Unity); *see also* Simplicity (divine)
 
-Universal factorization, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md#beyond-representation-universality-and-definability)
+Universal factorization, [Appendix E](../14.%20Appendices/Appendix%20E%20-%20Mathematical%20Research%20Program.md#Beyond%20representation%3A%20universality%20and%20definability)
 
 Universal grammar, [§5.12.1](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.1%20The%20Debate), [§5.12.4](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.4%20Evidence), [§5.12.5](../5.%20Expanding%20the%20Field/5.12%20Language.md#5.12.5%20Conclusions)
 
@@ -2389,6 +2405,8 @@ Virtue ethics, [§5.14.1](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.1
 Vitalism, [§4.8](../4.%20Nature%20Alone/4.8%20Life.md), [§4.8.1](../4.%20Nature%20Alone/4.8%20Life.md#4.8.1%20The%20Debate), [§5.2](../5.%20Expanding%20the%20Field/5.2%20Drive.md), [§5.2.1](../5.%20Expanding%20the%20Field/5.2%20Drive.md#5.2.1%20The%20Debate), [§5.2.5](../5.%20Expanding%20the%20Field/5.2%20Drive.md#5.2.5%20Conclusions)
 
 Volitional necessity, [§5.11.1](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.1%20The%20Debate), [§5.11.5](../5.%20Expanding%20the%20Field/5.11%20Will.md#5.11.5%20Conclusions)
+
+Voltaire, [§12.5.1](../12.%20Exodus/12.5%20Theodicies.md#12.5.1%20Greatest%20Good)
 
 Vosoughi, S., [§6.4.2](../6.%20Maximum%20Possibility/6.4%20Information.md#6.4.2%20Requirements), [§6.4.4](../6.%20Maximum%20Possibility/6.4%20Information.md#6.4.4%20Evidence), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
 
@@ -2483,4 +2501,4 @@ Zombie (philosophical), [§4.8](../4.%20Nature%20Alone/4.8%20Life.md), [§9.1](.
 Zurek, W. H., [§4.2.4](../4.%20Nature%20Alone/4.2%20Time.md#4.2.4%20Evidence), [§4.7.5](../4.%20Nature%20Alone/4.7%20Cosmic%20History.md#4.7.5%20Conclusions), [Appendix D](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
 
 
-← [Bibliography](Bibliography.md)
+← [Bibliography](Bibliography.md) | [Arguments](../Arguments.md) →

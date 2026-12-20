@@ -8,3 +8,7 @@
 > **Depends on:** [[Reference/Definitions/Drive|IDN 2]] and [[Reference/Definitions/Knowledge|IDN 4]]
 
 Stated at [§5.10 — 5.10 Meaning](../../5.%20Expanding%20the%20Field/5.10%20Meaning.md).
+
+## Glossary
+
+*Identification.* At its minimal first-person level, a subject’s field *weighted* as worth pursuing, protecting, or avoiding: which branches matter and what their loss would take from the subject. Intersubjective meaning adds the ways projects, practices, signs, and lives acquire significance among subjects across time. Where knowledge concerns accuracy, meaning concerns significance and direction. Established in [[5.10 Meaning|§5.10]].

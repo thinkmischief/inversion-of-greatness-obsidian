@@ -1,0 +1,1 @@
+**Veridical** · *Concept.* Presenting something really there, rather than manufacturing it. The contrast is with illusion, simulation, or a wholly mental episode, not with error in general ([[3.3 Time, Space, and Substance - No Structureless Way Out#3.3.1 Saying No Takes Structure|§3.3.1]]).

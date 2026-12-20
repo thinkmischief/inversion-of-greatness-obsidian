@@ -1,5 +1,5 @@
 > [!disjunction]
-> **Eternal life owes its all-at-once** · *Disjunction*
+> **A timeless life must say what living all at once means** · *Disjunction*
 >
 > The Boethian formula keeps *life* inside it. Read as modifying an extent, it has nothing left to modify once every dimension for tracking extent is withdrawn; read as a *sui generis* mode, it owes the positive content its *at* carries. Relational predicates (knowing creatures, acting in history, answering prayer, holding in being from moment to moment) still need ordered asymmetry: *simultaneous with* is a relation, and the B-theory’s tenseless before-and-after relations remain T rather than escaping it.
 >
@@ -12,4 +12,4 @@
 >
 > **Depends on:** [[Reference/Results/Change requires time, space, and substance|THM 4]]; [[Reference/Results/No unconditioned ground|THM 20]]
 
-Stated at [§11.3.2 — 11.3.2 Eternity](../../11.%20Reclaiming%20Greatness/11.3.2%20Eternity.md).
+Stated at [§11.3.2 — 11.3.2 Eternity](../../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.2%20Eternity).

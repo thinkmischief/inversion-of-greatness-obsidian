@@ -4,12 +4,12 @@
 > Why was revelation delivered this way?
 >
 > - **If the governing end is immediate reach,** a first-century manuscript culture wasn’t the available maximum.
-> - **If it is historical embodiment or communal participation,** access arrives at the speed of history and tracks birthplace and era—already what human testimony predicts. Covenant, incarnation, community, or noncoercive transmission may justify a slower human channel, but no account shows need or receptivity tracking birthplace and era, and none makes the resulting distribution answer to anything about the people it reaches ([[A reply that fits every outcome explains none|The Explanatory Burden]]; [[The Uniform Requirement Problem]], [[12.3.6 Divine Hiddenness|§12.3.6]]).
+> - **If it is historical embodiment or communal participation,** access arrives at the speed of history and tracks birthplace and era—already what human testimony predicts. Covenant, incarnation, community, or noncoercive transmission may justify a slower human channel, but no account shows need or receptivity tracking birthplace and era, and none makes the resulting distribution answer to anything about the people it reaches ([[A reply that fits every outcome explains none|The Explanatory Burden]]; [[The Uniform Requirement Problem]], [[12.3 Divine Authority#12.3.6 Divine Hiddenness|§12.3.6]]).
 > - **If it is an alternative route for the unreached,** the access problem recedes, but explicit reception isn’t a universal condition on the creature.
-> - **If explicit reception is necessary,** the distribution mechanism bears the resulting exclusion, which is the burden of [[A saving message must pass four tests|The Four Insufficiencies]] ([[12.3.8 The Four Insufficiencies|§12.3.8]]).
+> - **If explicit reception is necessary,** the distribution mechanism bears the resulting exclusion, which is the burden of [[A saving message must pass four tests|The Four Insufficiencies]] ([[12.3 Divine Authority#12.3.8 The Four Insufficiencies|§12.3.8]]).
 >
 > Revelation isn’t shown impossible. One thing does follow: no delivery advantage can be kept without the corresponding loss.
 >
 > **Depends on:** [[Reference/Results/A doctrine of salvation must say what saves, how, and whom|DGN 22]]
 
-Stated at [§12.3.4 — 12.3.4 Scripture](../../12.%20Exodus/12.3.4%20Scripture.md).
+Stated at [§12.3.4 — 12.3.4 Scripture](../../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.4%20Scripture).

@@ -12,4 +12,4 @@
 >
 > **Feeds into:** [[Reference/Results/The Victimless-Agency Dilemma|DSJ 109]]; [[Reference/Results/A duty-bearer need not have designed the harm|PRO 125]]
 
-Stated at [§12.1.4 — 12.1.4 The Fall](../../12.%20Exodus/12.1.4%20The%20Fall.md).
+Stated at [§12.1.4 — 12.1.4 The Fall](../../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.4%20The%20Fall).

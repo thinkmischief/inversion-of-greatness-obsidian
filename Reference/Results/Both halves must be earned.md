@@ -5,6 +5,6 @@
 >
 > *Scope.* The proposition does not deny that an asymmetry may hold, or that a tradition may have principled grounds for predicting resistance to its teachings. It fixes what the second half requires.
 >
-> **Depends on:** the conditional-independence and denominator requirements established in [[10.1.16 Religious Experience and Miracles|§10.1.16]]; [[Reference/Results/Beating each rival is not beating them all|PRO 110]] 
+> **Depends on:** the conditional-independence and denominator requirements established in [[10.1.16 Religious Experience and Miracles|§10.1.16]]; [[Reference/Results/Beating each rival is not beating them all|PRO 110]]
 
 Stated at [§10.1.16 — 10.1.16 Religious Experience and Miracles](../../10.%20Rival%20Ultimates/10.1.16%20Religious%20Experience%20and%20Miracles.md).

@@ -1,1 +1,1 @@
-**Aseity** · *Definition.* The property of being uncaused, ungrounded, and self-sufficient. A deity inside time, space, and substance loses classical aseity, the kind that stands outside them, and can’t ground them; it may still be called uncaused within Nature.
+**Aseity** · *Concept.* The property of being uncaused, ungrounded, and self-sufficient. A deity inside time, space, and substance loses classical aseity, the kind that stands outside them, and can’t ground them; it may still be called uncaused within Nature.

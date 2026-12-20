@@ -15,4 +15,4 @@
 >
 > An unspecified greater good explains no suffering. Once the comparison rule, distribution rule, side constraints, and suffering–good relation are supplied, the defense is answerable to its own least-harm and recipient conditions; those specifications are the argument, not details that may remain indefinitely unstated.
 
-Stated at [§12.5.1 — 12.5.1 Greatest Good](../../12.%20Exodus/12.5.1%20Greatest%20Good.md).
+Stated at [§12.5.1 — 12.5.1 Greatest Good](../../12.%20Exodus/12.5%20Theodicies.md#12.5.1%20Greatest%20Good).

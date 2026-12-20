@@ -7,4 +7,4 @@
 >
 > **Depends on:** [[Reference/Results/Every real transformation has order, difference, and bearing|THM 29]], [[Reference/Results/Change needs time, space, and substance in any physical theory|PRO 2]], and the theorem that [[Reference/Results/Concrete work incurs the conditions|THM 5]]
 
-Stated at [§8.2.3 — 8.2.3 Information-Theoretic Foundationalism](../../8.%20Metaphysics/8.2.3%20Information-Theoretic%20Foundationalism.md).
+Stated at [§8.2.3 — 8.2.3 Information-Theoretic Foundationalism](../../8.%20Metaphysics/8.2%20Contingency,%20Necessity,%20and%20Nothingness.md#8.2.3%20Information-Theoretic%20Foundationalism).

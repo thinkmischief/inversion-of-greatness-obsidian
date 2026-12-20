@@ -8,4 +8,4 @@
 >
 > **Depends on:** [[Reference/Results/Each condition brings the other two|THM 12]]
 
-Stated at [§3.2.2 — No Bare Possibilities](../../3.%20Convergence/3.2%20Triconditional%20Necessity%20-%20All%20the%20Way%20Down.md#3.2.2%20No%20Bare%20Possibilities).
+Stated at [§3.2.2 — No Bare Possibilities](../../3.%20Convergence/3.2%20Time,%20Space,%20and%20Substance%20-%20All%20the%20Way%20Down.md#3.2.2%20No%20Bare%20Possibilities).

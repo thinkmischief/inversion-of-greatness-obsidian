@@ -8,3 +8,7 @@
 > **Depends on:** [[Reference/Results/Open options weighted by stakes exert pressure|PRO 18]] ([[5. Expanding the Field|Chapter 5]]), [[Reference/Definitions/Life|DEF 18]], and [[Reference/Definitions/Consciousness|IDN 1]] for the proposed interior identification
 
 Stated at [§5.2 — 5.2 Drive](../../5.%20Expanding%20the%20Field/5.2%20Drive.md).
+
+## Glossary
+
+*Identification.* The proposal that the felt orientations of a conscious subject (attraction, aversion, urgency) are the first-person aspect of the organism’s integrated regulation, before they differentiate into specific object-directed feelings. In their active phases, living closures maintain some conditions, approach or preserve some exchanges, and counter others; a dormant phase can bear that direction in its retained organization without presently exercising it. Established in [[5.2 Drive|§5.2]].

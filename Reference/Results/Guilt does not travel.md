@@ -7,4 +7,4 @@
 >
 > **Depends on:** the distinction between culpability and consequence, the agent-indexing criterion examined here, and the retained scriptural commitments (Ezek 18:20; Qur’an 17:15 for the Islamic comparison).
 
-Stated at [§12.1.6 — 12.1.6 Inherited Guilt](../../12.%20Exodus/12.1.6%20Inherited%20Guilt.md).
+Stated at [§12.1.6 — 12.1.6 Inherited Guilt](../../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.6%20Inherited%20Guilt).

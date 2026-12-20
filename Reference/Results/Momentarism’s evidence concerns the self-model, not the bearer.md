@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Substance is a role, not a kind of stuff|PRO 9]]
 
-Stated at [§8.3.2 — 8.3.2 Stage Theory](../../8.%20Metaphysics/8.3.2%20Stage%20Theory.md).
+Stated at [§8.3.2 — 8.3.2 Stage Theory](../../8.%20Metaphysics/8.3%20Objects,%20Parts,%20and%20Identity.md#8.3.2%20Stage%20Theory).

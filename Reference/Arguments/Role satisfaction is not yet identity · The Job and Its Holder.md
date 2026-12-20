@@ -2,13 +2,13 @@
 > **Role satisfaction is not yet identity** · *The Job and Its Holder*
 >
 > 1. “Reality” functions as a definite structural description: the whole that anything is part of ([[1.1 Reality|§1.1]]).
-> 1. **“Nature” here names that same totality under its positive structural description.** At this stage, “Nature” names that totality insofar as it is constituted by the positive T/S/Φ structure; it must not be confused with the abstract role-list alone ([[1.4 Three Conditions|§1.4]]).
-> 1. **Reality keeps that structure under every modal evaluation.** *(Canonical field result.)* Under every modal evaluation, Reality retains its T/S/Φ constitution ([[2.5 Triconditional Necessity|§2.5]]).
-> 1. **Satisfying a role necessarily doesn’t by itself make the role-term and the bearer the same thing.** Necessary satisfaction of a role doesn’t by itself entail that the role-term, the role-list, and the bearer co-refer.
+> 1. **“Nature” here names that same totality by its positive structure**, as constituted by T, S, and Φ. It doesn’t name the abstract role-list alone ([[1.4 Three Conditions|§1.4]]).
+> 1. **Reality keeps that structure under every modal evaluation** ([[2.5 Triconditional Necessity|§2.5]]).
+> 1. **Necessarily filling a role isn’t yet being identical with it.** The role-term, the role-list, and the bearer may still fail to co-refer.
 > 1. Maximality fixes the totality that “Reality” names. Every real thing belongs to it.
-> 1. The argument in [[2.8 Reality–Nature Identity|§2.8]] shows why that totality is Nature. Concrete things are determinate ways the three conditions operate. Abstract things are abstractions of those operations or of what Nature makes possible, insofar as they are real. The individuation argument rules out a further concrete item with no structural difference to distinguish it ([[3. Convergence/3.4 Reality–Nature Identity - Nothing Left Over#3.4.1 No Outside|§3.4.1]], [[3. Convergence/3.4 Reality–Nature Identity - Nothing Left Over#3.4.3 No Residue|§3.4.3]]). With those routes closed, “Reality” and “Nature” pick out the same totality.
-> 1. **∴ The identity is carried by the field theorem, not by role semantics alone.** R = N is carried by the canonical field theorem plus maximality and no-surplus, not by role semantics or Chapter 3’s order, difference, and bearing alone.
+> 1. The argument in [[2.8 Reality–Nature Identity|§2.8]] shows why that totality is Nature. Concrete things are determinate ways the three conditions operate. Abstract things are abstractions of those operations or of what Nature makes possible, insofar as they are real. The individuation argument rules out a further concrete item with no structural difference to distinguish it ([[3.4 Reality Is Nature - Nothing Left Over#3.4.1 No Outside|§3.4.1]], [[3.4 Reality Is Nature - Nothing Left Over#3.4.3 No Residue|§3.4.3]]). With those routes closed, “Reality” and “Nature” pick out the same totality.
+> 1. **∴ The identity of Reality and Nature (R = N) rests on the field theorem with maximality and no-surplus**, not on role semantics or Chapter 3’s order, difference, and bearing alone.
 >
 > **Depends on:** [[Reference/Results/Reality is Nature|THM 17]]; [[Reference/Results/What tells things apart is structure|THM 7]]
 
-Stated at [§3.4.2 — Role Is Not Yet Identity](../../3.%20Convergence/3.4%20Reality%E2%80%93Nature%20Identity%20-%20Nothing%20Left%20Over.md#3.4.2%20Role%20Is%20Not%20Yet%20Identity).
+Stated at [§3.4.2 — Role Is Not Yet Identity](../../3.%20Convergence/3.4%20Reality%20Is%20Nature%20-%20Nothing%20Left%20Over.md#3.4.2%20Role%20Is%20Not%20Yet%20Identity).

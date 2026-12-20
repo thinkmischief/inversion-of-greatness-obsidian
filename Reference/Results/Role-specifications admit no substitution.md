@@ -7,4 +7,4 @@
 >
 > **Depends on:** [[Reference/Results/Possible change and the three conditions are one fact|THM 11]]; [[Reference/Results/Necessary co-extension is uninformative|PRI 3]]; [[Reference/Results/Describing a thing’s conditions describes its essence|DSL 4]]; [[Reference/Results/Change needs time, space, and substance in any physical theory|PRO 2]]
 
-Stated at [§7.1.3 — 7.1.3 Quinean Modal Skepticism](../../7.%20Modality/7.1.3%20Quinean%20Modal%20Skepticism.md).
+Stated at [§7.1.3 — 7.1.3 Quinean Modal Skepticism](../../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md#7.1.3%20Quinean%20Modal%20Skepticism).

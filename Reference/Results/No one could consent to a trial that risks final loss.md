@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Captivity rules out consent|PRO 126]]
 
-Stated at [§12.6.1 — 12.6.1 The Greatest Loophole](../../12.%20Exodus/12.6.1%20The%20Greatest%20Loophole.md).
+Stated at [§12.6.1 — 12.6.1 The Greatest Loophole](../../12.%20Exodus/12.6%20The%20Passover%20of%20Christ.md#12.6.1%20The%20Greatest%20Loophole).

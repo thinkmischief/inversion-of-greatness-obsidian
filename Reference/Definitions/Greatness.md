@@ -1,9 +1,15 @@
 > [!definition]
 > **Greatness** · *Definition*
 >
-> Excellence or superiority in a specified respect. Two broad uses matter here. **Metaphysical ultimacy** concerns necessity, self-subsistence, and exhaustive modal scope. **Evaluative excellence** concerns the quality of powers, their exercise, and the conditions and outcomes they sustain. The former does not confer the latter. Three questions stay separate: what a subject can do, what it actually does, and whether that benefits anyone.
+> Greatness is excellence or superiority in a particular respect.
 >
-> Great-making properties such as knowledge, power, goodness, presence, and life admit of more and less, so one subsistence may stand higher on a given property than another, a subsistence being something that exists in its own right. A *maximum possible* degree is the most of a property that could actually be held, whether by one individual or by a subsistent collective; it is not an absolute stipulated in advance. The tradition calls *maximal greatness* the ceiling at which every property reaches the greatest degree compatible with the others.
+> **Metaphysical ultimacy** concerns necessity, self-subsistence, and exhaustive modal scope. **Evaluative excellence** concerns the quality of a subject’s powers, how it exercises them, and the conditions and outcomes it sustains. Metaphysical ultimacy does not confer evaluative excellence.
+>
+> What can the subject do? What does it do? Does anyone benefit from what it does?
+>
+> A *subsistence* is something that exists in its own right. One subsistence may exceed another in knowledge, power, goodness, presence, or life. Each of these great-making properties admits of degrees.
+>
+> The *maximum possible* degree of a property is the highest an individual or a subsistent collective could actually possess. We cannot stipulate that limit in advance. In perfect-being theology, *maximal greatness* is the state in which every great-making property reaches the highest degree compatible with all the others.
 
 Stated at [§11.1 — 11.1 Greatness](../../11.%20Reclaiming%20Greatness/11.1%20Greatness.md).
 

@@ -9,7 +9,7 @@
 >
 > *Scope.* The invariance is not uniform across the three conditions. Temporality and spatiality are framework-invariant without qualification, holding under Humean and non-Humean specifications alike, since even bare regularity requires distinguishable states in succession, and the Humean mosaic is itself a spatiotemporal arrangement of local matters of fact.
 >
-> Substantiality is framework-invariant at the bearing role (even Humean regularities are regularities *of* states of something), but the further strengthening to causal transmission is conditional, since it concerns what fills the role; a Humean may reject that strengthening, and the rejection unseats neither the bearing role nor the theorem.
+> Substantiality is framework-invariant at the bearing role (even Humean regularities are regularities *of* states of something), but the further strengthening to causal transmission is conditional, since it concerns what fills the role. A Humean may reject that strengthening, and the rejection unseats neither the bearing role nor the theorem.
 >
 > **Depends on:** [[Reference/Results/Change requires time, space, and substance|THM 4]]
 

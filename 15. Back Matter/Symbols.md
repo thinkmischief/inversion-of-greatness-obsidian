@@ -4,7 +4,7 @@ Each symbol is defined in full where it’s introduced; the italic tag at the en
 
 ## Logical and modal notation
 
-Each symbol below says what it means, how to read it aloud, and shows it at work. $P$ and $Q$ stand for any claims, such as *the coin lands heads* or *the chest holds gold*.
+Each entry below gives what its symbol means, how to read it aloud, and shows it at work. $P$ and $Q$ stand for any claims, such as *the coin lands heads* or *the chest holds gold*.
 
 **$\neg$** · *Not (negation)* · $\neg P$ is true exactly when $P$ is false. Read it *not P*. If $P$ is *the coin lands heads*, then $\neg P$ is *the coin doesn’t land heads*.
 
@@ -12,17 +12,17 @@ Each symbol below says what it means, how to read it aloud, and shows it at work
 
 **$\lor$** · *Or (disjunction)* · $P \lor Q$ is true when at least one of $P$ and $Q$ is true, and also when both are. Read it *P or Q*. *The coin lands heads* $\lor$ *the coin lands tails* is true on every flip.
 
-**$\to$** · *If … then (conditional)* · $P \to Q$ says that whenever $P$ is true, $Q$ is true too. It is false only when $P$ is true and $Q$ is false. Read it *if P, then Q*. *Socrates is a bachelor* $\to$ *Socrates is unmarried*. It doesn’t say that $P$ causes $Q$, and when $P$ is false the conditional counts as true.
+**$\to$** · *If … then (conditional)* · $P \to Q$ means that whenever $P$ is true, $Q$ is true too. It is false only when $P$ is true and $Q$ is false. Read it *if P, then Q*. *Socrates is a bachelor* $\to$ *Socrates is unmarried*. It doesn’t mean that $P$ causes $Q$, and when $P$ is false the conditional counts as true.
 
 **$\leftrightarrow$** · *If and only if (biconditional)* · $P \leftrightarrow Q$ is true when $P$ and $Q$ are both true or both false: each one brings the other. Read it *P if and only if Q*. For a two-sided coin, *it lands heads* $\leftrightarrow$ *it doesn’t land tails*.
 
-**$\forall$** · *For every (universal quantifier)* · $\forall x$ says that what follows holds of everything $x$ could stand for. Read it *for every x*. $\forall x(\operatorname{Bachelor}(x) \to \operatorname{Unmarried}(x))$ says that every bachelor is unmarried.
+**$\forall$** · *For every (universal quantifier)* · $\forall x$ means that what follows holds of everything $x$ could stand for. Read it *for every x*. $\forall x(\operatorname{Bachelor}(x) \to \operatorname{Unmarried}(x))$: every bachelor is unmarried.
 
-**$\exists$** · *There is (existential quantifier)* · $\exists x$ says that at least one thing fits what follows. Read it *there is an x such that*. $\exists x\,\operatorname{Chest}(x)$ says that at least one chest exists.
+**$\exists$** · *There is (existential quantifier)* · $\exists x$ means that at least one thing fits what follows. Read it *there is an x such that*. $\exists x\,\operatorname{Chest}(x)$: at least one chest exists.
 
-**$\Box$** · *Necessarily (necessity)* · $\Box P$ says that $P$ couldn’t have failed: it holds in every configuration Reality permits. Read it *necessarily P*. $\Box(P \lor \neg P)$: necessarily, the coin either lands heads or doesn’t. Formally, $\Box P$ means Reality lacks the capacity for $P$’s failure. *First use: [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md).*
+**$\Box$** · *Necessarily (necessity)* · $\Box P$ is true when $P$ couldn’t have failed: it holds in every configuration Reality permits. Read it *necessarily P*. $\Box(P \lor \neg P)$: necessarily, the coin either lands heads or doesn’t. Formally, $\Box P$ means Reality lacks the capacity for $P$’s failure. *First use: [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md).*
 
-**$\Diamond$** · *Possibly (possibility)* · $\Diamond P$ says that $P$ could be the case: it holds in at least one configuration Reality permits. Read it *possibly P*. $\Diamond$ *a chest of gold lies buried in Central Park*. The two symbols mirror each other: $\Box P$ says the same as $\neg\Diamond\neg P$, *it can’t be that P fails*. Formally, $\Diamond P$ means Reality has the capacity for $P$. *First use: [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md).*
+**$\Diamond$** · *Possibly (possibility)* · $\Diamond P$ is true when $P$ could be the case: it holds in at least one configuration Reality permits. Read it *possibly P*. $\Diamond$ *a chest of gold lies buried in Central Park*. The two symbols mirror each other: $\Box P$ means the same as $\neg\Diamond\neg P$, *it can’t be that P fails*. Formally, $\Diamond P$ means Reality has the capacity for $P$. *First use: [§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md).*
 
 **$\top$** · *Truth (verum)* · Stands for any claim that can’t be false, such as $P \lor \neg P$. The book uses it to show that the possible side is never empty: at least one claim, $\top$, is possible. Not the condition $\mathrm{T}$ or the system $\mathbf{T}$. *First use: [§2.1.3](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.3%20The%20Room%2C%20Not%20What%20Fills%20It).*
 
@@ -30,17 +30,17 @@ Each symbol below says what it means, how to read it aloud, and shows it at work
 
 **$\therefore$** · *Therefore* · Marks the conclusion of an argument. *Every bachelor is unmarried. Socrates is a bachelor.* $\therefore$ *Socrates is unmarried.* The book keeps it for the conclusion lines of formal arguments.
 
-**$=_{\mathrm{df}}$** · *Defined as* · Introduces a definition: the left side is a new name for what the right side says. Read it *is defined as*. $\operatorname{Concrete}(x) =_{\mathrm{df}} \mathrm{T}(x) \land \mathrm{S}(x) \land \Phi(x)$: to be concrete is, by definition, to stand in time, space, and substance.
+**$=_{\mathrm{df}}$** · *Defined as* · Introduces a definition: the left side is a new name for the right side. Read it *is defined as*. Reality’s range $=_{\mathrm{df}} \{P \mid \Diamond P\}$: the range is, by definition, every $P$ that is possible.
 
-**$\equiv$** · *Logically equivalent* · $P \equiv Q$ says that $P$ and $Q$ always come out true or false together, so either can replace the other. $\Box P \equiv \neg\Diamond\neg P$: *necessarily P* and *it can’t be that P fails* are two ways of saying the same thing. Unlike $=_{\mathrm{df}}$, it introduces no definition. *First use: [Appendix A](../14.%20Appendices/Appendix%20A%20-%20Modal%20Logic%20Primer.md).*
+**$\equiv$** · *Logically equivalent* · $P \equiv Q$ means that $P$ and $Q$ always come out true or false together, so either can replace the other. $\Box P \equiv \neg\Diamond\neg P$: *necessarily P* and *it can’t be that P fails* are two ways of saying the same thing. Unlike $=_{\mathrm{df}}$, it introduces no definition. *First use: [Appendix A](../14.%20Appendices/Appendix%20A%20-%20Modal%20Logic%20Primer.md).*
 
-**$\models$** · *Semantic consequence* · $M\models Q$ says that every admissible realization of the profile $M$ satisfies $Q$: anything that fits the pattern $M$ also makes $Q$ true. If $M$ is *a two-sided coin*, then $M \models$ *each flip lands on one side*. Here $M$ names a profile, a class of structures fixed by its elements and relations, so the sign is used for consequence over that class, as in $T\models Q$ for a theory, not for satisfaction by one model. It is not a further modal operator. *First use: [§3.5](../3.%20Convergence/3.5%20What%20Math%20and%20Physics%20Confirm.md).*
+**$\models$** · *Semantic consequence* · $M\models Q$ means that every admissible realization of the profile $M$ satisfies $Q$: anything that fits the pattern $M$ also makes $Q$ true. If $M$ is *a two-sided coin*, then $M \models$ *each flip lands on one side*. Here $M$ names a profile, a class of structures fixed by its elements and relations, so the sign is used for consequence over that class, as in $T\models Q$ for a theory, not for satisfaction by one model. It is not a further modal operator. *First use: [§3.5](../3.%20Convergence/3.5%20What%20Math%20and%20Physics%20Confirm.md).*
 
-**$\neq$** · *Is not (non-identity)* · $x \neq y$ says $x$ and $y$ are two, not one. Read it *x is not y*. *Here* $\neq$ *there* states one fact: the two places are different. *First use: [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md).*
+**$\neq$** · *Is not (non-identity)* · $x \neq y$ means $x$ and $y$ are two, not one. Read it *x is not y*. *Here* $\neq$ *there*: the two places are different. *First use: [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md).*
 
-**$\notin$** · *Is not a member of* · $x \notin A$ says $x$ is not among the members of $A$. Read it *x is not in A*. *First use: [§3.2](../3.%20Convergence/3.2%20Time%2C%20Space%2C%20and%20Substance%20-%20All%20the%20Way%20Down.md).*
+**$\notin$** · *Is not a member of* · $x \notin A$ means $x$ is not among the members of $A$. Read it *x is not in A*. *First use: [§3.2](../3.%20Convergence/3.2%20Time%2C%20Space%2C%20and%20Substance%20-%20All%20the%20Way%20Down.md).*
 
-**$\vdash$** · *Yields (derivation)* · $P \vdash Q$ says $Q$ follows from $P$ by the book's rules. Read it *P yields Q*. $\Box(\mathrm{T} \land \mathrm{S} \land \Phi) \vdash \Box\Diamond\mathrm{C}$: the necessity of the conditions yields the necessary possibility of change. *First use: [§3.6](../3.%20Convergence/3.6%20What%20the%20Convergence%20Shows.md).*
+**$\vdash$** · *Yields (derivation)* · $P \vdash Q$ means $Q$ follows from $P$ by the book’s rules. Read it *P yields Q*. $\Box(\mathrm{T} \land \mathrm{S} \land \Phi) \vdash \Box\Diamond\mathrm{C}$: the necessity of the conditions yields the necessary possibility of change. *First use: [§3.6](../3.%20Convergence/3.6%20What%20the%20Convergence%20Shows.md).*
 
 **$\blacksquare$** · *End of proof* · Marks the point where a proof is complete. *First use: [§10.4](../10.%20Rival%20Ultimates/10.4%20What%20the%20Rivals%20Carried.md).*
 
@@ -80,9 +80,9 @@ Related structural vocabularies are used at different levels of resolution. The 
 
 **$\Phi$** · *Substantiality* · The condition of Reality’s modal constitution that permits bearing across transition and precludes unborne exchange. Its necessity, $\Box\Phi$, is earned in [§2.5](../2.%20The%20Argument/2.5%20Triconditional%20Necessity.md). Because the glyph is stipulated, the chapters avoid lowercase Greek for schematic formulas: propositions are $\mathrm{P}$ and $\mathrm{Q}$, so that $\varphi$ is never set beside $\Phi$ where only case would tell them apart. Unlike $\mathrm{T}$ and $\mathrm{S}$, the glyph is stipulated rather than mnemonic: it was fixed when the condition was named *Physicality* and is retained across the rename so that every formula in print keeps its reference. *First use: [§1.4](../1.%20Groundwork/1.4%20Three%20Conditions.md).*
 
-**$\mathrm{T}(x),\ \mathrm{S}(x),\ \Phi(x)$** · *Predicate form* · Applied to an individual $x$, each says that $x$ instantiates the corresponding condition.
+**$\mathrm{T}(x),\ \mathrm{S}(x),\ \Phi(x)$** · *Predicate form* · Applied to an individual $x$, each means that $x$ instantiates the corresponding condition.
 
-**$\operatorname{Concrete}(x)$** · *Existence predicate* · $\operatorname{Concrete}(x) =_{\mathrm{df}} \mathrm{T}(x) \land \mathrm{S}(x) \land \Phi(x)$. To exist is to instantiate all three conditions; *concrete* marks no second kind of existence. This replaces the private notation $\operatorname{Exists}^{\mathrm{c}}(x)$: the superscript $\mathrm{c}$ was a local qualifier, not a standard operator. Quantification over numbers, sets, and propositions is read as talk about structure, not about further existents, and isn’t represented by this predicate. *First use: [§1.5](../1.%20Groundwork/1.5%20Being.md).*
+**$\operatorname{Concrete}(x)$** · *Existence predicate* · $\operatorname{Concrete}(x)$ means that $x$ can make or undergo a real change. Chapter 2 derives $\operatorname{Concrete}(x) \to \mathrm{T}(x) \land \mathrm{S}(x) \land \Phi(x)$ ([§2.4.7](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.7%20Doing%20Anything%20Brings%20All%20Three)); *concrete* marks no second kind of existence ([§2.8.2](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.2%20Existence%20Has%20One%20Sense)). This replaces the private notation $\operatorname{Exists}^{\mathrm{c}}(x)$: the superscript $\mathrm{c}$ was a local qualifier, not a standard operator. Quantification over numbers, sets, and propositions is read as talk about structure, not about further existents, and isn’t represented by this predicate. *First use: [§1.5](../1.%20Groundwork/1.5%20Being.md).*
 
 ### Order, difference, and bearing
 
@@ -112,7 +112,7 @@ Chapter 3 introduces $\mathrm{O}$, $\mathrm{D}$, and $\mathrm{B}$ together ([§3
 
 **$\mathrm{Div}$** · *Divergence proposition* · Some separated physical trajectories increase their separation. Paired with $\mathrm{Con}$ in the Bidirectional Modal Capacity theorem: $\Box\Diamond\mathrm{Con} \land \Box\Diamond\mathrm{Div}$. *First use: [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
 
-**$\mathrm{Con}^{>}_U,\ \mathrm{Div}^{>}_U$** · *Totality-scale dominance propositions* · $\mathrm{Con}^{>}_U$ says convergence dominates expansion at the scale of the total universe; $\mathrm{Div}^{>}_U$ says expansion dominates convergence there. The superscript marks dominance and the subscript marks totality scale. In Dominance-Scale Bidirectional Capacity, the conditional witness to the contraction before the bounce and observed expansion yield $\Box\Diamond\mathrm{Con}^{>}_U\land\Box\Diamond\mathrm{Div}^{>}_U$. Neither proposition is interchangeable with the minimal local $\mathrm{Con}$ or $\mathrm{Div}$. *First use: [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions).*
+**$\mathrm{Con}^{>}_U,\ \mathrm{Div}^{>}_U$** · *Totality-scale dominance propositions* · $\mathrm{Con}^{>}_U$ means convergence dominates expansion at the scale of the total universe; $\mathrm{Div}^{>}_U$ means expansion dominates convergence there. The superscript marks dominance and the subscript marks totality scale. In Dominance-Scale Bidirectional Capacity, the conditional witness to the contraction before the bounce and observed expansion yield $\Box\Diamond\mathrm{Con}^{>}_U\land\Box\Diamond\mathrm{Div}^{>}_U$. Neither proposition is interchangeable with the minimal local $\mathrm{Con}$ or $\mathrm{Div}$. *First use: [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions).*
 
 **$H(t),\ A(t),\ t_0,\ t_1,\ t_*,\ \varepsilon$** · *Dominance-crossing notation* · $H(t)$ is the totality-scale expansion rate: positive in expansion, zero at turnaround, and negative in contraction. $A(t)=-\dot H(t)$ is its net contraction-directed change, not gravity alone. In Integrated Dominance Crossing, $t_0$ begins the evaluated expansion interval, $t_1$ is a finite point by which integrated reduction exceeds $H(t_0)$, and $t_*$ is the intervening zero-crossing. A persistent positive lower bound $A\geq\varepsilon>0$ is a stronger sufficient condition. *First use: [§4.6.5](../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions).*
 
@@ -120,7 +120,7 @@ Chapter 3 introduces $\mathrm{O}$, $\mathrm{D}$, and $\mathrm{B}$ together ([§3
 
 These forms have a stable, readable job within the indicated argument but aren’t book-wide metaphysical constants.
 
-**$\operatorname{Acc}(x,y)$, $\operatorname{Reach}(x,P)$** · *Accessibility relation; reachability predicate* · In the locally introduced rival semantics, $\operatorname{Acc}(x,y)$ says that $y$ is accessible from $x$, and $\operatorname{Reach}(x,P) =_{\mathrm{df}} \exists y(\operatorname{Acc}(x,y) \land P(y))$. These are readable names for the rival apparatus; neither belongs to the capacity-based ground of modality. *First use: [§2.1.4](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.4%20Why%20Real%20Possibility%20Can%E2%80%99t%20Change).*
+**$\operatorname{Acc}(x,y)$, $\operatorname{Reach}(x,P)$** · *Accessibility relation; reachability predicate* · In Kripke semantics, R often stands for the accessibility relation. Here R stands for Reality, so we use Acc for accessibility. In the locally introduced rival semantics, $\operatorname{Acc}(x,y)$ means that $y$ is accessible from $x$, and $\operatorname{Reach}(x,P) =_{\mathrm{df}} \exists y(\operatorname{Acc}(x,y) \land P(y))$. These are readable names for the rival apparatus; neither belongs to the capacity-based ground of modality. *First use: [§2.1.4](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.4%20Why%20Real%20Possibility%20Can%E2%80%99t%20Change).*
 
 **$\mathrm{SC}$** · *Square-circle proposition* · Two complete, incompatible configurations at one position in the same respect ([§2.4.5](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.5%20Possible%20Change%20Needs%20All%20Three)); its familiar metric instance, used in [§2.1.5](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.5%20Necessary%20Possibility), is one figure square and circular in the same respect at the same boundary. Its invariant exclusion, $\neg\Diamond\mathrm{SC} \to \Box\neg\Diamond\mathrm{SC}$, supplies the spatial example of the negative modal arm. *First use: [§2.1.5](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.5%20Necessary%20Possibility).*
 
@@ -172,17 +172,17 @@ These symbols retain established meanings within the indicated technical example
 
 **$M_{\mathrm{SR}}, E, E_0, p, m, c$** · *Special-relativistic example* · $M_{\mathrm{SR}}$ is the locally specified special-relativistic profile; $E$ is energy, $E_0$ rest energy, $p$ momentum, $m$ invariant mass, and $c$ invariant speed in $E^2=p^2c^2+m^2c^4$. The roman subscript is a descriptive abbreviation; the physical symbols retain their standard meanings. *First use: [§3.5](../3.%20Convergence/3.5%20What%20Math%20and%20Physics%20Confirm.md).*
 
-**$\infty$** · *Infinity* · Without end. $[t_0, \infty)$ is a stretch of time from $t_0$ onward with no last moment; $|\mathcal{P}| < \infty$ says a set has finitely many members. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
+**$\infty$** · *Infinity* · Without end. $[t_0, \infty)$ is a stretch of time from $t_0$ onward with no last moment; $|\mathcal{P}| < \infty$ means a set has finitely many members. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
 
 **$\rho,\ P,\ \pi$** · *Expansion-equation symbols* · In $\dot H = 4\pi G(\rho + P)$, $\rho$ is the total energy density, $P$ the pressure, and $\pi$ the circle constant. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
 
-**$\int_{t_0}^{t_1}$** · *Integral* · The total of a quantity accumulated from $t_0$ to $t_1$. $\int_{t_0}^{t_1} A(t)\,dt > H(t_0)$ says the slowing built up over that stretch exceeds the starting expansion rate. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
+**$\int_{t_0}^{t_1}$** · *Integral* · The total of a quantity accumulated from $t_0$ to $t_1$. $\int_{t_0}^{t_1} A(t)\,dt > H(t_0)$ means the slowing built up over that stretch exceeds the starting expansion rate. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
 
-**$\sigma$** · *Standard deviation (significance)* · How far a measurement sits from a model's prediction, in units of its uncertainty: 3σ is a strong signal, 1.4σ a weak one. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
+**$\sigma$** · *Standard deviation (significance)* · How far a measurement sits from a model’s prediction, in units of its uncertainty: 3σ is a strong signal, 1.4σ a weak one. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
 
 **ΛCDM** · *Standard cosmological model* · The model with a constant dark-energy term (Λ) and cold dark matter. *In [§4.6](../4.%20Nature%20Alone/4.6%20Singularity.md).*
 
-**$\Omega,\ \Omega'$, $\supsetneq$** · *Model expansion* · $\Omega' \supsetneq \Omega$ says the model $\Omega'$ contains everything in $\Omega$ and more. *In [§2.9](../2.%20The%20Argument/2.9%20Together.md).*
+**$\Omega,\ \Omega'$, $\supsetneq$** · *Model expansion* · $\Omega' \supsetneq \Omega$ means the model $\Omega'$ contains everything in $\Omega$ and more. *In [§2.9](../2.%20The%20Argument/2.9%20Together.md).*
 
 **$\Delta$** · *Any theory* · A placeholder for any theory that describes change, in the argument that time, space, and substance hold whatever the framework. *In [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md).*
 

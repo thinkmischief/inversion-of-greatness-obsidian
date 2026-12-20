@@ -1,1 +1,1 @@
-**Mereology** · *Concept.* The study of part–whole relations; *mereological* means concerning parts and wholes. *Mereological nihilism*, the denial that composite objects exist at all, is engaged in [[8.3.4 Mereological Nihilism|§8.3.4]].
+**Mereology** · *Concept.* The study of part–whole relations; *mereological* means concerning parts and wholes. *Mereological nihilism*, the denial that composite objects exist at all, is engaged in [[8.3 Objects, Parts, and Identity#8.3.4 Mereological Nihilism|§8.3.4]].

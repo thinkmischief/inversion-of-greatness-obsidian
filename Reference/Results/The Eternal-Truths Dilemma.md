@@ -8,4 +8,4 @@
 >
 > Neither branch keeps both coherence and full scope.
 
-Stated at [§11.7.1 — 11.7.1 Omnipotence](../../11.%20Reclaiming%20Greatness/11.7.1%20Omnipotence.md).
+Stated at [§11.7.1 — 11.7.1 Omnipotence](../../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.1%20Omnipotence).

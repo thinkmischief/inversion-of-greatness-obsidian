@@ -7,8 +7,8 @@
 >
 > *Scope.* The corollary follows from the account of what an abstractum is in §1.5, by the Abstract Object Fork. **It is no commitment beyond §1.5.** **The exhaustive identity does not rest on it as a separate input**: it rests on the fork and 6a.
 >
-> One refusal still withholds it: it holds that an abstractum exists in its own right outside the conditions. Except in the Gödelian form the Abstract Object Fork’s *Scope* sets apart, that refusal denies the Difference Principle, as premise 4a shows for atemporal candidates and non-spatial minds that differ from structure in nothing, and it leaves □(T ∧ S ∧ Φ) and the placement of every real candidate within Reality’s one modal structure untouched. The engagement with the Platonist rivals ([[8.1.5 Platonism|§8.1.5]]) tests the reading rather than supplying it.
+> One refusal still withholds it: it holds that an abstractum exists in its own right outside the conditions. Except in the Gödelian form the Abstract Object Fork’s *Scope* sets apart, that refusal denies the Difference Principle, as premise 4a shows for atemporal candidates and non-spatial minds that differ from structure in nothing. The refusal also leaves □(T ∧ S ∧ Φ) and the placement of every real candidate within Reality’s one modal structure untouched. The engagement with the Platonist rivals ([[8.1 Time, Change, and the Changeless#8.1.5 Platonism|§8.1.5]]) tests the reading rather than supplying it.
 >
-> **Depends on:** [[Reference/Arguments/No independent abstract realm · The Abstract Object Fork|ARG 16]]; the account of abstracta in [[1.5 Being|§1.5]]
+> **Depends on:** *[[Reference/Arguments/No independent abstract realm · The Abstract Object Fork|ARG 16]]* ([[2.8 Reality–Nature Identity#2.8.1 No Independent Abstract Realm|§2.8.1]]); the account of abstracta in [[1.5 Being|§1.5]]
 
 Stated at [§2.8.1 — No Independent Abstract Realm](../../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.1%20No%20Independent%20Abstract%20Realm).

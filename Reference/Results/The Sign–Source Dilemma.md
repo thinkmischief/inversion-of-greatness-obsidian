@@ -8,4 +8,4 @@
 >
 > A miracle may contribute to a cumulative case. It can’t authenticate a unique source merely by being called miraculous.
 
-Stated at [§12.3.3 — 12.3.3 Miracles](../../12.%20Exodus/12.3.3%20Miracles.md).
+Stated at [§12.3.3 — 12.3.3 Miracles](../../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.3%20Miracles).

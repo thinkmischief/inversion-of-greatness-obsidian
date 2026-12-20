@@ -6,4 +6,4 @@
 >
 > *Scope.* Determination alone supplies difference; temporality and substantiality need the further bridges of [[2.4 What Change Needs|§2.4]]. The neighboring lines supply further partial thin-role support and the absolute-absence backstop; Chapter 2 supplies the bilateral identification with T, S, and Φ and the full theorem for Nature’s three conditions.
 
-Stated at [§3.2.3 — This, Not That](../../3.%20Convergence/3.2%20Triconditional%20Necessity%20-%20All%20the%20Way%20Down.md#3.2.3%20This,%20Not%20That).
+Stated at [§3.2.3 — This, Not That](../../3.%20Convergence/3.2%20Time,%20Space,%20and%20Substance%20-%20All%20the%20Way%20Down.md#3.2.3%20This,%20Not%20That).

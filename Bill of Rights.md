@@ -1,4 +1,4 @@
-# Bill of Rights
+# Rights
 
 1. **Life and liberty.** Everyone has the right to live and direct their own life. Body, medical decisions, intimate life, home, property, and private affairs are protected against arbitrary interference. Everyone may think, believe, speak, gather, and associate freely. What others may do within that protected domain is governed by consent that is informed, voluntary, competent, specific, and revocable, subject to the rights of all within. Saying yes exercises the right rather than giving it up, and anyone may stop at the last moment. Consent changes what a person may choose for themselves, never what they are owed. A person who needs help deciding keeps full standing and is owed support to decide. A freedom that avoidable deprivation puts out of reach is not secured.
 
@@ -20,4 +20,4 @@
 
 10. **A livable future.** Those who come after are owed a world they can live in and take part in. Present use of land, air, and water may not draw down what they will need.
 
-11. **The welfare of animals.** Animals capable of suffering are owed care where we make them dependent and room to move, rest, and live according to their needs. Anyone who imposes suffering for human use bears the burden of justifying it in light of the harm, the necessity, and the alternatives.
+11. **The welfare of animals.** Animals capable of suffering are owed care where we make them dependent and room to move, rest, and live according to their needs. Human use is no excuse for making them suffer when there is another way.

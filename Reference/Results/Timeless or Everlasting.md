@@ -8,4 +8,4 @@
 >
 > The doctrine splits along a structural incompatibility, each branch keeping one half of what the unified doctrine had wanted.
 
-Stated at [§11.3.2 — 11.3.2 Eternity](../../11.%20Reclaiming%20Greatness/11.3.2%20Eternity.md).
+Stated at [§11.3.2 — 11.3.2 Eternity](../../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.2%20Eternity).

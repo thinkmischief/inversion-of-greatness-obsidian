@@ -7,4 +7,4 @@
 >
 > **Depends on:** [[Reference/Results/A reply that fits every outcome explains none|PRI 10]] ([[12. Exodus|Chapter 12]])
 
-Stated at [§12.5.6 — 12.5.6 Evil God Redux](../../12.%20Exodus/12.5.6%20Evil%20God%20Redux.md).
+Stated at [§12.5.6 — 12.5.6 Evil God Redux](../../12.%20Exodus/12.5%20Theodicies.md#12.5.6%20Evil%20God%20Redux).

@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Change needs time, space, and substance in any physical theory|PRO 2]]
 
-Stated at [§7.1.6 — 7.1.6 Metaontological Deflationism](../../7.%20Modality/7.1.6%20Metaontological%20Deflationism.md).
+Stated at [§7.1.6 — 7.1.6 Metaontological Deflationism](../../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md#7.1.6%20Metaontological%20Deflationism).

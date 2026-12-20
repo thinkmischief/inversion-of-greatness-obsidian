@@ -1,5 +1,5 @@
 > [!argument]
-> **Reality is Nature** · *Line 8 of the Cogito-to-S5 Pipeline*
+> **Reality is Nature** · *Line 15 of the Cogito-to-S5 Pipeline*
 >
 > 1. **Reality is the whole within which any real content belongs** ([[1.1 Reality|§1.1]]).
 > 2. **Anything real has a determinate possible way to be, and every such way lies within Nature’s modal structure.** Any actual or nonactual candidate must at minimum have a really possible way to be ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]), and Reality’s necessary modal constitution is Nature, the joint complex T ∧ S ∧ Φ ([[1.4 Three Conditions#1.4.4 Triconditional Structure|§1.4.4]]; [[2.5 Triconditional Necessity|§2.5]]; [[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]]).

@@ -1,7 +1,7 @@
 > [!proposition]
 > **Whatever grounds an experience has its structure, encodes it, or sustains another** · *Proposition*
 >
-> Take any proposed ground of an actual, structured experience. Either the experience is an actual state of that ground, so the ground itself instantiates that structure (since a state’s structure belongs to what it is a state of); or the ground only encodes the structure attributed to the experience; or it sustains a distinct ongoing experience without having or encoding it.
+> Take any proposed ground of an actual, structured experience. Either the experience is an actual state of that ground, so the ground itself instantiates that structure (since a state’s structure belongs to what it is a state of). Or the ground only encodes the structure attributed to the experience. Or it sustains a distinct ongoing experience without having or encoding it.
 >
 > If an encoding grounds a live experience, running it is active processing: actual change in the ground. Every actual change requires time, space, and substance (T, S, and Φ; [[2.4 What Change Needs|§2.4]]), so that concrete work brings all three with it (by the theorem that concrete work incurs the conditions).
 >

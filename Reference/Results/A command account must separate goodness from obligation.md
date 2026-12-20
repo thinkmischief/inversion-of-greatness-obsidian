@@ -17,4 +17,4 @@
 >
 > **Depends on:** [[Reference/Results/A reply that fits every outcome explains none|PRI 10]] ([[12. Exodus|Chapter 12]])
 
-Stated at [§12.3.11 — 12.3.11 Divine Command Theory](../../12.%20Exodus/12.3.11%20Divine%20Command%20Theory.md).
+Stated at [§12.3.11 — 12.3.11 Divine Command Theory](../../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.11%20Divine%20Command%20Theory).

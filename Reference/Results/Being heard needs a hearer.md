@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Change requires time, space, and substance|THM 4]]
 
-Stated at [§11.3.4 — 11.3.4 Impassibility](../../11.%20Reclaiming%20Greatness/11.3.4%20Impassibility.md).
+Stated at [§11.3.4 — 11.3.4 Impassibility](../../11.%20Reclaiming%20Greatness/11.3%20Aseity%20and%20Modal%20Standing.md#11.3.4%20Impassibility).

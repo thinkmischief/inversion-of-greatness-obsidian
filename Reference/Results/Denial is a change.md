@@ -7,4 +7,4 @@
 >
 > **Depends on:** [[Reference/Results/Change is really possible|PRE 1]]; [[Reference/Results/Change requires time, space, and substance|THM 4]]
 
-Stated at [§3.3.1 — Saying No Takes Structure](../../3.%20Convergence/3.3%20Triconditional%20Necessity%20-%20No%20Structureless%20Way%20Out.md#3.3.1%20Saying%20No%20Takes%20Structure).
+Stated at [§3.3.1 — Saying No Takes Structure](../../3.%20Convergence/3.3%20Time,%20Space,%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.1%20Saying%20No%20Takes%20Structure).

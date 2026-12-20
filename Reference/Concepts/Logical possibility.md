@@ -1,0 +1,1 @@
+**Logical possibility** · *Concept.* What is consistent: what the laws of logic alone allow. Whether it is the same as real possibility is asked in [[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]. *See also* Nomological possibility.

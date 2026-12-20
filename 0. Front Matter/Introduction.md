@@ -28,13 +28,13 @@ Three arguments, all pointing in the same direction: God. Necessary being itself
 
 Not everybody bought it. Hume denied what Aquinas depends on: everything we know about causes comes from experience, and no one has ever experienced a world being caused. Kant went after Anselm’s form instead: existing doesn’t make a thing any greater, so you can’t just think something into existence by fattening its definition. And Leibniz’s chain? Russell answered that reasons inside the world don’t show the world itself needs one.
 
-The problem is, the objections never really closed anything. They just left the words less room for God. So the back-and-forth continued.
+The problem is, the objections never really closed anything. They just left less room in the words for God. So the back-and-forth continued.
 
 Then Kripke opened the metaphysical debate with a new key: a precise way to read *possible* and *necessary* <sup>[[Bibliography#^ref-kripke1963|1]]</sup>. But the logic of each word doesn’t say what’s actually possible, or actually necessary. Whatever fills each word’s structural role still has to be found.
 
 Plantinga saw a connection. If God is necessary for all of this, the logic of necessity could surely tell us <sup>[[Bibliography#^ref-plantinga1974b|2]]</sup>. His argument: if it’s even possible for a necessary being to exist, then it must exist, *necessarily*.
 
-Is it that easy? Mackie ran the argument backward: if it’s equally possible that a necessary being does not exist, then it can’t be necessary, and a God who isn’t necessary isn’t a God at all. Conceive it either way, and the logic cuts with equal force <sup>[[Bibliography#^ref-mackie1982|3]]</sup>.
+Mackie saw that Plantinga’s argument was easy enough to run backward: if it’s equally possible that a necessary being does not exist, then it can’t be necessary, and a God who isn’t necessary isn’t a God at all. Conceive it either way, and the logic cuts with equal force <sup>[[Bibliography#^ref-mackie1982|3]]</sup>.
 
 And that’s where the stalemate rests: both sides trying to out-conceive the other, and neither gaining any ground. One imagines the possibility of a necessary being. The other imagines that it might not exist.
 
@@ -42,7 +42,7 @@ Can we conceive of a solution to the question? A better question: what makes con
 
 The conditions for thinking aren’t the same as the conditions for flipping a coin, or for reading. But is anything necessary for all three?
 
-That’s the work ahead. But before diving into it, take a look at the opening line one more time:
+That’s the work the rest of the book sets out to do. But before we get into it, take a look at the opening line one more time:
 
 **Something about Reality makes reading this possible.**
 

@@ -8,4 +8,4 @@
 >
 > The fork settles the ground of blame, not where the person ends up. Being spared new blame neither erases earlier responsibility nor guarantees salvation.
 
-Stated at [§12.1.8 — 12.1.8 Salvation](../../12.%20Exodus/12.1.8%20Salvation.md).
+Stated at [§12.1.8 — 12.1.8 Salvation](../../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.8%20Salvation).

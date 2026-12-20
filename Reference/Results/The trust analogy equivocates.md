@@ -5,4 +5,4 @@
 >
 > **Dissolves:** the defense of required faith by ordinary-trust analogy where the object hasn’t already been adequately identified
 
-Stated at [§12.3.7 — 12.3.7 Faith and Belief](../../12.%20Exodus/12.3.7%20Faith%20and%20Belief.md).
+Stated at [§12.3.7 — 12.3.7 Faith and Belief](../../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.7%20Faith%20and%20Belief).

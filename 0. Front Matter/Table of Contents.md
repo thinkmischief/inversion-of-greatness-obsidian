@@ -2,8 +2,6 @@
 
   - [**Preface**](Preface.md)
   - [**Introduction**](Introduction.md)
-  - [**Summary**](Summary.md)
-  - [**Outline**](../Outline.md)
 
 #### Part I · The Nature of Necessity
 
@@ -382,10 +380,10 @@
 #### Appendices
 
   - [**Appendix A: Modal Logic Primer**](../14.%20Appendices/Appendix%20A%20-%20Modal%20Logic%20Primer.md)
-  - [**Appendix B: Summary of the Formal Proof**](../14.%20Appendices/Appendix%20B%20-%20Summary%20of%20the%20Formal%20Proof.md)
+  - [**Appendix B: The Formal Proof**](../14.%20Appendices/Appendix%20B%20-%20The%20Formal%20Proof.md)
   - [**Appendix C: Derivation Map**](../14.%20Appendices/Appendix%20C%20-%20Derivation%20Map.md)
   - [**Appendix D: Empirical Predictions**](../14.%20Appendices/Appendix%20D%20-%20Empirical%20Predictions.md)
-  - [**Appendix E: The Mathematical Research Program**](../14.%20Appendices/Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md)
+  - [**Appendix E: Mathematical Research Program**](../14.%20Appendices/Appendix%20E%20-%20Mathematical%20Research%20Program.md)
   - [**Appendix F: What the Program Has Proved**](../14.%20Appendices/Appendix%20F%20-%20What%20the%20Program%20Has%20Proved.md)
 
 #### Back Matter

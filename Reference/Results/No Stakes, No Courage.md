@@ -11,4 +11,4 @@
 >
 > **Depends on:** [[Reference/Results/Being heard needs a hearer|DGN 9]]
 
-Stated at [§12.5.3 — 12.5.3 Soul-Making Theodicy](../../12.%20Exodus/12.5.3%20Soul-Making%20Theodicy.md).
+Stated at [§12.5.3 — 12.5.3 Soul-Making Theodicy](../../12.%20Exodus/12.5%20Theodicies.md#12.5.3%20Soul-Making%20Theodicy).

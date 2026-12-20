@@ -28,7 +28,7 @@ The website edition is at [inversionofgreatness.org](https://inversionofgreatnes
 
 ## Updating
 
-The **Version** button above the Contents shows the book's edition and the reader's version, and lights up when an update is out; its menu offers **Update**. One click replaces the book's changed files only. A page you changed yourself (a translation, say) is never overwritten: the new edition's page goes beside it in `My Research/`, with a list of what changed. Your notes (`My Notes/`), anything under `My Research/`, and your Obsidian settings are never touched, and margin notes follow their paragraph when it was reworded. With Git, `git pull` works too.
+The top of Home shows the book's edition and the Obsidian Edition's version. When an update is out, a gold dot lights on the Home button, and Home offers **Update**. One click replaces the book's changed files only. A page you changed yourself (a translation, say) is never overwritten: the new edition's page goes beside it in `My Research/`, with a list of what changed. Your notes (`My Notes/`), anything under `My Research/`, your reports (`My Reports/`), and your Obsidian settings are never touched, and margin notes follow their paragraph when it was reworded. With Git, `git pull` works too.
 
 ## Licence
 
@@ -36,4 +36,4 @@ The book's text is licensed CC BY-NC 4.0, the reader plugin's code MIT, and the 
 
 ## Corrections
 
-Found an error or a broken link? Open an issue here, or write to review@inversionofgreatness.org.
+Found an error or a broken link? Use [Issues](https://github.com/thinkmischief/inversion-of-greatness-obsidian/issues) to check existing reports or post a correction. Include the edition, section, passage and what went wrong. GitHub posts are public. For private feedback, write to review@inversionofgreatness.org. In the reader, select a passage and choose **Report**. Edit the collected entries in **My Reports** before sending. Credit on the Contributors page is optional.

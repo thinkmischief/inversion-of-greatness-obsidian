@@ -5,4 +5,4 @@
 >
 > **Dissolves:** the Gasking inversion
 
-Stated at [§7.3.4 — 7.3.4 Gasking’s Parody of the Ontological Argument](../../7.%20Modality/7.3.4%20Gasking's%20Parody%20of%20the%20Ontological%20Argument.md).
+Stated at [§7.3.4 — 7.3.4 Gasking's Parody of the Ontological Argument](../../7.%20Modality/7.3%20Modal%20Logic%20and%20Modal%20Knowledge.md#7.3.4%20Gasking%E2%80%99s%20Parody%20of%20the%20Ontological%20Argument).

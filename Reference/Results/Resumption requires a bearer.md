@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Substance is a role, not a kind of stuff|PRO 9]]
 
-Stated at [§8.1.1 — 8.1.1 Shoemaker’s Time Without Change](../../8.%20Metaphysics/8.1.1%20Shoemaker's%20Time%20Without%20Change.md).
+Stated at [§8.1.1 — 8.1.1 Shoemaker's Time Without Change](../../8.%20Metaphysics/8.1%20Time,%20Change,%20and%20the%20Changeless.md#8.1.1%20Shoemaker%E2%80%99s%20Time%20Without%20Change).

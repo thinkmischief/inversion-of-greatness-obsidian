@@ -19,4 +19,4 @@
 >
 > **Depends on:** [[Reference/Results/A command account must separate goodness from obligation|DGN 26]]; [[Reference/Results/The Chosen History Problem|DSJ 91]]; [[Reference/Results/A doctrine of salvation must say what saves, how, and whom|DGN 22]]
 
-Stated at [§12.3.12 — 12.3.12 Divine Punishment](../../12.%20Exodus/12.3.12%20Divine%20Punishment.md).
+Stated at [§12.3.12 — 12.3.12 Divine Punishment](../../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.12%20Divine%20Punishment).

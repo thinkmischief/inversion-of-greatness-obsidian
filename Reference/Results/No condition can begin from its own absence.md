@@ -5,7 +5,7 @@
 >
 > Per condition: a first moment requires temporal order, a first placing requires positional structure, and a first production requires a bearer across the transition. Domain-internal absence may be coherent; emergence of the domain from domain-external absence is not.
 >
-> **Depends on:** [[Reference/Arguments/Change requires time, space, and substance · The Temporality Reductio|ARG 6]]; [[Reference/Arguments/Change requires time, space, and substance · The Spatiality Reductio|ARG 8]]; [[Reference/Arguments/Change requires time, space, and substance · The Substantiality Reductio|ARG 9]]
+> **Depends on:** *[[Reference/Arguments/Change requires time, space, and substance · The Temporality Reductio|ARG 6]]* ([[2.4 What Change Needs#2.4.1 One Thing After Another Needs Time|§2.4.1]]); *[[Reference/Arguments/Change requires time, space, and substance · The Spatiality Reductio|ARG 8]]* ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]); *[[Reference/Arguments/Change requires time, space, and substance · The Substantiality Reductio|ARG 9]]* ([[2.4 What Change Needs#2.4.3 Something Has to Carry It|§2.4.3]])
 >
 > **Feeds into:** [[Reference/Results/The Onset Fork|DSJ 1]]
 

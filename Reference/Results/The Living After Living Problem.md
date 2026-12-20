@@ -4,7 +4,7 @@
 > What lives on, and is it still the same person?
 >
 > - **If an immaterial soul continues,** the account owes a bearer of this person’s consciousness, memory and agency once the organization that carried them is gone, and says what personal life continues during the interval.
-> - **If the body continues through transformation,** the continuity must survive death and total material change, which is the duplication test ([[12.2.5 Eternal Life|§12.2.5]]): if omnipotence could instantiate a relation twice, the relation supplies candidates, not identity.
+> - **If the body continues through transformation,** the continuity must survive death and total material change, which is the duplication test ([[12.2 Messiah and Judgment#12.2.5 Eternal Life|§12.2.5]]): if omnipotence could instantiate a relation twice, the relation supplies candidates, not identity.
 > - **If God re-creates a person,** intention alone labels a new life rather than supplying the continuity in question, and if a causal relation is established after closure, it isn’t the self-producing process that made the earlier life this one.
 > - **If eternal life means being remembered,** legacy continues: an influence or representation in other bearers, real and admitting of degrees, but not the same experiencing subject the promise names.
 >
@@ -12,4 +12,4 @@
 >
 > On the doctrine’s own claim of power, God could bring about any duplicable continuity twice, and a preserved body escapes only at the deception cost; holding identity as a bare fact gives no criterion telling the person from a successor. A defender may reject the life-based account or supply another bearer, but that premise—not the word *eternal*—must supply the criterion and settle whether final loss is possible.
 
-Stated at [§12.2.5 — 12.2.5 Eternal Life](../../12.%20Exodus/12.2.5%20Eternal%20Life.md).
+Stated at [§12.2.5 — 12.2.5 Eternal Life](../../12.%20Exodus/12.2%20Messiah%20and%20Judgment.md#12.2.5%20Eternal%20Life).

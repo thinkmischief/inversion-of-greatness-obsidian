@@ -9,4 +9,4 @@
 >
 > Children test all three when they die before any act of their own. Strong original sin makes their death deserved; weaker original sin makes it undeserved suffering of a condition they didn’t author. Either way the children are wronged on the standard moral view, and choosing a version of the doctrine chooses the branch without removing the problem.
 
-Stated at [§11.9.2 — 11.9.2 Righteousness](../../11.%20Reclaiming%20Greatness/11.9.2%20Righteousness.md).
+Stated at [§11.9.2 — 11.9.2 Righteousness](../../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.2%20Righteousness).

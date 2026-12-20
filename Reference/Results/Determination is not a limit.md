@@ -6,7 +6,7 @@
 > - **If it keeps its determinacy,** then it is a structured ground, the minimum already conceded.
 > - **If it renounces determinacy,** then the plenitude is ∅ under a superlative name.
 >
-> On the argument’s stronger reading, which removes only arbitrary limits and keeps maximal positive respects <sup>[[Bibliography#^ref-rasmussen2019|1]]</sup>, the foundation keeps its determinacy and the first horn applies. Either way the maximal foundation is no ground beyond structure: it is structure, or it is nothing.
+> On Rasmussen’s own reading, which removes only arbitrary limits and keeps every positive respect at its maximum <sup>[[Bibliography#^ref-rasmussen2019|1]]</sup>, the foundation keeps its determinacy and the first horn applies. Either way the maximal foundation is no ground beyond structure: it is structure, or it is nothing.
 >
 > **Depends on:** [[Reference/Results/Nothing never was and never could be|THM 16]]
 

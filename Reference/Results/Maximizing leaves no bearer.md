@@ -12,4 +12,4 @@
 >
 > **Depends on:** [[Reference/Definitions/Greatness|DEF 22]] and [[Reference/Results/Change requires time, space, and substance|THM 4]]
 
-Stated at [§11.2.4 — 11.2.4 Perfection](../../11.%20Reclaiming%20Greatness/11.2.4%20Perfection.md).
+Stated at [§11.2.4 — 11.2.4 Perfection](../../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.4%20Perfection).

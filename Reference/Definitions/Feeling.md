@@ -8,3 +8,7 @@
 > **Depends on:** [[Reference/Definitions/Drive|IDN 2]]
 
 Stated at [§5.3 — 5.3 Feeling](../../5.%20Expanding%20the%20Field/5.3%20Feeling.md).
+
+## Glossary
+
+*Identification.* The conscious registration of a body’s condition and situation with valence, salience, or urgency. It can concern what is actual, remembered, anticipated, imagined, or merely believed possible. Affect is proposed as the lived readout of integrated stake-sensitive regulation rather than a second signal added after valuation has occurred. Established in [[5.3 Feeling|§5.3]].

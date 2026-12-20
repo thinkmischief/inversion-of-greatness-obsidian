@@ -9,4 +9,4 @@
 >
 > A really other creation can’t be related to a simple, atemporal God without either restoring a structural relation or withdrawing the positive content of creation. That isn’t because creatures make an infinite God quantitatively larger; infinity isn’t a quantity.
 
-Stated at [§11.7.2 — 11.7.2 Causality](../../11.%20Reclaiming%20Greatness/11.7.2%20Causality.md).
+Stated at [§11.7.2 — 11.7.2 Causality](../../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality).

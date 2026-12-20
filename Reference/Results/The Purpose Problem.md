@@ -10,4 +10,4 @@
 >
 > Against the cores granted, the novelty extension fits: a kalam creator is temporal from creation, and design and fine-tuning leave learning open; pure-actuality arguments are the exception ([[10.1.5 Cosmological Arguments|§10.1.5]]). The classical extension also owes an account of why desire for divine attention is a perfection while curiosity, a trait admired in finite minds, is a defect.
 
-Stated at [§12.7 — 12.7 A Novel God - The Final Retreat](../../12.%20Exodus/12.7%20A%20Novel%20God%20-%20The%20Final%20Retreat.md).
+Stated at [§12.7 — 12.7 A Novel God - The Final Retreat](../../12.%20Exodus/12.7%20What%20About%20a%20Novel%20God.md).

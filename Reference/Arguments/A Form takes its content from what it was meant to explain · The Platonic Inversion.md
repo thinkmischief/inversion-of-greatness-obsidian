@@ -1,5 +1,5 @@
 > [!argument]
-> **The form runs downstream** · *The Platonic Inversion*
+> **A Form takes its content from what it was meant to explain** · *The Platonic Inversion*
 >
 > 1. **The Platonist treats Forms as prescriptive.** The Form of Tree explains why trees take the shape they do; the Form of the Triangle why triangles have the angle-sum they have.
 > 1. **To be a Form at all is to be a determinate *this* rather than *that*.** The Form of the Triangle isn’t the Form of the Circle, and if a Form has nothing it is rather than isn’t, it fixes nothing.
@@ -11,4 +11,4 @@
 >
 > *Scope.* The reply isn’t that Platonism is incoherent or that native abstract determinacy is impossible. A robust Platonist may keep independently constituted abstracta, and with them withhold N = R, only by rejecting the account of existence ([[1.5 Being|§1.5]]; [[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]) for abstracta (the Abstract Object Fork, [[2.8 Reality–Nature Identity|§2.8]]), and so denying the Difference Principle that account rests on. The Platonist does not thereby gain a second modal maximum, a structureless source of concrete configuration beyond Nature, or a concrete change-realizer lacking the conditions. At issue is prescriptive priority from beyond Nature, not mathematical truth.
 
-Stated at [§8.1.5 — 8.1.5 Platonism](../../8.%20Metaphysics/8.1.5%20Platonism.md).
+Stated at [§8.1.5 — 8.1.5 Platonism](../../8.%20Metaphysics/8.1%20Time,%20Change,%20and%20the%20Changeless.md#8.1.5%20Platonism).

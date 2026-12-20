@@ -7,4 +7,4 @@
 >
 > **Depends on:** [[Reference/Results/Grounding requires differentiated terms|THM 25]]; [[Reference/Arguments/No-Individuating-Surplus Criterion · The Residue Dilemma|ARG 40]]
 
-Stated at [§7.2.5 — 7.2.5 Combinatorialism](../../7.%20Modality/7.2.5%20Combinatorialism.md).
+Stated at [§7.2.5 — 7.2.5 Combinatorialism](../../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.5%20Combinatorialism).

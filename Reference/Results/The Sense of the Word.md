@@ -9,4 +9,4 @@
 >
 > No branch keeps *Word* as what God is while withdrawing the structure a word has.
 
-Stated at [§11.8.3 — 11.8.3 Describability](../../11.%20Reclaiming%20Greatness/11.8.3%20Describability.md).
+Stated at [§11.8.3 — 11.8.3 Describability](../../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.3%20Describability).

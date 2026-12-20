@@ -5,4 +5,4 @@
 >
 > **Feeds into:** [[Reference/Results/No unconditioned essence|THM 69]]; [[Reference/Results/The way-predicate is not declinable|PRO 113]]
 
-Stated at [§3.2.5 — What “Possible” Already Needs](../../3.%20Convergence/3.2%20Triconditional%20Necessity%20-%20All%20the%20Way%20Down.md#3.2.5%20What%20%E2%80%9CPossible%E2%80%9D%20Already%20Needs).
+Stated at [§3.2.5 — What “Possible” Already Needs](../../3.%20Convergence/3.2%20Time,%20Space,%20and%20Substance%20-%20All%20the%20Way%20Down.md#3.2.5%20What%20%E2%80%9CPossible%E2%80%9D%20Already%20Needs).

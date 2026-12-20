@@ -1,6 +1,6 @@
 # The Inversion of Greatness
 
-**Version:** Pre-release v0.3.0.
+**Version:** Pre-release v0.3.2.
 
 This is an Obsidian vault. It's the whole book: chapters, footnotes, references, and a Reference/ folder of every named result.
 

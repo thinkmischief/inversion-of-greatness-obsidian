@@ -9,6 +9,6 @@
 >
 > This does not require a second act, temporal succession, or separable parts. It requires the one act to answer to those differences. If nothing in divine cognition does, God does not know the truth that God is omniscient; if something does, divine cognition is not wholly without internal articulation. A defense of simplicity can retain one actuality, but that actuality answers to a differentiation, and the differentiation concedes determinate structure of some kind, whether or not it amounts to composition ([[10.2.1 Divine Simplicity|§10.2.1]], Eighth).
 >
-> **Depends on:** the subject–content articulation established in [[11.4.1 Awareness|§11.4.1]] and the scope of omniscience over every truth
+> **Depends on:** the subject–content articulation established in [[11.4 Cognition#11.4.1 Awareness|§11.4.1]] and the scope of omniscience over every truth
 
-Stated at [§11.4.2 — 11.4.2 Omniscience](../../11.%20Reclaiming%20Greatness/11.4.2%20Omniscience.md).
+Stated at [§11.4.2 — 11.4.2 Omniscience](../../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.2%20Omniscience).

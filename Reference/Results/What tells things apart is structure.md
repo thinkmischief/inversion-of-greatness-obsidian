@@ -1,7 +1,7 @@
 > [!theorem]
 > **What tells things apart is structure** · *Theorem*
 >
-> One concrete thing is told apart from another only by real differentiating structure, belonging to their complete structural profile. *Structure* here has the sense fixed in [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]: an articulation of time, space, and substance (T ∧ S ∧ Φ), or order, difference, and bearing of some kind, so that positional difference is spatiality (S), and a relation that marks no position and no difference in its terms is a description, not a difference.
+> One concrete thing is told apart from another only by real differentiating structure, belonging to their complete structural profile. *Structure* here has the sense fixed in [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]: an articulation of time, space, and substance (T ∧ S ∧ Φ), or order, difference, and bearing of some kind. Positional difference is therefore spatiality (S), and a relation that marks no position and no difference in its terms is a description, not a difference.
 >
 > That reading is earned: what tells two concrete things apart is an order, an interval, or a difference in bearing.
 >
@@ -11,6 +11,6 @@
 >
 > Real difference in every plurality says only that two are two; what they are two in is differentiating structure. Nor does the theorem say that every difference is spatial. That further conclusion holds only for positions, where the differentiating structure includes a crossable interval ([[Space is relational distinctness|Relational Distinctness]]).
 >
-> **Depends on:** [[Reference/Arguments/What tells things apart is structure · The Concrete Individuation Fork|ARG 11]], which draws on [[Reference/Results/Any plurality has real difference|THM 6]], [[Reference/Results/Concrete work incurs the conditions|THM 5]], [[Reference/Definitions/Existence|DEF 9]], and the temporality and spatiality conditions ([[1.4 Three Conditions|§1.4]]).
+> **Depends on:** *[[Reference/Arguments/What tells things apart is structure · The Concrete Individuation Fork|ARG 11]]* ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]), which draws on [[Reference/Results/Any plurality has real difference|THM 6]], [[Reference/Results/Concrete work incurs the conditions|THM 5]], [[Reference/Definitions/Existence|DEF 9]], and the temporality and spatiality conditions ([[1.4 Three Conditions|§1.4]]).
 
 Stated at [§2.4.8 — What Tells Things Apart](../../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.8%20What%20Tells%20Things%20Apart).

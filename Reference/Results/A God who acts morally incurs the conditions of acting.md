@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Change requires time, space, and substance|THM 4]]
 
-Stated at [§11.9.1 — 11.9.1 Benevolence](../../11.%20Reclaiming%20Greatness/11.9.1%20Benevolence.md).
+Stated at [§11.9.1 — 11.9.1 Benevolence](../../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.1%20Benevolence).

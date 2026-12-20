@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Change needs time, space, and substance in any physical theory|PRO 2]] and [[Reference/Results/What carries a change need not be one object|LEM 1]]
 
-Stated at [§8.2.2 — 8.2.2 Humean Contingency](../../8.%20Metaphysics/8.2.2%20Humean%20Contingency.md).
+Stated at [§8.2.2 — 8.2.2 Humean Contingency](../../8.%20Metaphysics/8.2%20Contingency,%20Necessity,%20and%20Nothingness.md#8.2.2%20Humean%20Contingency).

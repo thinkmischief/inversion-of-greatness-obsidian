@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Any plurality has real difference|THM 6]]
 
-Stated at [§8.1.5 — 8.1.5 Platonism](../../8.%20Metaphysics/8.1.5%20Platonism.md).
+Stated at [§8.1.5 — 8.1.5 Platonism](../../8.%20Metaphysics/8.1%20Time,%20Change,%20and%20the%20Changeless.md#8.1.5%20Platonism).

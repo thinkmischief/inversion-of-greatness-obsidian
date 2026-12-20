@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Reality is Nature|THM 17]]
 
-Stated at [§8.2.1 — 8.2.1 The Principle of Sufficient Reason](../../8.%20Metaphysics/8.2.1%20The%20Principle%20of%20Sufficient%20Reason.md).
+Stated at [§8.2.1 — 8.2.1 The Principle of Sufficient Reason](../../8.%20Metaphysics/8.2%20Contingency,%20Necessity,%20and%20Nothingness.md#8.2.1%20The%20Principle%20of%20Sufficient%20Reason).

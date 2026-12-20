@@ -11,4 +11,4 @@
 >
 > *Scope.* These are the greater-good theodicy’s own premises, stated as the target tested here.
 
-Stated at [§12.5.1 — 12.5.1 Greatest Good](../../12.%20Exodus/12.5.1%20Greatest%20Good.md).
+Stated at [§12.5.1 — 12.5.1 Greatest Good](../../12.%20Exodus/12.5%20Theodicies.md#12.5.1%20Greatest%20Good).

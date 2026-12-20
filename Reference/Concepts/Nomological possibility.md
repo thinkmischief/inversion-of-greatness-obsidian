@@ -1,0 +1,1 @@
+**Nomological possibility** · *Concept.* What a given set of physical laws allows. It matches real possibility only if those laws capture all the relevant constraints ([[5.6 Reasoning|§5.6]]). *See also* Logical possibility.

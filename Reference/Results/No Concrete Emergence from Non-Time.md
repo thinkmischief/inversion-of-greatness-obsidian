@@ -7,4 +7,4 @@
 >
 > **Depends on:** [[Reference/Results/A state that can’t change can’t start changing|THM 26]], [[Reference/Results/Every real transformation has order, difference, and bearing|THM 29]], [[Reference/Results/Change needs time, space, and substance in any physical theory|PRO 2]], and the theorem that [[Reference/Results/Concrete work incurs the conditions|THM 5]]
 
-Stated at [§8.1.2 — 8.1.2 Emergent Time](../../8.%20Metaphysics/8.1.2%20Emergent%20Time.md).
+Stated at [§8.1.2 — 8.1.2 Emergent Time](../../8.%20Metaphysics/8.1%20Time,%20Change,%20and%20the%20Changeless.md#8.1.2%20Emergent%20Time).

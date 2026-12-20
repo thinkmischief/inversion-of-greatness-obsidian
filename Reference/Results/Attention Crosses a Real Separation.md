@@ -5,4 +5,4 @@
 >
 > *Scope.* The premise attributes no metric, dimension, bodily location, or physical geometry to thought. It is the bridge from intentional articulation to nonmetric positional structure, and it carries only the reflective route. The movement route reaches spatiality without it (*From Displacement*, [[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]).
 
-Stated at [§3.3.1 — Saying No Takes Structure](../../3.%20Convergence/3.3%20Triconditional%20Necessity%20-%20No%20Structureless%20Way%20Out.md#3.3.1%20Saying%20No%20Takes%20Structure).
+Stated at [§3.3.1 — Saying No Takes Structure](../../3.%20Convergence/3.3%20Time,%20Space,%20and%20Substance%20-%20No%20Structureless%20Way%20Out.md#3.3.1%20Saying%20No%20Takes%20Structure).

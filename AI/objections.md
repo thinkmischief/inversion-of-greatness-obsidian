@@ -9,8 +9,8 @@ Where the book takes up each rival view or objection. Chapter 3 stress-tests the
 - **3.3 Time, Space, and Substance - No Structureless Way Out** (`3. Convergence/3.3 Time, Space, and Substance - No Structureless Way Out.md`): Building up from facts is one way to test order, difference, and bearing (§3.2).
 - **3.4 Reality Is Nature - Nothing Left Over** (`3. Convergence/3.4 Reality Is Nature - Nothing Left Over.md`): Could anything real lie outside Nature?
 - **3.5 What Math and Physics Confirm** (`3. Convergence/3.5 What Math and Physics Confirm.md`): What can mathematics and physics confirm?
-- **3.6 What the Convergence Shows** (`3. Convergence/3.6 What the Convergence Shows.md`): Some parts of the argument now have more than one route behind them.
-- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): The capacity for change belongs to Nature itself, and Reality has it necessarily.
+- **3.6 What the Convergence Shows** (`3. Convergence/3.6 What the Convergence Shows.md`): Some parts of the argument have more than one route behind them.
+- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): For centuries, necessity hung from the top of the Great Chain of Being: God first, then angels, then people, then animals, plants, and stones, each link held up by the one above <sup>45</sup>.
 
 ## 7. Modality
 
@@ -36,7 +36,7 @@ Where the book takes up each rival view or objection. Chapter 3 stress-tests the
 - **9.6 Whiteheadian Process Metaphysics** (`9. Physics and Mind/9.6 Whiteheadian Process Metaphysics.md`): Heraclitus held that nothing ever is, that everything becomes.
 - **9.7 Non-Locality, Branching, and the Particle Concept** (`9. Physics and Mind/9.7 Non-Locality, Branching, and the Particle Concept.md`): In 1964, John Bell wrote down an inequality any local hidden-variables theory of quantum mechanics (one on which unobserved local properties settle the measurement outcomes) must satisfy.
 - **9.8 The Unreasonable Effectiveness of Mathematics** (`9. Physics and Mind/9.8 The Unreasonable Effectiveness of Mathematics.md`): Riemann’s 1854 habilitation lecture generalized geometry beyond Euclidean space and introduced the concepts later developed into Riemannian curvature.
-- **9.9 Mathematical Universe Hypothesis** (`9. Physics and Mind/9.9 Mathematical Universe Hypothesis.md`): Tegmark <sup>97,98</sup> proposes that physical reality is a mathematical structure.
+- **9.9 Mathematical Universe Hypothesis** (`9. Physics and Mind/9.9 Mathematical Universe Hypothesis.md`): Tegmark <sup>98,99</sup> proposes that physical reality is a mathematical structure.
 - **9.10 Structural Realism** (`9. Physics and Mind/9.10 Structural Realism.md`): Worrall proposed that the structural relations encoded in science’s mathematics, not the entities science postulates, survive across theory change in physics.
 - **9.11 What the Rivals Carried** (`9. Physics and Mind/9.11 What the Rivals Carried.md`): The rivals don’t fall under a single verdict.
 
@@ -56,7 +56,7 @@ Where the book takes up each rival view or objection. Chapter 3 stress-tests the
 - **10.1.11 The Design Argument** (`10. Rival Ultimates/10.1.11 The Design Argument.md`): Living systems contain parts that work together.
 - **10.1.12 The Moral Argument** (`10. Rival Ultimates/10.1.12 The Moral Argument.md`): Hurting a child for fun is wrong, and it would stay wrong if everyone voted otherwise.
 - **10.1.13 Non-Skepticism and Moral Knowledge** (`10. Rival Ultimates/10.1.13 Non-Skepticism and Moral Knowledge.md`): Two epistemic arguments meet here.
-- **10.1.14 Pascal’s Wager** (`10. Rival Ultimates/10.1.14 Pascal’s Wager.md`): A smoke alarm costs a few dollars, and nobody buys one because they expect a fire.
+- **10.1.14 Pascal’s Wager** (`10. Rival Ultimates/10.1.14 Pascal’s Wager.md`): Pascal’s Pensées <sup>177</sup> advances a prudential (self-interested) argument for theistic belief that has shaped the apologetic literature for three and a half centuries.
 - **10.1.15 The Argument from Beauty** (`10. Rival Ultimates/10.1.15 The Argument from Beauty.md`): Why should the world be beautiful, and beautiful nearly everywhere rather than in isolated places?
 - **10.1.16 Religious Experience and Miracles** (`10. Rival Ultimates/10.1.16 Religious Experience and Miracles.md`): What if God is met, not inferred?
 - **10.2 Doctrines of the Divine Nature** (`10. Rival Ultimates/10.2 Doctrines of the Divine Nature.md`): Ask what God is made of, and the classical answer is that God isn’t made of anything.
@@ -65,7 +65,7 @@ Where the book takes up each rival view or objection. Chapter 3 stress-tests the
 - **10.2.3 The Changeless Ground** (`10. Rival Ultimates/10.2.3 The Changeless Ground.md`): Could a changeless being ground the conditions that make change possible?
 - **10.3 Non-Classical Ultimates** (`10. Rival Ultimates/10.3 Non-Classical Ultimates.md`): Spinoza identifies God with immanent Nature, the one infinite substance that exists in distinct ways as finite things (§10.3.1).
 - **10.3.1 Spinozist Pantheism** (`10. Rival Ultimates/10.3.1 Spinozist Pantheism.md`): Spinoza’s Ethics (Part I) identifies God with substance: the single, infinite, necessarily existing reality of which all finite things are modes (particular ways that substance is).
-- **10.3.2 Neoplatonism** (`10. Rival Ultimates/10.3.2 Neoplatonism.md`): Plotinus <sup>239</sup> and the Neoplatonic tradition place the ultimate ground beyond being itself.
+- **10.3.2 Neoplatonism** (`10. Rival Ultimates/10.3.2 Neoplatonism.md`): Plotinus <sup>241</sup> and the Neoplatonic tradition place the ultimate ground beyond being itself.
 - **10.3.3 Process Theology** (`10. Rival Ultimates/10.3.3 Process Theology.md`): Process theology holds that God can be affected by what happens in the world and can change as the world changes.
 - **10.3.4 Madhyamaka Emptiness** (`10. Rival Ultimates/10.3.4 Madhyamaka Emptiness.md`): Nāgārjuna’s Mūlamadhyamakakārikā (MMK, c.
 - **10.3.5 Axiarchism** (`10. Rival Ultimates/10.3.5 Axiarchism.md`): Could the world exist because it’s good?
@@ -76,7 +76,7 @@ Where the book takes up each rival view or objection. Chapter 3 stress-tests the
 - **12.1 Creation to Salvation** (`12. Exodus/12.1 Creation to Salvation.md`): What is a human being to God?
 - **12.2 Messiah and Judgment** (`12. Exodus/12.2 Messiah and Judgment.md`): Did Jesus fill the role that was promised?
 - **12.3 Divine Authority** (`12. Exodus/12.3 Divine Authority.md`): Does God steer what happens, answer when asked, and step in where everyone can see?
-- **12.4 Problems of Evil** (`12. Exodus/12.4 Problems of Evil.md`): Harm raises three different questions about a creator’s responsibility.
+- **12.4 Problems of Evil** (`12. Exodus/12.4 Problems of Evil.md`): Epicurus’s old question, as Hume’s Philo restates it, treats harm as one problem: is God willing to prevent evil, but not able?
 - **12.5 Theodicies** (`12. Exodus/12.5 Theodicies.md`): Grant the classical claim that God is goodness itself and wills the good of creatures (§11.9.1).
 - **12.6 The Passover of Christ** (`12. Exodus/12.6 The Passover of Christ.md`): Two sections here work as one construction instead of pressing one doctrine at a time.
 - **12.7 What About a Novel God** (`12. Exodus/12.7 What About a Novel God.md`): One question remains.

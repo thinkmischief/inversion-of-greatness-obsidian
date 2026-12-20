@@ -5,7 +5,7 @@
 >
 > Real difference in every plurality keeps that nonidentity as a determinate difference ([[Any plurality has real difference]]); the stronger theorem rules it out as a complete account of what tells concrete things apart: [[What tells things apart is structure]].
 >
-> Categorical character that tells nothing apart stays where [[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]] places it, as the character of substance’s occupant ([[9.3 Russellian Monism|§9.3]]). A bare identity with nothing positive to it gives *this* nothing to apply to. A *positive* categorical feature cannot both tell two things apart and stay absent from their complete structure.
+> Categorical character that tells nothing apart stays where [[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]] places it, as the character of substance’s occupant ([[9.3 Russellian Monism|§9.3]]). A *positive* categorical feature cannot both tell two things apart and stay absent from their complete structure.
 >
 > **Depends on:** [[Reference/Results/Any plurality has real difference|THM 6]] and [[Reference/Results/What tells things apart is structure|THM 7]]
 

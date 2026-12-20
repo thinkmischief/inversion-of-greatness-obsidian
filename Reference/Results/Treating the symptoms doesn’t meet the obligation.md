@@ -1,5 +1,5 @@
 > [!corollary]
-> **Downstream does not discharge** · *Corollary*
+> **Treating the symptoms doesn’t meet the obligation** · *Corollary*
 >
 > An unmet condition creates an obligation, and no one discharges it by suppressing, managing, or concealing the condition’s visible expression. Where upstream prevention, immediate protection, repair, sanction, and recovery compete, they must be compared across the whole causal sequence rather than only at the point where breakdown becomes visible. No layer wins by its label: the relevant intervention must be effective, feasible, proportionate, and attentive to how burdens fall. Prevention has priority only where evidence shows that it addresses the condition without imposing a worse cost or leaving an acute danger unanswered.
 >

@@ -1,7 +1,9 @@
 > [!definition]
 > **Phase-Configuration Identity** · *Definition*
 >
-> Two occurrences are the same phase-type exactly when they agree in the governing law-profile and in every feature that can alter whether a successor macro-phase follows under it, and which one. The law-profile is part of what the type fixes, not a background held constant outside it. Token differences are permitted only where no admissible value of those differences changes that successor. Thus phase identity here means identity of the transition-sufficient configuration, not resemblance in expansion rate, density, or any other single variable.
+> Two occurrences belong to the same phase-type exactly when they share the same governing law-profile and agree on every feature that can affect what follows. That includes both whether a successor macro-phase occurs and which one occurs.
+>
+> The law-profile forms part of this *transition-sufficient configuration*. The occurrences may differ only in features that leave the outcome unchanged across all admissible combinations of their values. Matching any one variable, such as expansion rate or density, is insufficient.
 
 Stated at [§4.6.5 — Conclusions](../../4.%20Nature%20Alone/4.6%20Singularity.md#4.6.5%20Conclusions).
 

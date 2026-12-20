@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Describing a thing’s conditions describes its essence|DSL 4]], [[Reference/Results/Reality is Nature|THM 17]], and [[Reference/Results/Grounding requires differentiated terms|THM 25]]
 
-Stated at [§7.2.1 — 7.2.1 The Source of Possibility](../../7.%20Modality/7.2.1%20The%20Source%20of%20Possibility.md).
+Stated at [§7.2.1 — 7.2.1 The Source of Possibility](../../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.1%20The%20Source%20of%20Possibility).

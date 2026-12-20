@@ -8,4 +8,4 @@
 >
 > Either half can be kept. The other half does not survive.
 
-Stated at [§11.4.2 — 11.4.2 Omniscience](../../11.%20Reclaiming%20Greatness/11.4.2%20Omniscience.md).
+Stated at [§11.4.2 — 11.4.2 Omniscience](../../11.%20Reclaiming%20Greatness/11.4%20Cognition.md#11.4.2%20Omniscience).

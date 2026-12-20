@@ -1,5 +1,5 @@
 > [!corollary]
-> **Necessity entails Possibility** · *Corollary*
+> **Whatever is necessary is also possible** · *Corollary*
 >
 > If something is necessary, it is possible. □P → ◇P.
 >

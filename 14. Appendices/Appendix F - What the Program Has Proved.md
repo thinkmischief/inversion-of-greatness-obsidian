@@ -1,4 +1,4 @@
-[Appendix E](Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md) states a research program. This appendix states what the program has so far proved, and nothing else. The standard of admission is narrow and deliberate: a result appears here only if it has a proof. Research material stays outside these appendices: conjectures, formal targets, partial constructions, and the reasoning that failed.
+[Appendix E](Appendix%20E%20-%20Mathematical%20Research%20Program.md) states a research program. This appendix states what the program has so far proved, and nothing else. The standard of admission is narrow and deliberate: a result appears here only if it has a proof. Research material stays outside these appendices: conjectures, formal targets, partial constructions, and the reasoning that failed.
 
 These results concern one question. The three conditions can be described *pairwise*: recording what happens temporally and spatially, temporally and substantially, spatially and substantially, but never all three together. A description of that kind is not obviously deficient; a great deal of ordinary theorizing has exactly that shape. The question is whether anything is lost, and if so how much.
 
@@ -82,9 +82,9 @@ The model implements two of the three parts of the criterion for positional dist
 
 A separate body of results concerns the *unstructured* ternary encoding: the interaction defect and its behavior under products and coarse-graining, and a proof that no measure of it can be stable under both. Those are proved, and they are about the untyped object rather than about the Conditions, so they belong with the research notes rather than here.
 
-One further proved result sits outside this appendix for a different reason. *Decoration is not derivation*, stated at [Appendix E](Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md), establishes that freely adjoining T, S, and Φ to a base transition theory is conservative over the base language. That conservativeness is a constraint on what the program must supply rather than a result about what pairwise description loses, so it belongs with the program it constrains.
+One further proved result sits outside this appendix for a different reason. *Decoration is not derivation*, stated at [Appendix E](Appendix%20E%20-%20Mathematical%20Research%20Program.md), establishes that freely adjoining T, S, and Φ to a base transition theory is conservative over the base language. That conservativeness is a constraint on what the program must supply rather than a result about what pairwise description loses, so it belongs with the program it constrains.
 
 A live objection to the Φ-limb is an open question: whether the crossing obstruction is the same obstruction that the physics of identical particles resolves by denying there is a fact of the matter. The question is not settled here, and it is not settled by any result in this appendix.
 
 
-← [Appendix E: The Mathematical Research Program](Appendix%20E%20-%20The%20Mathematical%20Research%20Program.md) | [Symbols](../15.%20Back%20Matter/Symbols.md) →
+← [Appendix E: Mathematical Research Program](Appendix%20E%20-%20Mathematical%20Research%20Program.md) | [Symbols](../15.%20Back%20Matter/Symbols.md) →

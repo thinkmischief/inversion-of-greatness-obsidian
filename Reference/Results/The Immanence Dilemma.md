@@ -8,4 +8,4 @@
 >
 > The classical mixed relation and the immanence of process theology and panentheism are best read as the doctrine splitting along a structural incompatibility. One preserves the predicate by relocating its referent; the other preserves the structure by surrendering the referent.
 
-Stated at [§11.8.2 — 11.8.2 Relatability](../../11.%20Reclaiming%20Greatness/11.8.2%20Relatability.md).
+Stated at [§11.8.2 — 11.8.2 Relatability](../../11.%20Reclaiming%20Greatness/11.8%20Reach%20and%20Contact.md#11.8.2%20Relatability).

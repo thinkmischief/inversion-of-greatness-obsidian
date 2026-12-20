@@ -10,4 +10,4 @@
 >
 > **Depends on:** [[Reference/Results/The Discriminating-Content Burden|DSJ 47]] and [[Reference/Results/Nothing never was and never could be|THM 16]]
 
-Stated at [§11.2.3 — 11.2.3 Infinity](../../11.%20Reclaiming%20Greatness/11.2.3%20Infinity.md).
+Stated at [§11.2.3 — 11.2.3 Infinity](../../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.3%20Infinity).

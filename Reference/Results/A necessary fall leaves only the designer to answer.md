@@ -5,4 +5,4 @@
 >
 > **Dissolves:** the free-creaturely-choice interposition
 
-Stated at [§12.1.4 — 12.1.4 The Fall](../../12.%20Exodus/12.1.4%20The%20Fall.md).
+Stated at [§12.1.4 — 12.1.4 The Fall](../../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.4%20The%20Fall).

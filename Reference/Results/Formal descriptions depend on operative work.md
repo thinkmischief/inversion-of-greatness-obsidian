@@ -7,7 +7,7 @@
 >
 > *Scope.* The modal theorem of §2.5 establishes the joint necessity of T, S, and Φ in Reality’s modal structure without it. It is drawn on only by the stronger same-realizer cross-entailments and the identity readings built from them. Denying the bridge would have a formal description do the work it describes, and on the account of abstract terms in [[1.5 Being|§1.5]] a description is structure that working things have, not something that does work.
 >
-> Denying that polarity is the information-first and mathematical-structure reading met in [[8.2.3 Information-Theoretic Foundationalism|§8.2.3]]: wherever a concrete process is specified at all, the formal specification is treated as exhausting the roles rather than as describing work reality does.
+> Denying that polarity is the information-first and mathematical-structure reading met in [[8.2 Contingency, Necessity, and Nothingness#8.2.3 Information-Theoretic Foundationalism|§8.2.3]]: wherever a concrete process is specified at all, the formal specification is treated as exhausting the roles rather than as describing work reality does.
 >
 > **Depends on:** [[Reference/Definitions/Existence|DEF 9]] and the account of abstract terms ([[1.5 Being|§1.5]])
 

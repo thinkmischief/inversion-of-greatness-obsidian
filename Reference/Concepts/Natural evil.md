@@ -1,0 +1,1 @@
+**Natural evil** · *Concept.* The literature’s usual name for teleological evil: suffering seated in the design of the world, such as predation, disease, and decay, rather than in the misuse of a freedom within it. Engaged in [[12.4 Problems of Evil#12.4.1 Teleological Evil|§12.4.1]].

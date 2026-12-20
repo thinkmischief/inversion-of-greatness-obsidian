@@ -3,7 +3,7 @@
 >
 > Under the premise that formal descriptions depend on operative work, persistent bearing is biconditional with ordered succession and relational extension: Φ ↔ (T ∧ S). The two halves rest on different grounds and are earned separately.
 >
-> The T ↔ Φ half is the pivot’s own work, each line refuting a distinct deflationary mimic: the continuity and identity lines carry T → Φ, the persistence line carries Φ → T as the proof derives it, and the causation line confirms Φ → T only where the question is what fills the role.
+> The T ↔ Φ half is the pivot’s own work, and each line refutes a distinct deflationary mimic. The continuity and identity lines carry T → Φ, the persistence line carries Φ → T as the proof derives it, and the causation line confirms Φ → T only where the question is what fills the role.
 >
 > The S half is derived locally for concrete change-realizers: when a bearer operates across differentiated stages in one medium, it deploys the differentiated extension S names. It is not derived from persistence in and of itself.
 >

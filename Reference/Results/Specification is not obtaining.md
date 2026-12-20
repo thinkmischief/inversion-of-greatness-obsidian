@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Time needs one-way order and passage|PRO 6]]
 
-Stated at [§8.1.3 — 8.1.3 The Unreality of Time](../../8.%20Metaphysics/8.1.3%20The%20Unreality%20of%20Time.md).
+Stated at [§8.1.3 — 8.1.3 The Unreality of Time](../../8.%20Metaphysics/8.1%20Time,%20Change,%20and%20the%20Changeless.md#8.1.3%20The%20Unreality%20of%20Time).

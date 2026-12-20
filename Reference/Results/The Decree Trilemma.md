@@ -9,4 +9,4 @@
 >
 > Each position keeps one commitment by giving up another. None preserves the full classical bundle.
 
-Stated at [§11.7.4 — 11.7.4 Sovereignty](../../11.%20Reclaiming%20Greatness/11.7.4%20Sovereignty.md).
+Stated at [§11.7.4 — 11.7.4 Sovereignty](../../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.4%20Sovereignty).

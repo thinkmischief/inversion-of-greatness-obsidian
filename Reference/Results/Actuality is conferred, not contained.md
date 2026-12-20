@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Reality is Nature|THM 17]]
 
-Stated at [§7.2.4 — 7.2.4 Linguistic Ersatzism](../../7.%20Modality/7.2.4%20Linguistic%20Ersatzism.md).
+Stated at [§7.2.4 — 7.2.4 Linguistic Ersatzism](../../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.4%20Linguistic%20Ersatzism).

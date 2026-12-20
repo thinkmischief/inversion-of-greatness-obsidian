@@ -1,0 +1,1 @@
+**Sensus plenior** · *Concept.* A fuller sense present in a text’s words and intended by its divine author, though not accessible to the human writer who wrote them. Engaged in [[12.3 Divine Authority#12.3.5 Prophecy|§12.3.5]].

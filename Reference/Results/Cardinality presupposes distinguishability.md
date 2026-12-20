@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Any plurality has real difference|THM 6]] and [[Reference/Results/What tells things apart is structure|THM 7]]
 
-Stated at [§11.2.2 — 11.2.2 Unity](../../11.%20Reclaiming%20Greatness/11.2.2%20Unity.md).
+Stated at [§11.2.2 — 11.2.2 Unity](../../11.%20Reclaiming%20Greatness/11.2%20Constitution.md#11.2.2%20Unity).

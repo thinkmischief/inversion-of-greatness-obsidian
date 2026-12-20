@@ -8,4 +8,4 @@
 >
 > Locality removes the need for a global flood. It also removes the clearest need for an ark.
 
-Stated at [§12.3.12 — 12.3.12 Divine Punishment](../../12.%20Exodus/12.3.12%20Divine%20Punishment.md).
+Stated at [§12.3.12 — 12.3.12 Divine Punishment](../../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.12%20Divine%20Punishment).

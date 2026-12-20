@@ -2,7 +2,7 @@
 > **Nothing never was and never could be** · *The Modal Form*
 >
 > 1. A possible world is a determinate way Reality could be.
-> 1. A determinate way must be capable of serving as an evaluation point: it must support at least one fact (something obtaining rather than not) and thereby a truth about how Reality is ([[3.2 Triconditional Necessity - All the Way Down#3.2.1 Something Is the Case|§3.2.1]]; [[2.4 What Change Needs#2.4.16 Something Must Be|§2.4.16]]).
+> 1. A determinate way must be capable of serving as an evaluation point: it must support at least one fact (something obtaining rather than not) and thereby a truth about how Reality is ([[3.2 Time, Space, and Substance - All the Way Down#3.2.1 Something Is the Case|§3.2.1]]; [[2.4 What Change Needs#2.4.16 Something Must Be|§2.4.16]]).
 > 1. ∅ is the joint absence of T, S, and Φ ([[2.7 Nothing to Consider#2.7.1 Absolute Absence (∅)|§2.7.1]]). Read as the absence of the three conditions the proof derives, it is ruled out by □(T ∧ S ∧ Φ) ([[2.5 Triconditional Necessity|§2.5]]): if all three are necessary, their joint absence is impossible, a step valid in the basic modal logic **K**. Read as absolute nothingness, with no fact at all, it fails step 2.
 > 1. ∴ On the proof’s reading, ∅ is not a possible world because it is excluded by the necessity already in hand. On the absolute-nothingness reading, it is not a possible world because it supplies no determinate way Reality could be. Either way: ¬◇∅.
 >

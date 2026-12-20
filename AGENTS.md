@@ -36,7 +36,7 @@ This folder is *The Inversion of Greatness* by Procyon, as an Obsidian vault. Ev
 This vault is one edition of the book. The same text is also at https://inversionofgreatness.org:
 
 - the website: the whole book, searchable, with a card for every named result
-- PDFs, at https://inversionofgreatness.org/downloads/: the whole book (`the-inversion-of-greatness.pdf`), the Summary (`the-inversion-of-greatness-summary.pdf`), *The Shape of Reality · Line by Line*, the argument as one numbered chain (`the-cogito-to-s5-pipeline.pdf`; `Outline.md` in this vault), the Bill of Rights (`bill-of-rights.pdf`), the Reading Companion (`modal-logic-companion.pdf`) and the Results (`theorems-and-corollaries.pdf`)
+- PDFs, at https://inversionofgreatness.org/downloads/: the whole book (`the-inversion-of-greatness.pdf`), the Summary (`the-inversion-of-greatness-summary.pdf`), *The Shape of Reality · Line by Line*, the argument as one numbered chain (`the-cogito-to-s5-pipeline.pdf`; `Outline.md` in this vault), the Rights (`bill-of-rights.pdf`), the Reading Companion (`modal-logic-companion.pdf`) and the Results (`theorems-and-corollaries.pdf`)
 - the EPUB, for reading apps (`the-inversion-of-greatness.epub`)
 - the Lean proofs, machine-checked, as `the-inversion-of-greatness-lean.zip` in the same downloads folder. They are not in this vault. The Outline names the Lean theorem behind each step it checks.
 - every release, archived on Zenodo: https://doi.org/10.5281/zenodo.22242970 always leads to the newest version

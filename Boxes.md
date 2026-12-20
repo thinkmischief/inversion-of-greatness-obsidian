@@ -147,4 +147,4 @@ A **question** marks something left open on purpose, for more work.
 
 ## Where to find them
 
-Boxes sit where their work is done. Theorems are most common in Chapter 2, which sets out the main argument the rest of the book builds on. Propositions and disjunctions gather in the chapters on other views, most of all Chapter 10, and disjunctions again in Chapter 12. Each named result also has its own page in the reference library, showing what it depends on and everywhere it’s used.
+Boxes sit where their work is done. Theorems are most common in Chapter 2, which sets out the main argument the rest of the book builds on. Propositions and disjunctions gather in the chapters on other views, most of all Chapter 10, and disjunctions again in Chapter 12. Every move is written out in [Arguments](/downloads/arguments.pdf), in book order. Each named result also has its own page in the reference library, showing what it depends on and everywhere it’s used.

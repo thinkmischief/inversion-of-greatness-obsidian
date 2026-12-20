@@ -5,7 +5,7 @@
 >
 > - **(i)** It is functionally equivalent to T, S, and Φ, in which case it is structure under another description.
 > - **(ii)** It is unable to supply the full conditions, in which case it cannot *host* concrete change-realization. And if its grounding of such realization is itself concrete work, the full conditions fall at that work by the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]), so it cannot ground it either.
-> - **(iii)** Its grounding is not concrete work, in which case it has only an order to what it holds, what it is different from, and what it bears and, by [[No unconditioned ground]], is Nature’s own structure or modal standing, or depends on what it was meant to ground.
+> - **(iii)** Its grounding is not concrete work, in which case it has only an order to what it holds, what it is different from, and what it bears. By [[No unconditioned ground]], it is then Nature’s own structure or modal standing, or depends on what it was meant to ground.
 >
 > A zero-content candidate is ∅; a candidate is not thereby ∅ if it is structured only by order, difference, and bearing, or by analogy, but it is no rival either. Nature is not one change-ground among structural competitors. Nor does declining that role secure an outside: any real coexistent belongs to Reality and therefore, by [[Reality is Nature]], to Nature. Chapters 10 and 11 test whether particular necessary-being descriptions remain coherent within that exhaustive identity.
 >

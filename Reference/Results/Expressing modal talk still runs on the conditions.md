@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/Change requires time, space, and substance|THM 4]]
 
-Stated at [§7.1.5 — 7.1.5 Modal Expressivism](../../7.%20Modality/7.1.5%20Modal%20Expressivism.md).
+Stated at [§7.1.5 — 7.1.5 Modal Expressivism](../../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md#7.1.5%20Modal%20Expressivism).

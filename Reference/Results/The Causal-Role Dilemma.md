@@ -8,4 +8,4 @@
 >
 > An unchanged final cause can’t carry the efficient-causal and personal functions the theology also assigns; a cause that carries them through changing states does concrete work; an unchanged one owes what makes this effect obtain because of it rather than merely co-obtain (Q4, Q6).
 
-Stated at [§11.7.2 — 11.7.2 Causality](../../11.%20Reclaiming%20Greatness/11.7.2%20Causality.md).
+Stated at [§11.7.2 — 11.7.2 Causality](../../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality).

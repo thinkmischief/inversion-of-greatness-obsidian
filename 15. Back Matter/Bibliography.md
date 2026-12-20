@@ -1,39 +1,3 @@
-1829\. “Testimony of Three Witnesses, Late June 1829; Testimony of Eight Witnesses, Late June 1829.” The Joseph Smith Papers.
-^ref-josephSmithWitnesses1829
-
-[3rd–6th c. CE] 1935–1952. *The Babylonian Talmud*. Edited by I. Epstein. London: Soncino Press.
-^ref-babylonianTalmud1935
-
-[c. 1st–4th c. CE] 1883. *Udānavarga: A Collection of Verses from the Buddhist Canon*. Translated by W. W. Rockhill. London: Trübner & Co.
-^ref-udanavarga1883
-
-[c. 4th c. BCE–4th c. CE] 1978. *The Mahābhārata, Vol. 3: The Book of the Effort*. Translated by J. A. B. van Buitenen. Chicago: University of Chicago Press.
-^ref-mahabharata1978
-
-'t Hooft, Gerard. 1976. “Symmetry Breaking through Bell–Jackiw Anomalies.” *Physical Review Letters* 37 (1): 8–11.
-^ref-tHooft1976
-
-'t Hooft, Gerard. 1993. “Dimensional Reduction in Quantum Gravity.” In A. Ali, J. Ellis, and S. Randjbar-Daemi (eds.), Salamfestschrift, World Scientific Series in 20th Century Physics, vol. 4; arXiv:gr-qc/9310026.
-^ref-tHooft1993
-
-European Food Safety Authority (EFSA) and Panel on Animal Health and Welfare (AHAW). 2005. “Opinion of the Scientific Panel on Animal Health and Welfare (AHAW) on a Request from the Commission Related to the Welfare Aspects of Various Systems of Keeping Laying Hens.” *EFSA Journal* 3 (3): 197.
-^ref-efsa2005b
-
-Intergovernmental Panel on Climate Change (IPCC). 2014. “Climate Change 2014: Synthesis Report (Fifth Assessment Report, AR5).” IPCC, Geneva, Switzerland.
-^ref-ipcc2014
-
-Intergovernmental Panel on Climate Change (IPCC). 2021. “Climate Change 2021: The Physical Science Basis (Sixth Assessment Report, AR6, Working Group I).” Cambridge University Press / IPCC.
-^ref-ipcc2021
-
-Intergovernmental Panel on Climate Change (IPCC). 2023. “Climate Change 2023: Synthesis Report. Contribution of Working Groups I, II and III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change.” IPCC, Geneva, Switzerland.
-^ref-ipcc2023
-
-(Marcus), Ruth C. Barcan. 1946. “A Functional Calculus of First Order Based on Strict Implication.” *Journal of Symbolic Logic* 11 (1): 1–16.
-^ref-barcanMarcus1946
-
-World Wildlife Fund (WWF). 2022. “Living Planet Report 2022: Building a Nature-Positive Society.” WWF, Gland, Switzerland.
-^ref-wwf2022
-
 Aalberg, Toril, Peter van Aelst, and James Curran. 2010. “Media Systems and the Political Information Environment: A Cross-National Comparison.” *International Journal of Press/Politics* 15 (3): 255–271.
 ^ref-aalberg2010
 
@@ -43,19 +7,16 @@ Aaronson, Daniel, Daniel Hartley, and Bhashkar Mazumder. 2021. “The Effects of
 Abizadeh, Arash. 2008. “Democratic Theory and Border Coercion: No Right to Unilaterally Control Your Own Borders.” *Political Theory*.
 ^ref-abizadeh2008
 
-Substance Abuse and Mental Health Services Administration. 2014. *Trauma-Informed Care in Behavioral Health Services*. SAMHSA (TIP 57).
-^ref-samhsa2014
-
 Ackermann, Rebecca Rogers, Alex Mackay, and Michael L. Arnold. 2016. “The Hybrid Origin of “Modern” Humans.” *Evolutionary Biology* 43 (1): 1–11.
 ^ref-ackermannMackayArnold2016
 
 Adamala, K., and J. W. Szostak. 2013. “Nonenzymatic Template-Directed RNA Synthesis Inside Model Protocells.” *Science* 342 (6162): 1098–1100.
 ^ref-adamalaSzostak2013
 
-Adamo, Shelley A. 2013. “Parasites: Evolution's Neurobiologists.” Journal of Experimental Biology 216 (1): 3-10.
+Adamo, Shelley A. 2013. “Parasites: Evolution’s Neurobiologists.” Journal of Experimental Biology 216 (1): 3-10.
 ^ref-adamo2013
 
-Adams, Robert Merrihew. 1971. “The Logical Structure of Anselm's Arguments.” *The Philosophical Review* 80 (1): 28–54.
+Adams, Robert Merrihew. 1971. “The Logical Structure of Anselm’s Arguments.” *The Philosophical Review* 80 (1): 28–54.
 ^ref-adams1971
 
 Adams, Robert Merrihew. 1972. “Must God Create the Best?” *The Philosophical Review* 81, no. 3: 317–332.
@@ -100,15 +61,6 @@ Adamson, Peter. 2013. “From the Necessary Existent to God.” In Interpreting 
 Adler, Emanuel, and Michael Barnett. 1998. *Security Communities*. Cambridge University Press.
 ^ref-adlerBarnett1998
 
-U.S. Energy Information Administration. 2012. “Wind energy tax credit set to expire at the end of 2012.” U.S. Energy Information Administration.
-^ref-eiaTexasWind2012
-
-U.S. Energy Information Administration. 2014. “Fewer wind curtailments and negative power prices seen in Texas after major grid expansion.” U.S. Energy Information Administration.
-^ref-eiaTexasCrez2014
-
-U.S. Energy Information Administration. 2025. “Texas State Energy Profile.” U.S. Energy Information Administration.
-^ref-eiaTexasProfile2025
-
 Adolphs, Ralph. 2013. “The Biology of Fear.” *Current Biology* 23(2): R79–R93.
 ^ref-adolphs2013
 
@@ -117,9 +69,6 @@ Adolphs, Ralph. 2017. “How Should Neuroscience Study Emotions? By Distinguishi
 
 Adorno, Theodor W. 1970. *Aesthetic Theory (Ästhetische Theorie)*. Suhrkamp.
 ^ref-adorno1970
-
-Health Affairs. 2022. “The Role of Administrative Waste in Excess US Health Spending.” Health Affairs Research Brief, Considering Health Spending series.
-^ref-healthAffairs2022admin
 
 Agamben, Giorgio. 1998. *Homo Sacer: Sovereign Power and Bare Life*. Translated by Daniel Heller-Roazen. Stanford, CA: Stanford University Press.
 ^ref-agamben1998
@@ -136,7 +85,7 @@ Aiello, M., I. Pratt-Hartmann, and J. van Benthem. 2007. *Handbook of Spatial Lo
 Ainsworth, Mary D. Salter, Mary C. Blehar, Everett Waters, and Sally Wall. 1978. *Patterns of Attachment: A Psychological Study of the Strange Situation*. Erlbaum.
 ^ref-ainsworth1978
 
-Akerlof, George A. 1970. “The Market for 'Lemons': Quality Uncertainty and the Market Mechanism.” *Quarterly Journal of Economics* 84 (3): 488–500.
+Akerlof, George A. 1970. “The Market for ‘Lemons’: Quality Uncertainty and the Market Mechanism.” *Quarterly Journal of Economics* 84 (3): 488–500.
 ^ref-akerlof1970
 
 Akey, Pat; Appel, Ian. 2021. “The Limits of Limited Liability: Evidence from Industrial Pollution.” *The Journal of Finance* 76(1): 5–55.
@@ -145,7 +94,7 @@ Akey, Pat; Appel, Ian. 2021. “The Limits of Limited Liability: Evidence from I
 al-Ghazālī. c. 1095. *The Incoherence of the Philosophers (Tahāfut al-Falāsifa)*. Trans. Michael E. Marmura. 2nd ed. Brigham Young University Press, 2000.
 ^ref-alGhazali1095
 
-al-Kindī. c. 850. *On First Philosophy (Fī al-Falsafa al-Ūlā)*. Trans. Alfred L. Ivry. Al-Kindī's Metaphysics. SUNY Press, 1974.
+al-Kindī. c. 850. *On First Philosophy (Fī al-Falsafa al-Ūlā)*. Trans. Alfred L. Ivry. Al-Kindī’s Metaphysics. SUNY Press, 1974.
 ^ref-alKindi850
 
 Albert, D. Z. 1992. *Quantum Mechanics and Experience*. Cambridge, MA: Harvard University Press.
@@ -196,11 +145,11 @@ Alston, William P. 1986. “Does God Have Beliefs?” *Religious Studies* 22 (3�
 Alston, William P. 1988. “The Deontological Conception of Epistemic Justification.” *Philosophical Perspectives* 2: 257–299.
 ^ref-alston1988
 
-Alston, William P. 1991a. “The Inductive Argument from Evil and the Human Cognitive Condition.” *Philosophical Perspectives* 5 (1991): 29–67.
-^ref-alston1991
-
 Alston, William P. 1991b. *Perceiving God: The Epistemology of Religious Experience*. Cornell University Press.
 ^ref-alston1991b
+
+Alston, William P. 1991a. “The Inductive Argument from Evil and the Human Cognitive Condition.” *Philosophical Perspectives* 5 (1991): 29–67.
+^ref-alston1991
 
 Alter, Torin, and Yujin Nagasawa. 2015. *Consciousness in the Physical World: Perspectives on Russellian Monism*. Oxford University Press.
 ^ref-alterNagasawa2015
@@ -216,6 +165,9 @@ Ambady, Nalini, and Robert Rosenthal. 1992. “Thin Slices of Expressive Behavio
 
 American Academy of Pediatrics, Council on School Health. 2013. “The Crucial Role of Recess in School.” *Pediatrics* 131 (1): 183–188.
 ^ref-aap2013recess
+
+American Heart Association. 2025. “What Is Cardiac Arrest?” American Heart Association.
+^ref-americanHeartAssociation2025
 
 An, Daniel, Krzysztof A. Meissner, Paweł Nurowski, and Roger Penrose. 2018. “Apparent Evidence for Hawking Points in the CMB Sky.” arXiv:1808.01740 [later published in Monthly Notices of the Royal Astronomical Society 495(3):3403–3430, 2020].
 ^ref-anEtAl2018
@@ -238,7 +190,7 @@ Anderson, Steven W., Antoine Bechara, Hanna Damasio, Daniel Tranel, and Antonio 
 Anderson, Elizabeth. 2010. *The Imperative of Integration*. Princeton University Press.
 ^ref-anderson2010
 
-Anderson, Elizabeth. 2017. *Private Government: How Employers Rule Our Lives (and Why We Don't Talk about It)*. Princeton University Press.
+Anderson, Elizabeth. 2017. *Private Government: How Employers Rule Our Lives (and Why We Don’t Talk about It)*. Princeton University Press.
 ^ref-anderson2017
 
 Anderson, Edward. 2017. *The Problem of Time: Quantum Mechanics Versus General Relativity*. Springer (Fundamental Theories of Physics).
@@ -259,6 +211,12 @@ Annas, Julia. 2011. *Intelligent Virtue*. Oxford University Press.
 Anscombe, G. E. M. 1971. *Causality and Determination*. Cambridge: Cambridge University Press.
 ^ref-anscombe1971
 
+Anselm of Canterbury. [1078] 1998. “Proslogion.” In The Major Works, edited by B. Davies and G. Evans. Oxford: Oxford University Press.
+^ref-anselm1078
+
+Anselm of Canterbury. [1098] 1998. *Cur Deus Homo (Why God Became Man)*. in Anselm of Canterbury: The Major Works, eds. Brian Davies & G. R. Evans, trans. Janet Fairweather; Oxford: Oxford University Press, 1998.
+^ref-anselm1098
+
 Antczak, Marcin, Martin Hromada, and Piotr Tryjanowski. 2012. “Sex Differences in Impaling Behaviour of Great Grey Shrike Lanius excubitor: Do Males Have Better Impaling Skills Than Females?” Behavioural Processes 91(1): 50-53.
 ^ref-antczakEtAl2012
 
@@ -274,11 +232,11 @@ Apter, Michael J. 1982. *The Experience of Motivation: The Theory of Psychologic
 Aquinas, Thomas. [1259–1265] 1955. *Summa Contra Gentiles*. Translated by A. C. Pegis. Notre Dame, IN: University of Notre Dame Press.
 ^ref-aquinas1259
 
-Aquinas, Thomas. [1265–1266] 1932. *De Potentia*. In On the Power of God, translated by E. English. Westminster, MD: Newman Press.
-^ref-aquinas1932
-
 Aquinas, Thomas. [1265–1274] 1947. *Summa Theologiae*. New York: Benziger Brothers.
 ^ref-aquinas1947
+
+Aquinas, Thomas. [1265–1266] 1932. *De Potentia*. In On the Power of God, translated by E. English. Westminster, MD: Newman Press.
+^ref-aquinas1932
 
 Aquinas, Thomas. c. 1270. *On the Eternity of the World (De Aeternitate Mundi)*. Trans. Cyril Vollert, Lottie H. Kendzierski, and Paul M. Byrne. Medieval Philosophical Texts in Translation, No. 16. Marquette University Press, 1964.
 ^ref-aquinas1270
@@ -319,14 +277,8 @@ Asch, Solomon E. 1956. “Studies of Independence and Conformity: I. A Minority 
 Ashtekar, A., and P. Singh. 2011. “Loop Quantum Cosmology: A Status Report.” *Classical and Quantum Gravity* 28 (21): 213001.
 ^ref-ashtekarSingh2011
 
-Aspect, A., J. Dalibard, and G. Roger. 1982. “Experimental Test of Bell's Inequalities Using Time-Varying Analyzers.” *Physical Review Letters* 49 (25): 1804–1807.
+Aspect, A., J. Dalibard, and G. Roger. 1982. “Experimental Test of Bell’s Inequalities Using Time-Varying Analyzers.” *Physical Review Letters* 49 (25): 1804–1807.
 ^ref-aspect1982
-
-Westminster Assembly. “The Westminster Confession of Faith.” Chapter 10.3; text published by the Orthodox Presbyterian Church.
-^ref-westminsterConfession
-
-American Heart Association. 2025. “What Is Cardiac Arrest?” American Heart Association.
-^ref-americanHeartAssociation2025
 
 Atkinson, Anthony B. 2015. *Inequality: What Can Be Done?* Harvard University Press.
 ^ref-atkinson2015
@@ -340,6 +292,18 @@ Aubert, Maxime et al. 2014. “Pleistocene Cave Art from Sulawesi, Indonesia.”
 Aubert, Maxime et al. 2019. “Earliest Hunting Scene in Prehistoric Art.” Nature 576: 442-445.
 ^ref-aubert2019
 
+Augustine of Hippo. [412] 1887. *De peccatorum meritis et remissione et de baptismo parvulorum (On the Merits and Remission of Sins, and on the Baptism of Infants)*. In Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff. Christian Literature Publishing.
+^ref-augustine412
+
+Augustine of Hippo. [397–400] 1991. *Confessions*. Translated by H. Chadwick. Oxford: Oxford University Press.
+^ref-augustine397
+
+Augustine of Hippo. [400–428] 1991. *The Trinity*. Translated by Edmund Hill. Brooklyn, NY: New City Press.
+^ref-augustine416
+
+Augustine of Hippo. [413–426] 1998. *The City of God against the Pagans*. Edited and translated by R. W. Dyson. Cambridge: Cambridge University Press.
+^ref-augustine413
+
 Aulén, Gustaf. 1931. *Christus Victor: An Historical Study of the Three Main Types of the Idea of the Atonement*. trans. A. G. Hebert; London: SPCK, 1931 (orig. Swedish Den kristna försoningstanken, 1930).
 ^ref-aulen1931
 
@@ -352,7 +316,7 @@ Autor, David, David Dorn, Lawrence F. Katz, Christina Patterson, and John Van Re
 Avalos, Hector. 2011. *Slavery, Abolitionism, and the Ethics of Biblical Scholarship*. Sheffield Phoenix Press.
 ^ref-avalos2011
 
-Avicenna. [c. 1020] 1959. *Avicenna's De Anima (Kitāb al-Nafs), Being the Psychological Part of Kitāb al-Shifāʾ*. Oxford University Press.
+Avicenna. [c. 1020] 1959. *Avicenna’s De Anima (Kitāb al-Nafs), Being the Psychological Part of Kitāb al-Shifāʾ*. Oxford University Press.
 ^ref-avicenna1020a
 
 Avicenna. [c. 1020] 2005. *The Metaphysics of The Healing*. Translated by Michael E. Marmura. Provo, UT: Brigham Young University Press.
@@ -364,10 +328,13 @@ Axelrod, R. 1984. *The Evolution of Cooperation*. New York: Basic Books.
 Ayer, A. J. 1936. *Language, Truth and Logic*. Victor Gollancz (London).
 ^ref-ayer1936
 
+[3rd–6th c. CE] 1935–1952. *The Babylonian Talmud*. Edited by I. Epstein. London: Soncino Press.
+^ref-babylonianTalmud1935
+
 Bacevich, Andrew J. 2008. *The Limits of Power: The End of American Exceptionalism*. Metropolitan Books.
 ^ref-bacevich2008
 
-Bacevich, Andrew J. 2010. *Washington Rules: America's Path to Permanent War*. Metropolitan Books.
+Bacevich, Andrew J. 2010. *Washington Rules: America’s Path to Permanent War*. Metropolitan Books.
 ^ref-bacevich2010
 
 Bach, Kent, and Robert M. Harnish. 1979. *Linguistic Communication and Speech Acts*. MIT Press.
@@ -379,7 +346,7 @@ Baden, Joel S. 2012. *The Composition of the Pentateuch: Renewing the Documentar
 Bagdikian, Ben H. 2004. *The New Media Monopoly*. Beacon Press.
 ^ref-bagdikian2004
 
-Bagemihl, B. 1999. *Biological Exuberance: Animal Homosexuality and Natural Diversity*. New York: St. Martin's Press.
+Bagemihl, B. 1999. *Biological Exuberance: Animal Homosexuality and Natural Diversity*. New York: St. Martin’s Press.
 ^ref-bagemihl1999
 
 Baggett, David, and Jerry L. Walls. 2011. *Good God: The Theistic Foundations of Morality*. Oxford University Press.
@@ -388,13 +355,13 @@ Baggett, David, and Jerry L. Walls. 2011. *Good God: The Theistic Foundations of
 Baggett, David, and Jerry L. Walls. 2016. *God and Cosmos: Moral Truth and Human Meaning*. Oxford University Press.
 ^ref-baggettWalls2016
 
-Bahnsen, Greg L. 1998. *Van Til's Apologetic: Readings and Analysis*. Presbyterian and Reformed (P&R Publishing), Phillipsburg, NJ.
+Bahnsen, Greg L. 1998. *Van Til’s Apologetic: Readings and Analysis*. Presbyterian and Reformed (P&R Publishing), Phillipsburg, NJ.
 ^ref-bahnsen1998
 
 Bai, Hui, Jan G. Voelkel, Shane Muldowney, Johannes C. Eichstaedt, and Robb Willer. 2025. “LLM-generated messages can persuade humans on policy issues.” *Nature Communications* 16, 6037.
 ^ref-bai2025
 
-Baicker, Katherine, Sarah L. Taubman, Heidi L. Allen, Mira Bernstein, Jonathan H. Gruber, Joseph P. Newhouse, Eric C. Schneider, Bill J. Wright, Alan M. Zaslavsky, and Amy N. Finkelstein. 2013. “The Oregon Experiment — Effects of Medicaid on Clinical Outcomes.” *New England Journal of Medicine* 368 (18): 1713-1722.
+Baicker, Katherine, Sarah L. Taubman, Heidi L. Allen, Mira Bernstein, Jonathan H. Gruber, Joseph P. Newhouse, Eric C. Schneider, Bill J. Wright, Alan M. Zaslavsky, and Amy N. Finkelstein. 2013. “The Oregon Experiment—Effects of Medicaid on Clinical Outcomes.” *New England Journal of Medicine* 368 (18): 1713-1722.
 ^ref-baicker2013
 
 Bailey, N. W., and M. Zuk. 2009. “Same-Sex Sexual Behavior and Evolution.” *Trends in Ecology & Evolution* 24 (8): 439–446.
@@ -433,7 +400,7 @@ Balashov, Yuri, and Michel Janssen. 2003. “Presentism and Relativity.” *The 
 Baldwin, Thomas. 1996. “There Might Be Nothing.” *Analysis*.
 ^ref-baldwin1996
 
-Balko, Radley. 2013. *Rise of the Warrior Cop: The Militarization of America's Police Forces*. PublicAffairs.
+Balko, Radley. 2013. *Rise of the Warrior Cop: The Militarization of America’s Police Forces*. PublicAffairs.
 ^ref-balko2013
 
 Balthasar, Hans Urs von. 1990. *Mysterium Paschale: The Mystery of Easter*. Translated by Aidan Nichols. Edinburgh: T&T Clark.
@@ -447,6 +414,9 @@ Bar-On, Yinon M., Rob Phillips, and Ron Milo. 2018. “The Biomass Distribution 
 
 Barbour, Julian. 1999. *The End of Time: The Next Revolution in Physics*. Weidenfeld & Nicolson (London).
 ^ref-barbour1999
+
+Barcan (Marcus), Ruth C. 1946. “A Functional Calculus of First Order Based on Strict Implication.” *Journal of Symbolic Logic* 11 (1): 1–16.
+^ref-barcanMarcus1946
 
 Barkley, Russell A. 2015. *Attention-Deficit Hyperactivity Disorder: A Handbook for Diagnosis and Treatment (4th ed.)*. Guilford Press.
 ^ref-barkley2015
@@ -487,7 +457,7 @@ Batson, C. Daniel. 2011. *Altruism in Humans*. Oxford University Press.
 Battin, Margaret Pabst. 2005. *Ending Life: Ethics and the Way We Die*. Oxford University Press.
 ^ref-battin2005
 
-Bauckham, Richard. 1984. “'Only the Suffering God Can Help': Divine Passibility in Modern Theology.” *Themelios* 9, no. 3: 6–12.
+Bauckham, Richard. 1984. “‘Only the Suffering God Can Help’: Divine Passibility in Modern Theology.” *Themelios* 9, no. 3: 6–12.
 ^ref-bauckham1984
 
 Baum, L., and P. H. Frampton. 2007. “Turnaround in Cyclic Cosmology.” *Physical Review Letters* 98 (7): 071301.
@@ -517,10 +487,10 @@ Beauchamp, Miriam H., Evelyn Vera-Estay, F. Morasse, Vicki Anderson, and Julian 
 Beauchamp, Tom L., and James F. Childress. 2019. *Principles of Biomedical Ethics*. Oxford University Press.
 ^ref-beauchampChildress2019
 
-Beaudoin, John. 2007. “The World's Continuance: Divine Conservation or Existential Inertia?” *International Journal for Philosophy of Religion* 61 (2): 83–98.
+Beaudoin, John. 2007. “The World’s Continuance: Divine Conservation or Existential Inertia?” *International Journal for Philosophy of Religion* 61 (2): 83–98.
 ^ref-beaudoin2007
 
-Beauvoir, Simone de. 1947. *The Ethics of Ambiguity (Pour une morale de l'ambiguïté)*. Gallimard.
+Beauvoir, Simone de. 1947. *The Ethics of Ambiguity (Pour une morale de l’ambiguïté)*. Gallimard.
 ^ref-beauvoir1947
 
 Beaver, Annabelle; Meagher, Rebecca K.; von Keyserlingk, Marina A. G.; Weary, Daniel M. 2019. “Invited Review: A Systematic Review of the Effects of Early Separation on Dairy Cow and Calf Health.” *Journal of Dairy Science* 102 (7): 5784–5810.
@@ -538,13 +508,13 @@ Becker, E. 1973. *The Denial of Death*. New York: Free Press.
 Becker, S., J. Feldmann, S. Wiedemann, H. Okamura, C. Schneider, K. Iwan, A. Crisp, M. Rossa, T. Amatov, and T. Carell. 2019. “Unified Prebiotically Plausible Synthesis of Pyrimidine and Purine RNA Ribonucleotides.” *Science* 366 (6461): 76–82.
 ^ref-becker2019
 
-Bedau, Mark A. 1992. “Where's the Good in Teleology?”
+Bedau, Mark A. 1992. “Where’s the Good in Teleology?”
 ^ref-bedau1992
 
 Beebee, Helen. 2006. *Hume on Causation*. London: Routledge.
 ^ref-beebee2006
 
-Behe, Michael J. 1996. *Darwin's Black Box: The Biochemical Challenge to Evolution*. Free Press (New York).
+Behe, Michael J. 1996. *Darwin’s Black Box: The Biochemical Challenge to Evolution*. Free Press (New York).
 ^ref-behe1996
 
 Behe, Michael J. 2007. *The Edge of Evolution: The Search for the Limits of Darwinism*. Free Press (New York).
@@ -622,7 +592,7 @@ Bentham, Jeremy. 1789. *An Introduction to the Principles of Morals and Legislat
 Berdoy, M., J. P. Webster, and D. W. Macdonald. 2000. “Fatal Attraction in Rats Infected with Toxoplasma gondii.” *Proceedings of the Royal Society B* 267 (1452): 1591–1594.
 ^ref-berdoy2000
 
-Bergmann, Michael. 2001. “Skeptical Theism and Rowe's New Evidential Argument from Evil.” *Noûs* 35, no. 2 (2001): 278–296.
+Bergmann, Michael. 2001. “Skeptical Theism and Rowe’s New Evidential Argument from Evil.” *Noûs* 35, no. 2 (2001): 278–296.
 ^ref-bergmann2001
 
 Bergmann, Michael, and Jeffrey E. Brower. 2006. “A Theistic Argument against Platonism (and in Support of Truthmakers and Divine Simplicity).” In D. Zimmerman (ed.), Oxford Studies in Metaphysics, vol. 2: 357–386. Oxford University Press.
@@ -634,7 +604,7 @@ Bergmann, Michael. 2012. “Commonsense Skeptical Theism.” in Reason, Metaphys
 Bergson, Henri. 1889. *Time and Free Will: An Essay on the Immediate Data of Consciousness*. Trans. F. L. Pogson. London: George Allen and Unwin, 1910.
 ^ref-bergson1889
 
-Bergson, Henri. 1907. *Creative Evolution (L'Évolution créatrice)*. Félix Alcan (Paris).
+Bergson, Henri. 1907. *Creative Evolution (L’Évolution créatrice)*. Félix Alcan (Paris).
 ^ref-bergson1907
 
 Berkeley, George. 1710. *A Treatise Concerning the Principles of Human Knowledge*. Dublin: Aaron Rhames, for Jeremy Pepyat (1710).
@@ -658,7 +628,7 @@ Bernhardt, Paul C., James M., Jr. Dabbs, Julie A. Fielden, and Candice D. Lutter
 Berridge, Kent C., and Terry E. Robinson. 1998. “What Is the Role of Dopamine in Reward: Hedonic Impact, Reward Learning, or Incentive Salience?” *Brain Research Reviews* 28(3): 309–369.
 ^ref-berridgeRobinson1998
 
-Berridge, Kent C. 2007. “The Debate over Dopamine's Role in Reward: The Case for Incentive Salience.” *Psychopharmacology* 191(3): 391–431.
+Berridge, Kent C. 2007. “The Debate over Dopamine’s Role in Reward: The Case for Incentive Salience.” *Psychopharmacology* 191(3): 391–431.
 ^ref-berridge2007
 
 Berry, Wendell. 1977. *The Unsettling of America: Culture and Agriculture*. San Francisco: Sierra Club Books.
@@ -691,13 +661,13 @@ Bijker, Wiebe E. 1995. *Of Bicycles, Bakelites, and Bulbs: Toward a Theory of So
 Birch, Jonathan; Burn, Charlotte; Schnell, Alexandra; Browning, Heather; Crump, Andrew. 2021. “Review of the Evidence of Sentience in Cephalopod Molluscs and Decapod Crustaceans.” LSE Consulting, London School of Economics and Political Science.
 ^ref-birch2021
 
-Bird, Alexander. 2007. *Nature's Metaphysics: Laws and Properties*. Oxford University Press.
+Bird, Alexander. 2007. *Nature’s Metaphysics: Laws and Properties*. Oxford University Press.
 ^ref-bird2007
 
 Bird, Christopher D., and Nathan J. Emery. 2009. “Insightful Problem Solving and Creative Tool Modification by Captive Nontool-Using Rooks.” *PNAS* 106(25): 10370–10375.
 ^ref-birdEmery2009
 
-Bird, Alexander. 2010. “Social Knowing: The Social Sense of 'Scientific Knowledge'.” *Philosophical Perspectives* 24(1): 23–56.
+Bird, Alexander. 2010. “Social Knowing: The Social Sense of ‘Scientific Knowledge’.” *Philosophical Perspectives* 24(1): 23–56.
 ^ref-bird2010
 
 Bitler, Marianne, and Steven J. Haider. 2011. “An Economic View of Food Deserts in the United States.” Journal of Policy Analysis and Management 30 (1): 153–176.
@@ -709,7 +679,7 @@ Black, Max. 1952. “The Identity of Indiscernibles.” *Mind*.
 Blackburn, Simon. 1984. *Spreading the Word: Groundings in the Philosophy of Language*. Oxford University Press.
 ^ref-blackburn1984
 
-Blackburn, Simon. 1986. “Morals and Modals.” In Fact, Science and Morality: Essays on A. J. Ayer's Language, Truth and Logic, ed. Macdonald & Wright. Oxford: Blackwell.
+Blackburn, Simon. 1986. “Morals and Modals.” In Fact, Science and Morality: Essays on A. J. Ayer’s Language, Truth and Logic, ed. Macdonald & Wright. Oxford: Blackwell.
 ^ref-blackburn1986
 
 Blackburn, Simon. 1993. *Essays in Quasi-Realism*. Oxford University Press (New York).
@@ -781,7 +751,7 @@ BonJour, Laurence, and Ernest Sosa. 2003. *Epistemic Justification: Internalism 
 Bonner, J. T. 1998. “The Origins of Multicellularity.” *Integrative Biology* 1 (1): 27–36.
 ^ref-bonner1998
 
-Bonnet, Paolo, and Alessandro Olper. 2024. “Party affiliation, economic interests and U.S. governors' renewable energy policies.” *Energy Economics* 130: 107259.
+Bonnet, Paolo, and Alessandro Olper. 2024. “Party affiliation, economic interests and U.S. governors’ renewable energy policies.” *Energy Economics* 130: 107259.
 ^ref-bonnetOlper2024
 
 Boraas, M. E., D. B. Seale, and J. E. Boxhorn. 1998. “Phagotrophy by a Flagellate Selects for Colonial Prey: A Possible Origin of Multicellularity.” *Evolutionary Ecology* 12 (2): 153–164.
@@ -808,7 +778,7 @@ Borgmann, Albert. 1984. *Technology and the Character of Contemporary Life: A Ph
 Borgmann, Albert. 1999. *Holding on to Reality: The Nature of Information at the Turn of the Millennium*. University of Chicago Press.
 ^ref-borgmann1999
 
-Boroditsky, Lera. 2001. “Does Language Shape Thought? Mandarin and English Speakers' Conceptions of Time.”
+Boroditsky, Lera. 2001. “Does Language Shape Thought? Mandarin and English Speakers’ Conceptions of Time.”
 ^ref-boroditsky2001
 
 Boroditsky, Lera. 2011. “How Language Shapes Thought.” Scientific American.
@@ -817,17 +787,20 @@ Boroditsky, Lera. 2011. “How Language Shapes Thought.” Scientific American.
 Bostrom, Nick. 2002. *Anthropic Bias: Observation Selection Effects in Science and Philosophy*. Routledge (New York).
 ^ref-bostrom2002
 
-Bostrom, Nick. 2003a. “Are You Living in a Computer Simulation?” *The Philosophical Quarterly* 53(211): 243–255.
-^ref-bostrom2003
-
 Bostrom, Nick. 2003b. “Astronomical Waste: The Opportunity Cost of Delayed Technological Development.” *Utilitas* 15, no. 3, pp. 308–314.
 ^ref-bostrom2003waste
+
+Bostrom, Nick. 2003a. “Are You Living in a Computer Simulation?” *The Philosophical Quarterly* 53(211): 243–255.
+^ref-bostrom2003
 
 Bostrom, Nick. 2005. “Transhumanist Values.” Review of Contemporary Philosophy 4 (1-2): 87-101.
 ^ref-bostrom2005
 
 Bostrom, Nick. 2014. *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press.
 ^ref-bostrom2014
+
+Boswell, James. 1791. *The Life of Samuel Johnson, LL.D.* London: Charles Dilly.
+^ref-boswell1791
 
 Botero, Carlos A., et al. 2014. “The Ecology of Religious Beliefs.” Proceedings of the National Academy of Sciences.
 ^ref-botero2014
@@ -928,7 +901,7 @@ Bricker, Phillip. 2020. *Modal Matters: Essays in Metaphysics*. Oxford Universit
 Bridgman, Percy Williams. 1922. *Dimensional Analysis*. New Haven: Yale University Press.
 ^ref-bridgman1922
 
-Briggs, Robert, Mark Ward, and Rose Anne Kenny. 2021. “The 'Wish to Die' in later life: prevalence, longitudinal course and mortality. Data from TILDA.” *Age and Ageing* 50(4): 1321–1328.
+Briggs, Robert, Mark Ward, and Rose Anne Kenny. 2021. “The ‘Wish to Die’ in later life: prevalence, longitudinal course and mortality. Data from TILDA.” *Age and Ageing* 50(4): 1321–1328.
 ^ref-briggs2021
 
 Brighouse, Harry; Fleurbaey, Marc. 2010. “Democracy and Proportionality.” *Journal of Political Philosophy* 18(2): 137–155.
@@ -943,7 +916,7 @@ Brink, David O. 1989. *Moral Realism and the Foundations of Ethics*. Cambridge U
 Broad, C. D. 1923. *Scientific Thought: A Philosophical Analysis of Some of Its Fundamental Concepts*. London: Kegan Paul, Trench, Trubner & Co.
 ^ref-broad1923
 
-Broad, C. D. 1938. *An Examination of McTaggart's Philosophy*. Cambridge University Press.
+Broad, C. D. 1938. *An Examination of McTaggart’s Philosophy*. Cambridge University Press.
 ^ref-broad1938
 
 Brock, Stuart. 1993. “Modal Fictionalism: A Response to Rosen.” *Mind* 102(405): 147–150.
@@ -1006,7 +979,7 @@ Buckareff, Andrei A., and Yujin Nagasawa. 2016. *Alternative Concepts of God: Es
 Buckingham, Edgar. 1914. “On Physically Similar Systems; Illustrations of the Use of Dimensional Equations.” *Physical Review* 4(4):345–376.
 ^ref-buckingham1914
 
-Buckner, Randy L., Jessica R. Andrews-Hanna, and Daniel L. Schacter. 2008. “The Brain's Default Network: Anatomy, Function, and Relevance to Disease.” *Annals of the New York Academy of Sciences* 1124: 1–38.
+Buckner, Randy L., Jessica R. Andrews-Hanna, and Daniel L. Schacter. 2008. “The Brain’s Default Network: Anatomy, Function, and Relevance to Disease.” *Annals of the New York Academy of Sciences* 1124: 1–38.
 ^ref-buckner2008
 
 Bueno, Otávio, and Steven French. 2018. *Applying Mathematics: Immersion, Inference, Interpretation*. Oxford University Press.
@@ -1108,13 +1081,7 @@ Camus, Albert. 1942. *The Myth of Sisyphus (Le Mythe de Sisyphe)*. Gallimard.
 Cannon, Walter B. 1932. *The Wisdom of the Body*. W. W. Norton.
 ^ref-cannon1932
 
-Anselm of Canterbury. [1078] 1998. “Proslogion.” In The Major Works, edited by B. Davies and G. Evans. Oxford: Oxford University Press.
-^ref-anselm1078
-
-Anselm of Canterbury. [1098] 1998. *Cur Deus Homo (Why God Became Man)*. in Anselm of Canterbury: The Major Works, eds. Brian Davies & G. R. Evans, trans. Janet Fairweather; Oxford: Oxford University Press, 1998.
-^ref-anselm1098
-
-Canup, Robin M., and Erik Asphaug. 2001. “Origin of the Moon in a Giant Impact near the End of the Earth's Formation.” *Nature* 412 (6848): 708–712.
+Canup, Robin M., and Erik Asphaug. 2001. “Origin of the Moon in a Giant Impact near the End of the Earth’s Formation.” *Nature* 412 (6848): 708–712.
 ^ref-canupAsphaug2001
 
 Cao, Tian Yu. 1997. *Conceptual Developments of 20th Century Field Theories*. Cambridge University Press.
@@ -1210,8 +1177,11 @@ Case, Anne, and Angus Deaton. 2020. *Deaths of Despair and the Future of Capital
 Casey, B. J., Rebecca M. Jones, and Todd A. Hare. 2008. “The Adolescent Brain.” Annals of the New York Academy of Sciences 1124: 111-126.
 ^ref-casey2008
 
-Castelnovo, Anna, Simone Cavallotti, Orsola Gambini, and Armando D'Agostino. 2015. “Post-bereavement hallucinatory experiences: A critical overview of population and clinical studies.” *Journal of Affective Disorders* 186: 266–274.
+Castelnovo, Anna, Simone Cavallotti, Orsola Gambini, and Armando D’Agostino. 2015. “Post-bereavement hallucinatory experiences: A critical overview of population and clinical studies.” *Journal of Affective Disorders* 186: 266–274.
 ^ref-castelnovo2015
+
+Catholic Church. “Catechism of the Catholic Church.” Paragraphs 1257–1261 and 1735–1737; official English text.
+^ref-catechismCatholic
 
 Cavell, Stanley. 1979. *The Claim of Reason: Wittgenstein, Skepticism, Morality, and Tragedy*. Clarendon Press (Oxford) / Oxford University Press (New York).
 ^ref-cavell1979
@@ -1228,16 +1198,7 @@ Cech, T. R., A. J. Zaug, and P. J. Grabowski. 1981. “In Vitro Splicing of the 
 Cellini, Stephanie Riegg, and Nicholas Turner. 2019. “Gainfully Employed? Assessing the Employment and Earnings of For-Profit College Students Using Administrative Data.” *Journal of Human Resources* 54 (2): 342–370.
 ^ref-celliniTurner2019
 
-Pew Research Center. 2013. “The Global Catholic Population.” Pew Research Center.
-^ref-pewCatholic2013
-
-Pew Research Center. 2015. “America’s Changing Religious Landscape.” Pew Research Center.
-^ref-pew2015
-
-Pew Research Center. 2022. “Modeling the Future of Religion in America.” Pew Research Center.
-^ref-pew2022
-
-Centers for Disease Control and Prevention. 2011. “CDC Health Disparities and Inequalities Report — United States, 2011.” Morbidity and Mortality Weekly Report (MMWR) Supplement, Vol. 60; U.S. Dept. of Health and Human Services / CDC.
+Centers for Disease Control and Prevention. 2011. “CDC Health Disparities and Inequalities Report—United States, 2011.” Morbidity and Mortality Weekly Report (MMWR) Supplement, Vol. 60; U.S. Dept. of Health and Human Services / CDC.
 ^ref-cdc2011
 
 Chadwick, Edwin. 1842. “Report on the Sanitary Condition of the Labouring Population of Great Britain.” HMSO, London.
@@ -1281,9 +1242,6 @@ Chalmers, David J. 2022. *Reality+: Virtual Worlds and the Problems of Philosoph
 
 Chalmers, David J. 2023. “Could a Large Language Model Be Conscious?” arXiv:2303.07103.
 ^ref-chalmers2023
-
-Federal Chancellery. 2026. “The Swiss Confederation: A Brief Guide 2026.” Federal Chancellery.
-^ref-swissConfederation2026
 
 Chandler, Hugh S. 1976. “Plantinga and the Contingently Possible.” *Analysis* 36 (2): 106–109.
 ^ref-chandler1976
@@ -1333,9 +1291,6 @@ Christian, David. 2004. *Maps of Time: An Introduction to Big History*. Berkeley
 Christiano, Thomas. 2008. *The Constitution of Equality: Democratic Authority and Its Limits*. Oxford: Oxford University Press.
 ^ref-christiano2008
 
-Catholic Church. “Catechism of the Catholic Church.” Paragraphs 1257–1261 and 1735–1737; official English text.
-^ref-catechismCatholic
-
 Churchland, Paul M. 1981. “Eliminative Materialism and the Propositional Attitudes.” *The Journal of Philosophy* 78(2): 67–90.
 ^ref-churchland1981
 
@@ -1369,13 +1324,13 @@ Clausius, Rudolf. 1865. “Ueber verschiedene für die Anwendung bequeme Formen 
 Clayton, Philip. 1997. *God and Contemporary Science*. Edinburgh University Press / Eerdmans (Grand Rapids).
 ^ref-clayton1997
 
-Clayton, Philip, and Arthur Peacocke. 2004. *In Whom We Live and Move and Have Our Being: Panentheistic Reflections on God's Presence in a Scientific World*. Eerdmans.
+Clayton, Philip, and Arthur Peacocke. 2004. *In Whom We Live and Move and Have Our Being: Panentheistic Reflections on God’s Presence in a Scientific World*. Eerdmans.
 ^ref-clayton2004
 
 Cleland, Carol E. 2012. “Life Without Definitions.” *Synthese* 185(1):125–144.
 ^ref-cleland2012
 
-Cleland, Carol E. 2019. *The Quest for a Universal Theory of Life: Searching for Life as We Don't Know It*. Cambridge: Cambridge University Press.
+Cleland, Carol E. 2019. *The Quest for a Universal Theory of Life: Searching for Life as We Don’t Know It*. Cambridge: Cambridge University Press.
 ^ref-cleland2019
 
 Clubb, Ros, Marcus Rowcliffe, Phyllis Lee, Khyne U. Mar, Cynthia Moss, and Georgia J. Mason. 2008. “Compromised Survivorship in Zoo Elephants.” *Science* 322(5908): 1649.
@@ -1396,7 +1351,7 @@ Cobb, John B., Jr. 1965. *A Christian Natural Theology*. Westminster Press (Phil
 Cobb, John B., Jr., and David Ray Griffin. 1976. *Process Theology: An Introductory Exposition*. Westminster Press (Philadelphia).
 ^ref-cobbGriffin1976
 
-Cohen, G. A. 1978. *Karl Marx's Theory of History: A Defence*. Clarendon Press, Oxford.
+Cohen, G. A. 1978. *Karl Marx’s Theory of History: A Defence*. Clarendon Press, Oxford.
 ^ref-cohen1978
 
 Cohen, Neal J., and Larry R. Squire. 1980. “Preserved Learning and Retention of Pattern-Analyzing Skill in Amnesia: Dissociation of Knowing How and Knowing That.” *Science* 210(4466): 207–210.
@@ -1447,7 +1402,7 @@ Colyvan, Mark. 2001. *The Indispensability of Mathematics*. Oxford University Pr
 Commission on Freedom of the Press (Robert M. Hutchins, chair). 1947. *A Free and Responsible Press: A General Report on Mass Communication*. University of Chicago Press.
 ^ref-hutchins1947
 
-Commission on Social Determinants of Health (WHO), chaired by Michael Marmot. 2008. “Closing the Gap in a Generation: Health Equity through Action on the Social Determinants of Health — Final Report of the Commission on Social Determinants of Health.” World Health Organization, Geneva.
+Commission on Social Determinants of Health (WHO), chaired by Michael Marmot. 2008. “Closing the Gap in a Generation: Health Equity through Action on the Social Determinants of Health—Final Report of the Commission on Social Determinants of Health.” World Health Organization, Geneva.
 ^ref-csdh2008
 
 Compton, Michael T., et al. 2014. “The Police-Based Crisis Intervention Team (CIT) Model: II. Effects on Level of Force and Resolution, Referral, and Arrest.” *Psychiatric Services* 65 (4): 523–529.
@@ -1462,7 +1417,7 @@ Conant, James. 2002. “The Method of the Tractatus.” in E. H. Reck (ed.), Fro
 Conard, Nicholas J., Maria Malina, and Susanne C. Münzel. 2009. “New Flutes Document the Earliest Musical Tradition in Southwestern Germany.” Nature 460: 737-740.
 ^ref-conard2009
 
-Condorcet, Marie Jean Antoine Nicolas de Caritat, Marquis de. 1785. *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. Imprimerie Royale.
+Condorcet, Marie Jean Antoine Nicolas de Caritat, Marquis de. 1785. *Essai sur l’application de l’analyse à la probabilité des décisions rendues à la pluralité des voix*. Imprimerie Royale.
 ^ref-condorcet1785
 
 Conee, Earl. 1994. “Phenomenal Knowledge.” *Australasian Journal of Philosophy* 72(2): 136–150.
@@ -1471,17 +1426,11 @@ Conee, Earl. 1994. “Phenomenal Knowledge.” *Australasian Journal of Philosop
 Confucius. [c. 5th c. BCE] 2003. *Analects*. Translated by E. Slingerland. Indianapolis: Hackett.
 ^ref-confucius2003
 
-Southern Baptist Convention. 2000. “The Baptist Faith and Message.” Articles III–IV.
-^ref-baptistFaithMessage2000
-
 Cooke, L. 2022. *Bitch: On the Female of the Species*. New York: Basic Books.
 ^ref-cooke2022
 
 Cooper, John W. 2006. *Panentheism—The Other God of the Philosophers: From Plato to the Present*. Baker Academic.
 ^ref-cooper2006
-
-Cooper), Plato (ed. John M. 1997. *Complete Works*. Indianapolis: Hackett Publishing.
-^ref-plato1997
 
 Copan, Paul. 2011. *Is God a Moral Monster? Making Sense of the Old Testament God*. Baker Books.
 ^ref-copan2011
@@ -1495,7 +1444,7 @@ Corcoran, Kevin. 2001. “Physical Persons and Postmortem Survival Without Tempo
 Correia, Fabrice, and Alexander Skiles. 2019. “Grounding, Essence, and Identity.” *Philosophy and Phenomenological Research*.
 ^ref-correiaSkiles2019
 
-Costanza, Robert, Ralph d'Arge, Rudolf de Groot, et al. 1997. “The Value of the World's Ecosystem Services and Natural Capital.” *Nature* 387 (6630): 253–260.
+Costanza, Robert, Ralph d’Arge, Rudolf de Groot, et al. 1997. “The Value of the World’s Ecosystem Services and Natural Capital.” *Nature* 387 (6630): 253–260.
 ^ref-costanza1997
 
 Cottingham, John. 2003. *On the Meaning of Life*. Routledge.
@@ -1531,11 +1480,11 @@ Craig, William Lane. 2000. *The Tensed Theory of Time: A Critical Examination*. 
 Craig, William Lane. 2001a. *Time and the Metaphysics of Relativity*. Kluwer Academic Publishers.
 ^ref-craig2001
 
+Craig, William Lane. 2001c. *Time and Eternity: Exploring God’s Relationship to Time*. Crossway.
+^ref-craig2001c
+
 Craig, William Lane. 2001b. *God, Time, and Eternity: The Coherence of Theism II: Eternity*. Kluwer Academic Publishers.
 ^ref-craig2001b
-
-Craig, William Lane. 2001c. *Time and Eternity: Exploring God's Relationship to Time*. Crossway.
-^ref-craig2001c
 
 Craig, William Lane. 2008. *Reasonable Faith: Christian Truth and Apologetics*. Wheaton: Crossway.
 ^ref-craig2008
@@ -1624,22 +1573,19 @@ Currie, Gregory. 2010. *Narrative and Narrators: A Philosophy of Stories*. Oxfor
 Curry, Oliver Scott, Daniel Austin Mullins, and Harvey Whitehouse. 2019. “Is It Good to Cooperate? Testing the Theory of Morality-as-Cooperation in 60 Societies.” Current Anthropology 60 (1): 47-69.
 ^ref-curry2019
 
+Cutter, Brian, and Philip Swenson. forthcoming. “The Omission Theodicy.” Oxford Studies in Philosophy of Religion.
+^ref-cutterSwensonForthcoming
+
 Cutter, Brian, and Bradford Saad. 2024. “The Problem of Nomological Harmony.” Noûs 58(2): 482–504.
 ^ref-cutterSaad2024
 
 Cutter, Brian, and Dustin Crummett. 2025. “Psychophysical Harmony: A New Argument for Theism.” Oxford Studies in Philosophy of Religion 11: 33–71.
 ^ref-cutterCrummett2025
 
-Cutter, Brian, and Philip Swenson. forthcoming. “The Omission Theodicy.” Oxford Studies in Philosophy of Religion.
-^ref-cutterSwensonForthcoming
-
 Cyranoski, David, and Heidi Ledford. 2018. “Genome-Edited Baby Claim Provokes International Outcry.” Nature 563 (7733): 607-608.
 ^ref-cyranoskiLedford2018
 
-D'Arms, Justin, and Daniel Jacobson. 2000. “Sentiment and Value.” *Ethics* 110 (4): 722–748.
-^ref-dArmsJacobson2000
-
-Dainton, Barry. 2010. *Time and Space*. Acumen (Durham) / McGill-Queen's University Press, 2nd ed.
+Dainton, Barry. 2010. *Time and Space*. Acumen (Durham) / McGill-Queen’s University Press, 2nd ed.
 ^ref-dainton2010
 
 Dalsgaard, Søren, Søren Dinesen Østergaard, James F. Leckman, et al. 2015. “Mortality in children, adolescents, and adults with attention deficit hyperactivity disorder: a nationwide cohort study.” *The Lancet* 385(9983):2190–2196.
@@ -1648,7 +1594,7 @@ Dalsgaard, Søren, Søren Dinesen Østergaard, James F. Leckman, et al. 2015. �
 Daly, Herman E. 1977. *Steady-State Economics: The Economics of Biophysical Equilibrium and Moral Growth*. W. H. Freeman.
 ^ref-daly1977
 
-Damasio, Antonio R. 1994. *Descartes' Error: Emotion, Reason, and the Human Brain*. New York: G. P. Putnam's Sons.
+Damasio, Antonio R. 1994. *Descartes’ Error: Emotion, Reason, and the Human Brain*. New York: G. P. Putnam’s Sons.
 ^ref-damasio1994
 
 Damasio, Antonio R. 1996. “The Somatic Marker Hypothesis and the Possible Functions of the Prefrontal Cortex.” *Philosophical Transactions of the Royal Society B* 351 (1346): 1413–1420.
@@ -1693,6 +1639,9 @@ Danto, Arthur C. 1964. “The Artworld.” The Journal of Philosophy.
 Danto, Arthur C. 1981. *The Transfiguration of the Commonplace: A Philosophy of Art*. Harvard University Press.
 ^ref-danto1981
 
+D’Arms, Justin, and Daniel Jacobson. 2000. “Sentiment and Value.” *Ethics* 110 (4): 722–748.
+^ref-dArmsJacobson2000
+
 Darwall, Stephen. 2006. *The Second-Person Standpoint: Morality, Respect, and Accountability*. Harvard University Press.
 ^ref-darwall2006
 
@@ -1702,7 +1651,7 @@ Darwin, Charles. 1871. *The Descent of Man, and Selection in Relation to Sex*. J
 Dasgupta, Shamik. 2009. “Individuals: An Essay in Revisionary Metaphysics.” *Philosophical Studies*.
 ^ref-dasgupta2009
 
-Dasgupta, Shamik. 2014. “On the Plurality of Grounds.” *Philosophers' Imprint* 14 (20): 1–28.
+Dasgupta, Shamik. 2014. “On the Plurality of Grounds.” *Philosophers’ Imprint* 14 (20): 1–28.
 ^ref-dasgupta2014
 
 Dasgupta, Shamik. 2015. “Substantivalism vs Relationalism About Space in Classical Physics.” *Philosophy Compass* 10(9):601–624.
@@ -1729,13 +1678,13 @@ Davidson, Donald. 1984. *Inquiries into Truth and Interpretation*. Oxford Univer
 Davidson, Herbert A. 1987. *Proofs for Eternity, Creation and the Existence of God in Medieval Islamic and Jewish Philosophy*. Oxford University Press (New York).
 ^ref-davidsonH1987
 
-Davidson, Donald. 1987. “Knowing One's Own Mind.” *Proceedings and Addresses of the American Philosophical Association* 60 (3): 441–458.
+Davidson, Donald. 1987. “Knowing One’s Own Mind.” *Proceedings and Addresses of the American Philosophical Association* 60 (3): 441–458.
 ^ref-davidson1987
 
 Davies, Oliver, and Denys Turner. 2008. *Silence and the Word: Negative Theology and Incarnation*. Cambridge: Cambridge University Press.
 ^ref-davies2008
 
-Davies, Paul C. W. 2011. “Searching for a Shadow Biosphere on Earth as a Test of the 'Cosmic Imperative'.” *Philosophical Transactions of the Royal Society A* 369(1936):624–632.
+Davies, Paul C. W. 2011. “Searching for a Shadow Biosphere on Earth as a Test of the ‘Cosmic Imperative’.” *Philosophical Transactions of the Royal Society A* 369(1936):624–632.
 ^ref-davies2011
 
 Davis, Stephen T. 1993. *Risen Indeed: Making Sense of the Resurrection*. Grand Rapids, MI: Eerdmans.
@@ -1753,7 +1702,7 @@ Daw, Nathaniel D., Yael Niv, and Peter Dayan. 2005. “Uncertainty-Based Competi
 Dawkins, Richard. 2006. *The God Delusion*. Bantam Press (London).
 ^ref-dawkins2006
 
-de La Mettrie, Julien Offray. 1747. *Man a Machine (L'Homme Machine)*. Leiden: Elie Luzac.
+de La Mettrie, Julien Offray. 1747. *Man a Machine (L’Homme Machine)*. Leiden: Elie Luzac.
 ^ref-laMettrie1747
 
 de Molina, Luis. 1588. *Concordia liberi arbitrii cum gratiae donis (On the Compatibility of Free Choice with the Gifts of Grace)*. Lisbon (1st ed., 1588).
@@ -1789,7 +1738,7 @@ DeFrancis, John. 1989. *Visible Speech: The Diverse Oneness of Writing Systems*.
 DeGrazia, David. 2020. “Animal Self-Awareness: Types, Distribution, and Ethical Significance.” The Routledge Handbook of Animal Ethics, ed. Bob Fischer (Routledge).
 ^ref-degrazia2020
 
-Della Rocca, Michael. 2010. “PSR.” *Philosophers' Imprint* 10 (7).
+Della Rocca, Michael. 2010. “PSR.” *Philosophers’ Imprint* 10 (7).
 ^ref-dellaRocca2010
 
 Della Rocca, Michael. 2020. *The Parmenidean Ascent*. Oxford University Press.
@@ -1888,6 +1837,12 @@ Diamond, Jared. 1997. *Guns, Germs, and Steel: The Fates of Human Societies*. W.
 Diamond, Peter, and Emmanuel Saez. 2011. “The Case for a Progressive Tax: From Basic Research to Policy Recommendations.” *Journal of Economic Perspectives* 25 (4): 165–190.
 ^ref-diamondSaez2011
 
+Dicastery for the Causes of Saints. 2007. “Sanctorum Mater: Instruction for Conducting Diocesan or Eparchial Inquiries in the Causes of Saints.” Vatican.
+^ref-sanctorumMater2007
+
+Dicastery for the Doctrine of the Faith. 2024. “Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena.” Vatican.
+^ref-ddfNorms2024
+
 Dickie, George. 1974. *Art and the Aesthetic: An Institutional Analysis*. Cornell University Press.
 ^ref-dickie1974
 
@@ -1909,7 +1864,7 @@ Divers, John. 2002. *Possible Worlds*. Routledge (London), Problems of Philosoph
 Djourelova, Milena, Ruben Durante, and Gregory J. Martin. 2025. “The Impact of Online Competition on Local Newspapers: Evidence from the Introduction of Craigslist.” *The Review of Economic Studies* 92 (3): 1738–1772.
 ^ref-djourelova2025
 
-Dolezal, James E. 2011. *God Without Parts: Divine Simplicity and the Metaphysics of God's Absoluteness*. Eugene, OR: Pickwick Publications.
+Dolezal, James E. 2011. *God Without Parts: Divine Simplicity and the Metaphysics of God’s Absoluteness*. Eugene, OR: Pickwick Publications.
 ^ref-dolezal2011
 
 Dolezal, James E. 2017. *All That Is in God: Evangelical Theology and the Challenge of Classical Christian Theism*. Reformation Heritage Books (Grand Rapids).
@@ -1972,13 +1927,13 @@ Dretske, F. I. 1977. “Laws of Nature.” *Philosophy of Science* 44 (2): 248�
 Dretske, Fred. 1995. *Naturalizing the Mind*. MIT Press.
 ^ref-dretske1995
 
-Dreyfus, Hubert L. 1972. *What Computers Can't Do: A Critique of Artificial Reason*. New York: Harper & Row.
+Dreyfus, Hubert L. 1972. *What Computers Can’t Do: A Critique of Artificial Reason*. New York: Harper & Row.
 ^ref-dreyfus1972
 
-Dreyfus, Hubert L. 1992. *What Computers Still Can't Do: A Critique of Artificial Reason*. MIT Press.
+Dreyfus, Hubert L. 1992. *What Computers Still Can’t Do: A Critique of Artificial Reason*. MIT Press.
 ^ref-dreyfus1992
 
-Dreyfus, Hubert L. 2002. “Intelligence Without Representation – Merleau-Ponty's Critique of Mental Representation.” *Phenomenology and the Cognitive Sciences* 1(4): 367–383.
+Dreyfus, Hubert L. 2002. “Intelligence Without Representation—Merleau-Ponty’s Critique of Mental Representation.” *Phenomenology and the Cognitive Sciences* 1(4): 367–383.
 ^ref-dreyfus2002
 
 Driesch, Hans. 1908. *The Science and Philosophy of the Organism*. London: Adam and Charles Black.
@@ -1987,7 +1942,7 @@ Driesch, Hans. 1908. *The Science and Philosophy of the Organism*. London: Adam 
 Duff, R. A. 2001. *Punishment, Communication, and Community*. Oxford University Press.
 ^ref-duff2001
 
-Dummett, Michael. 1960. “A Defence of McTaggart's Proof of the Unreality of Time.” *The Philosophical Review* 69 (4): 497–504.
+Dummett, Michael. 1960. “A Defence of McTaggart’s Proof of the Unreality of Time.” *The Philosophical Review* 69 (4): 497–504.
 ^ref-dummett1960
 
 Dunbar, Robin. 1996. *Grooming, Gossip, and the Evolution of Language*. Harvard University Press.
@@ -2011,13 +1966,13 @@ Dupré, John. 1993. *The Disorder of Things: Metaphysical Foundations of the Dis
 Durkheim, Émile. 1912. *The Elementary Forms of Religious Life (Les Formes élémentaires de la vie religieuse)*. Félix Alcan.
 ^ref-durkheim1912
 
-Durkin, Kelley, Mark W. Lipsey, Dale C. Farran, and Sarah E. Wiesen. 2022. “Effects of a statewide pre-kindergarten program on children's achievement and behavior through sixth grade.” *Developmental Psychology* 58(3):470–484.
+Durkin, Kelley, Mark W. Lipsey, Dale C. Farran, and Sarah E. Wiesen. 2022. “Effects of a statewide pre-kindergarten program on children’s achievement and behavior through sixth grade.” *Developmental Psychology* 58(3):470–484.
 ^ref-durkin2022
 
 Dutton, Denis. 2009. *The Art Instinct: Beauty, Pleasure, and Human Evolution*. Oxford University Press.
 ^ref-dutton2009
 
-Dworkin, Andrea. 1981. *Pornography: Men Possessing Women*. G. P. Putnam's Sons.
+Dworkin, Andrea. 1981. *Pornography: Men Possessing Women*. G. P. Putnam’s Sons.
 ^ref-dworkin1981
 
 Dworkin, Ronald. 2000. *Sovereign Virtue: The Theory and Practice of Equality*. Harvard University Press.
@@ -2041,7 +1996,7 @@ Earman, John. 1989. *World Enough and Space-Time: Absolute versus Relational The
 Earman, John. 2003. “Rough Guide to Spontaneous Symmetry Breaking.” In K. Brading and E. Castellani (eds.), Symmetries in Physics: Philosophical Reflections (Cambridge University Press), pp. 335–346.
 ^ref-earman2003
 
-Earman, John. 2006. “The 'Past Hypothesis': Not Even False.” *Studies in History and Philosophy of Modern Physics* 37(3):399–430.
+Earman, John. 2006. “The ‘Past Hypothesis’: Not Even False.” *Studies in History and Philosophy of Modern Physics* 37(3):399–430.
 ^ref-earman2006
 
 Eastwood, John D., Alexandra Frischen, Mark J. Fenske, and Daniel Smilek. 2012. “The Unengaged Mind: Defining Boredom in Terms of Attention.” *Perspectives on Psychological Science* 7 (5): 482–495.
@@ -2050,7 +2005,7 @@ Eastwood, John D., Alexandra Frischen, Mark J. Fenske, and Daniel Smilek. 2012. 
 Eddington, Arthur S. 1928. *The Nature of the Physical World*. Cambridge University Press / Macmillan (New York) (Gifford Lectures, 1927).
 ^ref-eddington1928
 
-Eddington, A. S. 1930. “On the Instability of Einstein's Spherical World.” Monthly Notices of the Royal Astronomical Society.
+Eddington, A. S. 1930. “On the Instability of Einstein’s Spherical World.” Monthly Notices of the Royal Astronomical Society.
 ^ref-eddington1930
 
 Edwards, Jonathan. 1754. *A Careful and Strict Enquiry into the Modern Prevailing Notions of That Freedom of Will, Which Is Supposed to Be Essential to Moral Agency, Virtue and Vice, Reward and Punishment, Praise and Blame*. Boston: S. Kneeland.
@@ -2068,6 +2023,9 @@ Edwards, Paul. 1959. “The Cosmological Argument.” *The Rationalist Annual fo
 Efird, David, and Tom Stoneham. 2005. “The Subtraction Argument for Metaphysical Nihilism.” *The Journal of Philosophy*.
 ^ref-efirdStoneham2005
 
+EFSA Panel on Animal Health and Animal Welfare (AHAW). 2023. “Welfare of Laying Hens on Farm.” *EFSA Journal* 21 (2): 7789.
+^ref-efsa2023
+
 Egger, Dennis, Johannes Haushofer, Edward Miguel, Paul Niehaus, and Michael Walker. 2022. “General Equilibrium Effects of Cash Transfers: Experimental Evidence From Kenya.” *Econometrica* 90 (6): 2603–2643.
 ^ref-eggerEtAl2022Kenya
 
@@ -2077,7 +2035,7 @@ Ehrman, Bart D. 1999. *Jesus: Apocalyptic Prophet of the New Millennium*. New Yo
 Ehrman, Bart D. 2005. *Misquoting Jesus: The Story Behind Who Changed the Bible and Why*. San Francisco: HarperSanFrancisco.
 ^ref-ehrman2005
 
-Ehrman, Bart D. 2009. *Jesus, Interrupted: Revealing the Hidden Contradictions in the Bible (and Why We Don't Know About Them)*. New York: HarperOne.
+Ehrman, Bart D. 2009. *Jesus, Interrupted: Revealing the Hidden Contradictions in the Bible (and Why We Don’t Know About Them)*. New York: HarperOne.
 ^ref-ehrman2009
 
 Ehrman, Bart D. 2014. *How Jesus Became God: The Exaltation of a Jewish Preacher from Galilee*. New York: HarperOne.
@@ -2086,11 +2044,11 @@ Ehrman, Bart D. 2014. *How Jesus Became God: The Exaltation of a Jewish Preacher
 Eigen, M. 1971. “Selforganization of Matter and the Evolution of Biological Macromolecules.” *Naturwissenschaften* 58 (10): 465–523.
 ^ref-eigen1971
 
-Einstein, A. 1905a. “Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?” *Annalen der Physik* 18 (13): 639–641.
-^ref-einstein1905b
-
 Einstein, A. 1905b. “Zur Elektrodynamik bewegter Körper.” *Annalen der Physik* 17 (10): 891–921.
 ^ref-einstein1905
+
+Einstein, A. 1905a. “Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?” *Annalen der Physik* 18 (13): 639–641.
+^ref-einstein1905b
 
 Einstein, A. 1915. “Die Feldgleichungen der Gravitation.” *Sitzungsberichte der Preussischen Akademie der Wissenschaften,* 844–847.
 ^ref-einstein1915
@@ -2122,7 +2080,7 @@ Eliade, Mircea. 1957. *The Sacred and the Profane: The Nature of Religion (Das H
 Ellis, Samuel, Daniel W. Franks, Mia Lybkær Kronborg Nielsen, Michael N. Weiss, and Darren P. Croft. 2024. “The Evolution of Menopause in Toothed Whales.” Nature 627: 579-585.
 ^ref-ellis2024
 
-Ellul, Jacques. 1954. *The Technological Society (La Technique ou l'enjeu du siècle)*. Armand Colin (Paris).
+Ellul, Jacques. 1954. *The Technological Society (La Technique ou l’enjeu du siècle)*. Armand Colin (Paris).
 ^ref-ellul1954
 
 Elnakouri, Nicholas B. C. et al. 2023. “You Can’t Reason with Them: Dismissing Religious Defectors as Irrational.” *Asian Journal of Social Psychology* 26.
@@ -2137,7 +2095,7 @@ Endler, John A.; Endler, Lorna C.; Doerr, Natalie R. 2010. “Great bowerbirds c
 Engel, Robin S., Nicholas Corsaro, Gabrielle T. Isaza, and Hannah D. McManus. 2022. “Assessing the Impact of De-escalation Training on Police Behavior: Reducing Police Use of Force in the Louisville, KY Metro Police Department.” *Criminology & Public Policy* 21 (2): 199-233.
 ^ref-engelCorsaro2022
 
-Engels, Friedrich. 1872. *The Housing Question*. Originally serialized in Der Volksstaat, Leipzig, 26 June 1872 – 22 Feb 1873; widely reprinted as a pamphlet.
+Engels, Friedrich. 1872. *The Housing Question*. Originally serialized in Der Volksstaat, Leipzig, 26 June 1872–22 Feb 1873; widely reprinted as a pamphlet.
 ^ref-engels1872
 
 England, J. L. 2013. “Statistical Physics of Self-Replication.” *The Journal of Chemical Physics* 139 (12): 121923.
@@ -2179,6 +2137,9 @@ Esfeld, Michael, and Vincent Lam. 2008. “Moderate Structural Realism about Spa
 Etzioni, Amitai. 1993. *The Spirit of Community: Rights, Responsibilities, and the Communitarian Agenda*. Crown Publishers.
 ^ref-etzioni1993
 
+European Food Safety Authority (EFSA) and Panel on Animal Health and Welfare (AHAW). 2005. “Opinion of the Scientific Panel on Animal Health and Welfare (AHAW) on a Request from the Commission Related to the Welfare Aspects of Various Systems of Keeping Laying Hens.” *EFSA Journal* 3 (3): 197.
+^ref-efsa2005b
+
 Evans, Gareth. 1980. “Things Without the Mind: A Commentary upon Chapter Two of Strawson’s Individuals.” In Zak van Straaten (ed.), Philosophical Subjects: Essays Presented to P. F. Strawson, 76–116. Oxford: Clarendon Press.
 ^ref-evans1980
 
@@ -2191,13 +2152,13 @@ Evans, Nicholas, and Stephen C. Levinson. 2009. “The Myth of Language Universa
 Evans, C. Stephen. 2013. *God and Moral Obligation*. Oxford University Press.
 ^ref-evans2013
 
-Everett, H. 1957. “'Relative State' Formulation of Quantum Mechanics.” *Reviews of Modern Physics* 29 (3): 454–462.
+Everett, H. 1957. “‘Relative State’ Formulation of Quantum Mechanics.” *Reviews of Modern Physics* 29 (3): 454–462.
 ^ref-everett1957
 
 Everitt, Nicholas. 2004. *The Non-Existence of God*. Routledge (London & New York).
 ^ref-everitt2004
 
-Fa, John E., James E. M. Watson, Ian Leiper, et al. 2020. “Importance of Indigenous Peoples' lands for the conservation of Intact Forest Landscapes.” *Frontiers in Ecology and the Environment* 18(3): 135–140.
+Fa, John E., James E. M. Watson, Ian Leiper, et al. 2020. “Importance of Indigenous Peoples’ lands for the conservation of Intact Forest Landscapes.” *Frontiers in Ecology and the Environment* 18(3): 135–140.
 ^ref-faEtAl2020
 
 Faber, Roland. 2008. *God as Poet of the World: Exploring Process Theologies*. Westminster John Knox Press (Louisville).
@@ -2205,9 +2166,6 @@ Faber, Roland. 2008. *God as Poet of the World: Exploring Process Theologies*. W
 
 Faden, Ruth R., and Tom L. Beauchamp. 1986. *A History and Theory of Informed Consent*. Oxford University Press.
 ^ref-fadenBeauchamp1986
-
-Dicastery for the Doctrine of the Faith. 2024. “Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena.” Vatican.
-^ref-ddfNorms2024
 
 Faraday, Michael. 1839–1855. *Experimental Researches in Electricity*. London: Richard and John Edward Taylor (3 vols.).
 ^ref-faraday1839
@@ -2221,13 +2179,16 @@ Farrell, Justin. 2016. “Corporate funding and ideological polarization about c
 Federal Bureau of Investigation. n.d.. “Alcatraz Escape.” FBI History, Famous Cases and Criminals.
 ^ref-fbiAlcatraz
 
+Federal Chancellery. 2026. “The Swiss Confederation: A Brief Guide 2026.” Federal Chancellery.
+^ref-swissConfederation2026
+
 Federal Trade Commission. 2024. “FTC Order Prohibits Data Broker X-Mode Social and Outlogic from Selling Sensitive Location Data.” Press release.
 ^ref-ftc2024xmode
 
-Feigl, Herbert. 1958. “The 'Mental' and the 'Physical'.” in Feigl, Scriven & Maxwell (eds.), Concepts, Theories, and the Mind-Body Problem (Minnesota Studies in the Philosophy of Science, vol. 2), University of Minnesota Press, pp. 370–497.
+Feigl, Herbert. 1958. “The ‘Mental’ and the ‘Physical’.” in Feigl, Scriven & Maxwell (eds.), Concepts, Theories, and the Mind-Body Problem (Minnesota Studies in the Philosophy of Science, vol. 2), University of Minnesota Press, pp. 370–497.
 ^ref-feigl1958
 
-Feinberg, Joel. 1980. “The Child's Right to an Open Future.” In W. Aiken & H. LaFollette (eds.), Whose Child? Children's Rights, Parental Authority, and State Power (Rowman & Littlefield), pp. 124–53.
+Feinberg, Joel. 1980. “The Child’s Right to an Open Future.” In W. Aiken & H. LaFollette (eds.), Whose Child? Children’s Rights, Parental Authority, and State Power (Rowman & Littlefield), pp. 124–53.
 ^ref-feinberg1980
 
 Feinberg, John S. 2001. *No One Like Him: The Doctrine of God*. Wheaton, IL: Crossway (Foundations of Evangelical Theology).
@@ -2239,7 +2200,7 @@ Feinberg, Todd E., and Jon M. Mallatt. 2016. *The Ancient Origins of Consciousne
 Feldman, Fred. 1992. *Confrontations with the Reaper: A Philosophical Study of the Nature and Value of Death*. Oxford University Press.
 ^ref-feldman1992
 
-Feser, Edward. 2009. *Aquinas: A Beginner's Guide*. Oxford: Oneworld.
+Feser, Edward. 2009. *Aquinas: A Beginner’s Guide*. Oxford: Oneworld.
 ^ref-feser2009
 
 Feser, Edward. 2017. *Five Proofs of the Existence of God*. Ignatius Press.
@@ -2257,16 +2218,13 @@ Field, Hartry. 1989. *Realism, Mathematics and Modality*. Basil Blackwell (Oxfor
 Field, Nigel P., and Charles Filanosky. 2010. “Continuing Bonds, Risk Factors for Complicated Grief, and Adjustment to Bereavement.” Death Studies 34 (1): 1-29.
 ^ref-fieldFilanosky2010
 
-Housing Finance and Development Centre of Finland (ARA). 2025. “Homeless People 2024.” Homelessness statistics, updated 26 February 2025.
-^ref-ara2025homeless
-
 Fine, Kit. 1994. “Essence and Modality.” *Philosophical Perspectives*.
 ^ref-fine1994
 
 Fine, Kit. 1995. “Senses of Essence.” in Modality, Morality, and Belief (Cambridge University Press).
 ^ref-fine1995
 
-Fine, Kit. 2001. “The Question of Realism.” *Philosophers' Imprint* 1 (2): 1–30.
+Fine, Kit. 2001. “The Question of Realism.” *Philosophers’ Imprint* 1 (2): 1–30.
 ^ref-fine2001
 
 Fine, Kit. 2005. “Necessity and Non-Existence.” in Modality and Tense: Philosophical Papers (Oxford University Press), pp. 321–354.
@@ -2284,7 +2242,7 @@ Finkel, Irving. 2014. *The Ark Before Noah: Decoding the Story of the Flood*. Do
 Finkelhor, David. 1979. “What’s Wrong with Sex between Adults and Children? Ethics and the Problem of Sexual Abuse.” *American Journal of Orthopsychiatry*.
 ^ref-finkelhor1979
 
-Finkelstein, Israel, and Neil Asher Silberman. 2001. *The Bible Unearthed: Archaeology's New Vision of Ancient Israel and the Origin of Its Sacred Texts*. Free Press.
+Finkelstein, Israel, and Neil Asher Silberman. 2001. *The Bible Unearthed: Archaeology’s New Vision of Ancient Israel and the Origin of Its Sacred Texts*. Free Press.
 ^ref-finkelsteinSilberman2001
 
 Finn, Julian K., Tom Tregenza, and Mark D. Norman. 2009. “Defensive Tool Use in a Coconut-Carrying Octopus.”
@@ -2293,17 +2251,20 @@ Finn, Julian K., Tom Tregenza, and Mark D. Norman. 2009. “Defensive Tool Use i
 Finnis, John. 1980. *Natural Law and Natural Rights*. Clarendon Press.
 ^ref-finnis1980
 
+Finnish Government. 2023. “Report: Homelessness Can Be Eradicated by 2027 with Close Cooperation.” Ministry of the Environment press release.
+^ref-finland2023homelessness
+
 Fischel, William A. 2001. *The Homevoter Hypothesis: How Home Values Influence Local Government Taxation, School Finance, and Land-Use Policies*. Cambridge, MA: Harvard University Press.
 ^ref-fischel2001
 
 Fischer, Eric A. 1984. “Egg Trading in the Chalk Bass, Serranus tortugarum, a Simultaneous Hermaphrodite.” Zeitschrift für Tierpsychologie 66: 143-151.
 ^ref-fischer1984
 
-Fischer, John Martin. 1994a. *The Metaphysics of Free Will: An Essay on Control*. Blackwell.
-^ref-fischer1994
-
 Fischer, John Martin. 1994b. “Why Immortality Is Not So Bad.” *International Journal of Philosophical Studies* 2 (2): 257–270.
 ^ref-fischer1994immortality
+
+Fischer, John Martin. 1994a. *The Metaphysics of Free Will: An Essay on Control*. Blackwell.
+^ref-fischer1994
 
 Fischer, John Martin, and Mark Ravizza. 1998. *Responsibility and Control: A Theory of Moral Responsibility*. Cambridge: Cambridge University Press.
 ^ref-fischerRavizza1998
@@ -2332,13 +2293,13 @@ Fodor, Jerry A. 1974. “Special Sciences (or: The Disunity of Science as a Work
 Føllesdal, Dagfinn. 1986. “Essentialism and Reference.” in The Philosophy of W. V. Quine (Library of Living Philosophers, Open Court).
 ^ref-follesdal1986
 
-Food and Agriculture Organization of the United Nations. 2006. “Livestock's Long Shadow: Environmental Issues and Options.” Food and Agriculture Organization of the United Nations.
+Food and Agriculture Organization of the United Nations. 2006. “Livestock’s Long Shadow: Environmental Issues and Options.” Food and Agriculture Organization of the United Nations.
 ^ref-fao2006
 
 Food and Agriculture Organization of the United Nations. 2013. “Tackling Climate Change Through Livestock: A Global Assessment of Emissions and Mitigation Opportunities.” Food and Agriculture Organization of the United Nations.
 ^ref-fao2013
 
-Food and Agriculture Organization of the United Nations. 2015. “Status of the World's Soil Resources.” Food and Agriculture Organization of the United Nations.
+Food and Agriculture Organization of the United Nations. 2015. “Status of the World’s Soil Resources.” Food and Agriculture Organization of the United Nations.
 ^ref-fao2015
 
 Foot, Philippa. 2001. *Natural Goodness*. Oxford University Press.
@@ -2350,7 +2311,7 @@ Foote, Allison L., and Jonathan D. Crystal. 2007. “Metacognition in the Rat.�
 Foote, Andrew D. et al. 2016. “Genome-Culture Coevolution Promotes Rapid Divergence of Killer Whale Ecotypes.” Nature Communications 7: 11693.
 ^ref-footeEtAl2016
 
-Forbes, Graeme. 1984. “Two Solutions to Chisholm's Paradox.” *Philosophical Studies* 46 (2): 171–187.
+Forbes, Graeme. 1984. “Two Solutions to Chisholm’s Paradox.” *Philosophical Studies* 46 (2): 171–187.
 ^ref-forbes1984
 
 Forbes, Graeme. 1985. *The Metaphysics of Modality*. Oxford: Clarendon Press.
@@ -2359,7 +2320,7 @@ Forbes, Graeme. 1985. *The Metaphysics of Modality*. Oxford: Clarendon Press.
 Forbes, Graeme. 1993. “Time, Events, and Modality.” In Robin Le Poidevin and Murray MacBeath (eds.), The Philosophy of Time (Oxford Readings in Philosophy). Oxford: Oxford University Press.
 ^ref-forbes1993
 
-Ford, Lewis S. 1984. *The Emergence of Whitehead's Metaphysics, 1925–1929*. State University of New York Press (Albany).
+Ford, Lewis S. 1984. *The Emergence of Whitehead’s Metaphysics, 1925–1929*. State University of New York Press (Albany).
 ^ref-ford1984
 
 Forman, Robert K. C. 1990. *The Problem of Pure Consciousness: Mysticism and Philosophy*. Oxford University Press.
@@ -2371,7 +2332,7 @@ Forman, Robert K. C. 1999. *Mysticism, Mind, Consciousness*. State University of
 Forman, James, Jr. 2017. *Locking Up Our Own: Crime and Punishment in Black America*. Farrar, Straus and Giroux.
 ^ref-forman2017
 
-Forrest, Peter, and D. M. Armstrong. 1984. “An Argument Against David Lewis' Theory of Possible Worlds.” *Australasian Journal of Philosophy* 62 (2): 164–168.
+Forrest, Peter, and D. M. Armstrong. 1984. “An Argument Against David Lewis’ Theory of Possible Worlds.” *Australasian Journal of Philosophy* 62 (2): 164–168.
 ^ref-forrestArmstrong1984
 
 Forterre, Patrick. 2010. “Defining Life: The Virus Viewpoint.” *Origins of Life and Evolution of Biospheres* 40(2):151–160.
@@ -2398,7 +2359,7 @@ Foucault, Michel. 2007. *Security, Territory, Population: Lectures at the Collè
 Francione, Gary L. 2000. *Introduction to Animal Rights: Your Child or the Dog?* Temple University Press.
 ^ref-francione2000
 
-Francis, Pope. 2015. “Laudato Si': On Care for Our Common Home.” Vatican City: Libreria Editrice Vaticana.
+Francis, Pope. 2015. “Laudato Si’: On Care for Our Common Home.” Vatican City: Libreria Editrice Vaticana.
 ^ref-francis2015
 
 Frank, Richard M. 1992. *Creation and the Cosmic System: Al-Ghazâlî and Avicenna*. Carl Winter Universitätsverlag (Heidelberg), Abhandlungen der Heidelberger Akademie der Wissenschaften, Phil.-hist. Kl. 1992, Abh. 1.
@@ -2434,7 +2395,7 @@ Frankish, Keith. 2016. “Illusionism as a Theory of Consciousness.” *Journal 
 Frankish, Keith. 2017. *Illusionism as a Theory of Consciousness*. Imprint Academic (Exeter).
 ^ref-frankish2017
 
-Frankl, Viktor E. 1946. *Man's Search for Meaning*. Beacon Press.
+Frankl, Viktor E. 1946. *Man’s Search for Meaning*. Beacon Press.
 ^ref-frankl1946
 
 Franklin, James. 2014. *An Aristotelian Realist Philosophy of Mathematics: Mathematics as the Science of Quantity and Structure*. Palgrave Macmillan.
@@ -2443,13 +2404,13 @@ Franklin, James. 2014. *An Aristotelian Realist Philosophy of Mathematics: Mathe
 Fraser, David. 2008. *Understanding Animal Welfare: The Science in its Cultural Context*. Oxford: Wiley-Blackwell.
 ^ref-fraserDavid2008
 
-Fraser, Doreen. 2008. “The Fate of 'Particles' in Quantum Field Theories with Interactions.” *Studies in History and Philosophy of Modern Physics* 39 (4): 841–859.
+Fraser, Doreen. 2008. “The Fate of ‘Particles’ in Quantum Field Theories with Interactions.” *Studies in History and Philosophy of Modern Physics* 39 (4): 841–859.
 ^ref-fraser2008
 
-Freddoso, Alfred J. 1991. “God's General Concurrence with Secondary Causes: Why Conservation Is Not Enough.” *Philosophical Perspectives* 5: 553–585.
+Freddoso, Alfred J. 1991. “God’s General Concurrence with Secondary Causes: Why Conservation Is Not Enough.” *Philosophical Perspectives* 5: 553–585.
 ^ref-freddoso1991
 
-Freddoso, Alfred J. 1994. “God's General Concurrence with Secondary Causes: Pitfalls and Prospects.” *American Catholic Philosophical Quarterly* 68 (2): 131–156.
+Freddoso, Alfred J. 1994. “God’s General Concurrence with Secondary Causes: Pitfalls and Prospects.” *American Catholic Philosophical Quarterly* 68 (2): 131–156.
 ^ref-freddoso1994
 
 Frege, Gottlob. 1879. *Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens*. Halle: Louis Nebert.
@@ -2491,7 +2452,7 @@ Friedman, Milton. 1962. *Capitalism and Freedom*. University of Chicago Press.
 Friedman, David D. 1973. *The Machinery of Freedom: Guide to a Radical Capitalism*. Harper & Row.
 ^ref-friedmanD1973
 
-Friedman, Milton. 1978. “"Least bad tax" remark on land value taxation.” Public remark/interview, no single primary transcript independently located; secondarily reprinted in Land & Liberty (Jul–Aug 1979) and widely quoted (Wikipedia 'Land value tax'; ALTER quote compilation).
+Friedman, Milton. 1978. “"Least bad tax" remark on land value taxation.” Public remark/interview, no single primary transcript independently located; secondarily reprinted in Land & Liberty (Jul–Aug 1979) and widely quoted (Wikipedia ‘Land value tax’; ALTER quote compilation).
 ^ref-friedman1978leastbadtax
 
 Friedman, Milton, and Rose D. Friedman. 1980. *Free to Choose: A Personal Statement*. Harcourt Brace Jovanovich.
@@ -2551,7 +2512,7 @@ Gánti, Tibor. 2003. *The Principles of Life*. Oxford: Oxford University Press.
 Gardiner, Stephen M. 2011. *A Perfect Moral Storm: The Ethical Tragedy of Climate Change*. Oxford University Press.
 ^ref-gardiner2011
 
-Garfield, Jay L. 1995. *The Fundamental Wisdom of the Middle Way: Nāgārjuna's Mūlamadhyamakakārikā*. Oxford University Press (New York).
+Garfield, Jay L. 1995. *The Fundamental Wisdom of the Middle Way: Nāgārjuna’s Mūlamadhyamakakārikā*. Oxford University Press (New York).
 ^ref-garfield1995
 
 Garfield, Jay L. 2002. *Empty Words: Buddhist Philosophy and Cross-Cultural Interpretation*. Oxford University Press (New York).
@@ -2572,7 +2533,7 @@ Garrigou-Lagrange, Réginald. 1936. *God, His Existence and His Nature: A Thomis
 Garrigou-Lagrange, Réginald. 1936. *La prédestination des saints et la grâce: Doctrine de saint Thomas comparée aux autres systèmes théologiques*. Paris: Desclée de Brouwer.
 ^ref-garrigouLagrange1936
 
-Garrison, Kathleen A., Dustin Scheinost, R. Todd Constable, and Judson A. Brewer. 2015. “Effortless Awareness: Using Real-Time Neurofeedback to Investigate Correlates of Posterior Cingulate Cortex Activity in Meditators' Self-Report.” *Frontiers in Human Neuroscience*.
+Garrison, Kathleen A., Dustin Scheinost, R. Todd Constable, and Judson A. Brewer. 2015. “Effortless Awareness: Using Real-Time Neurofeedback to Investigate Correlates of Posterior Cingulate Cortex Activity in Meditators’ Self-Report.” *Frontiers in Human Neuroscience*.
 ^ref-garrison2015
 
 Garry, Maryanne, Charles G. Manning, Elizabeth F. Loftus, and Steven J. Sherman. 1996. “Imagination Inflation: Imagining a Childhood Event Inflates Confidence That It Occurred.” *Psychonomic Bulletin & Review* 3 (2): 208–214.
@@ -2580,6 +2541,9 @@ Garry, Maryanne, Charles G. Manning, Elizabeth F. Loftus, and Steven J. Sherman.
 
 Gasperini, M., and G. Veneziano. 1993. “Pre-Big-Bang in String Cosmology.” *Astroparticle Physics* 1 (3): 317–339.
 ^ref-gasperiniVeneziano1993
+
+Gaunilo of Marmoutiers. c. 1078. “Pro Insipiente (On Behalf of the Fool).” Reply to Anselm’s Proslogion; standard editions in Anselm collections.
+^ref-gaunilo1078
 
 Gauthier, David. 1986. *Morals by Agreement*. Oxford University Press.
 ^ref-gauthier1986
@@ -2608,7 +2572,7 @@ Gendler, Tamar Szabó. 2000. “The Puzzle of Imaginative Resistance.” *The Jo
 Gendron, Maria, Debi Roberson, Jacoba M. van der Vyver, and Lisa Feldman Barrett. 2014. “Perceptions of Emotion from Facial Expressions Are Not Culturally Universal: Evidence from a Remote Culture.” *Emotion* 14 (2): 251–262.
 ^ref-gendron2014
 
-George, Henry. 1879. *Progress and Poverty*. W. M. Hinton, San Francisco (author's ed.); trade ed. D. Appleton, New York, 1880.
+George, Henry. 1879. *Progress and Poverty*. W. M. Hinton, San Francisco (author’s ed.); trade ed. D. Appleton, New York, 1880.
 ^ref-george1879
 
 George, Robert P. 1993. *Making Men Moral: Civil Liberties and Public Morality*. Oxford University Press.
@@ -2662,7 +2626,7 @@ Gilbert, Daniel T., and Timothy D. Wilson. 2007. “Prospection: Experiencing th
 Gilens, Martin, and Benjamin I. Page. 2014. “Testing Theories of American Politics: Elites, Interest Groups, and Average Citizens.” *Perspectives on Politics* 12(3): 564–581.
 ^ref-gilensPage2014
 
-Gilligan, Carol. 1982. *In a Different Voice: Psychological Theory and Women's Development*. Harvard University Press.
+Gilligan, Carol. 1982. *In a Different Voice: Psychological Theory and Women’s Development*. Harvard University Press.
 ^ref-gilligan1982
 
 Gilmore, Ruth Wilson. 2007. *Golden Gulag: Prisons, Surplus, Crisis, and Opposition in Globalizing California*. University of California Press.
@@ -2671,10 +2635,10 @@ Gilmore, Ruth Wilson. 2007. *Golden Gulag: Prisons, Surplus, Crisis, and Opposit
 Ginsburg, S., and E. Jablonka. 2019. *The Evolution of the Sensitive Soul: Learning and the Origins of Consciousness*. Cambridge, MA: MIT Press.
 ^ref-ginsburgJablonka2019
 
-Girle, R. 2009. *Modal Logics and Philosophy*. 2nd ed. Montreal: McGill-Queen's University Press.
+Girle, R. 2009. *Modal Logics and Philosophy*. 2nd ed. Montreal: McGill-Queen’s University Press.
 ^ref-girle2009
 
-Giustina, M., M. A. M. Versteegh, S. Wengerowsky, J. Handsteiner, A. Hochrainer, K. Phelan, F. Steinlechner, J. Kofler, J.-Å. Larsson, C. Abellán, W. Amaya, V. Pruneri, M. W. Mitchell, J. Beyer, T. Gerrits, A. E. Lita, L. K. Shalm, S. W. Nam, T. Scheidl, R. Ursin, B. Wittmann, and A. Zeilinger. 2015. “Significant-Loophole-Free Test of Bell's Theorem with Entangled Photons.” *Physical Review Letters* 115 (25): 250401.
+Giustina, M., M. A. M. Versteegh, S. Wengerowsky, J. Handsteiner, A. Hochrainer, K. Phelan, F. Steinlechner, J. Kofler, J.-Å. Larsson, C. Abellán, W. Amaya, V. Pruneri, M. W. Mitchell, J. Beyer, T. Gerrits, A. E. Lita, L. K. Shalm, S. W. Nam, T. Scheidl, R. Ursin, B. Wittmann, and A. Zeilinger. 2015. “Significant-Loophole-Free Test of Bell’s Theorem with Entangled Photons.” *Physical Review Letters* 115 (25): 250401.
 ^ref-giustina2015
 
 Gladyshev, E. A., M. Meselson, and I. R. Arkhipova. 2008. “Massive Horizontal Gene Transfer in Bdelloid Rotifers.” *Science* 320 (5880): 1210–1213.
@@ -2692,13 +2656,13 @@ Glenberg, Arthur M. 1997. “What memory is for.” *Behavioral and Brain Scienc
 Gliessman, Stephen R. 1998. *Agroecology: Ecological Processes in Sustainable Agriculture*. Ann Arbor Press.
 ^ref-gliessman1998
 
-Gödel, Kurt. 1944. “Russell's Mathematical Logic.” in P. A. Schilpp (ed.), The Philosophy of Bertrand Russell (Library of Living Philosophers, vol. 5), Northwestern University, pp. 123–153.
+Gödel, Kurt. 1944. “Russell’s Mathematical Logic.” in P. A. Schilpp (ed.), The Philosophy of Bertrand Russell (Library of Living Philosophers, vol. 5), Northwestern University, pp. 123–153.
 ^ref-godel1944
 
-Gödel, Kurt. 1947. “What Is Cantor's Continuum Problem?” *The American Mathematical Monthly*.
+Gödel, Kurt. 1947. “What Is Cantor’s Continuum Problem?” *The American Mathematical Monthly*.
 ^ref-godel1947
 
-Gödel, Kurt. 1964. “What Is Cantor's Continuum Problem? (revised).” in P. Benacerraf & H. Putnam (eds.), Philosophy of Mathematics: Selected Readings (Prentice-Hall), pp. 258–273.
+Gödel, Kurt. 1964. “What Is Cantor’s Continuum Problem? (revised).” in P. Benacerraf & H. Putnam (eds.), Philosophy of Mathematics: Selected Readings (Prentice-Hall), pp. 258–273.
 ^ref-godel1964
 
 Godfrey-Smith, P. 1996. *Complexity and the Function of Mind in Nature*. Cambridge: Cambridge University Press.
@@ -2713,7 +2677,7 @@ Goff, Philip. 2017. *Consciousness and Fundamental Reality*. Oxford University P
 Goff, Philip. 2018. “Conscious Thought and the Cognitive Fine-Tuning Problem.” Philosophical Quarterly 68(270): 98–122.
 ^ref-goff2018
 
-Goff, Philip. 2019. *Galileo's Error: Foundations for a New Science of Consciousness*. Pantheon Books (New York).
+Goff, Philip. 2019. *Galileo’s Error: Foundations for a New Science of Consciousness*. Pantheon Books (New York).
 ^ref-goff2019
 
 Goff, Philip. 2023. *Why?: The Purpose of the Universe*. Oxford University Press.
@@ -2770,9 +2734,6 @@ Gottman, John M., and Nan Silver. 1994. *Why Marriages Succeed or Fail: What You
 Gottman, John M., and Robert W. Levenson. 2000. “The Timing of Divorce: Predicting When a Couple Will Divorce Over a 14-Year Period.” Journal of Marriage and Family 62 (3): 737-745.
 ^ref-gottmanLevenson2000
 
-Finnish Government. 2023. “Report: Homelessness Can Be Eradicated by 2027 with Close Cooperation.” Ministry of the Environment press release.
-^ref-finland2023homelessness
-
 Graeber, David. 2004. *Fragments of an Anarchist Anthropology*. Prickly Paradigm Press.
 ^ref-graeber2004
 
@@ -2803,13 +2764,13 @@ Greenwald, Glenn. 2009. “Drug Decriminalization in Portugal: Lessons for Creat
 Greer, David M.; Kirschen, Matthew P.; Lewis, Ariane;, et al. 2023. “Pediatric and Adult Brain Death/Death by Neurologic Criteria Consensus Guideline.” *Neurology* 101 (24): 1112–1132.
 ^ref-greerEtAl2023
 
-Grey, William. 2000. “Gasking's Proof.” Analysis 60 (4): 368–370.
+Grey, William. 2000. “Gasking’s Proof.” Analysis 60 (4): 368–370.
 ^ref-grey2000
 
 Grice, H. Paul. 1975. “Logic and Conversation.”
 ^ref-grice1975
 
-Griffel, Frank. 2009. *Al-Ghazālī's Philosophical Theology*. Oxford University Press (New York).
+Griffel, Frank. 2009. *Al-Ghazālī’s Philosophical Theology*. Oxford University Press (New York).
 ^ref-griffel2009
 
 Griffin, David Ray. 2001. *Reenchantment Without Supernaturalism: A Process Philosophy of Religion*. Cornell University Press (Ithaca, NY).
@@ -2905,13 +2866,13 @@ Habermas, Gary R. 2026. *On the Resurrection, Volume 4: Theology and Practice*. 
 Hacker, P. M. S. 2001. *Wittgenstein: Connections and Controversies*. Clarendon Press / Oxford University Press (Oxford).
 ^ref-hacker2001
 
-Hacking, Ian. 1987. “The Inverse Gambler's Fallacy: The Argument from Design. The Anthropic Principle Applied to Wheeler Universes.” *Mind* 96 (383): 331–340.
+Hacking, Ian. 1987. “The Inverse Gambler’s Fallacy: The Argument from Design. The Anthropic Principle Applied to Wheeler Universes.” *Mind* 96 (383): 331–340.
 ^ref-hacking1987
 
 Haidt, Jonathan. 2012. *The Righteous Mind: Why Good People Are Divided by Politics and Religion*. Pantheon Books.
 ^ref-haidt2012
 
-Hájek, Alan. 2003. “Waging War on Pascal's Wager.” *The Philosophical Review* 112 (1): 27–56.
+Hájek, Alan. 2003. “Waging War on Pascal’s Wager.” *The Philosophical Review* 112 (1): 27–56.
 ^ref-hajek2003
 
 Hale, Bob. 1995. “Modal Fictionalism: A Simple Dilemma.” *Analysis* 55 (2): 63–67.
@@ -2920,7 +2881,7 @@ Hale, Bob. 1995. “Modal Fictionalism: A Simple Dilemma.” *Analysis* 55 (2): 
 Hale, B. 2013. *Necessary Beings: An Essay on Ontology, Modality, and the Relations Between Them*. Oxford: Oxford University Press.
 ^ref-hale2013
 
-Haleem, Translated by M.A.S. Abdel. 2004. *The Qur'an*. Oxford University Press.
+Haleem, Translated by M.A.S. Abdel. 2004. *The Qur’an*. Oxford University Press.
 ^ref-quran2004
 
 Hallin, Daniel C., and Paolo Mancini. 2004. *Comparing Media Systems: Three Models of Media and Politics*. Cambridge University Press.
@@ -2962,7 +2923,7 @@ Hardin, Garrett. 1974. “Lifeboat Ethics: The Case Against Helping the Poor.”
 Hare, R. M. 1981. *Moral Thinking: Its Levels, Method, and Point*. Clarendon Press.
 ^ref-hare1981
 
-Hare, John E. 1996. *The Moral Gap: Kantian Ethics, Human Limits, and God's Assistance*. Clarendon Press / Oxford University Press (Oxford), Oxford Studies in Theological Ethics.
+Hare, John E. 1996. *The Moral Gap: Kantian Ethics, Human Limits, and God’s Assistance*. Clarendon Press / Oxford University Press (Oxford), Oxford Studies in Theological Ethics.
 ^ref-hare1996
 
 Hare, Brian; Call, Josep; Tomasello, Michael. 2006. “Chimpanzees deceive a human competitor by hiding.” *Cognition* 101(3): 495–514.
@@ -2998,7 +2959,7 @@ Hart, David Bentley. 2019. *That All Shall Be Saved: Heaven, Hell, and Universal
 Hartle, James B., and Stephen W. Hawking. 1983. “Wave Function of the Universe.” *Physical Review D* 28, no. 12, pp. 2960–2975.
 ^ref-hartleHawking1983
 
-Hartshorne, Charles. 1941. *Man's Vision of God and the Logic of Theism*. Willett, Clark & Company (Chicago & New York).
+Hartshorne, Charles. 1941. *Man’s Vision of God and the Logic of Theism*. Willett, Clark & Company (Chicago & New York).
 ^ref-hartshorne1941
 
 Hartshorne, Charles. 1948. *The Divine Relativity: A Social Conception of God*. Yale University Press (New Haven).
@@ -3007,7 +2968,7 @@ Hartshorne, Charles. 1948. *The Divine Relativity: A Social Conception of God*. 
 Hartshorne, Charles. 1962. *The Logic of Perfection and Other Essays in Neoclassical Metaphysics*. Open Court (La Salle, IL).
 ^ref-hartshorne1962
 
-Hartshorne, Charles. 1965. *Anselm's Discovery: A Re-Examination of the Ontological Proof for God's Existence*. Open Court (La Salle, IL).
+Hartshorne, Charles. 1965. *Anselm’s Discovery: A Re-Examination of the Ontological Proof for God’s Existence*. Open Court (La Salle, IL).
 ^ref-hartshorne1965
 
 Hartshorne, Charles. 1967. *A Natural Theology for Our Time*. Open Court (La Salle, IL).
@@ -3067,7 +3028,7 @@ Haushofer, Johannes, and Ernst Fehr. 2014. “On the Psychology of Poverty.” *
 Havelock, Eric A. 1986. *The Muse Learns to Write: Reflections on Orality and Literacy from Antiquity to the Present*. Yale University Press.
 ^ref-havelock1986
 
-Hawke, Peter. 2011. “Van Inwagen's Modal Skepticism.” *Philosophical Studies* 153 (3): 351-364.
+Hawke, Peter. 2011. “Van Inwagen’s Modal Skepticism.” *Philosophical Studies* 153 (3): 351-364.
 ^ref-hawke2011
 
 Hawking, Stephen W., and Roger Penrose. 1970. “The Singularities of Gravitational Collapse and Cosmology.” *Proceedings of the Royal Society of London A* 314(1519):529–548.
@@ -3081,6 +3042,12 @@ Hawking, S. W., A. R. King, and P. J. McCarthy. 1976. “A New Topology for Curv
 
 Hawking, S. W. 1976. “Breakdown of Predictability in Gravitational Collapse.” *Physical Review D* 14 (10): 2460–2473.
 ^ref-hawking1976
+
+Hawking, Stephen W. 1988. *A Brief History of Time: From the Big Bang to Black Holes*. New York: Bantam Books.
+^ref-hawking1988
+
+Hawking, Stephen W. 2005. “The Origin of the Universe.” Public lecture, hawking.org.uk.
+^ref-hawking2005
 
 Hawley, Katherine. 2001. *How Things Persist*. Clarendon Press / Oxford University Press (Oxford).
 ^ref-hawley2001
@@ -3109,11 +3076,8 @@ Hayles, N. Katherine. 1999. *How We Became Posthuman: Virtual Bodies in Cybernet
 Healey, Richard. 2017. *The Quantum Revolution in Philosophy*. Oxford: Oxford University Press.
 ^ref-healey2017
 
-EFSA Panel on Animal Health and Animal Welfare (AHAW). 2023. “Welfare of Laying Hens on Farm.” *EFSA Journal* 21 (2): 7789.
-^ref-efsa2023
-
-Hebert), Anders Nygren (trans. A. G. 1932. *Agape and Eros: A Study of the Christian Idea of Love (Part I)*. London: SPCK (orig. Swedish 1930–36).
-^ref-nygren1932
+Health Affairs. 2022. “The Role of Administrative Waste in Excess US Health Spending.” Health Affairs Research Brief, Considering Health Spending series.
+^ref-healthAffairs2022admin
 
 Heckman, James J. 2006. “Skill Formation and the Economics of Investing in Disadvantaged Children.” *Science* 312 (5782): 1900–1902.
 ^ref-heckman2006
@@ -3175,7 +3139,7 @@ Helm, Paul. 1993. *The Providence of God*. Leicester: Inter-Varsity Press (Conto
 Helm, Paul. 2010. *Eternal God: A Study of God Without Time*. Oxford University Press (2nd ed.).
 ^ref-helm2010
 
-Hempel, Carl G. 1969. “Reduction: Ontological and Linguistic Facets.” In S. Morgenbesser, P. Suppes, and M. White (eds.), Philosophy, Science, and Method: Essays in Honor of Ernest Nagel, New York: St. Martin's Press.
+Hempel, Carl G. 1969. “Reduction: Ontological and Linguistic Facets.” In S. Morgenbesser, P. Suppes, and M. White (eds.), Philosophy, Science, and Method: Essays in Honor of Ernest Nagel, New York: St. Martin’s Press.
 ^ref-hempel1969
 
 Hennock, E. P. 2007. *The Origin of the Welfare State in England and Germany, 1850-1914: Social Policies Compared*. Cambridge University Press.
@@ -3190,7 +3154,7 @@ Henrich, Joseph. 2015. *The Secret of Our Success: How Culture Is Driving Human 
 Hensen, B., H. Bernien, A. E. Dréau, A. Reiserer, N. Kalb, M. S. Blok, J. Ruitenberg, R. F. L. Vermeulen, R. N. Schouten, C. Abellán, W. Amaya, V. Pruneri, M. W. Mitchell, M. Markham, D. J. Twitchen, D. Elkouss, S. Wehner, T. H. Taminiau, and R. Hanson. 2015. “Loophole-Free Bell Inequality Violation Using Electron Spins Separated by 1.3 Kilometres.” *Nature* 526 (7575): 682–686.
 ^ref-hensen2015
 
-Henshilwood, Christopher S., Francesco d'Errico, Karen L. van Niekerk, Yvan Coquinot, Zenobia Jacobs, Stein-Erik Lauritzen, Michel Menu, and Renata García-Moreno. 2011. “A 100,000-Year-Old Ochre-Processing Workshop at Blombos Cave, South Africa.” Science 334 (6053): 219-222.
+Henshilwood, Christopher S., Francesco d’Errico, Karen L. van Niekerk, Yvan Coquinot, Zenobia Jacobs, Stein-Erik Lauritzen, Michel Menu, and Renata García-Moreno. 2011. “A 100,000-Year-Old Ochre-Processing Workshop at Blombos Cave, South Africa.” Science 334 (6053): 219-222.
 ^ref-henshilwood2011
 
 Hepburn, Peter, Renee Louis, and Matthew Desmond. 2020. “Racial and Gender Disparities among Evicted Americans.” Sociological Science 7: 649–662.
@@ -3259,18 +3223,6 @@ Hinckfuss, Ian. 1987. “The Moral Society: Its Structure and Effects.” Discus
 Hintikka, Jaakko. 1962. “Cogito, Ergo Sum: Inference or Performance?” *The Philosophical Review*.
 ^ref-hintikka1962
 
-Augustine of Hippo. [397–400] 1991. *Confessions*. Translated by H. Chadwick. Oxford: Oxford University Press.
-^ref-augustine397
-
-Augustine of Hippo. [400–428] 1991. *The Trinity*. Translated by Edmund Hill. Brooklyn, NY: New City Press.
-^ref-augustine416
-
-Augustine of Hippo. [412] 1887. *De peccatorum meritis et remissione et de baptismo parvulorum (On the Merits and Remission of Sins, and on the Baptism of Infants)*. In Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff. Christian Literature Publishing.
-^ref-augustine412
-
-Augustine of Hippo. [413–426] 1998. *The City of God against the Pagans*. Edited and translated by R. W. Dyson. Cambridge: Cambridge University Press.
-^ref-augustine413
-
 Hirsch, Fred. 1976. *Social Limits to Growth*. Harvard University Press (Cambridge, MA).
 ^ref-hirsch1976
 
@@ -3310,7 +3262,7 @@ Hoffman, Kelly M., Sophie Trawalter, Jordan R. Axt, and M. Norman Oliver. 2016. 
 Hoffmann, Dirk L. et al. 2018. “U-Th Dating of Carbonate Crusts Reveals Neandertal Origin of Iberian Cave Art.” Science 359 (6378): 912-915.
 ^ref-hoffmann2018
 
-Hoffmann, Dirk L. et al. 2020. “Response to White et al.'s Reply: 'Still No Archaeological Evidence That Neanderthals Created Iberian Cave Art'.” Journal of Human Evolution 144: 102810.
+Hoffmann, Dirk L. et al. 2020. “Response to White et al.’s Reply: ‘Still No Archaeological Evidence That Neanderthals Created Iberian Cave Art’.” Journal of Human Evolution 144: 102810.
 ^ref-hoffmann2020
 
 Hohfeld, Wesley Newcomb. 1913. “Some Fundamental Legal Conceptions as Applied in Judicial Reasoning.” *Yale Law Journal*.
@@ -3331,6 +3283,12 @@ Honneth, Axel. 1995. *The Struggle for Recognition: The Moral Grammar of Social 
 Hood, Ralph W. 1975. “The Construction and Preliminary Validation of a Measure of Reported Mystical Experience.” Journal for the Scientific Study of Religion 14(1): 29–41.
 ^ref-hood1975
 
+’t Hooft, Gerard. 1976. “Symmetry Breaking through Bell–Jackiw Anomalies.” *Physical Review Letters* 37 (1): 8–11.
+^ref-tHooft1976
+
+’t Hooft, Gerard. 1993. “Dimensional Reduction in Quantum Gravity.” In A. Ali, J. Ellis, and S. Randjbar-Daemi (eds.), Salamfestschrift, World Scientific Series in 20th Century Physics, vol. 4; arXiv:gr-qc/9310026.
+^ref-tHooft1993
+
 Hope, David, and Julian Limberg. 2022. “The Economic Consequences of Major Tax Cuts for the Rich.” *Socio-Economic Review* 20 (2): 539–559.
 ^ref-hopeLimberg2022
 
@@ -3345,6 +3303,9 @@ Horwich, Paul. 1987. *Asymmetries in Time: Problems in the Philosophy of Science
 
 Hourani, George F. 1985. *Reason and Tradition in Islamic Ethics*. Cambridge University Press.
 ^ref-hourani1985
+
+Housing Finance and Development Centre of Finland (ARA). 2025. “Homeless People 2024.” Homelessness statistics, updated 26 February 2025.
+^ref-ara2025homeless
 
 Howard, Philip H. 2016. *Concentration and Power in the Food System: Who Controls What We Eat?* Bloomsbury Academic.
 ^ref-howard2016
@@ -3376,7 +3337,10 @@ Hudson, R., R. de Graaf, M. Strandoo Rodin, A. Ohno, N. Lane, S. E. McGlynn, Y. 
 Huemer, Michael. 2009. “When is Parsimony a Virtue?” *The Philosophical Quarterly* 59 (235): 216–236.
 ^ref-huemer2009
 
-Hughes, Christopher. 1989. *On a Complex Theory of a Simple God: An Investigation in Aquinas' Philosophical Theology*. Ithaca, NY: Cornell University Press.
+Huffman, Carl A. 2005. *Archytas of Tarentum: Pythagorean, Philosopher and Mathematician King*. Cambridge: Cambridge University Press.
+^ref-huffman2005
+
+Hughes, Christopher. 1989. *On a Complex Theory of a Simple God: An Investigation in Aquinas’ Philosophical Theology*. Ithaca, NY: Cornell University Press.
 ^ref-hughes1989
 
 Hughes, G. E., and M. J. Cresswell. 1996. *A New Introduction to Modal Logic*. London: Routledge.
@@ -3466,10 +3430,10 @@ Imachi, H., M. K. Nobu, N. Nakahara, Y. Morono, M. Ogawara, Y. Takaki, Y. Takano
 Inglehart, Ronald, and Christian Welzel. 2005. *Modernization, Cultural Change, and Democracy: The Human Development Sequence*. Cambridge University Press.
 ^ref-inglehartWelzel2005
 
-Inglehart, Ronald F. 2018. *Cultural Evolution: People's Motivations Are Changing, and Reshaping the World*. Cambridge University Press.
+Inglehart, Ronald F. 2018. *Cultural Evolution: People’s Motivations Are Changing, and Reshaping the World*. Cambridge University Press.
 ^ref-inglehart2018
 
-Inglehart, Ronald F. 2020. *Religion's Sudden Decline: What's Causing It, and What Comes Next?* Oxford University Press (New York).
+Inglehart, Ronald F. 2020. *Religion’s Sudden Decline: What’s Causing It, and What Comes Next?* Oxford University Press (New York).
 ^ref-inglehart2020
 
 Inman, Ross D. 2017. “Omnipresence and the Location of the Immaterial.” Oxford Studies in Philosophy of Religion 8: 167–206.
@@ -3477,6 +3441,15 @@ Inman, Ross D. 2017. “Omnipresence and the Location of the Immaterial.” Oxfo
 
 Institute of Medicine (US), Committee on LGBT Health Issues and Research Gaps and Opportunities. 2011. “The Health of Lesbian, Gay, Bisexual, and Transgender People: Building a Foundation for Better Understanding.” National Academies Press, Washington, DC.
 ^ref-iom2011
+
+Intergovernmental Panel on Climate Change (IPCC). 2014. “Climate Change 2014: Synthesis Report (Fifth Assessment Report, AR5).” IPCC, Geneva, Switzerland.
+^ref-ipcc2014
+
+Intergovernmental Panel on Climate Change (IPCC). 2021. “Climate Change 2021: The Physical Science Basis (Sixth Assessment Report, AR6, Working Group I).” Cambridge University Press / IPCC.
+^ref-ipcc2021
+
+Intergovernmental Panel on Climate Change (IPCC). 2023. “Climate Change 2023: Synthesis Report. Contribution of Working Groups I, II and III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change.” IPCC, Geneva, Switzerland.
+^ref-ipcc2023
 
 International Council on Biblical Inerrancy. 1978. “The Chicago Statement on Biblical Inerrancy.” Chicago: International Council on Biblical Inerrancy.
 ^ref-icbi1978
@@ -3502,7 +3475,7 @@ Jackson, Frank. 1982. “Epiphenomenal Qualia.” *The Philosophical Quarterly* 
 Jackson, Frank. 1998. *From Metaphysics to Ethics: A Defence of Conceptual Analysis*. Clarendon Press / Oxford University Press (Oxford).
 ^ref-jackson1998
 
-Jackson, Frank. 2003. “Mind and Illusion.” in A. O'Hear (ed.), Minds and Persons (Royal Institute of Philosophy Supplement 53), Cambridge University Press: 251–271.
+Jackson, Frank. 2003. “Mind and Illusion.” in A. O’Hear (ed.), Minds and Persons (Royal Institute of Philosophy Supplement 53), Cambridge University Press: 251–271.
 ^ref-jackson2003
 
 Jackson, C. Kirabo, Rucker C. Johnson, and Claudia Persico. 2016. “The Effects of School Spending on Educational and Economic Outcomes: Evidence from School Finance Reforms.” *Quarterly Journal of Economics* 131 (1): 157–218.
@@ -3529,7 +3502,7 @@ James, William. 1896. “The Will to Believe.” *The New World* 5: 327–347.
 James, William. 1902. *The Varieties of Religious Experience*. Longmans, Green, and Co.
 ^ref-james1902
 
-James, William. 1904. “Does 'Consciousness' Exist?” *The Journal of Philosophy, Psychology and Scientific Methods* 1 (18): 477–491.
+James, William. 1904. “Does ‘Consciousness’ Exist?” *The Journal of Philosophy, Psychology and Scientific Methods* 1 (18): 477–491.
 ^ref-james1904
 
 Janik, Vincent M., and Peter J. B. Slater. 1998. “Vocal Learning in Mammals.”
@@ -3544,7 +3517,7 @@ Jaspers, Karl. 1949. *Vom Ursprung und Ziel der Geschichte*. Artemis Verlag.
 Jaubert, Jacques et al. 2016. “Early Neanderthal Constructions Deep in Bruniquel Cave in Southwestern France.” Nature 534 (7605): 111-114.
 ^ref-jaubert2016
 
-Jelbert, Sarah A., Alex H. Taylor, Lucy G. Cheke, Nicola S. Clayton, and Russell D. Gray. 2014. “Using the Aesop's Fable Paradigm to Investigate Causal Understanding of Water Displacement by New Caledonian Crows.” *PLOS ONE* 9 (3): e92895.
+Jelbert, Sarah A., Alex H. Taylor, Lucy G. Cheke, Nicola S. Clayton, and Russell D. Gray. 2014. “Using the Aesop’s Fable Paradigm to Investigate Causal Understanding of Water Displacement by New Caledonian Crows.” *PLOS ONE* 9 (3): e92895.
 ^ref-jelbertEtAl2014
 
 Jenkins, C. S. 2011. “Is Metaphysical Dependence Irreflexive?” *The Monist* 94 (2): 267–276.
@@ -3571,14 +3544,11 @@ Joordens, Josephine C. A. et al. 2014. “Homo erectus at Trinil on Java Used Sh
 Joos, Erich, H. Dieter Zeh, Claus Kiefer, Domenico Giulini, Joachim Kupsch, and Ion-Olimpiu Stamatescu. 2003. *Decoherence and the Appearance of a Classical World in Quantum Theory*. Springer (2nd ed.).
 ^ref-joos2003
 
-Jordan, Jeff. 2006. *Pascal's Wager: Pragmatic Arguments and Belief in God*. Clarendon Press / Oxford University Press (Oxford).
+Jordan, Jeff. 2006. *Pascal’s Wager: Pragmatic Arguments and Belief in God*. Clarendon Press / Oxford University Press (Oxford).
 ^ref-jordan2006
 
 Joule, James Prescott. 1843–1845. “On the Calorific Effects of Magneto-Electricity, and on the Mechanical Value of Heat.” *The London, Edinburgh, and Dublin Philosophical Magazine (3rd series)* 23:263–276.
 ^ref-joule1843
-
-The Wall Street Journal. 2021. “The Facebook Files.” The Wall Street Journal.
-^ref-wsjFacebookFiles2021
 
 Jow, D. L., and D. Scott. 2020. “Re-Evaluating Evidence for Hawking Points in the CMB.” *Journal of Cosmology and Astroparticle Physics* 2020 (3): 021.
 ^ref-jowScott2020
@@ -3601,7 +3571,7 @@ Joyce, Helen. 2021. *Trans: When Ideology Meets Reality*. Oneworld Publications.
 Kaba, Fatos, Andrea Lewis, Sarah Glowa-Kollisch, et al. 2014. “Solitary Confinement and Risk of Self-Harm Among Jail Inmates.” *American Journal of Public Health* 104 (3): 442–447.
 ^ref-kaba2014
 
-Kaba, Mariame. 2021. *We Do This 'Til We Free Us: Abolitionist Organizing and Transforming Justice*. Haymarket Books.
+Kaba, Mariame. 2021. *We Do This ’Til We Free Us: Abolitionist Organizing and Transforming Justice*. Haymarket Books.
 ^ref-kaba2021
 
 Kabadayi, Can, and Mathias Osvath. 2017. “Ravens Parallel Great Apes in Flexible Planning for Tool-Use and Bartering.” Science 357 (6347): 202-204.
@@ -3712,7 +3682,7 @@ Kegl, Judy, Ann Senghas, and Marie Coppola. 1999. “Creation Through Contact: S
 Keisler-Starkey, Katherine, Lisa N. Bunch, and Rachel A. Lindstrom. 2023. “Health Insurance Coverage in the United States: 2022.” U.S. Census Bureau, Current Population Reports P60-281.
 ^ref-keislerStarkey2023
 
-Kelemen, Deborah. 2004. “Are Children 'Intuitive Theists'? Reasoning About Purpose and Design in Nature.” *Psychological Science* 15(5): 295–301.
+Kelemen, Deborah. 2004. “Are Children ‘Intuitive Theists’? Reasoning About Purpose and Design in Nature.” *Psychological Science* 15(5): 295–301.
 ^ref-kelemen2004
 
 Keller, Helen. 1903. *The Story of My Life*. Doubleday, Page.
@@ -3727,7 +3697,7 @@ Keltner, Dacher, and Jonathan Haidt. 2003. “Approaching Awe, a Moral, Spiritua
 Keown, John. 2002. *Euthanasia, Ethics and Public Policy: An Argument Against Legalisation*. Cambridge University Press.
 ^ref-keown2002
 
-Kerr, Gaven. 2015. *Aquinas's Way to God: The Proof in De Ente et Essentia*. New York: Oxford University Press.
+Kerr, Gaven. 2015. *Aquinas’s Way to God: The Proof in De Ente et Essentia*. New York: Oxford University Press.
 ^ref-kerr2015
 
 Kerring, Marlowe. 2022. “The Afterlife Dilemma: A Problem for the Christian Pro-Life Movement.” *Journal of Controversial Ideas* 2 (2): article 3.
@@ -3745,10 +3715,10 @@ Keysers, Christian. 2011. *The Empathic Brain*. Social Brain Press.
 Keyssar, Alexander. 2009. *The Right to Vote: The Contested History of Democracy in the United States*. Basic Books.
 ^ref-keyssar2009
 
-Khalil, Atif. 2011. “Is God Obliged to Answer Prayers of Petition (Du'a)? The Response of Classical Sufis and Qur'anic Exegetes.” Journal of Medieval Religious Cultures 37 (2).
+Khalil, Atif. 2011. “Is God Obliged to Answer Prayers of Petition (Du’a)? The Response of Classical Sufis and Qur’anic Exegetes.” Journal of Medieval Religious Cultures 37 (2).
 ^ref-khalil2011
 
-Kierkegaard, Søren. 1843. *Fear and Trembling*. Kierkegaard's Writings VI, ed. and trans. Howard V. Hong and Edna H. Hong. Princeton: Princeton University Press, 1983.
+Kierkegaard, Søren. 1843. *Fear and Trembling*. Kierkegaard’s Writings VI, ed. and trans. Howard V. Hong and Edna H. Hong. Princeton: Princeton University Press, 1983.
 ^ref-kierkegaard1843
 
 Killingsworth, M. A. 2021. “Experienced Well-Being Rises with Income, Even above $75,000 per Year.” *Proceedings of the National Academy of Sciences* 118 (4): e2016976118.
@@ -3766,7 +3736,7 @@ Kimmerer, Robin Wall. 2013. *Braiding Sweetgrass: Indigenous Wisdom, Scientific 
 King, Stephanie L., and Vincent M. Janik. 2013. “Bottlenose Dolphins Can Use Learned Vocal Labels to Address Each Other.”
 ^ref-kingJanik2013
 
-Kipping, D. 2020. “An Objective Bayesian Analysis of Life's Early Start and Our Late Arrival.” *Proceedings of the National Academy of Sciences* 117 (22): 11995–12003.
+Kipping, D. 2020. “An Objective Bayesian Analysis of Life’s Early Start and Our Late Arrival.” *Proceedings of the National Academy of Sciences* 117 (22): 11995–12003.
 ^ref-kipping2020
 
 Kirchhoff, M., T. Parr, E. Palacios, K. Friston, and J. Kiverstein. 2018. “The Markov Blankets of Life: Autonomy, Active Inference and the Free Energy Principle.” *Journal of the Royal Society Interface* 15 (138): 20170792.
@@ -3778,7 +3748,7 @@ Kirkwood, Thomas B. L. 1977. “Evolution of Ageing.” Nature 270 (5635): 301-3
 Kirshblum, Steven C.; et al. 2011. “International Standards for Neurological Classification of Spinal Cord Injury (Revised 2011).” *Journal of Spinal Cord Medicine* 34 (6): 535–546.
 ^ref-kirshblum2011
 
-Kittay, Eva Feder. 1999. *Love's Labor: Essays on Women, Equality, and Dependency*. Routledge.
+Kittay, Eva Feder. 1999. *Love’s Labor: Essays on Women, Equality, and Dependency*. Routledge.
 ^ref-kittay1999
 
 Kleiman, Mark A. R. 1992. *Against Excess: Drug Policy for Results*. Basic Books.
@@ -3808,7 +3778,7 @@ Knott, Cheryl D. 2009. “Orangutans: Sexual Coercion without Sexual Violence.�
 Koch, Klaus. 1953. “Sdq im Alten Testament: Eine traditionsgeschichtliche Untersuchung.” Doctoral dissertation, Universität Heidelberg.
 ^ref-koch1953
 
-Koch, Christof. 2019. *The Feeling of Life Itself: Why Consciousness Is Widespread but Can't Be Computed*. MIT Press.
+Koch, Christof. 2019. *The Feeling of Life Itself: Why Consciousness Is Widespread but Can’t Be Computed*. MIT Press.
 ^ref-koch2019
 
 Koelsch, Stefan. 2014. “Brain Correlates of Music-Evoked Emotions.” Nature Reviews Neuroscience 15: 170-180.
@@ -3823,7 +3793,7 @@ Kohlberg, Lawrence. 1981. *Essays on Moral Development, Vol. 1: The Philosophy o
 Koons, Robert C. 1997. “A New Look at the Cosmological Argument.” *American Philosophical Quarterly* 34 (2): 171–192.
 ^ref-koons1997
 
-Koons, Jeremy. 2012. “Can God's Goodness Save the Divine Command Theory from Euthyphro?” *European Journal for Philosophy of Religion* 4, no. 1, pp. 177–195.
+Koons, Jeremy. 2012. “Can God’s Goodness Save the Divine Command Theory from Euthyphro?” *European Journal for Philosophy of Religion* 4, no. 1, pp. 177–195.
 ^ref-koons2012euthyphro
 
 Koons, Robert C. 2014. “A New Kalam Argument: Revenge of the Grim Reaper.” *Noûs* 48 (2): 256–267.
@@ -3844,7 +3814,7 @@ Korsgaard, Christine M. 2009. *Self-Constitution: Agency, Identity, and Integrit
 Korsgaard, Christine M. 2018. *Fellow Creatures: Our Obligations to the Other Animals*. Oxford University Press.
 ^ref-korsgaard2018
 
-Kortsmit, Katherine; Nguyen, Antoinette T.; Mandel, Michele G.; Hollier, Lisa M.; Ramer, Stephanie; Rodenhizer, Jessica; Whiteman, Maura K. 2023. “Abortion Surveillance — United States, 2021.” *MMWR Surveillance Summaries,* 72(9), 1–29.
+Kortsmit, Katherine; Nguyen, Antoinette T.; Mandel, Michele G.; Hollier, Lisa M.; Ramer, Stephanie; Rodenhizer, Jessica; Whiteman, Maura K. 2023. “Abortion Surveillance—United States, 2021.” *MMWR Surveillance Summaries,* 72(9), 1–29.
 ^ref-kortsmitEtAl2023
 
 Kraay, Klaas J. 2010. “Theism, Possible Worlds, and the Multiverse.” *Philosophical Studies* 147, no. 3: 355–368.
@@ -3853,7 +3823,7 @@ Kraay, Klaas J. 2010. “Theism, Possible Worlds, and the Multiverse.” *Philos
 Kratzer, Angelika. 2012. *Modals and Conditionals: New and Revised Perspectives*. Oxford University Press.
 ^ref-kratzer2012
 
-Kraus, Elizabeth M. 1979. *The Metaphysics of Experience: A Companion to Whitehead's Process and Reality*. Fordham University Press (New York).
+Kraus, Elizabeth M. 1979. *The Metaphysics of Experience: A Companion to Whitehead’s Process and Reality*. Fordham University Press (New York).
 ^ref-kraus1979
 
 Kraut, Richard. 2007. *What Is Good and Why: The Ethics of Well-Being*. Harvard University Press.
@@ -3940,7 +3910,7 @@ Lagercrantz, Hugo, and Jean-Pierre Changeux. 2009. “The Emergence of Human Con
 Laidre, Mark E. 2021. “Animal Architecture.” Current Biology 31 (22): R1458-R1464.
 ^ref-laidre2021
 
-Laland, Kevin N. 2017. *Darwin's Unfinished Symphony: How Culture Made the Human Mind*. Princeton University Press.
+Laland, Kevin N. 2017. *Darwin’s Unfinished Symphony: How Culture Made the Human Mind*. Princeton University Press.
 ^ref-laland2017
 
 Lamb, David T. 2022. *God Behaving Badly: Is the God of the Old Testament Angry, Sexist, and Racist?* IVP Academic (expanded edition; orig. 2011).
@@ -3967,7 +3937,7 @@ Lane, Z. G., A. Seifert, R. Ridden-Harper, and D. L. Wiltshire. 2025. “Cosmolo
 Lang, Martin. 2026. “Flood Story.” Oxford Classical Dictionary.
 ^ref-lang2026flood
 
-Lango, John W. 1972. *Whitehead's Ontology*. State University of New York Press (Albany).
+Lango, John W. 1972. *Whitehead’s Ontology*. State University of New York Press (Albany).
 ^ref-lango1972
 
 Langsam, Harold. 2011. *The Wonder of Consciousness: Understanding the Mind through Philosophical Reflection*. The MIT Press.
@@ -4006,13 +3976,16 @@ Law, Stephen. 2010. “The evil-god challenge.” *Religious Studies* 46 (3): 35
 Lawford-Smith, Holly. 2022. *Gender-Critical Feminism*. Oxford University Press.
 ^ref-lawfordSmith2022
 
-Lazard. 2023. “Lazard's Levelized Cost of Energy Analysis—Version 16.0.” Lazard.
+Lazard. 2023. “Lazard’s Levelized Cost of Energy Analysis—Version 16.0.” Lazard.
 ^ref-lazard2023
 
 Lazarus, Richard S. 1991. *Emotion and Adaptation*. Oxford University Press (New York).
 ^ref-lazarus1991
 
-Le Poidevin, Robin. 1991. *Change, Cause, and Contradiction*. Macmillan (London) / St. Martin's Press (New York).
+Le Guin, Ursula K. 1973. “The Ones Who Walk Away from Omelas.” New Dimensions 3, edited by Robert Silverberg. Garden City, NY: Nelson Doubleday.
+^ref-leguin1973
+
+Le Poidevin, Robin. 1991. *Change, Cause, and Contradiction*. Macmillan (London) / St. Martin’s Press (New York).
 ^ref-lePoidevin1991
 
 LeDoux, Joseph E. 1996. *The Emotional Brain: The Mysterious Underpinnings of Emotional Life*. Simon & Schuster (New York).
@@ -4036,6 +4009,9 @@ Lehner, Mark. 1997. *The Complete Pyramids*. London: Thames & Hudson.
 Lehrer, Keith, and Thomas Paxson. 1969. “Knowledge: Undefeated Justified True Belief.” *The Journal of Philosophy* 66(8): 225–237.
 ^ref-lehrerPaxson1969
 
+Leibniz, G. W. [1697] 1989. “On the Ultimate Origination of Things.” Philosophical Essays, translated by R. Ariew and D. Garber, 149–155. Indianapolis: Hackett.
+^ref-leibniz1697
+
 Leibniz, G. W. 1710. *Theodicy: Essays on the Goodness of God, the Freedom of Man and the Origin of Evil*. Original: Essais de Théodicée (Amsterdam, 1710); standard Eng. ed. trans. E. M. Huggard, ed. A. Farrer (Routledge & Kegan Paul, 1951; repr. Open Court, 1985).
 ^ref-leibniz1710
 
@@ -4048,7 +4024,7 @@ Leibniz, G. W. [1714] 1989b. “Principles of Nature and Grace, Based on Reason.
 Leibniz, G. W., and Samuel Clarke. 1715–1716. *The Leibniz–Clarke Correspondence*. Ed. H. G. Alexander, Manchester University Press (1956).
 ^ref-leibniz1715
 
-Lenin, Vladimir I. 1917. *The State and Revolution*. Zhizn' i Znanie, Petrograd (pub. 1918).
+Lenin, Vladimir I. 1917. *The State and Revolution*. Zhizn’ i Znanie, Petrograd (pub. 1918).
 ^ref-lenin1917
 
 Lenton, Timothy M. 1998. “Gaia and Natural Selection.” *Nature* 394: 439–447.
@@ -4060,6 +4036,9 @@ León-Portilla, Miguel. 1963. *Aztec Thought and Culture: A Study of the Ancient
 Leslie, John. 1979. *Value and Existence*. Oxford: Basil Blackwell.
 ^ref-leslie1979
 
+Leslie, John. 1989. *Universes*. London: Routledge.
+^ref-leslie1989
+
 Leśniewski, Stanisław. 1916. “Podstawy ogólnej teorii mnogości I (Foundations of the General Theory of Sets I).” Moscow: Prace Polskiego Koła Naukowego w Moskwie.
 ^ref-lesniewski1916
 
@@ -4069,10 +4048,10 @@ Letheby, Chris. 2021. *Philosophy of Psychedelics*. Oxford University Press.
 LeVay, S. 1991. “A Difference in Hypothalamic Structure between Heterosexual and Homosexual Men.” *Science* 253 (5023): 1034–1037.
 ^ref-levay1991
 
-Levin, M. 2019. “The Computational Boundary of a 'Self': Developmental Bioelectricity Drives Multicellularity and Scale-Free Cognition.” *Frontiers in Psychology* 10: 2688.
+Levin, M. 2019. “The Computational Boundary of a ‘Self’: Developmental Bioelectricity Drives Multicellularity and Scale-Free Cognition.” *Frontiers in Psychology* 10: 2688.
 ^ref-levin2019
 
-Levinas, Emmanuel. 1961. *Totality and Infinity: An Essay on Exteriority (Totalité et Infini: essai sur l'extériorité)*. M. Nijhoff (French orig. 1961); Duquesne University Press (English trans. A. Lingis, 1969).
+Levinas, Emmanuel. 1961. *Totality and Infinity: An Essay on Exteriority (Totalité et Infini: essai sur l’extériorité)*. M. Nijhoff (French orig. 1961); Duquesne University Press (English trans. A. Lingis, 1969).
 ^ref-levinas1961
 
 Levine, Joseph. 1983. “Materialism and Qualia: The Explanatory Gap.” *Pacific Philosophical Quarterly* 64 (4): 354–361.
@@ -4129,7 +4108,7 @@ Lewis, David. 1986b. *Philosophical Papers, Volume II*. Oxford University Press 
 Lewis, David. 1991. *Parts of Classes*. Basil Blackwell (Oxford & Cambridge, MA).
 ^ref-lewis1991
 
-Lewis, David. 1993. “Evil for Freedom's Sake?” *Philosophical Papers* 22 (3): 149–172.
+Lewis, David. 1993. “Evil for Freedom’s Sake?” *Philosophical Papers* 22 (3): 149–172.
 ^ref-lewis1993evil
 
 Lewis, David. 1994. “Humean Supervenience Debugged.” *Mind*.
@@ -4165,10 +4144,10 @@ Linnebo, Øystein, and Agustín Rayo. 2012. “Hierarchies Ontological and Ideol
 Linnebo, Øystein. 2018. *Thin Objects: An Abstractionist Account*. Oxford University Press.
 ^ref-linnebo2018
 
-Lipka, Michael, and Claire Gecewicz. 2017. “More Americans Now Say They're Spiritual But Not Religious.” Pew Research Center.
+Lipka, Michael, and Claire Gecewicz. 2017. “More Americans Now Say They’re Spiritual But Not Religious.” Pew Research Center.
 ^ref-pew2017
 
-Lipsey, Mark W., Dale C. Farran, and Kelley Durkin. 2018. “Effects of the Tennessee Prekindergarten Program on children's achievement and behavior through third grade.” *Early Childhood Research Quarterly* 45:155–176.
+Lipsey, Mark W., Dale C. Farran, and Kelley Durkin. 2018. “Effects of the Tennessee Prekindergarten Program on children’s achievement and behavior through third grade.” *Early Childhood Research Quarterly* 45:155–176.
 ^ref-lipsey2018
 
 Liscovitch-Brauer, Noa, et al. 2017. “Trade-off between Transcriptome Plasticity and Genome Evolution in Cephalopods.” *Cell* 169(2):191–202.
@@ -4195,7 +4174,7 @@ Loewenstein, George. 1994. “The Psychology of Curiosity: A Review and Reinterp
 Loewer, B. 1996. “Humean Supervenience.” *Philosophical Topics* 24 (1): 101–127.
 ^ref-loewer1996
 
-Loewer, Barry. 2007. “Counterfactuals and the Second Law.” In Huw Price & Richard Corry (eds.), Causation, Physics, and the Constitution of Reality: Russell's Republic Revisited (Oxford University Press).
+Loewer, Barry. 2007. “Counterfactuals and the Second Law.” In Huw Price & Richard Corry (eds.), Causation, Physics, and the Constitution of Reality: Russell’s Republic Revisited (Oxford University Press).
 ^ref-loewer2007
 
 Lofland, John; Stark, Rodney. 1965. “Becoming a World-Saver: A Theory of Conversion to a Deviant Perspective.” *American Sociological Review* 30 (6): 862–875.
@@ -4228,6 +4207,9 @@ Lossky, Vladimir. 1957. *The Mystical Theology of the Eastern Church*. James Cla
 Louie, Kenway, and Matthew A. Wilson. 2001. “Temporally Structured Replay of Awake Hippocampal Ensemble Activity during Rapid Eye Movement Sleep.” *Neuron* 29: 145–156.
 ^ref-louieWilson2001
 
+Lovejoy, Arthur O. 1936. *The Great Chain of Being: A Study of the History of an Idea*. Cambridge, MA: Harvard University Press.
+^ref-lovejoy1936
+
 Lovelock, James E., and Lynn Margulis. 1974. “Atmospheric Homeostasis by and for the Biosphere: The Gaia Hypothesis.” *Tellus* 26(1–2):2–10.
 ^ref-lovelockMargulis1974
 
@@ -4243,7 +4225,7 @@ Lowe, E. J. 1998. *The Possibility of Metaphysics: Substance, Identity, and Time
 Lowe, E. J. 2006. *The Four-Category Ontology: A Metaphysical Foundation for Natural Science*. Oxford: Oxford University Press.
 ^ref-lowe2006
 
-Lucca, Kelsey, Francis Yuen, Yiyi Wang, et al. 2025. “Infants' Social Evaluation of Helpers and Hinderers: A Large-Scale, Multi-Lab, Coordinated Replication Study.” Developmental Science 28(1): e13581.
+Lucca, Kelsey, Francis Yuen, Yiyi Wang, et al. 2025. “Infants’ Social Evaluation of Helpers and Hinderers: A Large-Scale, Multi-Lab, Coordinated Replication Study.” Developmental Science 28(1): e13581.
 ^ref-luccaEtAl2025
 
 Lucretius. [c. 50 BCE] 1992. *De Rerum Natura*. Translated by W. H. D. Rouse, revised by M. F. Smith. Cambridge, MA: Harvard University Press (Loeb Classical Library).
@@ -4261,7 +4243,7 @@ Lutz, Antoine, Heleen A. Slagter, John D. Dunne, and Richard J. Davidson. 2008. 
 Luxemburg, Rosa. 1913. *The Accumulation of Capital*. Vorwärts (Paul Singer), Berlin; Eng. trans. Routledge & Kegan Paul, 1951.
 ^ref-luxemburg1913
 
-Lycan, William G., and George N. Schlesinger. 1989. “You Bet Your Life: Pascal's Wager Defended.” in J. Feinberg (ed.), Reason and Responsibility (Wadsworth).
+Lycan, William G., and George N. Schlesinger. 1989. “You Bet Your Life: Pascal’s Wager Defended.” in J. Feinberg (ed.), Reason and Responsibility (Wadsworth).
 ^ref-lycanSchlesinger1989
 
 Lyon, P. 2015. “The Cognitive Cell: Bacterial Behavior Reconsidered.” *Frontiers in Microbiology* 6: 264.
@@ -4272,6 +4254,9 @@ Mac Donald, Heather. 2016. *The War on Cops: How the New Attack on Law and Order
 
 MacAskill, William. 2022. *What We Owe the Future*. Basic Books.
 ^ref-macaskill2022
+
+MacDonald, James M.; Dong, Xiao; Fuglie, Keith. 2023. “Concentration and Competition in U.S. Agribusiness.” Economic Information Bulletin 256. U.S. Department of Agriculture, Economic Research Service.
+^ref-macdonaldDongFuglie2023
 
 Macedo, Stephen. 2000. *Diversity and Distrust: Civic Education in a Multicultural Democracy*. Harvard University Press.
 ^ref-macedo2000
@@ -4315,6 +4300,9 @@ Madell, Geoffrey. 1981. *The Identity of the Self*. Edinburgh University Press.
 Maffie, James. 2014. *Aztec Philosophy: Understanding a World in Motion*. University Press of Colorado.
 ^ref-maffie2014
 
+[c. 4th c. BCE–4th c. CE] 1978. *The Mahābhārata, Vol. 3: The Book of the Effort*. Translated by J. A. B. van Buitenen. Chicago: University of Chicago Press.
+^ref-mahabharata1978
+
 Maia, Tiago V., and James L. McClelland. 2004. “A Reexamination of the Evidence for the Somatic Marker Hypothesis: What Participants Really Know in the Iowa Gambling Task.” *Proceedings of the National Academy of Sciences* 101 (45): 16075–16080.
 ^ref-maiaMcClelland2004
 
@@ -4330,7 +4318,7 @@ Maitzen, Stephen. 2006. “Divine Hiddenness and the Demographics of Theism.” 
 Maitzen, Stephen. 2009. “Ordinary Morality Implies Atheism.” *European Journal for Philosophy of Religion* 1, no. 2: 107–126.
 ^ref-maitzen2009
 
-Maitzen, Stephen. 2012. “Stop Asking Why There's Anything.” *Erkenntnis*.
+Maitzen, Stephen. 2012. “Stop Asking Why There’s Anything.” *Erkenntnis*.
 ^ref-maitzen2012
 
 Malament, David B. 1977. “The Class of Continuous Timelike Curves Determines the Topology of Spacetime.” *Journal of Mathematical Physics* 18: 1399–1404.
@@ -4380,9 +4368,6 @@ Marlatt, G. Alan. 1996. “Harm Reduction: Come as You Are.” *Addictive Behavi
 
 Marmot, Michael. 2004. *The Status Syndrome: How Social Standing Affects Our Health and Longevity*. Times Books / Henry Holt.
 ^ref-marmot2004
-
-Gaunilo of Marmoutiers. c. 1078. “Pro Insipiente (On Behalf of the Fool).” Reply to Anselm's Proslogion; standard editions in Anselm collections.
-^ref-gaunilo1078
 
 Marquis, Don. 1989. “Why Abortion Is Immoral.” *Journal of Philosophy* 86(4):183–202.
 ^ref-marquis1989
@@ -4492,7 +4477,7 @@ McComb, Karen, Cynthia Moss, Sarah M. Durant, Lucy Baker, and Soila Sayialel. 20
 McComb, Karen, Lucy Baker, and Cynthia Moss. 2006. “African Elephants Show High Levels of Interest in the Skulls and Ivory of Their Own Species.” Biology Letters 2 (1): 26-28.
 ^ref-mccomb2006
 
-McCormack, Bruce L. 1995. *Karl Barth's Critically Realistic Dialectical Theology: Its Genesis and Development, 1909-1936*. Oxford: Clarendon Press.
+McCormack, Bruce L. 1995. *Karl Barth’s Critically Realistic Dialectical Theology: Its Genesis and Development, 1909-1936*. Oxford: Clarendon Press.
 ^ref-mccormack1995
 
 McDowell, John. 1994. *Mind and World*. Harvard University Press.
@@ -4540,7 +4525,7 @@ Measham, Fiona C. 2019. “Drug Safety Testing, Disposals and Dealing in an Engl
 Meissner, Krzysztof A., and Roger Penrose. 2025. “The Physics of Conformal Cyclic Cosmology.” *arXiv preprint arXiv:2503.24263 [gr-qc],* 31 March 2025 (unrefereed).
 ^ref-meissnerPenrose2025
 
-Melamed, Yitzhak Y. 2013. *Spinoza's Metaphysics: Substance and Thought*. Oxford: Oxford University Press.
+Melamed, Yitzhak Y. 2013. *Spinoza’s Metaphysics: Substance and Thought*. Oxford: Oxford University Press.
 ^ref-melamed2013
 
 Mele, Alfred R. 2006. *Free Will and Luck*. Oxford University Press.
@@ -4552,7 +4537,7 @@ Mellor, D. H. 1981. *Real Time*. Cambridge University Press.
 Mellor, D. H. 1998. *Real Time II*. London: Routledge.
 ^ref-mellor1998
 
-Mellor, D. J., and N. J. Beausoleil. 2015. “Extending the 'Five Domains' Model for Animal Welfare Assessment to Incorporate Positive Welfare States.” *Animal Welfare* 24 (3): 241–253.
+Mellor, D. J., and N. J. Beausoleil. 2015. “Extending the ‘Five Domains’ Model for Animal Welfare Assessment to Incorporate Positive Welfare States.” *Animal Welfare* 24 (3): 241–253.
 ^ref-mellorBeausoleil2015
 
 Mellor, David J. 2017. “Operational Details of the Five Domains Model and Its Key Applications to the Assessment and Management of Animal Welfare.” *Animals* 7 (8): 60.
@@ -4567,7 +4552,7 @@ Menkiti, Ifeanyi A. 1984. “Person and Community in African Traditional Thought
 Merleau-Ponty, Maurice. 1945. *Phenomenology of Perception*. Paris: Gallimard (Phénoménologie de la perception; Eng. trans. Colin Smith, Routledge & Kegan Paul, 1962).
 ^ref-merleauPonty1945
 
-Merleau-Ponty, Maurice. 1964. *Eye and Mind (L'Œil et l'esprit)*. Gallimard.
+Merleau-Ponty, Maurice. 1964. *Eye and Mind (L’Œil et l’esprit)*. Gallimard.
 ^ref-merleauPonty1964
 
 Merricks, Trenton. 2001. *Objects and Persons*. Clarendon Press / Oxford University Press (Oxford).
@@ -4600,10 +4585,10 @@ Metzinger, Thomas. 2009. “The Ego Tunnel: The Science of the Mind and the Myth
 Meyer, Stephen C. 2009. *Signature in the Cell: DNA and the Evidence for Intelligent Design*. HarperOne (New York).
 ^ref-meyer2009
 
-Meyer, Stephen C. 2013. *Darwin's Doubt: The Explosive Origin of Animal Life and the Case for Intelligent Design*. HarperOne (HarperCollins).
+Meyer, Stephen C. 2013. *Darwin’s Doubt: The Explosive Origin of Animal Life and the Case for Intelligent Design*. HarperOne (HarperCollins).
 ^ref-meyer2013
 
-Middleton, J. Richard. 1994. “The Liberating Image? Interpreting the Imago Dei in Context.” Christian Scholar's Review 24 (1): 8-25.
+Middleton, J. Richard. 1994. “The Liberating Image? Interpreting the Imago Dei in Context.” Christian Scholar’s Review 24 (1): 8-25.
 ^ref-middleton1994
 
 Mill, John Stuart. 1843. *A System of Logic, Ratiocinative and Inductive*. London: John W. Parker.
@@ -4654,7 +4639,7 @@ Misner, C. W., K. S. Thorne, and J. A. Wheeler. 1973. *Gravitation*. San Francis
 Mitchell, P. 1961. “Coupling of Phosphorylation to Electron and Hydrogen Transfer by a Chemi-Osmotic Type of Mechanism.” *Nature* 191 (4784): 144–148.
 ^ref-mitchell1961
 
-Mitchell, Melanie, and David C. Krakauer. 2023. “The Debate Over Understanding in AI's Large Language Models.” Proceedings of the National Academy of Sciences 120 (13): e2215907120.
+Mitchell, Melanie, and David C. Krakauer. 2023. “The Debate Over Understanding in AI’s Large Language Models.” Proceedings of the National Academy of Sciences 120 (13): e2215907120.
 ^ref-mitchellKrakauer2023
 
 Mithani, Audrey, and Alexander Vilenkin. 2012. “Did the Universe Have a Beginning?” arXiv:1204.4658 [hep-th].
@@ -4795,13 +4780,13 @@ Murata, Sachiko, and William C. Chittick. 1994. *The Vision of Islam*. Paragon H
 Murphy, Mark C. 2002. *An Essay on Divine Authority*. Cornell University Press (Cornell Studies in the Philosophy of Religion).
 ^ref-murphy2002
 
-Murphy, Mark C. 2017. *God's Own Ethics: Norms of Divine Agency and the Argument from Evil*. New York: Oxford University Press.
+Murphy, Mark C. 2017. *God’s Own Ethics: Norms of Divine Agency and the Argument from Evil*. New York: Oxford University Press.
 ^ref-murphy2017
 
 Murray, John. 1955. *Redemption Accomplished and Applied*. Eerdmans.
 ^ref-murray1955
 
-Murray, John. 1959. *The Imputation of Adam's Sin*. Grand Rapids: Eerdmans, 1959 (orig. WTJ article series, 1955-57; repr. P&R, 1977).
+Murray, John. 1959. *The Imputation of Adam’s Sin*. Grand Rapids: Eerdmans, 1959 (orig. WTJ article series, 1955-57; repr. P&R, 1977).
 ^ref-murray1959
 
 Murray, Michael J., and Kurt Meyers. 1994. “Ask and It Will Be Given to You.” *Religious Studies* 30, no. 3: 311–330.
@@ -4819,11 +4804,11 @@ Nāgārjuna. [c. 2nd c. CE] 1995. *Mūlamadhyamakakārikā: The Fundamental Wisd
 Nagasawa, Yujin. 2008. *God and Phenomenal Consciousness: A Novel Approach to Knowledge Arguments*. Cambridge University Press.
 ^ref-nagasawa2008
 
-Nagel, Thomas. 1970a. “Death.” *Noûs* 4 (1): 73–80.
-^ref-nagel1970
-
 Nagel, Thomas. 1970b. *The Possibility of Altruism*. Clarendon Press.
 ^ref-nagel1970b
+
+Nagel, Thomas. 1970a. “Death.” *Noûs* 4 (1): 73–80.
+^ref-nagel1970
 
 Nagel, Thomas. 1971. “The Absurd.” *Journal of Philosophy* 68 (20): 716–727.
 ^ref-nagel1971
@@ -4933,7 +4918,7 @@ Norris, Pippa, and Ronald Inglehart. 2004. *Sacred and Secular: Religion and Pol
 Northoff, Georg, and Felix Bermpohl. 2004. “Cortical Midline Structures and the Self.” Trends in Cognitive Sciences 8 (3): 102-107.
 ^ref-northoffBermpohl2004
 
-Norton, J. D. 2003. “Causation as Folk Science.” *Philosophers' Imprint* 3 (4): 1–22.
+Norton, J. D. 2003. “Causation as Folk Science.” *Philosophers’ Imprint* 3 (4): 1–22.
 ^ref-norton2003
 
 Nowak, Martin A., and Karl Sigmund. 2005. “Evolution of Indirect Reciprocity.” Nature 437 (7063): 1291-1298.
@@ -4975,23 +4960,8 @@ Nutman, Allen P., Vickie C. Bennett, Clark R. L. Friend, Martin J. Van Kranendon
 Nyanaponika, Thera, and Bhikkhu Bodhi. 1999. *Numerical Discourses of the Buddha: An Anthology of Suttas from the Anguttara Nikaya*. AltaMira Press.
 ^ref-nyanaponikaBodhi1999
 
-O'Connor, Timothy. 2000. *Persons and Causes: The Metaphysics of Free Will*. New York: Oxford University Press.
-^ref-oconnor2000
-
-O'Connor, Timothy. 2008. *Theism and Ultimate Explanation: The Necessary Shape of Contingency*. Blackwell.
-^ref-oconnor2008
-
-O'Hanlon, James C., Gregory I. Holwell, and Marie E. Herberstein. 2014. “Pollinator Deception in the Orchid Mantis.” The American Naturalist 183(1): 126-132.
-^ref-ohanlonEtAl2014
-
-O'Neill, Onora. 2002. *A Question of Trust: The BBC Reith Lectures 2002*. Cambridge University Press.
-^ref-oneill2002
-
-O’Neill, Dan G., David B. Church, Paul D. McGreevy, Peter C. Thomson, and David C. Brodbelt. 2013. “Longevity and Mortality of Owned Dogs in England.” The Veterinary Journal 198(3): 638–643.
-^ref-oneill2013
-
-O’Neill, Dan G., Camilla Jackson, Jonathan H. Guy, David B. Church, Paul D. McGreevy, Peter C. Thomson, and David C. Brodbelt. 2015. “Epidemiological Associations between Brachycephaly and Upper Respiratory Tract Disorders in Dogs Attending Veterinary Practices in England.” Canine Genetics and Epidemiology 2: 10.
-^ref-oneill2015
+Nygren, Anders. 1932. *Agape and Eros: A Study of the Christian Idea of Love (Part I)*. Translated by A. G. Hebert. London: SPCK (orig. Swedish 1930–36).
+^ref-nygren1932
 
 Oakeshott, Michael. 1962. *Rationalism in Politics and Other Essays*. Methuen.
 ^ref-oakeshott1962
@@ -5002,17 +4972,20 @@ Oaklander, L. Nathan. 2004. *The Ontology of Time*. Prometheus Books.
 Oates, Wallace E., and Robert M. Schwab. 1997. “The Impact of Urban Land Taxation: The Pittsburgh Experience.” *National Tax Journal* 50(1): 1–21.
 ^ref-oatesSchwab1997
 
-Royal College of Obstetricians and Gynaecologists. 2010. “Fetal Awareness: Review of Research and Recommendations for Practice.” RCOG Press, London.
-^ref-rcog2010
+O’Connor, Timothy. 2000. *Persons and Causes: The Metaphysics of Free Will*. New York: Oxford University Press.
+^ref-oconnor2000
 
-Royal College of Obstetricians and Gynaecologists. 2022. “Fetal Awareness: Updated Review of Research and Recommendations for Practice.” RCOG, London.
-^ref-rcog2022
+O’Connor, Timothy. 2008. *Theism and Ultimate Explanation: The Necessary Shape of Contingency*. Blackwell.
+^ref-oconnor2008
 
 Odling-Smee, F. J., K. N. Laland, and M. W. Feldman. 2003. *Niche Construction: The Neglected Process in Evolution*. Princeton, NJ: Princeton University Press.
 ^ref-odlingSmee2003
 
 OECD. 2024. “Nurturing Social and Emotional Learning Across the Globe: Findings from the OECD Survey on Social and Emotional Skills 2023.” OECD Publishing.
 ^ref-oecd2023
+
+O’Hanlon, James C., Gregory I. Holwell, and Marie E. Herberstein. 2014. “Pollinator Deception in the Orchid Mantis.” The American Naturalist 183(1): 126-132.
+^ref-ohanlonEtAl2014
 
 Oktaviana, Adhi Agus et al. 2024. “Narrative Cave Art in Indonesia by 51,200 Years Ago.” Nature 631: 814-818.
 ^ref-oktaviana2024
@@ -5025,6 +4998,15 @@ Olson, Eric T. 1997. *The Human Animal: Personal Identity Without Psychology*. O
 
 Omnès, R. 1994. *The Interpretation of Quantum Mechanics*. Princeton, NJ: Princeton University Press.
 ^ref-omnes1994
+
+O’Neill, Onora. 2002. *A Question of Trust: The BBC Reith Lectures 2002*. Cambridge University Press.
+^ref-oneill2002
+
+O’Neill, Dan G., David B. Church, Paul D. McGreevy, Peter C. Thomson, and David C. Brodbelt. 2013. “Longevity and Mortality of Owned Dogs in England.” The Veterinary Journal 198(3): 638–643.
+^ref-oneill2013
+
+O’Neill, Dan G., Camilla Jackson, Jonathan H. Guy, David B. Church, Paul D. McGreevy, Peter C. Thomson, and David C. Brodbelt. 2015. “Epidemiological Associations between Brachycephaly and Upper Respiratory Tract Disorders in Dogs Attending Veterinary Practices in England.” Canine Genetics and Epidemiology 2: 10.
+^ref-oneill2015
 
 Ong, Walter J. 1982. *Orality and Literacy: The Technologizing of the Word*. Methuen.
 ^ref-ong1982
@@ -5092,7 +5074,7 @@ Owen, John. 1648. *Salus Electorum, Sanguis Jesu; or, The Death of Death in the 
 Packer, J. I. 1974. “What Did the Cross Achieve? The Logic of Penal Substitution.” *Tyndale Bulletin*.
 ^ref-packer1974
 
-Padgett, Alan G. 1992. *God, Eternity and the Nature of Time*. New York: St. Martin's Press.
+Padgett, Alan G. 1992. *God, Eternity and the Nature of Time*. New York: St. Martin’s Press.
 ^ref-padgett1992
 
 Page, Don N., and William K. Wootters. 1983. “Evolution Without Evolution: Dynamics Described by Stationary Observables.” *Physical Review D* 27(12): 2885–2892.
@@ -5185,11 +5167,11 @@ Pawl, Timothy. 2016. *In Defense of Conciliar Christology: A Philosophical Essay
 Pawl, Timothy. 2019. *In Defense of Extended Conciliar Christology: A Philosophical Essay*. Oxford: Oxford University Press.
 ^ref-pawl2019
 
-Pawl, Timothy. 2020a. “Conciliar Trinitarianism, Divine Identity Claims, and Subordination.” *TheoLogica: An International Journal for Philosophy of Religion and Philosophical Theology* 4(2):102–128.
-^ref-pawl2020conciliar
-
 Pawl, Timothy. 2020b. “Divine Immutability.” Internet Encyclopedia of Philosophy.
 ^ref-pawl2020
+
+Pawl, Timothy. 2020a. “Conciliar Trinitarianism, Divine Identity Claims, and Subordination.” *TheoLogica: An International Journal for Philosophy of Religion and Philosophical Theology* 4(2):102–128.
+^ref-pawl2020conciliar
 
 Peacocke, Arthur. 2007. *All That Is: A Naturalistic Faith for the Twenty-First Century*. Minneapolis: Fortress Press.
 ^ref-peacocke2007
@@ -5215,10 +5197,10 @@ Penington, G. 2020. “Entanglement Wedge Reconstruction and the Information Par
 Penrose, Roger. 1979. “Singularities and Time-Asymmetry.” In S. W. Hawking and W. Israel (eds.), General Relativity: An Einstein Centenary Survey (Cambridge University Press), pp. 581–638.
 ^ref-penrose1979
 
-Penrose, R. 1989. *The Emperor's New Mind*. Oxford: Oxford University Press.
+Penrose, R. 1989. *The Emperor’s New Mind*. Oxford: Oxford University Press.
 ^ref-penrose1989
 
-Penrose, R. 1996. “On Gravity's Role in Quantum State Reduction.” *General Relativity and Gravitation* 28 (5): 581–600.
+Penrose, R. 1996. “On Gravity’s Role in Quantum State Reduction.” *General Relativity and Gravitation* 28 (5): 581–600.
 ^ref-penrose1996
 
 Penrose, R. 2010. *Cycles of Time: An Extraordinary New View of the Universe*. London: Bodley Head.
@@ -5254,8 +5236,20 @@ Pettigrew, Thomas F., and Linda R. Tropp. 2006. “A Meta-Analytic Test of Inter
 Pettit, Philip. 1997. *Republicanism: A Theory of Freedom and Government*. Oxford: Oxford University Press.
 ^ref-pettit1997
 
-Pettit, Philip. 2012. *On the People's Terms: A Republican Theory and Model of Democracy*. Cambridge: Cambridge University Press.
+Pettit, Philip. 2012. *On the People’s Terms: A Republican Theory and Model of Democracy*. Cambridge: Cambridge University Press.
 ^ref-pettit2012
+
+The Pew Charitable Trusts. 2016. “Antibiotics and Animal Agriculture: A Primer.”
+^ref-pew2016antibiotics
+
+Pew Research Center. 2013. “The Global Catholic Population.” Pew Research Center.
+^ref-pewCatholic2013
+
+Pew Research Center. 2015. “America’s Changing Religious Landscape.” Pew Research Center.
+^ref-pew2015
+
+Pew Research Center. 2022. “Modeling the Future of Religion in America.” Pew Research Center.
+^ref-pew2022
 
 Philippi, Carissa L., Melissa C. Duff, Natalie L. Denburg, Daniel Tranel, and Daniel Rudrauf. 2012. “Medial PFC Damage Abolishes the Self-Referential Memory Advantage.” *Social Cognitive and Affective Neuroscience*.
 ^ref-philippi2012
@@ -5290,7 +5284,7 @@ Pinch, Trevor J., and Wiebe E. Bijker. 1984. “The Social Construction of Facts
 Pincock, Christopher. 2012. *Mathematics and Scientific Representation*. Oxford: Oxford University Press.
 ^ref-pincock2012
 
-Pinker, Steven, and Ray Jackendoff. 2005. “The Faculty of Language: What's Special About It?”
+Pinker, Steven, and Ray Jackendoff. 2005. “The Faculty of Language: What’s Special About It?”
 ^ref-pinkerJackendoff2005
 
 Pinker, Steven. 2011. *The Better Angels of Our Nature: Why Violence Has Declined*. New York: Viking.
@@ -5308,6 +5302,9 @@ Pitkin, Hanna Fenichel. 1967. *The Concept of Representation*. University of Cal
 Pittard, John. 2024. “Deceptive Worlds, Skepticism, and Axiarchism.” *Inquiry* 67 (6): 1367–1402.
 ^ref-pittard2024
 
+Pius VI. 1791. “Quod Aliquantum.” Papal brief.
+^ref-piusVI1791
+
 Pizzari, Tommaso; Birkhead, Tim R. 2000. “Female Feral Fowl Eject Sperm of Subdominant Males.” *Nature*.
 ^ref-pizzaribirkhead2000
 
@@ -5320,11 +5317,11 @@ Planck Collaboration and Aghanim, N. and others. 2020. “Planck 2018 Results. V
 Plantinga, Alvin. 1967. *God and Other Minds: A Study of the Rational Justification of Belief in God*. Ithaca, NY: Cornell University Press.
 ^ref-plantinga1967
 
-Plantinga, Alvin. 1974a. *God, Freedom, and Evil*. New York: Harper & Row.
-^ref-plantinga1974a
-
 Plantinga, Alvin. 1974b. *The Nature of Necessity*. Oxford: Oxford University Press.
 ^ref-plantinga1974b
+
+Plantinga, Alvin. 1974a. *God, Freedom, and Evil*. New York: Harper & Row.
+^ref-plantinga1974a
 
 Plantinga, Alvin. 1976. “Actualism and Possible Worlds.” *Theoria* 42(1–3): 139–160.
 ^ref-plantinga1976
@@ -5332,7 +5329,7 @@ Plantinga, Alvin. 1976. “Actualism and Possible Worlds.” *Theoria* 42(1–3)
 Plantinga, A. 1980. *Does God Have a Nature?* Milwaukee: Marquette University Press.
 ^ref-plantinga1980
 
-Plantinga, Alvin. 1986. “On Ockham's Way Out.” *Faith and Philosophy* 3, no. 3, pp. 235–269.
+Plantinga, Alvin. 1986. “On Ockham’s Way Out.” *Faith and Philosophy* 3, no. 3, pp. 235–269.
 ^ref-plantinga1986b
 
 Plantinga, Cornelius, Jr. 1986. “Gregory of Nyssa and the Social Analogy of the Trinity.” *The Thomist* 50, no. 3, pp. 325–352.
@@ -5350,7 +5347,7 @@ Plantinga, Alvin, and Patrick Grim. 1993. “Truth, Omniscience, and Cantorian A
 Plantinga, A. 2000. *Warranted Christian Belief*. Oxford University Press.
 ^ref-plantinga2000
 
-Plantinga, Alvin. 2004. “Supralapsarianism, or 'O Felix Culpa'.” in Peter van Inwagen (ed.), Christian Faith and the Problem of Evil (Grand Rapids, MI: Eerdmans), 1–25.
+Plantinga, Alvin. 2004. “Supralapsarianism, or ‘O Felix Culpa’.” in Peter van Inwagen (ed.), Christian Faith and the Problem of Evil (Grand Rapids, MI: Eerdmans), 1–25.
 ^ref-plantinga2004
 
 Plantinga, Alvin. 2007. “Two Dozen (or So) Theistic Arguments.” Appendix in Deane-Peter Baker (ed.), Alvin Plantinga (Cambridge: Cambridge University Press), 203–227.
@@ -5358,6 +5355,9 @@ Plantinga, Alvin. 2007. “Two Dozen (or So) Theistic Arguments.” Appendix in 
 
 Plantinga, A. 2011. *Where the Conflict Really Lies: Science, Religion, and Naturalism*. Oxford University Press.
 ^ref-plantinga2011
+
+Plato. 1997. *Complete Works*. Edited by John M. Cooper. Indianapolis: Hackett Publishing.
+^ref-plato1997
 
 Plessow, Franziska, Andrea Kiesel, and Clemens Kirschbaum. 2012. “The stressed prefrontal cortex and goal-directed behaviour: acute psychosocial stress impairs the flexible implementation of task goals.” *Experimental Brain Research* 216(3): 397–408.
 ^ref-plessow2012
@@ -5383,10 +5383,10 @@ Polanyi, Karl. 1944. *The Great Transformation: The Political and Economic Origi
 Polanyi, Michael. 1966. *The Tacit Dimension*. Garden City, NY: Doubleday (repr. University of Chicago Press).
 ^ref-polanyi1966
 
-Pollan, Michael. 2006. *The Omnivore's Dilemma: A Natural History of Four Meals*. Penguin Press.
+Pollan, Michael. 2006. *The Omnivore’s Dilemma: A Natural History of Four Meals*. Penguin Press.
 ^ref-pollan2006
 
-Pomeroy, Emma et al. 2020. “New Neanderthal Remains Associated with the 'Flower Burial' at Shanidar Cave.” Antiquity 94 (373): 11-26.
+Pomeroy, Emma et al. 2020. “New Neanderthal Remains Associated with the ‘Flower Burial’ at Shanidar Cave.” Antiquity 94 (373): 11-26.
 ^ref-pomeroy2020
 
 Pooley, Oliver. 2013. “Substantivalist and Relationalist Approaches to Spacetime.” In Robert Batterman (ed.), The Oxford Handbook of Philosophy of Physics (Oxford University Press).
@@ -5410,7 +5410,7 @@ Premack, David, and Guy Woodruff. 1978. “Does the chimpanzee have a theory of 
 Preston, Stephanie D., and Frans B. M. de Waal. 2002. “Empathy: Its Ultimate and Proximate Bases.” *Behavioral and Brain Sciences* 25(1): 1–20.
 ^ref-prestonDeWaal2002
 
-Price, Huw. 1996. *Time's Arrow and Archimedes' Point: New Directions for the Physics of Time*. New York: Oxford University Press.
+Price, Huw. 1996. *Time’s Arrow and Archimedes’ Point: New Directions for the Physics of Time*. New York: Oxford University Press.
 ^ref-price1996
 
 Priest, Graham. 2005. *Towards Non-Being: The Logic and Metaphysics of Intentionality*. Oxford University Press.
@@ -5419,7 +5419,7 @@ Priest, Graham. 2005. *Towards Non-Being: The Logic and Metaphysics of Intention
 Prigogine, Ilya. 1980. *From Being to Becoming: Time and Complexity in the Physical Sciences*. W. H. Freeman.
 ^ref-prigogine1980
 
-Prigogine, I., and I. Stengers. 1984. *Order Out of Chaos: Man's New Dialogue with Nature*. New York: Bantam.
+Prigogine, I., and I. Stengers. 1984. *Order Out of Chaos: Man’s New Dialogue with Nature*. New York: Bantam.
 ^ref-prigogineStengers1984
 
 Prinz, Jesse J. 2004. *Gut Reactions: A Perceptual Theory of Emotion*. Oxford University Press (New York).
@@ -5431,7 +5431,7 @@ Prinz, Jesse J. 2007. *The Emotional Construction of Morals*. Oxford University 
 Prior, A. N. 1957. *Time and Modality*. Oxford: Clarendon Press.
 ^ref-prior1957
 
-Prior, A. N. 1959. “Thank Goodness That's Over.” *Philosophy* 34, no. 128: 12–17.
+Prior, A. N. 1959. “Thank Goodness That’s Over.” *Philosophy* 34, no. 128: 12–17.
 ^ref-prior1959
 
 Prior, A. N. 1962. “The Formalities of Omniscience.” *Philosophy* 37, no. 140: 114–129.
@@ -5448,9 +5448,6 @@ Prior, Helmut, Ariane Schwarz, and Onur Güntürkün. 2008. “Mirror-Induced Be
 
 Pritchard, Duncan. 2005. *Epistemic Luck*. Oxford: Clarendon Press / Oxford University Press.
 ^ref-pritchard2005
-
-Zendo Project. n.d.. “Zendo Project: Psychedelic Peer Support.” zendoproject.org.
-^ref-zendoProject
 
 Pruss, Alexander R. 2006. *The Principle of Sufficient Reason: A Reassessment*. Cambridge: Cambridge University Press.
 ^ref-pruss2006
@@ -5473,16 +5470,16 @@ Pruss, Alexander R., and Joshua L. Rasmussen. 2018. *Necessary Existence*. Oxfor
 Pruss, Alexander R. 2018. *Infinity, Causation, and Paradox*. Oxford: Oxford University Press.
 ^ref-pruss2018
 
-Putnam, Hilary. 1967a. “Psychological Predicates.” In W. H. Capitan and D. D. Merrill (eds.), Art, Mind, and Religion, Pittsburgh: University of Pittsburgh Press.
-^ref-putnam1967
-
 Putnam, Hilary. 1967b. “Time and Physical Geometry.” *The Journal of Philosophy* 64(8): 240–247.
 ^ref-putnam1967b
+
+Putnam, Hilary. 1967a. “Psychological Predicates.” In W. H. Capitan and D. D. Merrill (eds.), Art, Mind, and Religion, Pittsburgh: University of Pittsburgh Press.
+^ref-putnam1967
 
 Putnam, Hilary. 1971. *Philosophy of Logic*. New York: Harper & Row.
 ^ref-putnam1971
 
-Putnam, Hilary. 1975. “The Meaning of 'Meaning'.” Minnesota Studies in the Philosophy of Science 7: 131–193 (University of Minnesota Press).
+Putnam, Hilary. 1975. “The Meaning of ‘Meaning’.” Minnesota Studies in the Philosophy of Science 7: 131–193 (University of Minnesota Press).
 ^ref-putnam1975
 
 Putnam, Hilary. 1979. *Mathematics, Matter and Method: Philosophical Papers, Volume 1*. Cambridge: Cambridge University Press (2nd ed.).
@@ -5506,11 +5503,11 @@ Quesnay, François. 1758. *Tableau économique*. Versailles: Imprimerie royale.
 Quine, W. V. O. 1948. “On What There Is.” *Review of Metaphysics* 2 (5): 21–38.
 ^ref-quine1948
 
-Quine, W. V. O. 1951a. “On Carnap's Views on Ontology.” *Philosophical Studies* 2(5): 65–72.
-^ref-quine1951b
-
 Quine, W. V. O. 1951b. “Two Dogmas of Empiricism.” *The Philosophical Review* 60 (1).
 ^ref-quine1951
+
+Quine, W. V. O. 1951a. “On Carnap’s Views on Ontology.” *Philosophical Studies* 2(5): 65–72.
+^ref-quine1951b
 
 Quine, W. V. O. 1953. “Reference and Modality.” in From a Logical Point of View (Cambridge, MA: Harvard University Press), 139–159.
 ^ref-quine1953
@@ -5560,7 +5557,7 @@ Rametti, G., B. Carrillo, E. Gómez-Gil, C. Junque, S. Segovia, Á. Gomez, and A
 Rametti, G., B. Carrillo, E. Gómez-Gil, C. Junque, L. Zubiaurre-Elorza, S. Segovia, Á. Gomez, K. Karadi, and A. Guillamon. 2011b. “The Microstructure of White Matter in Male to Female Transsexuals before Cross-Sex Hormonal Treatment: A DTI Study.” *Journal of Psychiatric Research* 45 (7): 949–954.
 ^ref-rametti2011b
 
-Randell, D. A., Z. Cui, and A. G. Cohn. 1992. “A Spatial Logic Based on Regions and Connection.” In Proceedings of the 3rd International Conference on Principles of Knowledge Representation and Reasoning (KR'92), Morgan Kaufmann.
+Randell, D. A., Z. Cui, and A. G. Cohn. 1992. “A Spatial Logic Based on Regions and Connection.” In Proceedings of the 3rd International Conference on Principles of Knowledge Representation and Reasoning (KR’92), Morgan Kaufmann.
 ^ref-randellCuiCohn1992
 
 Rasmussen, Joshua. 2009. “From a Necessary Being to God.” *International Journal for Philosophy of Religion* 66(1): 1–13.
@@ -5572,7 +5569,7 @@ Rasmussen, Joshua. 2011. “A New Argument for a Necessary Being.” *Australasi
 Rasmussen, Joshua. 2015. “Building Thoughts from Dust: A Cantorian Puzzle.” *Synthese* 192 (2): 393–404.
 ^ref-rasmussen2015
 
-Rasmussen, Joshua. 2019. *How Reason Can Lead to God: A Philosopher's Bridge to Faith*. Downers Grove, IL: IVP Academic.
+Rasmussen, Joshua. 2019. *How Reason Can Lead to God: A Philosopher’s Bridge to Faith*. Downers Grove, IL: IVP Academic.
 ^ref-rasmussen2019
 
 Rasmussen, Joshua, and Felipe Leon. 2019. *Is God the Best Explanation of Things? A Dialogue*. Cham: Palgrave Macmillan.
@@ -5638,11 +5635,11 @@ Renne, Paul R., Alan L. Deino, Frederik J. Hilgen, Klaudia F. Kuiper, Darren F. 
 Rescher, Nicholas. 1996. *Process Metaphysics: An Introduction to Process Philosophy*. Albany: State University of New York Press.
 ^ref-rescher1996
 
-Review on Antimicrobial Resistance. 2016. “Tackling Drug-Resistant Infections Globally: Final Report and Recommendations.” Wellcome Trust and HM Government, London.
-^ref-amrReview2016
-
 Resnik, Michael D. 1997. *Mathematics as a Science of Patterns*. Oxford: Clarendon Press (Oxford University Press).
 ^ref-resnik1997
+
+Review on Antimicrobial Resistance. 2016. “Tackling Drug-Resistant Infections Globally: Final Report and Recommendations.” Wellcome Trust and HM Government, London.
+^ref-amrReview2016
 
 Revonsuo, Antti. 2000. “The Reinterpretation of Dreams: An Evolutionary Hypothesis of the Function of Dreaming.” *Behavioral and Brain Sciences* 23 (6).
 ^ref-revonsuo2000
@@ -5788,7 +5785,7 @@ Rothbard, Murray N. 1982. *The Ethics of Liberty*. Humanities Press.
 Rothschild, Michael, and Joseph Stiglitz. 1976. “Equilibrium in Competitive Insurance Markets: An Essay on the Economics of Imperfect Information.” *Quarterly Journal of Economics* 90 (4): 629–649.
 ^ref-rothschildStiglitz1976
 
-Roughgarden, J. 2004. *Evolution's Rainbow: Diversity, Gender, and Sexuality in Nature and People*. Berkeley: University of California Press.
+Roughgarden, J. 2004. *Evolution’s Rainbow: Diversity, Gender, and Sexuality in Nature and People*. Berkeley: University of California Press.
 ^ref-roughgarden2004
 
 Rovelli, Carlo. 2018. *The Order of Time*. New York: Riverhead Books.
@@ -5805,6 +5802,12 @@ Rowe, William L. 2004. *Can God Be Free?* Oxford: Clarendon Press (Oxford Univer
 
 Rowlandson, Jane. 1998. *Women and Society in Greek and Roman Egypt: A Sourcebook*. Cambridge: Cambridge University Press.
 ^ref-rowlandson1998
+
+Royal College of Obstetricians and Gynaecologists. 2010. “Fetal Awareness: Review of Research and Recommendations for Practice.” RCOG Press, London.
+^ref-rcog2010
+
+Royal College of Obstetricians and Gynaecologists. 2022. “Fetal Awareness: Updated Review of Research and Recommendations for Practice.” RCOG, London.
+^ref-rcog2022
 
 Rubio, Daniel. 2026. “Anselm’s Temporal-Ontological Proof.” *Noûs* 60 (3): 645–660.
 ^ref-rubio2026
@@ -5839,6 +5842,9 @@ Russell, Bertrand. 1927. *The Analysis of Matter*. London: Kegan Paul, Trench, T
 Russell, Bertrand. 1940. *An Inquiry into Meaning and Truth*. London: George Allen & Unwin / New York: W. W. Norton.
 ^ref-russell1940
 
+Russell, Bertrand; Copleston, F. C. [1948] 1957. “A Debate on the Argument from Contingency.” Why I Am Not a Christian, by Bertrand Russell. New York: Simon & Schuster.
+^ref-russellCopleston1948
+
 Russell, James A. 2003. “Core Affect and the Psychological Construction of Emotion.” *Psychological Review* 110 (1): 145–172.
 ^ref-russell2003
 
@@ -5863,7 +5869,7 @@ Saad, Bradford. 2019. “A Teleological Strategy for Solving the Meta-Problem of
 Sabet, Kevin A. 2013. *Reefer Sanity: Seven Great Myths About Marijuana*. Beaufort Books.
 ^ref-sabet2013
 
-Sadeghi, Behnam, and Uwe Bergmann. 2010. “The Codex of a Companion of the Prophet and the Qur'ān of the Prophet.” Arabica 57 (Brill).
+Sadeghi, Behnam, and Uwe Bergmann. 2010. “The Codex of a Companion of the Prophet and the Qur’ān of the Prophet.” Arabica 57 (Brill).
 ^ref-sadeghibergmann2010
 
 Sahlberg, Pasi. 2011. *Finnish Lessons: What Can the World Learn from Educational Change in Finland?* Teachers College Press.
@@ -5871,9 +5877,6 @@ Sahlberg, Pasi. 2011. *Finnish Lessons: What Can the World Learn from Educationa
 
 Sahni, Nikhil R., Brandon Carrus, and David M. Cutler. 2021. “Administrative Simplification and the Potential for Saving a Quarter-Trillion Dollars in Health Care.” *JAMA* 326 (17): 1677–1678.
 ^ref-sahniCarrusCutler2021
-
-Dicastery for the Causes of Saints. 2007. “Sanctorum Mater: Instruction for Conducting Diocesan or Eparchial Inquiries in the Causes of Saints.” Vatican.
-^ref-sanctorumMater2007
 
 Sakenfeld, Katharine Doob. 1978. *The Meaning of Hesed in the Hebrew Bible: A New Inquiry*. Scholars Press (Harvard Semitic Monographs 17).
 ^ref-sakenfeld1978
@@ -5902,7 +5905,7 @@ Samuelson, Paul A. 1954. “The Pure Theory of Public Expenditure.” *Review of
 Sandel, Michael J. 1982. *Liberalism and the Limits of Justice*. Cambridge University Press.
 ^ref-sandel1982
 
-Sandel, Michael J. 1996. *Democracy's Discontent: America in Search of a Public Philosophy*. Cambridge, MA: Belknap Press of Harvard University Press.
+Sandel, Michael J. 1996. *Democracy’s Discontent: America in Search of a Public Philosophy*. Cambridge, MA: Belknap Press of Harvard University Press.
 ^ref-sandel1996
 
 Sandel, Michael J. 2007. *The Case Against Perfection: Ethics in the Age of Genetic Engineering*. Belknap Press of Harvard University Press.
@@ -5971,7 +5974,7 @@ Schellenberg, J. L. 1993. *Divine Hiddenness and Human Reason*. Cornell Universi
 Schellenberg, J. L. 2007. *The Wisdom to Doubt: A Justification of Religious Skepticism*. Cornell University Press.
 ^ref-schellenberg2007
 
-Schellenberg, J. L. 2015. *The Hiddenness Argument: Philosophy's New Challenge to Belief in God*. Oxford University Press.
+Schellenberg, J. L. 2015. *The Hiddenness Argument: Philosophy’s New Challenge to Belief in God*. Oxford University Press.
 ^ref-schellenberg2015
 
 Schellnhuber, Hans Joachim. 2009. “Tipping Elements in the Earth System.” *PNAS* 106(49):20561–20563.
@@ -6112,7 +6115,7 @@ Shapiro, Lisa (ed. and trans.). 2007. *The Correspondence between Princess Elisa
 Sharkey, Patrick, Gerard Torrats-Espinosa, and Delaram Takyar. 2017. “Community and the Crime Decline: The Causal Effect of Local Nonprofits on Violent Crime.” *American Sociological Review* 82 (6): 1214–1240.
 ^ref-sharkeyTorratsEspinosaTakyar2017
 
-Shedd, William G. T. 1888. *Dogmatic Theology*. New York: Charles Scribner's Sons (3 vols., 1888–1894).
+Shedd, William G. T. 1888. *Dogmatic Theology*. New York: Charles Scribner’s Sons (3 vols., 1888–1894).
 ^ref-shedd1888
 
 Shelley, Percy Bysshe. 1818. “Ozymandias.” The Examiner, 11 January 1818 (as Glirastes).
@@ -6292,7 +6295,7 @@ Sober, Elliott. 1993. “Mathematics and Indispensability.” *The Philosophical
 Sober, Elliott. 2008. *Evidence and Evolution: The Logic Behind the Science*. Cambridge: Cambridge University Press.
 ^ref-sober2008
 
-Sober, Elliott. 2015. *Ockham's Razors: A User's Manual*. Cambridge: Cambridge University Press.
+Sober, Elliott. 2015. *Ockham’s Razors: A User’s Manual*. Cambridge: Cambridge University Press.
 ^ref-sober2015
 
 Soh, Debra. 2020. *The End of Gender: Debunking the Myths about Sex and Identity in Our Society*. Threshold Editions.
@@ -6330,6 +6333,9 @@ Sosa, Ernest. 2007. *A Virtue Epistemology: Apt Belief and Reflective Knowledge,
 
 Sosa, Ernest. 2015. *Judgment and Agency*. Oxford: Oxford University Press.
 ^ref-sosa2015
+
+Southern Baptist Convention. 2000. “The Baptist Faith and Message.” Articles III–IV.
+^ref-baptistFaithMessage2000
 
 Spang, A., J. H. Saw, S. L. Jørgensen, K. Zaremba-Niedzwiedzka, J. Martijn, A. E. Lind, R. van Eijk, C. Schleper, L. Guy, and T. J. G. Ettema. 2015. “Complex Archaea That Bridge the Gap between Prokaryotes and Eukaryotes.” *Nature* 521 (7551): 173–179.
 ^ref-spang2015
@@ -6421,7 +6427,7 @@ Sterling, Peter. 2012. “Allostasis: A Model of Predictive Regulation.” Physi
 Stern, Nicholas. 2007. *The Economics of Climate Change: The Stern Review*. Cambridge University Press.
 ^ref-stern2007
 
-Stern, Josef. 2013. *The Matter and Form of Maimonides' Guide*. Cambridge, MA: Harvard University Press.
+Stern, Josef. 2013. *The Matter and Form of Maimonides’ Guide*. Cambridge, MA: Harvard University Press.
 ^ref-stern2013
 
 Stern, Nicholas. 2015. *Why Are We Waiting? The Logic, Urgency, and Promise of Tackling Climate Change*. MIT Press.
@@ -6439,7 +6445,7 @@ Stiegler, Bernard. 1998. *Technics and Time, 1: The Fault of Epimetheus*. Transl
 Stiegler, Bernard. 2011. *Technics and Time, 3: Cinematic Time and the Question of Malaise*. Translated by Stephen Barker. Stanford: Stanford University Press.
 ^ref-stiegler2011
 
-Stiglitz, Joseph E. 2012. *The Price of Inequality: How Today's Divided Society Endangers Our Future*. W. W. Norton & Company.
+Stiglitz, Joseph E. 2012. *The Price of Inequality: How Today’s Divided Society Endangers Our Future*. W. W. Norton & Company.
 ^ref-stiglitz2012
 
 Stock, Kathleen. 2021. *Material Girls: Why Reality Matters for Feminism*. Fleet.
@@ -6466,14 +6472,14 @@ Strawson, P. F. 1959. *Individuals: An Essay in Descriptive Metaphysics*. London
 Strawson, P. F. 1962. “Freedom and Resentment.”
 ^ref-strawson1962
 
-Strawson, P. F. 1966. *The Bounds of Sense: An Essay on Kant's Critique of Pure Reason*. London: Methuen.
+Strawson, P. F. 1966. *The Bounds of Sense: An Essay on Kant’s Critique of Pure Reason*. London: Methuen.
 ^ref-strawson1966
-
-Strawson, Galen. 1994a. “The Impossibility of Moral Responsibility.” *Philosophical Studies* 75, no. 1–2, pp. 5–24.
-^ref-strawson1994moral
 
 Strawson, Galen. 1994b. *Mental Reality*. Cambridge, MA: MIT Press (Bradford Books).
 ^ref-strawson1994
+
+Strawson, Galen. 1994a. “The Impossibility of Moral Responsibility.” *Philosophical Studies* 75, no. 1–2, pp. 5–24.
+^ref-strawson1994moral
 
 Strawson, Galen. 1997. “The Self.” Journal of Consciousness Studies 4 (5-6): 405-428.
 ^ref-strawson1997
@@ -6529,6 +6535,9 @@ Stuntz, William J. 2011. *The Collapse of American Criminal Justice*. Belknap Pr
 Suárez, Francisco. 1944. *Selections from Three Works*. Translated by Gwladys L. Williams, Ammi Brown, and John Waldron. Oxford: Clarendon Press.
 ^ref-suarez1612
 
+Substance Abuse and Mental Health Services Administration. 2014. *Trauma-Informed Care in Behavioral Health Services*. SAMHSA (TIP 57).
+^ref-samhsa2014
+
 Suchocki, Marjorie Hewitt. 1982. *God-Christ-Church: A Practical Guide to Process Theology*. New York: Crossroad.
 ^ref-suchocki1982
 
@@ -6544,20 +6553,20 @@ Sullivan, Dennis, and Larry Tifft. 2001. *Restorative Justice: Healing the Found
 Sunstein, Cass R. 2001. *Republic.com*. Princeton University Press.
 ^ref-sunstein2001
 
-Supran, Geoffrey, and Naomi Oreskes. 2017. “Assessing ExxonMobil's climate change communications (1977–2014).” *Environmental Research Letters* 12(8): 084019.
+Supran, Geoffrey, and Naomi Oreskes. 2017. “Assessing ExxonMobil’s climate change communications (1977–2014).” *Environmental Research Letters* 12(8): 084019.
 ^ref-supranOreskes2017
 
-Supran, Geoffrey, and Naomi Oreskes. 2021. “Rhetoric and frame analysis of ExxonMobil's climate change communications.” *One Earth* 4(5): 696–719.
+Supran, Geoffrey, and Naomi Oreskes. 2021. “Rhetoric and frame analysis of ExxonMobil’s climate change communications.” *One Earth* 4(5): 696–719.
 ^ref-supranOreskes2021
 
 Supreme Court of the United States. 2024a. “Moody v. NetChoice, LLC, Opinion of the Court.” Supreme Court of the United States, No. 22-277.
 ^ref-moodyNetChoice2024
 
-Supreme Court of the United States. 2024b. “Murthy v. Missouri, Opinion of the Court.” Supreme Court of the United States, No. 23-411.
-^ref-murthyMissouri2024
-
 Supreme Court of the United States. 2024c. “National Rifle Association of America v. Vullo, Opinion of the Court.” Supreme Court of the United States, No. 22-842.
 ^ref-nraVullo2024
+
+Supreme Court of the United States. 2024b. “Murthy v. Missouri, Opinion of the Court.” Supreme Court of the United States, No. 23-411.
+^ref-murthyMissouri2024
 
 Susin, Scott. 2002. “Rent Vouchers and the Price of Low-Income Housing.” *Journal of Public Economics* 83(1): 109–152.
 ^ref-susin2002
@@ -6589,11 +6598,11 @@ Swinburne, Richard. 1989. *Responsibility and Atonement*. Clarendon Press.
 Swinburne, Richard. 1994. *The Christian God*. Oxford: Clarendon Press.
 ^ref-swinburne1994
 
-Swinburne, Richard. 1997a. *The Evolution of the Soul*. Oxford: Clarendon Press. Revised edition.
-^ref-swinburne1997soul
-
 Swinburne, Richard. 1997b. *Simplicity as Evidence of Truth*. Milwaukee: Marquette University Press.
 ^ref-swinburne1997
+
+Swinburne, Richard. 1997a. *The Evolution of the Soul*. Oxford: Clarendon Press. Revised edition.
+^ref-swinburne1997soul
 
 Swinburne, Richard. 1998. *Providence and the Problem of Evil*. Oxford: Clarendon Press, 1998 (pp. xiv+263; ISBN 0198237987).
 ^ref-swinburne1998
@@ -6679,6 +6688,9 @@ Tennant, Frederick Robert. 1930. *Philosophical Theology, Volume II: The World, 
 Teplin, Linda A.; McClelland, Gary M.; Abram, Karen M.; Weiner, Dana A. 2005. “Crime Victimization in Adults With Severe Mental Illness: Comparison With the National Crime Victimization Survey.” Archives of General Psychiatry.
 ^ref-teplinEtAl2005
 
+1829\. “Testimony of Three Witnesses, Late June 1829; Testimony of Eight Witnesses, Late June 1829.” The Joseph Smith Papers.
+^ref-josephSmithWitnesses1829
+
 Tetlock, Philip E., and Dan Gardner. 2015. *Superforecasting: The Art and Science of Prediction*. Crown Publishers.
 ^ref-tetlockGardner2015
 
@@ -6763,9 +6775,6 @@ Trivers, Robert L. 1972. “Parental Investment and Sexual Selection.” In Sexu
 Tronto, Joan C. 1993. *Moral Boundaries: A Political Argument for an Ethic of Care*. Routledge.
 ^ref-tronto1993
 
-The Pew Charitable Trusts. 2016. “Antibiotics and Animal Agriculture: A Primer.”
-^ref-pew2016antibiotics
-
 Tsemberis, Sam, Leyla Gulcur, and Maria Nakae. 2004. “Housing First, Consumer Choice, and Harm Reduction for Homeless Individuals with a Dual Diagnosis.” *American Journal of Public Health* 94 (4): 651–656.
 ^ref-tsemberis2004
 
@@ -6787,7 +6796,7 @@ Turner, Denys. 1995. *The Darkness of God: Negativity in Christian Mysticism*. C
 Turretin, Francis. [1679–1685] 1992–1997. *Institutes of Elenctic Theology*. Phillipsburg, NJ: P&R Publishing.
 ^ref-turretin1679
 
-Tushnet, Mark V. 2007. *Out of Range: Why the Constitution Can't End the Battle over Guns*. Oxford: Oxford University Press.
+Tushnet, Mark V. 2007. *Out of Range: Why the Constitution Can’t End the Battle over Guns*. Oxford: Oxford University Press.
 ^ref-tushnet2007
 
 Tutu, Desmond. 1999. *No Future Without Forgiveness*. Doubleday.
@@ -6810,6 +6819,18 @@ Tye, Michael. 2009. *Consciousness Revisited: Materialism Without Phenomenal Con
 
 Tyler, Tom R. 1990. *Why People Obey the Law*. Yale University Press.
 ^ref-tyler1990
+
+U.S. Energy Information Administration. 2012. “Wind energy tax credit set to expire at the end of 2012.” U.S. Energy Information Administration.
+^ref-eiaTexasWind2012
+
+U.S. Energy Information Administration. 2014. “Fewer wind curtailments and negative power prices seen in Texas after major grid expansion.” U.S. Energy Information Administration.
+^ref-eiaTexasCrez2014
+
+U.S. Energy Information Administration. 2025. “Texas State Energy Profile.” U.S. Energy Information Administration.
+^ref-eiaTexasProfile2025
+
+[c. 1st–4th c. CE] 1883. *Udānavarga: A Collection of Verses from the Buddhist Canon*. Translated by W. W. Rockhill. London: Trübner & Co.
+^ref-udanavarga1883
 
 Umoja, Akinyele Omowale. 2013. *We Will Shoot Back: Armed Resistance in the Mississippi Freedom Movement*. New York: New York University Press.
 ^ref-umoja2013
@@ -6843,6 +6864,9 @@ United States Department of Justice, Civil Rights Division. 2015. “Investigati
 
 US Food and Drug Administration, Center for Veterinary Medicine. 2015. “2014 Summary Report on Antimicrobials Sold or Distributed for Use in Food-Producing Animals.” US Department of Health and Human Services, Silver Spring, MD.
 ^ref-fda2015summary
+
+USDA Economic Research Service. 2026. “Food Access Research Atlas.” U.S. Department of Agriculture.
+^ref-usdaFoodAtlas2026
 
 Uyan-Semerci, Pinar. 2007. “A Relational Account of Nussbaum’s List of Capabilities.” Journal of Human Development 8(2): 203–221.
 ^ref-uyanSemerci2007
@@ -6937,9 +6961,6 @@ Versnel, H. S. 2011. *Coping with the Gods: Wayward Readings in Greek Theology*.
 Vetter, Barbara. 2015. *Potentiality: From Dispositions to Modality*. Oxford University Press.
 ^ref-vetter2015
 
-Pius VI. 1791. “Quod Aliquantum.” Papal brief.
-^ref-piusVI1791
-
 Vilenkin, Alexander. 1982. “Creation of Universes from Nothing.” *Physics Letters B* 117(1–2):25–28.
 ^ref-vilenkin1982
 
@@ -6970,6 +6991,9 @@ Volk, Anthony A., and Jeremy A. Atkinson. 2013. “Infant and Child Death in the
 Volkow, Nora D., George F. Koob, and A. Thomas McLellan. 2016. “Neurobiologic Advances from the Brain Disease Model of Addiction.” New England Journal of Medicine 374 (4): 363-371.
 ^ref-volkow2016
 
+Voltaire. 1759. *Candide, or Optimism*. Original: Candide, ou l’Optimisme (Geneva: Cramer, 1759).
+^ref-voltaire1759
+
 von Frisch, Karl. 1967. *The Dance Language and Orientation of Bees*. Belknap Press of Harvard University Press.
 ^ref-frisch1967
 
@@ -6985,7 +7009,7 @@ Vosoughi, S., D. Roy, and S. Aral. 2018. “The Spread of True and False News On
 Vyas, Ajai, Seon-Kyung Kim, Nicholas Giacomini, John C. Boothroyd, and Robert M. Sapolsky. 2007. “Behavioral Changes Induced by Toxoplasma Infection of Rodents Are Highly Specific to Aversion of Cat Odors.” *Proceedings of the National Academy of Sciences* 104 (15): 6442–6447.
 ^ref-vyas2007
 
-Vyas, Darshali A., Leo G. Eisenstein, and David S. Jones. 2020. “Hidden in Plain Sight — Reconsidering the Use of Race Correction in Clinical Algorithms.” *New England Journal of Medicine* 383(9):874–882.
+Vyas, Darshali A., Leo G. Eisenstein, and David S. Jones. 2020. “Hidden in Plain Sight—Reconsidering the Use of Race Correction in Clinical Algorithms.” *New England Journal of Medicine* 383(9):874–882.
 ^ref-vyas2020
 
 Vygotsky, Lev S. 1978. *Mind in Society: The Development of Higher Psychological Processes*. Harvard University Press.
@@ -6999,6 +7023,9 @@ Wald, Robert M. 1984. *General Relativity*. University of Chicago Press.
 
 Walker, Pete. 2013. *Complex PTSD: From Surviving to Thriving*. Azure Coyote.
 ^ref-walker2013
+
+The Wall Street Journal. 2021. “The Facebook Files.” The Wall Street Journal.
+^ref-wsjFacebookFiles2021
 
 Wallace, D. 2006. “In Defence of Naïveté: The Conceptual Status of Lagrangian Quantum Field Theory.” *Synthese* 151 (1): 33–80.
 ^ref-wallace2006
@@ -7033,7 +7060,7 @@ Wang, Jennifer. 2015. “The Modal Limits of Dispositionalism.” *Nous* 49 (3):
 Ward, Colin. 1973. *Anarchy in Action*. George Allen and Unwin.
 ^ref-ward1973
 
-Ward, Keith. 2015. “The Evil God Challenge – A Response.” *Think* 14, no. 40, pp. 43–49.
+Ward, Keith. 2015. “The Evil God Challenge—A Response.” *Think* 14, no. 40, pp. 43–49.
 ^ref-ward2015
 
 Warfield, Benjamin Breckinridge. 1948. *The Inspiration and Authority of the Bible*. Philadelphia: Presbyterian and Reformed Publishing Company.
@@ -7087,8 +7114,11 @@ Wells, Ida B. 1892. *Southern Horrors: Lynch Law in All Its Phases*. New York: N
 Welty, Greg. 2014. “Theistic Conceptual Realism.” In Paul M. Gould (ed.), Beyond the Control of God? Six Views on the Problem of God and Abstract Objects (New York: Bloomsbury Academic, 2014), pp. 81–96.
 ^ref-welty2014
 
-Westerhoff, Jan. 2009. *Nāgārjuna's Madhyamaka: A Philosophical Introduction*. New York: Oxford University Press.
+Westerhoff, Jan. 2009. *Nāgārjuna’s Madhyamaka: A Philosophical Introduction*. New York: Oxford University Press.
 ^ref-westerhoff2009
+
+Westminster Assembly. “The Westminster Confession of Faith.” Chapter 10.3; text published by the Orthodox Presbyterian Church.
+^ref-westminsterConfession
 
 Westphal, Merold. 2001. *Overcoming Onto-Theology: Toward a Postmodern Christian Faith*. New York: Fordham University Press.
 ^ref-westphal2001
@@ -7183,7 +7213,7 @@ Williamson, Timothy. 1998. “Bare Possibilia.” *Erkenntnis* 48(2–3): 257–
 Williamson, Timothy. 2000. *Knowledge and Its Limits*. Oxford University Press.
 ^ref-williamson2000
 
-Williamson, Timothy. 2002. “Necessary Existents.” In A. O'Hear (ed.), Logic, Thought and Language (Royal Institute of Philosophy Supplement 51) (Cambridge: Cambridge University Press, 2002), pp. 233–251.
+Williamson, Timothy. 2002. “Necessary Existents.” In A. O’Hear (ed.), Logic, Thought and Language (Royal Institute of Philosophy Supplement 51) (Cambridge: Cambridge University Press, 2002), pp. 233–251.
 ^ref-williamson2002
 
 Williamson, Timothy. 2003. “Everything.” *Philosophical Perspectives* 17: 415–465.
@@ -7270,17 +7300,20 @@ Woodward, James. 2003. *Making Things Happen: A Theory of Causal Explanation*. N
 Woodward, Richard. 2011. “Is Modal Fictionalism Artificial?” *Pacific Philosophical Quarterly* 92(4): 535–550.
 ^ref-woodward2011
 
+World Health Organization. n.d.. “Universal Health Coverage Service Coverage Index.” WHO Data.
+^ref-whoUhc
+
 World Health Organization. 2017. “WHO Guidelines on Use of Medically Important Antimicrobials in Food-Producing Animals.” World Health Organization, Geneva.
 ^ref-who2017antimicrobials
 
 World Health Organization. 2019. “Gender Incongruence and Transgender Health in the ICD.” World Health Organization, Geneva.
 ^ref-who2019icd11
 
-World Health Organization. n.d.. “Universal Health Coverage Service Coverage Index.” WHO Data.
-^ref-whoUhc
-
 World Health Organization Regional Office for Europe. 2009. *Night Noise Guidelines for Europe*. WHO Regional Office for Europe.
 ^ref-who2009nightnoise
+
+World Wildlife Fund (WWF). 2022. “Living Planet Report 2022: Building a Nature-Positive Society.” WWF, Gland, Switzerland.
+^ref-wwf2022
 
 Worrall, John. 1989. “Structural Realism: The Best of Both Worlds?” *Dialectica* 43(1–2): 99–124.
 ^ref-worrall1989
@@ -7291,7 +7324,7 @@ Wright, Crispin. 1980. *Wittgenstein on the Foundations of Mathematics*. Harvard
 Wright, N. T. 2003. *The Resurrection of the Son of God*. Minneapolis: Fortress Press.
 ^ref-wright2003
 
-Wright, David P. 2009. *Inventing God's Law: How the Covenant Code of the Bible Used and Revised the Laws of Hammurabi*. Oxford University Press.
+Wright, David P. 2009. *Inventing God’s Law: How the Covenant Code of the Bible Used and Revised the Laws of Hammurabi*. Oxford University Press.
 ^ref-wright2009
 
 Wright, Erik Olin. 2010. *Envisioning Real Utopias*. Verso.
@@ -7351,8 +7384,11 @@ Zatorre, Robert J., and Valorie N. Salimpoor. 2013. “From Perception to Pleasu
 Zehr, Howard. 1990. *Changing Lenses: A New Focus for Crime and Justice*. Herald Press.
 ^ref-zehr1990
 
-Zeman, Adam, Michaela Dewar, and Sergio Della Sala. 2015. “Lives without imagery — Congenital aphantasia.” *Cortex* 73: 378–380.
+Zeman, Adam, Michaela Dewar, and Sergio Della Sala. 2015. “Lives without imagery—Congenital aphantasia.” *Cortex* 73: 378–380.
 ^ref-zeman2015
+
+Zendo Project. n.d.. “Zendo Project: Psychedelic Peer Support.” zendoproject.org.
+^ref-zendoProject
 
 Zhang, Jiajie, and Donald A. Norman. 1994. “Representations in Distributed Cognitive Tasks.” Cognitive Science 18 (1): 87-122.
 ^ref-zhangNorman1994
@@ -7363,7 +7399,7 @@ Zhou, J.-N., M. A. Hofman, L. J. G. Gooren, and D. F. Swaab. 1995. “A Sex Diff
 Zimmerman, Dean W. 1999. “The Compatibility of Materialism and Survival: The ‘Falling Elevator’ Model.” *Faith and Philosophy* 16 (2): 194–212.
 ^ref-zimmerman1999
 
-Zimmerman, Dean W. 2005. “The A-Theory of Time, the B-Theory of Time, and 'Taking Tense Seriously'.” *Dialectica* 59(4):401–457.
+Zimmerman, Dean W. 2005. “The A-Theory of Time, the B-Theory of Time, and ‘Taking Tense Seriously’.” *Dialectica* 59(4):401–457.
 ^ref-zimmerman2005
 
 Zimmerman, Dean. 2012. “The Providential Usefulness of “Simple Foreknowledge”.” In Kelly James Clark and Michael C. Rea, eds., Reason, Metaphysics, and Mind: New Essays on the Philosophy of Alvin Plantinga. Oxford University Press, pp. 174–196.

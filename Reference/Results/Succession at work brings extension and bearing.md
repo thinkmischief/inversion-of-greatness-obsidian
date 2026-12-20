@@ -1,7 +1,7 @@
 > [!lemma]
 > **Succession at work brings extension and bearing** · *Lemma*
 >
-> Under the premise that formal descriptions depend on operative work, ordered succession is biconditional with relational extension and persistent bearing in the same change-realizer: T ↔ (S ∧ Φ). When succession does concrete work, it requires differentiated positions across its order and a bearer that carries the order between them. Conversely, when extension operates as a crossable medium and is occupied by a bearer that persists across its positions, it supplies the ordered crossing that T names.
+> Under the premise that formal descriptions depend on operative work, ordered succession is biconditional with relational extension and persistent bearing in the same change-realizer: T ↔ (S ∧ Φ). When succession does concrete work, it requires differentiated positions in the change and a bearer that carries the order from one state to the next. Conversely, when extension operates as a crossable medium and is occupied by a bearer that persists across its positions, it supplies the ordered crossing that T names.
 >
 > The claim is restricted to operative conditions in concrete change-realizers; predicates for T, S, and Φ as the proof derives them, and static structures, are not its antecedent.
 >

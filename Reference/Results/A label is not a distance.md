@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/What tells things apart is structure|THM 7]] and [[Reference/Results/Space is relational distinctness|PRE 3]]
 
-Stated at [§8.3.5 — 8.3.5 Haecceitism](../../8.%20Metaphysics/8.3.5%20Haecceitism.md).
+Stated at [§8.3.5 — 8.3.5 Haecceitism](../../8.%20Metaphysics/8.3%20Objects,%20Parts,%20and%20Identity.md#8.3.5%20Haecceitism).

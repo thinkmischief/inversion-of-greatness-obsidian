@@ -1,5 +1,5 @@
 > [!proposition]
-> **Justified authority counts the kind** · *Proposition*
+> **Justified authority counts similar stakes alike** · *Proposition*
 >
 > An institution has justified authority for a coercive rule only if its intervention is authorized by those affected or adequately justified to them by protected interests, whether their own or others’, counting relevantly similar stakes comparably whoever bears them. Authorization by one subject does not license an otherwise unjustified intervention against another. This standard applies to all affected subjects with the relevant stakes; a claim to authority does not itself meet it.
 >

@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Results/To be in Nature is to be time, space, and substance at work|THM 13]]
 
-Stated at [§8.3.4 — 8.3.4 Mereological Nihilism](../../8.%20Metaphysics/8.3.4%20Mereological%20Nihilism.md).
+Stated at [§8.3.4 — 8.3.4 Mereological Nihilism](../../8.%20Metaphysics/8.3%20Objects,%20Parts,%20and%20Identity.md#8.3.4%20Mereological%20Nihilism).

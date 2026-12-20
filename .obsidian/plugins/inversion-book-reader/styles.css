@@ -159,17 +159,18 @@ body.inversion-book-reader.theme-light {
 /* The other family themes, chosen in Reading settings (author, 2026-12-05).
    Colours from the family snippets (Occam, Cave) and the website's Stoa; main.js sets data-book-theme and the mode. */
 body.inversion-book-reader.inversion-book-reader[data-book-theme="cave"] {
-  --book-workspace: #201c15; --book-chrome: #181510; --book-surface: #29241b; --book-hover: #332d22;
-  --book-border: #4a4232; --book-ribbon: #120f0b; --book-ink: #d6cfbc; --book-heading: #f0e9d6;
-  --book-muted: #aaa595; --book-accent: #e07b3c; --book-accent-hover: #ec9258; --book-on-accent: #181510;
-  --book-accent-2: #9c8f74; --book-accent-3: #8a8072; --book-selection: #3d342a;
+  /* Cold stone walls; the fire is the one warm colour (author, 2026-12-19: was all brown). */
+  --book-workspace: #1a1a19; --book-chrome: #121211; --book-surface: #232322; --book-hover: #2d2d2b;
+  --book-border: #3d3d3a; --book-ribbon: #0d0d0c; --book-ink: #d2cfc8; --book-heading: #eeebe4;
+  --book-muted: #a09d96; --book-accent: #e07b3c; --book-accent-hover: #ec9258; --book-on-accent: #121211;
+  --book-accent-2: #8f8c86; --book-accent-3: #77746f; --book-selection: #3a2f26;
   --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .7);
 }
 body.inversion-book-reader.inversion-book-reader[data-book-theme="occam"] {
-  --book-workspace: #191c20; --book-chrome: #22262b; --book-surface: #2b3036; --book-hover: #363e47;
-  --book-border: #363d45; --book-ribbon: #1b1e22; --book-ink: #cdd3d9; --book-heading: #eef1f4;
-  --book-muted: #9aa3ad; --book-accent: #8ca6bc; --book-accent-hover: #a3bacd; --book-on-accent: #0f1114;
-  --book-accent-2: #b08a5a; --book-accent-3: #7fa08c; --book-selection: #34404c;
+  --book-workspace: #191c20; --book-chrome: #111316; --book-surface: #2b3036; --book-hover: #363e47;
+  --book-border: #363d45; --book-ribbon: #0c0e10; --book-ink: #cdd3d9; --book-heading: #eef1f4;
+  --book-muted: #9aa3ad; --book-accent: #7fb5b0; --book-accent-hover: #98c8c3; --book-on-accent: #0f1114;
+  --book-accent-2: #b08a5a; --book-accent-3: #8ca6bc; --book-selection: #2e4442;
   --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .6);
 }
 
@@ -177,15 +178,30 @@ body.inversion-book-reader.inversion-book-reader[data-book-theme="occam"] {
    lighter text role from shared/themes/occam.css. */
 body.inversion-book-reader.inversion-book-reader[data-book-theme="occam"] {
   --book-ink: #e1e5e9; --book-heading: #e1e5e9;
+  --box-neutral: #a1abb3;
+  --box-theorem: #d2af80;
+  --box-proposition: #98bdd5;
+  --box-lemma: #b5adcb;
+  --box-corollary: #91bebf;
+  --box-identification: #a6c4b5;
+  --box-right: #d4a392;
 }
 
 /* Abyss: just black, with soft grey ink and a grey accent (author, 2026-12-11). */
 body.inversion-book-reader.inversion-book-reader[data-book-theme="abyss"] {
-  --book-workspace: #000000; --book-chrome: #070707; --book-surface: #101010; --book-hover: #1a1a1a;
+  --book-workspace: #000000; --book-chrome: #000000; --book-surface: #000000; --book-hover: #1a1a1a;
   --book-border: #262626; --book-ribbon: #000000; --book-ink: #c9c9c9; --book-heading: #e6e6e6;
   --book-muted: #8a8a8a; --book-accent: #a6a6a6; --book-accent-hover: #c4c4c4; --book-on-accent: #000000;
-  --book-accent-2: #9a8a72; --book-accent-3: #8a9a8e; --book-selection: #262626;
+  --book-accent-2: #a0a0a0; --book-accent-3: #bcbcbc; --book-selection: #262626;
   --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .9);
+  --box-neutral: #969696;
+  --box-theorem: #dedede;
+  --box-proposition: #cacaca;
+  --box-lemma: #bbbbbb;
+  --box-corollary: #acacac;
+  --box-identification: #a6a6a6;
+  --box-right: #c4c4c4;
+  --box-dissolution: #969696;
 }
 /* Cosmos: a near-black night sky with violet, blue and teal light, and each kind of box in its own
    galaxy colour (author, 2026-12-11: purples, blues, teals, a little green; no green chrome). */
@@ -198,29 +214,125 @@ body.inversion-book-reader.inversion-book-reader[data-book-theme="cosmos"] {
   --box-neutral: #8d8bb0; --box-theorem: #b794f6; --box-proposition: #60a5fa; --box-corollary: #2dd4bf;
   --box-lemma: #e879f9; --box-right: #f472b6; --box-dissolution: #fb7185; --box-identification: #4ade80;
 }
-/* Electron: cyberpunk, a near-black violet page with neon pink and electric cyan (author, 2026-12-11). */
-body.inversion-book-reader.inversion-book-reader[data-book-theme="electron"] {
-  --book-workspace: #0d0b14; --book-chrome: #08060e; --book-surface: #15111f; --book-hover: #201a2e;
-  --book-border: #2e2540; --book-ribbon: #08060e; --book-ink: #e6e1f0; --book-heading: #ffffff;
-  --book-muted: #9a90b0; --book-accent: #ff3ea5; --book-accent-hover: #ff6bbb; --book-on-accent: #0d0b14;
-  --book-accent-2: #22e4ff; --book-accent-3: #b388ff; --book-selection: #3a1d40;
+/* Nebula: a violet page, Electron's pink its accent, a step softer, turquoise beside it (author, 2026-12-20). */
+body.inversion-book-reader.inversion-book-reader[data-book-theme="nebula"] {
+  --book-workspace: #100e1e; --book-chrome: #0a0914; --book-surface: #19162b; --book-hover: #28233f;
+  --book-border: #39324e; --book-ribbon: #0a0914; --book-ink: #e3def2; --book-heading: #faf6ff;
+  --book-muted: #aaa1c3; --book-accent: #ec5aa4; --book-accent-hover: #f57fba; --book-on-accent: #100e1e;
+  --book-accent-2: #55d6e3; --book-accent-3: #ac9eff; --book-selection: #4a1f45;
   --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .8);
+  --box-neutral: #aaa1c3; --box-theorem: #ec5aa4; --box-proposition: #91adff; --box-corollary: #55d6e3;
+  --box-lemma: #ac9eff; --box-right: #f097bf; --box-dissolution: #f49289; --box-identification: #73dcbb;
+}
+
+/* Lyceum: Aristotle's school in a grove. A deep forest-green page, laurel-green accent and brass,
+   each kind of box in its own colour (author asked for two more dark themes, 2026-12-15). */
+body.inversion-book-reader.inversion-book-reader[data-book-theme="lyceum"] {
+  --book-workspace: #0f1a16; --book-chrome: #0a1310; --book-surface: #16241f; --book-hover: #1f312a;
+  --book-border: #2f473d; --book-ribbon: #08100d; --book-ink: #d3ddd4; --book-heading: #eef4ec;
+  --book-muted: #93a89c; --book-accent: #8ccf9f; --book-accent-hover: #aadfb8; --book-on-accent: #0a1310;
+  --book-accent-2: #d3ad68; --book-accent-3: #d98c74; --book-selection: #24463a;
+  --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .8);
+  --box-neutral: #93a89c; --box-theorem: #d9b05c; --box-proposition: #8ccf9f; --box-lemma: #5fc0b0;
+  --box-corollary: #6fb3d9; --box-identification: #a3b1ea; --box-right: #e09a74; --box-dissolution: #93a89c;
+}
+/* Reach: high contrast in the dark, the partner of Access. White on black, light borders, bright blue
+   accent, from shared/themes/high-contrast-dark.css; every text colour is at least 7:1 (author, 2026-12-15). */
+body.inversion-book-reader.inversion-book-reader[data-book-theme="reach"] {
+  --book-workspace: #000000; --book-chrome: #0a0a0a; --book-surface: #0a0a0a; --book-hover: #262626;
+  --book-border: #a0a0a0; --book-ribbon: #000000; --book-ink: #ffffff; --book-heading: #ffffff;
+  --book-muted: #d6d6d6; --book-accent: #7db4ff; --book-accent-hover: #a8ccff; --book-on-accent: #000000;
+  --book-accent-2: #ffd166; --book-accent-3: #7ee0a0; --book-selection: #1d4a86;
+  --book-shadow: none;
+  --box-neutral: #e0e0e0; --box-theorem: #ffdb80; --box-proposition: #9dc9ff; --box-lemma: #dec4ff;
+  --box-corollary: #82ebed; --box-identification: #9ce8ac; --box-right: #ffb8ab; --box-dissolution: #d6d6d6;
+}
+
+/* Twin Earth: Putnam’s planet of other water: a soft navy page, lighter than the other darks, with an aqua accent. Trial, author to choose (2026-12-15). */
+body.inversion-book-reader.inversion-book-reader[data-book-theme="twin-earth"] {
+  --book-workspace: #27324a; --book-chrome: #1f2940; --book-surface: #2e3a55; --book-hover: #394767; --book-border: #46557a;
+  --book-ribbon: #1a2338; --book-ink: #dde4f0; --book-heading: #f3f6fb; --book-muted: #a9b5cc; --book-accent: #82cfe6;
+  --book-accent-hover: #a8e0f0; --book-on-accent: #18213a; --book-accent-2: #e0b973; --book-accent-3: #8fd0b5; --book-selection: #334567;
+  --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .7);
+  --box-neutral: #a9b5cc; --box-theorem: #e0b973; --box-proposition: #8fb8f5; --box-lemma: #b9a7f0; --box-corollary: #82cfe6; --box-identification: #8fd0b5; --box-right: #eb9f86;
+}
+/* Blue Sky: the website’s Blue Sky (styles/themes/reader-themes.css), with its third accent lifted to read on the page. Trial, author to choose (2026-12-15). */
+body.inversion-book-reader.inversion-book-reader[data-book-theme="blue-sky"] {
+  --book-workspace: #131f33; --book-chrome: #0d161e; --book-surface: #18263d; --book-hover: #243044; --book-border: #2c3f5a;
+  --book-ribbon: #0b131a; --book-ink: #d8e2f0; --book-heading: #eef3fa; --book-muted: #8a97ab; --book-accent: #5b9bd5;
+  --book-accent-hover: #82b4e2; --book-on-accent: #0f1929; --book-accent-2: #93bbe1; --book-accent-3: #7fa6cf; --book-selection: #24405f;
+  --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .7);
+  --box-neutral: #8a97ab; --box-theorem: #d9b36a; --box-proposition: #5b9bd5; --box-lemma: #a394e0; --box-corollary: #5cb8c9; --box-identification: #7cc4a0; --box-right: #e0987c;
+}
+/* Thales. Water is the first principle: deep sea blue, copper, verdigris (author, 2026-12-19: was too close to Lyceum). */
+body.inversion-book-reader.inversion-book-reader[data-book-theme="thales"] {
+  --book-workspace: #121c27;
+  --book-chrome: #0d151e;
+  --book-surface: #182433;
+  --book-hover: #223144;
+  --book-border: #2e4058;
+  --book-ribbon: #0a111a;
+  --book-ink: #dde4ea;
+  --book-heading: #f2f5f8;
+  --book-muted: #9fadbb;
+  --book-accent: #d98a5a;
+  --book-accent-hover: #e8a57c;
+  --book-on-accent: #0d151e;
+  --book-accent-2: #8fb9ab;
+  --book-accent-3: #aab9c9;
+  --book-selection: #2d3d52;
+  --box-neutral: #a0adbb;
+  --box-theorem: #d99b75;
+  --box-proposition: #8fb2d4;
+  --box-lemma: #bfb3a5;
+  --box-corollary: #8fc0bd;
+  --box-identification: #b7c4a0;
+  --box-right: #d9ad8c;
+  --box-dissolution: #e2987e;
+  --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .7);
+}
+/* Neurath’s Boat: rebuilt plank by plank at sea: a plain charcoal page where teal is the one strong colour. Trial, author to choose (2026-12-15). */
+body.inversion-book-reader.inversion-book-reader[data-book-theme="neurath"] {
+  --book-workspace: #1b1e20; --book-chrome: #141718; --book-surface: #232729; --book-hover: #2d3234; --book-border: #3d4548;
+  --book-ribbon: #101213; --book-ink: #d5dadb; --book-heading: #f3f6f6; --book-muted: #98a3a5; --book-accent: #2dc4b6;
+  --book-accent-hover: #63d8cc; --book-on-accent: #0c1a19; --book-accent-2: #7fb6d6; --book-accent-3: #d9a066; --book-selection: #1f4a48;
+  --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .7);
+  --box-neutral: #98a3a5; --box-theorem: #d9b36a; --box-proposition: #2dc4b6; --box-lemma: #a99be0; --box-corollary: #6fb3dc; --box-identification: #86c48a; --box-right: #df9072;
+}
+/* Diotima: the website’s Symposium Rose, with deeper side panels and a darker accent so links read easily. Trial, author to choose (2026-12-15). */
+body.inversion-book-reader.inversion-book-reader[data-book-theme="diotima"] {
+  --book-workspace: #fdf6f7; --book-chrome: #eedfe3; --book-surface: #fbf0f2; --book-hover: #e6d2d8; --book-border: #dcc0c8;
+  --book-ribbon: #e8d6db; --book-ink: #3a2430; --book-heading: #2e1a25; --book-muted: #6c4e58; --book-accent: #943d58;
+  --book-accent-hover: #7c2f48; --book-on-accent: #ffffff; --book-accent-2: #7e4859; --book-accent-3: #4f6b8a; --book-selection: #f0cfd8;
+  --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .22);
+  --box-neutral: #69505b; --box-theorem: #784814; --box-proposition: #863752; --box-lemma: #64427e; --box-corollary: #255961; --box-identification: #395b36; --box-right: #873c1f;
 }
 
 /* The website's light family (styles/themes/reader-themes.css), mapped onto the reader's palette (author, 2026-12-07). */
 body.inversion-book-reader.inversion-book-reader[data-book-theme="stoa-light"] {
-  --book-workspace: #f6f8f8; --book-chrome: #eaeff0; --book-surface: #f0f3f4; --book-hover: #e1e7e9;
-  --book-border: #cfd6d8; --book-ribbon: #e4eaeb; --book-ink: #2e373d; --book-heading: #27313a;
-  --book-muted: #69767e; --book-accent: #5d6e7d; --book-accent-hover: #4a5966; --book-on-accent: #ffffff;
-  --book-accent-2: #8d5d3d; --book-accent-3: #39678d; --book-selection: #dbe4ea;
-  --book-shadow: 0 6px 12px -10px rgba(46, 55, 61, .22);
+  /* Stoa: charcoal-slate panels and top bar around a pale stone room and a cool pale column,
+     slate accent #5d6e7d (author, 2026-12-20: only the panels dark, the rest lighter). These are the
+     panels' colours; the column's own are in the block on its column further on. */
+  --book-workspace: #2a3137; --book-chrome: #2a3137; --book-surface: #343c43; --book-hover: #3e474f;
+  --book-border: #46515a; --book-ribbon: #232a2f; --book-ink: #e8ebed; --book-heading: #f3f5f6;
+  --book-muted: #9aa4ab; --book-accent: #8fa3b4; --book-accent-hover: #aebdca; --book-on-accent: #0d0f12;
+  --book-accent-2: #c79a78; --book-accent-3: #7fa6c6; --book-selection: #2a3a48;
+  --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .7);
 }
 body.inversion-book-reader.inversion-book-reader[data-book-theme="scroll"] {
-  --book-workspace: #f3e9d2; --book-chrome: #eadfc4; --book-surface: #f7efdc; --book-hover: #e6d8b8;
-  --book-border: #d7c8aa; --book-ribbon: #e3d6b8; --book-ink: #3b2f23; --book-heading: #3b2f23;
-  --book-muted: #776654; --book-accent: #8a611f; --book-accent-hover: #74511a; --book-on-accent: #fffaf0;
-  --book-accent-2: #5d7881; --book-accent-3: #9b4a3c; --book-selection: #e8d6a8;
-  --book-shadow: 0 6px 12px -10px rgba(59, 47, 35, .25);
+  --book-workspace: #f4e6c9; --book-chrome: #ead9b9; --book-surface: #f7efdc; --book-hover: #e6d8b8;
+  --book-border: #e3d5b9; --book-ribbon: #e3d6b8; --book-ink: #392b1e; --book-heading: #392b1e;
+  --book-muted: #695844; --book-accent: #764716; --book-accent-hover: #553010; --book-on-accent: #fffaf0;
+  --book-accent-2: #5d7881; --book-accent-3: #9b4a3c; --book-selection: #e3c890;
+  --book-shadow: 0 3px 14px rgba(100, 68, 28, .06);
+  --book-dotted: 1px dotted rgba(107, 76, 37, .16);
+  --box-neutral: #64503c;
+  --box-theorem: #74420f;
+  --box-proposition: #344e64;
+  --box-lemma: #65405a;
+  --box-corollary: #295950;
+  --box-identification: #41572d;
+  --box-right: #7d3827;
 }
 body.inversion-book-reader.inversion-book-reader[data-book-theme="spinoza"] {
   --book-workspace: #f3f7ef; --book-chrome: #e7efe2; --book-surface: #f8fbf5; --book-hover: #dde8d8;
@@ -231,10 +343,10 @@ body.inversion-book-reader.inversion-book-reader[data-book-theme="spinoza"] {
 }
 /* Natura: clean and natural, a warm stone-white page, moss-green accent, bark-brown second accent (author, 2026-12-11). */
 body.inversion-book-reader.inversion-book-reader[data-book-theme="natura"] {
-  --book-workspace: #f7f5ee; --book-chrome: #ece8dc; --book-surface: #fbfaf5; --book-hover: #e5e0d0;
-  --book-border: #d6d0bd; --book-ribbon: #e8e3d5; --book-ink: #2b2a1f; --book-heading: #23261a;
-  --book-muted: #6d6a58; --book-accent: #55702f; --book-accent-hover: #455c25; --book-on-accent: #ffffff;
-  --book-accent-2: #8a6340; --book-accent-3: #3f6f7a; --book-selection: #e0e6cf;
+  --book-workspace: #f6f8ef; --book-chrome: #dce7d7; --book-surface: #eff4e7; --book-hover: #ccdcbc;
+  --book-border: #bacbb4; --book-ribbon: #d2e0cc; --book-ink: #25372b; --book-heading: #162e20;
+  --book-muted: #455d4b; --book-accent: #326448; --book-accent-hover: #204732; --book-on-accent: #ffffff;
+  --book-accent-2: #8a6340; --book-accent-3: #3f6f7a; --book-selection: #c4decb;
   --book-shadow: 0 6px 12px -10px rgba(43, 42, 31, .22);
 }
 /* Access: high contrast for low vision. White page, near-black ink and muted text, strong dark
@@ -245,6 +357,13 @@ body.inversion-book-reader.inversion-book-reader[data-book-theme="access"] {
   --book-muted: #2e2e2e; --book-accent: #0b4fa8; --book-accent-hover: #083d82; --book-on-accent: #ffffff;
   --book-accent-2: #8a0b0b; --book-accent-3: #0a6b2a; --book-selection: #cfe0ff;
   --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .45);
+  --box-neutral: #333333;
+  --box-theorem: #603a00;
+  --box-proposition: #073a87;
+  --box-lemma: #4d2363;
+  --box-corollary: #00464e;
+  --box-identification: #144324;
+  --box-right: #720d16;
 }
 
 body.inversion-book-reader.inversion-book-reader[data-book-theme="marys-room"] {
@@ -273,26 +392,26 @@ body.inversion-book-reader.inversion-book-reader[data-book-theme="marys-room"] {
 }
 /* Tabula Rasa: one grey for every kind of box, as on the website (styles/themes/reader-themes.css). */
 body.inversion-book-reader.inversion-book-reader[data-book-theme="tabula-rasa"] {
-  --box-neutral: #b9b9bc; --box-theorem: #b9b9bc; --box-proposition: #b9b9bc; --box-lemma: #b9b9bc;
-  --box-corollary: #b9b9bc; --box-identification: #b9b9bc; --box-right: #b9b9bc; --box-dissolution: #b9b9bc;
+  --box-neutral: #505050; --box-theorem: #505050; --box-proposition: #505050; --box-lemma: #505050;
+  --box-corollary: #505050; --box-identification: #505050; --box-right: #505050; --box-dissolution: #505050;
 }
 body.inversion-book-reader.inversion-book-reader[data-book-theme="tabula-rasa"] {
   --book-workspace: #ffffff;
-  --book-chrome: #f4f4f4;
-  --book-surface: #f8f9fa;
-  --book-hover: #e6e7e8;
-  --book-border: #c8c8c8;
-  --book-ribbon: #f4f4f4;
+  --book-chrome: #ffffff;
+  --book-surface: #ffffff;
+  --book-hover: #f1f1f1;
+  --book-border: #f1f1f1;
+  --book-ribbon: #ffffff;
   --book-ink: #1a1a1a;
   --book-heading: #1a1a1a;
-  --book-muted: #b8b8b8;
+  --book-muted: #636363;
   --book-accent: #1a1a1a;
   --book-accent-hover: #1a1a1a;
   --book-on-accent: #ffffff;
-  --book-accent-2: #b9b9bc;
-  --book-accent-3: #818181;
-  --book-shadow: 0 1px 2px rgba(26, 26, 26, 0.08), 0 1px 1px rgba(26, 26, 26, 0.05);
-  --book-selection: color-mix(in srgb, var(--book-accent) 18%, var(--book-workspace));
+  --book-accent-2: #505050;
+  --book-accent-3: #595959;
+  --book-shadow: none;
+  --book-selection: #dedede;
 }
 
 /* Match modal/logical symbols (□ ◇ ¬ → ∧ ∨ ∀ ∃ ∅ ∴ ⊢ ⊨) from one math font.
@@ -410,6 +529,14 @@ body.inversion-book-reader {
   border-right: 1px solid var(--book-border);
 }
 
+/* A short page still reaches the bottom of the window (author, 2026-12-15). Obsidian writes its own
+   min-height on the sizer, which beats the 100% above, so the height carries it: the content's own
+   height or the window's, whichever is greater. Off where the next section follows in the same
+   column, and in the small note panes. Older Obsidian engines ignore it and look as before. */
+.inversion-book-reader .workspace-leaf-content:not(.inversion-note-leaf *) .markdown-reading-view > .markdown-preview-view > .markdown-preview-sizer:not(:has(~ .inversion-continuation)) {
+  height: calc-size(auto, max(size, 100%));
+}
+
 /* Justified text needs word breaks, or the gaps between words stretch. */
 .inversion-book-reader .markdown-reading-view .el-p > p { hyphenate-limit-chars: 7 3 3; }
 
@@ -419,15 +546,15 @@ body.inversion-book-reader {
 
 /* ---------- Headings (book site chapter pages) ---------- */
 .inversion-book-reader .markdown-reading-view .inline-title {
-  font-size: 1.9em; line-height: 1.15; font-weight: 600; letter-spacing: -.01em; margin: 0 0 .6em;
+  font-size: var(--iog-h1); line-height: 1.15; font-weight: 600; letter-spacing: -.01em; margin: 0 0 .6em;
 }
-.inversion-book-reader .markdown-reading-view h1 { font-size: 1.9em; line-height: 1.15; font-weight: 600; letter-spacing: -.01em; }
+.inversion-book-reader .markdown-reading-view h1 { font-size: var(--iog-h1); line-height: 1.15; font-weight: 600; letter-spacing: -.01em; }
 .inversion-book-reader .markdown-reading-view h2 {
-  font-size: 1.5em; line-height: 1.25; font-weight: 600; margin: 2.5em 0 .6em; padding-bottom: .3em;
+  font-size: var(--iog-h2); line-height: 1.25; font-weight: 600; margin: 2.5em 0 .6em; padding-bottom: .3em;
   border-bottom: 1px dotted color-mix(in srgb, var(--book-muted) 30%, transparent);
 }
-.inversion-book-reader .markdown-reading-view h3 { font-size: 1.25em; line-height: 1.3; font-weight: 600; margin: 1.875em 0 .5em; }
-.inversion-book-reader .markdown-reading-view h4 { font-size: .94em; line-height: 1.5; font-weight: 600; margin: 1.5em 0 .5em; }
+.inversion-book-reader .markdown-reading-view h3 { font-size: var(--iog-h4); line-height: 1.3; font-weight: 600; margin: 1.875em 0 .5em; }
+.inversion-book-reader .markdown-reading-view h4 { font-size: var(--iog-relativeBody); line-height: 1.5; font-weight: 600; margin: 1.5em 0 .5em; }
 
 /* ---------- Prose: joined paragraphs, small indent, flush openers ---------- */
 .inversion-book-reader .markdown-reading-view .el-p > p {
@@ -452,13 +579,13 @@ body.inversion-book-reader {
 /* Scholarly notes: footnotes at the foot of the page. */
 .inversion-book-reader .markdown-reading-view .footnote-link { color: var(--book-accent); text-decoration: none; }
 .inversion-book-reader .markdown-reading-view section.footnotes {
-  margin-top: 2.4em; padding-top: 1em; border-top: 1px solid var(--book-border); color: var(--book-muted); font-size: .88em; line-height: 1.5;
+  margin-top: 2.4em; padding-top: 1em; border-top: 1px solid var(--book-border); color: var(--book-muted); font-size: var(--iog-relativeBody); line-height: 1.5;
 }
 .inversion-book-reader .markdown-reading-view section.footnotes > hr { display: none; }
 
 /* Tables */
-.inversion-book-reader .markdown-reading-view table { font-size: .95em; }
-.inversion-book-reader .markdown-reading-view th { background: var(--book-chrome); border: 1px solid var(--book-border); padding: 7px 10px; text-align: left; font-family: var(--font-interface); font-size: .8em; letter-spacing: .03em; }
+.inversion-book-reader .markdown-reading-view table { font-size: var(--iog-relativeBody); }
+.inversion-book-reader .markdown-reading-view th { background: var(--book-chrome); border: 1px solid var(--book-border); padding: 7px 10px; text-align: left; font-family: var(--font-interface); font-size: var(--iog-relativeSmall); letter-spacing: .03em; }
 .inversion-book-reader .markdown-reading-view td { border: 1px solid var(--book-border); padding: 6px 10px; }
 
 /* ---------- Boxes: the book's chassis ---------- */
@@ -478,41 +605,45 @@ body.inversion-book-reader.theme-dark {
   --box-proposition: oklch(0.674 0.089 246.4); --box-corollary: oklch(0.674 0.089 211.8);
   --box-identification: oklch(0.673 0.089 140.6);
 }
-/* The website's Stoa sets its own box colours; the reader's Stoa takes the same. */
+/* Stoa's cards sit on the dark frame and take lighter box colours; the column keeps the website's. */
 body.inversion-book-reader.inversion-book-reader[data-book-theme="stoa-light"] {
-  --box-neutral: #6b7378; --box-theorem: #876734; --box-right: #8d5d3d; --box-dissolution: #6a3744;
-  --box-lemma: #543b6f; --box-proposition: #39678d; --box-corollary: #256e76; --box-identification: #394f41;
+  --box-neutral: #9aa4ab; --box-theorem: #c9a46a; --box-right: #d0a083; --box-dissolution: #c98b98;
+  --box-lemma: #b3a0cc; --box-proposition: #8fb3d4; --box-corollary: #7fbcc3; --box-identification: #9cbfa6;
 }
 /* Themes with their own box colours run a spectrum by strength: theorem, proposition, lemma,
    corollary, identification; rights keep a colour of their own (author, 2026-12-11). Dissolutions are
    moves and take the moves' gray (author, 2026-12-12; see the rule at the end of this file). */
-body.inversion-book-reader.inversion-book-reader[data-book-theme="electron"] {
-  --box-neutral: #9a90b0; --box-theorem: #ff3ea5; --box-proposition: #c34bff; --box-lemma: #8b6bff;
-  --box-corollary: #4d8dff; --box-identification: #22e4ff; --box-right: #ffd23f; --box-dissolution: #ff5c5c;
-}
 /* Natura: bright earth, not drab. */
 body.inversion-book-reader.inversion-book-reader[data-book-theme="natura"] {
-  --box-neutral: #6d6a58; --box-theorem: #b07a12; --box-proposition: #5d8a2c; --box-lemma: #8a5a2b;
-  --box-corollary: #2f7f6f; --box-identification: #3f74a8; --box-right: #b5532e; --box-dissolution: #9b3b4a;
+  --box-neutral: #525545; --box-theorem: #76500f; --box-proposition: #3d5d21; --box-lemma: #744820;
+  --box-corollary: #225d51; --box-identification: #325785; --box-right: #873d21; --box-dissolution: #9b3b4a;
 }
 /* Cave: Plato's cave. The boxes are shadows on the wall, each kind a depth of smoke, palest for the
    strongest; the one warm light is the fire behind, the ember accent (author, 2026-12-12). */
 body.inversion-book-reader.inversion-book-reader[data-book-theme="cave"] {
-  --box-neutral: #6b665d; --box-theorem: #a69e8f; --box-proposition: #978f82; --box-lemma: #847d72;
-  --box-corollary: #7b7469; --box-identification: #746e64; --box-right: #8c8479; --box-dissolution: #6f695f;
+  --box-neutral: #8f8c86; --box-theorem: #c9c6bf; --box-proposition: #b5b2ab; --box-lemma: #a8a59f;
+  --box-corollary: #9f9c96; --box-identification: #96938d; --box-right: #b6b0a6; --box-dissolution: #6b6964;
+}
+/* One box frame (author, 2026-12-18: a box is styled once). The page box, the hover card, the floating
+   card and the open result in the side panel all read these numbers; a theme changes the frame here. */
+body.inversion-book-reader {
+  --book-box-fill: 6%; --book-box-edge: 40%; --book-box-bar: 4px; --book-box-radius: 0;
+  --book-card-shadow: 0 6px 25px #0003, 0 1px 4px #0002;
 }
 .inversion-book-reader .callout {
   --book-box-tone: var(--box-neutral);
   color: var(--book-ink);
-  background-color: color-mix(in srgb, var(--book-box-tone) 6%, var(--book-workspace));
-  border: 1px solid color-mix(in srgb, var(--book-box-tone) 40%, var(--book-workspace));
-  border-left: 4px solid var(--book-box-tone);
-  border-radius: 0;
+  background-color: color-mix(in srgb, var(--book-box-tone) var(--book-box-fill, 6%), var(--book-workspace));
+  border: 1px solid color-mix(in srgb, var(--book-box-tone) var(--book-box-edge, 40%), var(--book-workspace));
+  border-left: var(--book-box-bar, 4px) solid var(--book-box-tone);
+  border-radius: var(--book-box-radius, 0);
   padding: .9375em 1.25em;
   margin: 1.5em 0;
   box-shadow: none;
   mix-blend-mode: normal;
 }
+/* Reach: the box outline has to carry at high contrast too. */
+body.inversion-book-reader[data-book-theme="reach"] { --book-box-edge: 75%; }
 .inversion-book-reader .callout:is([data-callout="note"], [data-callout="tip"], [data-callout="warning"], [data-callout="quote"]) { --book-box-tone: rgb(var(--callout-color)); }
 .inversion-book-reader .callout[data-callout="theorem"] { --book-box-tone: var(--box-theorem); }
 .inversion-book-reader .callout[data-callout="right"] { --book-box-tone: var(--box-right); }
@@ -529,8 +660,7 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 .inversion-book-reader .callout-icon { display: none; }
 .inversion-book-reader .callout-title {
   padding: 0 0 .55em; margin-bottom: .75em; gap: 8px;
-  font-family: var(--book-font); font-size: .95em; font-weight: 600; color: var(--book-heading);
-  border-bottom: 1px solid color-mix(in srgb, var(--book-box-tone) 22%, var(--book-border));
+  font-family: var(--book-font); font-size: var(--iog-relativeBody); font-weight: 600; color: var(--book-heading);
 }
 .inversion-book-reader .callout-content { color: var(--book-ink); padding: 0; }
 .inversion-book-reader .callout-content p { margin: 0 0 .55em; text-indent: 0; text-align: left; hyphens: manual; }
@@ -541,16 +671,31 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 .inversion-book-reader .callout:has(> .callout-content > p:first-child > strong:first-child) > .callout-title { display: none; }
 .inversion-book-reader .callout-content > p:first-child:has(> strong:first-child) {
   margin: 0 0 .6em; padding: 0 0 .4em; font-weight: normal;
-  border-bottom: 1px solid color-mix(in srgb, var(--book-box-tone) 22%, var(--book-border));
 }
 .inversion-book-reader .callout-content > p:first-child > strong:first-child { font-weight: 600; color: var(--book-heading); }
 .inversion-book-reader .callout-content > p:first-child > em { color: var(--book-box-tone); font-style: italic; }
 /* The preprint label between a result's name and its type (author, 2026-12-11). */
-.inversion-book-reader .callout-content > p:first-child > .inversion-preprint-tag { font-family: var(--font-interface); font-size: .82em; font-weight: 600; letter-spacing: .02em; color: var(--book-muted); }
+.inversion-book-reader .callout-content > p:first-child > .inversion-preprint-tag { font-family: var(--font-interface); font-size: var(--iog-relativeSmall); font-weight: 600; letter-spacing: .02em; color: var(--book-muted); }
 
 /* Box footers: Depends on, Dependency routes, Dissolves. */
 .inversion-book-reader .callout-content > p:not(:first-child):has(> strong:first-child) {
-  margin: .3em 0 0; color: var(--book-muted); font-size: .85em; line-height: 1.5;
+  margin: .3em 0 0; color: var(--book-muted); font-size: var(--iog-relativeSmall); line-height: 1.5;
+}
+
+/* Book results and reference popovers share a single continuous callout frame. */
+.inversion-book-reader :is(.inversion-book-result, .inversion-floating-result) > .callout-content > p:first-child:has(> strong:first-child) {
+  display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: .8em;
+  align-items: baseline; padding: 0; border: none; margin: 0 0 .5em;
+  font: 500 var(--iog-relativeBody)/1.4 var(--font-interface);
+}
+.inversion-book-reader :is(.inversion-book-result, .inversion-floating-result) > .callout-content > p:first-child > strong:first-child {
+  grid-column: 2; grid-row: 1; font-weight: 500;
+}
+.inversion-book-reader :is(.inversion-book-result, .inversion-floating-result) > .callout-content > p:first-child > .inversion-preprint-tag {
+  grid-area: 1 / 1; font-size: var(--iog-relativeBody); white-space: nowrap; color: var(--book-box-tone);
+}
+.inversion-book-reader :is(.inversion-book-result, .inversion-floating-result) > .callout-content > p:first-child > em {
+  grid-column: 2; font-size: var(--iog-relativeBody); color: var(--book-muted);
 }
 
 /* ---------- Table of Contents ---------- */
@@ -561,7 +706,7 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 }
 .inversion-book-reader .inversion-contents h4 {
   margin: 2.2em 0 .7em; padding-bottom: .35em;
-  font-size: .82em; font-weight: 600; letter-spacing: .08em; font-variant: small-caps;
+  font-size: var(--iog-relativeSmall); font-weight: 600; letter-spacing: .08em; font-variant: small-caps;
   color: var(--book-accent);
   border-bottom: 1px solid color-mix(in srgb, var(--book-accent) 30%, transparent);
 }
@@ -574,7 +719,7 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 .inversion-book-reader .inversion-contents > ul > li > ul > li { margin-top: .35em; }
 .inversion-book-reader .inversion-contents a.internal-link { color: var(--book-ink); }
 .inversion-book-reader .inversion-contents > ul > li > p > a.internal-link,
-.inversion-book-reader .inversion-contents > ul > li > a.internal-link { font-size: 1.08em; }
+.inversion-book-reader .inversion-contents > ul > li > a.internal-link { font-size: var(--iog-h5); }
 .inversion-book-reader .inversion-contents a.internal-link strong { font-weight: 600; color: var(--book-heading); }
 .inversion-book-reader .inversion-contents a.internal-link:is(:hover, :focus-visible),
 .inversion-book-reader .inversion-contents a.internal-link:is(:hover, :focus-visible) strong { color: var(--book-accent); }
@@ -586,6 +731,12 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 }
 .inversion-book-reader .inversion-pipeline ol > li > strong:first-child,
 .inversion-book-reader .inversion-pipeline ol > li > p:first-child > strong:first-child {
+  color: var(--book-accent);
+}
+
+/* Glossary: each headword in the accent colour, as on the website, so the page scans (author, 2026-12-18). */
+.inversion-book-reader .inversion-glossary-page .markdown-preview-view p > strong:first-child,
+.inversion-book-reader .inversion-glossary-page .markdown-rendered p > strong:first-child {
   color: var(--book-accent);
 }
 
@@ -607,7 +758,7 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 }
 /* Band type as in Quill: interface font, 15px bold. The book's name appears once, top left. */
 .inversion-book-band-title {
-  font-family: var(--font-interface); font-size: 15px; font-weight: 600; color: var(--book-heading);
+  font-family: var(--font-interface); font-size: var(--iog-body); font-weight: 600; color: var(--book-heading);
   line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 
@@ -627,11 +778,11 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 .inversion-book-reader .workspace-split.mod-root .view-header.has-book-crumb > .view-header-title-container { display: none; }
 .inversion-book-reader .workspace-split.mod-root .view-header-title-container { justify-content: flex-start; padding-left: 4px; }
 .inversion-book-reader .workspace-split.mod-root :is(.view-header-title, .view-header-breadcrumb, .view-header-breadcrumb-separator) {
-  font-family: var(--font-interface); font-size: 13px; color: var(--book-muted);
+  font-family: var(--font-interface); font-size: var(--iog-small); color: var(--book-muted);
 }
 .inversion-crumb {
   flex: 1 1 auto; min-width: 0; display: flex; align-items: center; align-self: stretch; gap: 6px; padding-left: 6px;
-  font-family: var(--font-interface); font-size: 13px; line-height: 1.3; color: var(--book-muted);
+  font-family: var(--font-interface); font-size: var(--iog-small); line-height: 1.3; color: var(--book-muted);
   white-space: nowrap; overflow: hidden;
 }
 .inversion-crumb > * { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
@@ -649,7 +800,7 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 .inversion-book-tree { padding: 6px 8px 24px; }
 .inversion-toc-part {
   margin: 18px 6px 6px; padding-bottom: 4px;
-  font-family: var(--book-font); font-size: 12px; font-weight: 600; letter-spacing: .08em; font-variant: small-caps;
+  font-family: var(--book-font); font-size: var(--iog-caption); font-weight: 600; letter-spacing: .08em; font-variant: small-caps;
   color: var(--book-accent); border-bottom: 1px solid color-mix(in srgb, var(--book-accent) 25%, transparent);
 }
 .inversion-toc-part:first-child { margin-top: 6px; }
@@ -667,10 +818,10 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 .inversion-toc-children { padding-left: 14px; }
 .inversion-book-reader a.inversion-toc-link {
   flex: 1; min-width: 0; padding: 2px 4px 2px 0; text-decoration: none;
-  font-family: var(--book-font); font-size: 14px; line-height: 1.35; color: var(--book-ink);
+  font-family: var(--book-font); font-size: var(--iog-small); line-height: 1.35; color: var(--book-ink);
 }
 .inversion-toc-item.depth-0 > .inversion-toc-row .inversion-toc-link { font-weight: 600; color: var(--book-heading); }
-.inversion-toc-item.depth-2 > .inversion-toc-row .inversion-toc-link { font-size: 13px; color: var(--book-muted); }
+.inversion-toc-item.depth-2 > .inversion-toc-row .inversion-toc-link { font-size: var(--iog-small); color: var(--book-muted); }
 .inversion-book-reader .inversion-toc-item > .inversion-toc-row:is(.is-active, :hover) a.inversion-toc-link { color: var(--book-accent); }
 .inversion-book-reader .inversion-book-search-body { flex: 1; min-width: 0; min-height: 0; overflow-y: auto; padding: 12px; }
 /* Room at the end, so the last entry scrolls clear of Obsidian's status bar, which sits over the
@@ -716,10 +867,10 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 .inversion-book-reader button.inversion-book-place {
   display: flex; justify-content: flex-start; gap: 10px; align-items: baseline; width: 100%; height: auto; padding: 1px 4px; margin: 0 -4px;
   background: none; border: 0; border-radius: 4px; box-shadow: none; text-align: left; white-space: normal;
-  font: 13px/1.35 var(--book-font); color: var(--book-ink); cursor: pointer;
+  font: var(--iog-small)/1.35 var(--book-font); color: var(--book-ink); cursor: pointer;
 }
 .inversion-book-reader button.inversion-book-place:is(:hover, :focus-visible) { background: var(--book-hover); color: var(--book-accent); }
-.inversion-book-place-number { flex: 0 0 auto; min-width: 3.4em; text-align: left; font: 12px/1.6 var(--font-interface); color: var(--book-muted); font-variant-numeric: tabular-nums; }
+.inversion-book-place-number { flex: 0 0 auto; min-width: 3.4em; text-align: left; font: var(--iog-label)/1.6 var(--font-interface); color: var(--book-muted); font-variant-numeric: tabular-nums; }
 .inversion-book-reader button.inversion-book-place > span:last-child { flex: 1; text-align: left; }
 .inversion-book-see-also { margin-top: 4px; font-size: var(--font-ui-smaller); line-height: 1.45; color: var(--text-muted); }
 .inversion-book-see-also a { color: var(--book-ink); text-decoration: none; }
@@ -738,10 +889,10 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 .inversion-book-source { font-size: var(--font-ui-smaller); color: var(--text-muted); white-space: nowrap; }
 .inversion-book-kind { flex: 0 0 auto; display: inline-flex; color: var(--book-muted); opacity: .75; }
 .inversion-book-kind svg { width: 14px; height: 14px; }
-.inversion-book-symbol { flex: 0 0 auto; min-width: 1.6em; font: 1.25em/1 var(--book-font); color: var(--book-heading); text-align: center; }
+.inversion-book-symbol { flex: 0 0 auto; min-width: 1.6em; font: var(--iog-glyph)/1 var(--book-font); color: var(--book-heading); text-align: center; }
 .inversion-book-reader :is(button, div).inversion-book-card-head { justify-content: flex-start; }
-.inversion-book-card.is-symbol .inversion-book-result-label { font-size: 1.05em; }
-.inversion-book-excerpt { grid-column: 1 / -1; font: .9em/1.45 var(--book-font); color: var(--book-ink); }
+.inversion-book-card.is-symbol .inversion-book-result-label { font-size: var(--iog-h5); }
+.inversion-book-excerpt { grid-column: 1 / -1; font: var(--iog-relativeBody)/1.45 var(--book-font); color: var(--book-ink); }
 
 /* ---------- Header switches (author, 2026-12-05): edit in the top left corner, notes at the far right ---------- */
 .inversion-book-reader .view-header > .inversion-edit-switch { flex: 0 0 auto; margin: 0 2px 0 10px; color: var(--book-muted); }
@@ -773,7 +924,7 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 /* The reader's notes look like the book's footnotes: a letter, then the note (author, 2026-12-05). */
 .inversion-margin-note {
   display: grid; grid-template-columns: auto 1fr; gap: 0 7px; padding: 1px 4px 1px 2px; border-radius: 4px;
-  font-family: var(--book-reading-font, var(--book-font)); font-size: 12.5px; line-height: 1.5;
+  font-family: var(--book-reading-font, var(--book-font)); font-size: var(--iog-small); line-height: 1.5;
   color: var(--book-muted); text-indent: 0; text-align: left; hyphens: manual; cursor: text;
 }
 .inversion-margin-note:hover, .inversion-margin-note:focus-visible { outline: none; background: color-mix(in srgb, var(--book-accent) 6%, transparent); }
@@ -829,14 +980,14 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 .inversion-book-card.is-expandable { position: relative; padding-bottom: 22px; cursor: pointer; }
 .inversion-book-card.is-expandable::after,
 .inversion-book-card.is-symbol.is-expandable .inversion-book-symbol-def::after {
-  content: "▸"; position: absolute; right: 9px; bottom: 3px; font-size: 15px; line-height: 1; color: var(--book-muted); pointer-events: none;
+  content: "▸"; position: absolute; right: 9px; bottom: 3px; font-size: var(--iog-body); line-height: 1; color: var(--book-muted); pointer-events: none;
 }
 .inversion-book-card.is-expandable.is-open::after,
 .inversion-book-card.is-symbol.is-expandable.is-open .inversion-book-symbol-def::after { content: "▾"; }
 .inversion-book-card.is-symbol.is-expandable { padding-bottom: 10px; }
 .inversion-book-card.is-symbol.is-expandable::after,
 .inversion-book-card.is-symbol.is-expandable .inversion-book-symbol-def::after { content: none; }
-.inversion-book-unfold { font-size: 15px; line-height: 1; color: var(--book-muted); white-space: nowrap; }
+.inversion-book-unfold { font-size: var(--iog-body); line-height: 1; color: var(--book-muted); white-space: nowrap; }
 .inversion-book-card.is-expandable:hover .inversion-book-unfold { color: var(--book-accent); }
 .inversion-book-card.is-expandable:hover::after,
 .inversion-book-card.is-symbol.is-expandable:hover .inversion-book-symbol-def::after { color: var(--book-accent); }
@@ -869,17 +1020,17 @@ div.inversion-book-card-head { display: flex; justify-content: space-between; al
 .inversion-book-reader mark.inversion-highlight { background: color-mix(in srgb, var(--book-accent) 26%, transparent); color: inherit; border-radius: 2px; padding: 0 1px; cursor: pointer; }
 .inversion-book-reader mark.inversion-quoted { background: transparent; color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--book-accent) 60%, transparent); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 .inversion-margin-note .inversion-margin-quote { grid-column: 2; margin: 0 0 .3em; padding-right: 34px; font-style: italic; color: var(--book-muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.inversion-margin-note .inversion-margin-quote.is-anchor { -webkit-line-clamp: 1; margin: 0 0 .35em; padding-bottom: .3em; border-bottom: 1px solid color-mix(in srgb, var(--book-accent) 30%, transparent); font-size: .9em; }
+.inversion-margin-note .inversion-margin-quote.is-anchor { -webkit-line-clamp: 1; margin: 0 0 .35em; padding-bottom: .3em; border-bottom: 1px solid color-mix(in srgb, var(--book-accent) 30%, transparent); font-size: var(--iog-relativeBody); }
 .inversion-selection-bar { position: fixed; z-index: var(--layer-popover, 30); display: flex; gap: 2px; padding: 3px; border: 1px solid var(--background-modifier-border); border-radius: 8px; background: var(--background-primary); box-shadow: var(--shadow-s); }
-.inversion-selection-bar button { display: inline-flex; align-items: center; gap: 5px; height: 26px; padding: 0 9px; border: 0; border-radius: 5px; background: transparent; box-shadow: none; color: var(--text-normal); font: 500 12px/1 var(--font-interface); cursor: pointer; }
+.inversion-selection-bar button { display: inline-flex; align-items: center; gap: 5px; height: 26px; padding: 0 9px; border: 0; border-radius: 5px; background: transparent; box-shadow: none; color: var(--text-normal); font: 500 var(--iog-label)/1 var(--font-interface); cursor: pointer; }
 .inversion-selection-bar button:hover { background: var(--background-modifier-hover); color: var(--text-accent); }
 .inversion-selection-bar button svg { width: 14px; height: 14px; }
 /* The section panel: the section's name, then its things by kind, then the whole book's lists. */
-.inversion-book-reader button.inversion-section-panel-title { display: block; width: 100%; height: auto; padding: 2px 0 8px; margin: 0; border: 0; border-bottom: 1px solid color-mix(in srgb, var(--book-accent) 35%, transparent); border-radius: 0; box-shadow: none; background: transparent; color: var(--book-heading); font: 600 13px/1.35 var(--font-interface); text-align: left; white-space: normal; cursor: pointer; }
+.inversion-book-reader button.inversion-section-panel-title { display: block; width: 100%; height: auto; padding: 2px 0 8px; margin: 0; border: 0; border-bottom: 1px solid color-mix(in srgb, var(--book-accent) 35%, transparent); border-radius: 0; box-shadow: none; background: transparent; color: var(--book-heading); font: 600 var(--iog-small)/1.35 var(--font-interface); text-align: left; white-space: normal; cursor: pointer; }
 .inversion-book-reader button.inversion-section-panel-title:hover { color: var(--book-accent); background: transparent; }
 .inversion-section-panel-rest { margin-top: 18px; }
 /* After the last paragraph of §4.6: the line that opens the cycle animation. */
-.inversion-book-reader .inversion-cycle-link { margin: 1.6em 0 0; font-size: 0.92em; font-style: italic; }
+.inversion-book-reader .inversion-cycle-link { margin: 1.6em 0 0; font-size: var(--iog-relativeBody); font-style: italic; }
 .inversion-book-reader .inversion-cycle-link a { color: var(--text-accent); text-decoration: none; }
 .inversion-book-reader .inversion-cycle-link a:hover { text-decoration: underline; }
 /* The foot of the Home page: the edition, and the update link when there is one. */
@@ -888,12 +1039,12 @@ div.inversion-book-card-head { display: flex; justify-content: space-between; al
   display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 0 0 1.6em; padding: 8px 10px 8px 14px;
   border-left: 2px solid color-mix(in srgb, var(--book-accent) 70%, transparent); border-radius: 0 4px 4px 0;
   background: color-mix(in srgb, var(--book-surface, var(--background-secondary)) 55%, transparent);
-  font-family: var(--book-font); font-size: 0.82em;
+  font-family: var(--book-font); font-size: var(--iog-relativeSmall);
 }
 .inversion-book-reader .inversion-edition-item { display: inline-flex; align-items: baseline; gap: 6px; }
 .inversion-book-reader .inversion-edition-label { color: var(--book-muted); }
 .inversion-book-reader .inversion-edition-value { color: var(--book-heading); font-weight: 600; }
-.inversion-book-reader button.inversion-edition-update { margin-left: auto; height: 26px; padding: 0 10px; font-size: 0.95em; cursor: pointer; }
+.inversion-book-reader button.inversion-edition-update { margin-left: auto; height: 26px; padding: 0 10px; font-size: var(--iog-relativeBody); cursor: pointer; }
 
 /* The boxes guide: the book's own boxes under the paragraphs that name them (author, 2026-12-11). */
 .inversion-box-samples { margin: .9em 0 1.4em; }
@@ -905,39 +1056,45 @@ div.inversion-book-card-head { display: flex; justify-content: space-between; al
   margin: 2em 0 0; padding: 18px 0 0; text-align: center; border-top: 1px solid var(--book-border);
 }
 .inversion-next-chapter-label {
-  font: 600 11px/1.4 var(--font-interface); letter-spacing: .08em; text-transform: uppercase; color: var(--book-muted);
+  font: 600 var(--iog-caption)/1.4 var(--font-interface); letter-spacing: .08em; text-transform: uppercase; color: var(--book-muted);
 }
 .inversion-book-reader a.inversion-next-chapter-title {
   display: inline-block; margin-top: 6px; font-family: var(--book-reading-font, var(--book-font));
-  font-size: 1.3em; font-weight: 600; color: var(--book-heading); text-decoration: none;
+  font-size: var(--iog-h3); font-weight: 600; color: var(--book-heading); text-decoration: none;
 }
 .inversion-book-reader a.inversion-next-chapter-title:hover { color: var(--book-accent); }
 
 /* Website, contact, citation and support: a quiet line at the foot of the Contents panel. */
 .inversion-book-links {
-  flex: 0 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 6px; padding: 9px 12px;
+  flex: 0 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 4px; padding: 9px 8px;
   border-top: 1px solid var(--book-border); background: var(--book-chrome);
-  font: 12px/1.4 var(--font-interface); color: var(--book-muted);
+  font: var(--iog-label)/1.4 var(--font-interface); color: var(--book-muted);
 }
 .inversion-book-reader .inversion-book-links a { color: var(--book-muted); text-decoration: none; background-image: none; padding-right: 0; }
 .inversion-book-reader .inversion-book-links a:hover { color: var(--book-accent); }
 .inversion-book-links-sep { opacity: .6; }
+/* The version, last in the footer row (author, 2026-12-15): set like the links. */
+.inversion-book-reader button.inversion-book-version-button { height: auto; padding: 0; background: none; box-shadow: none; border: 0; font: inherit; color: var(--book-muted); cursor: pointer; }
+.inversion-book-reader button.inversion-book-version-button:hover { color: var(--book-accent); }
 
 /* ---------- Depends-on explorer (inside a named result's card) ---------- */
-.inversion-deps { display: none; margin-top: 4px; padding-top: 6px; border-top: 1px dashed var(--book-border); font: 12px/1.5 var(--font-interface); }
+.inversion-deps { display: none; margin-top: 6px; font: max(12px, var(--iog-caption, 11px))/1.6 var(--font-interface); }
 .inversion-book-card.is-open .inversion-deps { display: grid; gap: 4px; }
-.inversion-deps-label { margin-right: 6px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; font-size: 10.5px; color: var(--book-muted); }
+.inversion-deps-label { margin-right: 6px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; font-size: var(--iog-caption); color: var(--book-muted); }
 .inversion-deps-list { color: var(--book-muted); }
 .inversion-book-reader .inversion-deps a { color: var(--book-ink); text-decoration: none; }
 .inversion-book-reader .inversion-deps a:hover { color: var(--book-accent); text-decoration: underline; }
-.inversion-book-reader .inversion-deps a.inversion-deps-more,
+.inversion-book-reader .inversion-deps a.inversion-dep-link { color: var(--dep-tone); font-weight: 600; overflow-wrap: anywhere; }
+.inversion-dep-link.has-code { white-space: nowrap; letter-spacing: .02em; }
+.inversion-dep-link + .inversion-dep-link { margin-inline-start: .4em; }
+.inversion-book-reader .inversion-deps .inversion-dep-link:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .18em; }
 .inversion-book-reader .inversion-deps a.inversion-deps-chain { color: var(--book-accent); }
 
 /* Copyable preprint label for a numbered result. */
 .inversion-book-reader button.inversion-book-id {
   justify-self: start; height: auto; padding: 1px 7px; border-radius: 10px; box-shadow: none; cursor: copy;
   background: color-mix(in srgb, var(--book-accent) 10%, transparent); border: 1px solid color-mix(in srgb, var(--book-accent) 35%, transparent);
-  font: 11px/1.5 var(--font-monospace); color: var(--book-accent);
+  font: var(--iog-caption)/1.5 var(--font-monospace); color: var(--book-accent);
 }
 .inversion-book-reader button.inversion-book-id:hover { background: color-mix(in srgb, var(--book-accent) 20%, transparent); }
 
@@ -950,10 +1107,10 @@ div.inversion-book-card-head { display: flex; justify-content: space-between; al
 .inversion-toc-home { margin-bottom: 6px; }
 .inversion-toc-home .inversion-toc-link { font-weight: 600; }
 .inversion-book-reader .inversion-book-titleband .inversion-book-band-title {
-  font-family: "Source Serif 4", Georgia, serif; font-size: 16px; font-weight: 600; letter-spacing: .005em;
+  font-family: "Source Serif 4", Georgia, serif; font-size: var(--iog-body); font-weight: 600; letter-spacing: .005em;
 }
 .inversion-book-band-subtitle {
-  font-family: "Source Serif 4", Georgia, serif; font-size: 11.5px; font-style: italic; line-height: 1.3;
+  font-family: "Source Serif 4", Georgia, serif; font-size: var(--iog-caption); font-style: italic; line-height: 1.3;
   color: var(--book-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 
@@ -961,13 +1118,13 @@ div.inversion-book-card-head { display: flex; justify-content: space-between; al
 .inversion-book-reader :is(.inversion-reference-page, .inversion-reference-leaf) .markdown-reading-view .markdown-preview-view { background: var(--book-workspace); }
 .inversion-book-reader :is(.inversion-reference-page, .inversion-reference-leaf) .markdown-reading-view .markdown-preview-sizer {
   max-width: none; margin: 0; padding: 18px 22px 60px !important; border: 0; background: transparent;
-  font-size: .94em; line-height: 1.5;
+  font-size: var(--iog-relativeBody); line-height: 1.5;
 }
 .inversion-book-reader :is(.inversion-reference-page, .inversion-reference-leaf) .markdown-reading-view .el-p > p,
 .inversion-book-reader :is(.inversion-reference-page, .inversion-reference-leaf) .markdown-reading-view .el-p + .el-p > p {
   text-align: left; hyphens: manual; text-indent: 0; margin: 0 0 .6em;
 }
-.inversion-book-reader :is(.inversion-reference-page, .inversion-reference-leaf) .markdown-reading-view h2 { font-size: 1.2em; margin: 1.6em 0 .4em; }
+.inversion-book-reader :is(.inversion-reference-page, .inversion-reference-leaf) .markdown-reading-view h2 { font-size: var(--iog-h4); margin: 1.6em 0 .4em; }
 .inversion-book-reader :is(.inversion-reference-page, .inversion-reference-leaf) .inversion-width-handle { display: none; }
 /* A result card keeps the page’s reading width in a wide pane, as on the page (author, 2026-12-11). */
 .inversion-book-reader :is(.inversion-result-card.inversion-reference-page, .inversion-result-leaf) .markdown-reading-view .markdown-preview-sizer {
@@ -977,6 +1134,10 @@ div.inversion-book-card-head { display: flex; justify-content: space-between; al
 /* Use the reading pane's width, even when the window has multiple splits. */
 .inversion-book-reader .markdown-reading-view { container-type: inline-size; }
 @container (max-width: 640px) {
+  /* In Resources, keep word spacing even when several panes share the window. */
+  .inversion-book-reader .workspace-leaf-content:has(.view-header .inversion-backmatter-tabs.is-companion) .markdown-reading-view .el-p > p {
+    text-align: left;
+  }
   .inversion-book-reader .markdown-reading-view .markdown-preview-view { padding-inline: 0 !important; }
   .inversion-book-reader .markdown-reading-view :is(.markdown-preview-sizer, .inversion-continuation),
   .inversion-book-reader :is(.inversion-reference-page, .inversion-reference-leaf) .markdown-reading-view .markdown-preview-sizer {
@@ -991,7 +1152,7 @@ div.inversion-book-card-head { display: flex; justify-content: space-between; al
 .inversion-book-reader .inversion-book-band.inversion-book-searchband { flex-direction: row; align-items: center; gap: 6px; padding: 0 10px; }
 .inversion-book-reader .inversion-book-searchband input.inversion-book-query { flex: 1; min-width: 0; height: 34px; }
 .inversion-book-reader .inversion-book-searchband button.inversion-book-icon { flex: 0 0 34px; width: 34px; height: 34px; }
-.inversion-book-reader a.inversion-book-mynotes { display: inline-block; margin: 0 2px 6px; font: 12px var(--font-interface); color: var(--book-muted); text-decoration: none; }
+.inversion-book-reader a.inversion-book-mynotes { display: inline-block; margin: 0 2px 6px; font: var(--iog-label) var(--font-interface); color: var(--book-muted); text-decoration: none; }
 .inversion-book-reader a.inversion-book-mynotes:hover { color: var(--book-accent); }
 
 /* ---------- Back-matter panel: tabs in its band ---------- */
@@ -1023,7 +1184,7 @@ body.inversion-author-preview .workspace-leaf-content[data-type="markdown"] .vie
 .inversion-book-reader .inversion-book-search-body > input.inversion-book-query { width: 100%; height: 34px; margin-bottom: 10px; }
 .inversion-book-reader button.inversion-book-more {
   width: 100%; height: 30px; margin-top: 6px; border-radius: 6px; box-shadow: none; cursor: pointer;
-  background: transparent; border: 1px solid var(--book-border); color: var(--book-muted); font: 12px var(--font-interface);
+  background: transparent; border: 1px solid var(--book-border); color: var(--book-muted); font: var(--iog-label) var(--font-interface);
 }
 .inversion-book-reader button.inversion-book-more:hover { color: var(--book-accent); border-color: var(--book-accent); }
 
@@ -1038,7 +1199,7 @@ body.inversion-author-preview .workspace-leaf-content[data-type="markdown"] .vie
 .inversion-book-home-icon { display: inline-flex; color: var(--book-muted); }
 .inversion-book-home-icon svg { width: 18px; height: 18px; }
 .inversion-book-home-name { font-family: var(--book-font); font-weight: 600; color: var(--book-heading); }
-.inversion-book-home-count { font: 12px var(--font-interface); color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.inversion-book-home-count { font: var(--iog-label) var(--font-interface); color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .inversion-book-list-head { display: flex; align-items: center; gap: 6px; margin: -6px 0 -2px -4px; }
 .inversion-book-reader button.inversion-book-back {
   display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; padding: 0;
@@ -1113,7 +1274,7 @@ body.inversion-margin-footnotes .markdown-reading-view button.inversion-margin-a
 .inversion-book-reader .inversion-book-querybox > input.inversion-book-query { width: 100%; height: 34px; margin: 0; padding-right: 72px; }
 .inversion-book-querycount {
   position: absolute; right: 44px; top: 50%; transform: translateY(-50%); pointer-events: none;
-  font: 11.5px var(--font-interface); color: var(--book-muted); font-variant-numeric: tabular-nums;
+  font: var(--iog-caption) var(--font-interface); color: var(--book-muted); font-variant-numeric: tabular-nums;
 }
 
 /* One title per page (author, 2026-12-11): a page that opens with its own title heading
@@ -1126,7 +1287,7 @@ body.inversion-margin-footnotes .markdown-reading-view button.inversion-margin-a
 .inversion-book-reader .inversion-look-switch button.inversion-look-choice {
   display: inline-flex; align-items: center; justify-content: center; height: 100%; padding: 0 8px; min-width: 0;
   border: 0; border-radius: 0; box-shadow: none; background: transparent; color: var(--book-muted);
-  font: 500 12px/1 var(--font-interface); white-space: nowrap; cursor: pointer;
+  font: 500 var(--iog-label)/1 var(--font-interface); white-space: nowrap; cursor: pointer;
 }
 .inversion-book-reader .inversion-look-switch button.inversion-look-choice + button.inversion-look-choice { border-left: 1px solid var(--book-border); }
 .inversion-book-reader .inversion-look-switch button.inversion-look-choice:hover { color: var(--book-accent); background: transparent; }
@@ -1134,7 +1295,7 @@ body.inversion-margin-footnotes .markdown-reading-view button.inversion-margin-a
 /* Text size stepper: minus, the number, plus; one cell between the typeface and theme drop-downs. */
 .inversion-look-switch .inversion-size-current {
   display: inline-flex; align-items: center; justify-content: center; min-width: 2.2em; height: 100%;
-  font: 500 12px/1 var(--font-interface); font-variant-numeric: tabular-nums; color: var(--book-ink);
+  font: 500 var(--iog-label)/1 var(--font-interface); font-variant-numeric: tabular-nums; color: var(--book-ink);
 }
 .inversion-book-reader .inversion-look-switch button.inversion-size-step { padding: 0 6px; }
 .inversion-book-reader .inversion-look-switch button.inversion-size-step svg { width: 12px; height: 12px; }
@@ -1154,19 +1315,19 @@ body.inversion-margin-footnotes .markdown-reading-view button.inversion-margin-a
 .inversion-book-reader button.inversion-theme-item {
   display: flex; align-items: center; justify-content: flex-start; gap: 10px; height: 32px; padding: 0 8px;
   border: 1px solid transparent; border-radius: 5px; box-shadow: none; background: transparent; color: inherit;
-  font-size: 13.5px; white-space: nowrap; cursor: pointer;
+  font-size: var(--iog-small); white-space: nowrap; cursor: pointer;
 }
 .inversion-theme-box button.inversion-theme-item:hover { background: var(--book-hover); }
 .inversion-book-reader button.inversion-theme-item.is-active { border-color: currentColor; font-weight: 600; }
 .inversion-theme-swatch {
   display: inline-flex; flex: none; align-items: center; gap: 4px; height: 20px; padding: 0 6px; border-radius: 4px;
-  font: 600 12px/1 "Source Serif 4", Georgia, serif;
+  font: 600 var(--iog-label)/1 "Source Serif 4", Georgia, serif;
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--book-ink) 25%, transparent);
 }
 .inversion-theme-swatch > span { width: 6px; height: 6px; border-radius: 50%; }
 /* The same small page on the band's theme button. */
 .inversion-book-reader .inversion-look-switch button.inversion-theme-current { gap: 6px; }
-.inversion-theme-current .inversion-theme-swatch { height: 16px; padding: 0 4px; gap: 3px; font-size: 10px; border-radius: 3px; }
+.inversion-theme-current .inversion-theme-swatch { height: 16px; padding: 0 4px; gap: 3px; font-size: var(--iog-caption); border-radius: 3px; }
 .inversion-theme-current .inversion-theme-swatch > span { width: 5px; height: 5px; }
 
 /* ---------- One search in the band (2026-12-05) ---------- */
@@ -1180,35 +1341,22 @@ body.inversion-margin-footnotes .markdown-reading-view button.inversion-margin-a
   display: flex; align-items: center; justify-content: space-between; gap: 8px;
 }
 .inversion-book-card.is-symbol .inversion-book-symbol {
-  flex: 1; min-width: 0; text-align: left; font-size: 1.35em; line-height: 1.25; overflow-wrap: anywhere; color: var(--book-accent);
-}
-.inversion-book-symbol-def {
-  margin-top: 4px; padding: 8px 10px; border-radius: 6px;
-  background: color-mix(in srgb, var(--book-heading) 5%, transparent);
-  font: .9em/1.5 var(--book-font); color: var(--book-ink);
+  flex: 1; min-width: 0; text-align: left; font-size: var(--iog-h3); line-height: 1.25; overflow-wrap: anywhere; color: var(--book-accent);
 }
 .inversion-book-symbol-name { font-weight: 600; color: var(--book-heading); }
 .inversion-book-symbol-dot { color: var(--book-muted); }
-.inversion-book-symbol-def .inversion-book-excerpt { display: inline; font: inherit; }
 /* The Symbols list (author, 2026-12-11): one line per symbol (the symbol, its name, an arrow at the
    right); a click opens the meaning in place. Search results keep showing meanings whole. */
 .inversion-book-symbol-title, .inversion-book-chevron { display: none; }
 .inversion-book-card.is-symbol.is-line { padding: 9px 12px; }
 /* Left-aligned: every line starts at the card's left edge; wide symbols simply take more room. */
 .inversion-book-reader .inversion-book-card.is-symbol.is-line .inversion-book-card-head { justify-content: flex-start; align-items: baseline; gap: 10px; }
-.inversion-book-card.is-symbol.is-line .inversion-book-symbol { flex: 0 0 auto; min-width: 1.5em; text-align: left; font-size: 1.2em; line-height: 1.2; }
-.inversion-book-card.is-symbol.is-line .inversion-book-chevron { margin-left: auto; }
+.inversion-book-card.is-symbol.is-line .inversion-book-symbol { flex: 0 0 auto; min-width: 1.5em; text-align: left; font-size: var(--iog-h4); line-height: 1.2; }
 .inversion-book-card.is-symbol.is-line .inversion-book-symbol-title {
-  display: block; flex: 1 1 auto; min-width: 0; font: 600 .95em/1.35 var(--book-font); color: var(--book-heading);
+  display: block; flex: 1 1 auto; min-width: 0; font: 600 var(--iog-relativeBody)/1.35 var(--book-font); color: var(--book-heading);
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .inversion-book-card.is-symbol.is-line .inversion-book-kind { display: none; }
-.inversion-book-card.is-symbol.is-line .inversion-book-chevron { display: flex; flex: 0 0 auto; color: var(--book-muted); transition: transform .15s ease; }
-.inversion-book-card.is-symbol.is-line .inversion-book-chevron .svg-icon { width: 16px; height: 16px; }
-.inversion-book-card.is-symbol.is-line:hover .inversion-book-chevron { color: var(--book-accent); }
-.inversion-book-card.is-symbol.is-line.is-open .inversion-book-chevron { transform: rotate(90deg); }
-.inversion-book-card.is-symbol.is-line .inversion-book-symbol-def { display: none; margin-top: 0; }
-.inversion-book-card.is-symbol.is-line.is-open .inversion-book-symbol-def { display: block; }
 .inversion-book-card.is-symbol.is-line :is(.inversion-book-symbol-name, .inversion-book-symbol-dot) { display: none; }
 .inversion-book-group.is-compact { gap: 3px; }
 /* An open line shows its whole entry, so the old corner arrows (for cut-short entries) never appear. */
@@ -1220,16 +1368,9 @@ body.inversion-margin-footnotes .markdown-reading-view button.inversion-margin-a
 .inversion-book-reader .inversion-book-card.is-glossary.is-line .inversion-book-card-head { display: flex; align-items: baseline; justify-content: flex-start; gap: 10px; }
 .inversion-book-card.is-glossary.is-line .inversion-book-kind { order: -1; opacity: .9; color: var(--book-accent); }
 .inversion-book-card.is-glossary.is-line .inversion-book-result-label { flex: 1 1 auto; min-width: 0; color: var(--book-heading); }
-.inversion-book-card.is-glossary.is-line .inversion-book-chevron { display: flex; flex: 0 0 auto; margin-left: auto; color: var(--book-muted); transition: transform .15s ease; }
-.inversion-book-card.is-glossary.is-line .inversion-book-chevron .svg-icon { width: 16px; height: 16px; }
-.inversion-book-card.is-glossary.is-line:hover .inversion-book-chevron { color: var(--book-accent); }
-.inversion-book-card.is-glossary.is-line.is-open .inversion-book-chevron { transform: rotate(90deg); }
 .inversion-book-card.is-glossary.is-line .inversion-type-tag { display: none; }
 .inversion-book-card.is-glossary.is-line .inversion-book-qualifier { margin-left: 6px; font-weight: 400; font-style: italic; color: var(--book-muted); }
-.inversion-book-card.is-glossary.is-line .inversion-book-glossary-def { display: none; margin-top: 0; }
-.inversion-book-card.is-glossary.is-line.is-open .inversion-book-glossary-def { display: block; }
 .inversion-book-glossary-type { font-weight: 600; color: var(--book-heading); }
-.inversion-book-glossary-def .inversion-book-excerpt { display: inline; font: inherit; }
 /* An open line: the inner box sits just under the header, with the same gap below it as at its sides. */
 .inversion-book-card.is-line.is-open { padding-bottom: 10px; }
 .inversion-book-card.is-line .svg-icon { align-self: center; }
@@ -1240,24 +1381,14 @@ body.inversion-margin-footnotes .markdown-reading-view button.inversion-margin-a
 .inversion-book-card.is-line:is(.is-index, .is-reference) .inversion-book-result-label { flex: 1 1 auto; min-width: 0; color: var(--book-heading); }
 .inversion-book-card.is-line .inversion-type-tag { display: none; }
 /* The label leads the row in its box colour; a type without labels shows its short name, quieter. */
-.inversion-book-line-code { order: -2; flex: 0 0 auto; min-width: 3.4em; font: 600 12px/1 var(--font-interface); letter-spacing: .02em; color: var(--row-tone, var(--book-accent)); }
+.inversion-book-line-code { order: -2; flex: 0 0 auto; min-width: 3.4em; font: 600 var(--iog-label)/1 var(--font-interface); letter-spacing: .02em; color: var(--row-tone, var(--book-accent)); }
 .inversion-book-line-code.is-type { font-weight: 500; color: var(--book-muted); }
 .inversion-book-card.is-line.has-code .inversion-book-kind { display: none; }
-.inversion-book-card.is-line:is(.is-index, .is-reference) .inversion-book-chevron { display: flex; flex: 0 0 auto; align-self: center; color: var(--book-muted); transition: transform .15s ease; }
-.inversion-book-card.is-line:is(.is-index, .is-reference) .inversion-book-chevron .svg-icon { width: 16px; height: 16px; }
-.inversion-book-card.is-line:is(.is-index, .is-reference):hover .inversion-book-chevron { color: var(--book-accent); }
-.inversion-book-card.is-line:is(.is-index, .is-reference).is-open .inversion-book-chevron { transform: rotate(90deg); }
 .inversion-book-card.is-line.is-reference.is-expandable::after { content: none; }
 /* Opened, the text sits under one subtle dotted rule, with room at its sides (author, 2026-12-12). */
-.inversion-book-reader .inversion-book-card.is-line :is(.inversion-book-line-box, .inversion-book-symbol-def) { display: none; margin-top: 8px; padding: 10px 6px 2px; border-radius: 0; background: none; border-top: 1px dotted color-mix(in srgb, var(--book-muted) 28%, transparent); }
-.inversion-book-reader .inversion-book-card.is-line.is-open :is(.inversion-book-line-box, .inversion-book-symbol-def) { display: block; }
-.inversion-book-line-box .inversion-book-excerpt { display: inline; font: inherit; }
-.inversion-book-line-box .inversion-book-places { margin-top: 0; }
-.inversion-book-line-box .inversion-book-see-also { margin-top: 4px; }
-.inversion-book-line-box .inversion-book-id { display: inline-block; margin-left: 8px; }
 /* Group headings and the jump strip (letters for the Index, chapters for Results). */
 .inversion-book-group-head {
-  margin: 10px 2px 0; font: 600 11px/1.4 var(--font-interface); letter-spacing: .08em; text-transform: uppercase; color: var(--book-muted);
+  margin: 10px 2px 0; font: 600 var(--iog-caption)/1.4 var(--font-interface); letter-spacing: .08em; text-transform: uppercase; color: var(--book-muted);
   scroll-margin-top: 40px;
 }
 .inversion-book-group-head:first-child { margin-top: 0; }
@@ -1270,7 +1401,7 @@ body.inversion-margin-footnotes .markdown-reading-view button.inversion-margin-a
 }
 .inversion-book-reader button.inversion-book-jump-key {
   min-width: 22px; height: 22px; padding: 0 4px; border: 0; border-radius: 5px; background: none; box-shadow: none; cursor: pointer;
-  font: 600 11.5px/1 var(--font-interface); color: var(--book-ink);
+  font: 600 var(--iog-caption)/1 var(--font-interface); color: var(--book-ink);
 }
 .inversion-book-reader button.inversion-book-jump-key:hover:not(:disabled) { color: var(--book-accent); background: var(--book-hover); }
 .inversion-book-reader button.inversion-book-jump-key:disabled { opacity: .3; cursor: default; }
@@ -1282,14 +1413,14 @@ body.inversion-margin-footnotes .markdown-reading-view button.inversion-margin-a
    reader's note, and the page's footnote list is hidden. Switched off, footnotes stay at the end. */
 .inversion-margin-footnote {
   display: grid; grid-template-columns: auto 1fr; gap: 0 7px; padding: 1px 4px 1px 2px; border-radius: 4px;
-  font-family: var(--book-reading-font, var(--book-font)); font-size: 12.5px; line-height: 1.5;
+  font-family: var(--book-reading-font, var(--book-font)); font-size: var(--iog-small); line-height: 1.5;
   color: var(--book-muted); text-indent: 0; text-align: left; hyphens: manual; transition: background-color .3s ease;
 }
-.inversion-footnote-number { font: 600 10.5px/1.95 var(--font-interface); color: var(--book-accent); }
+.inversion-footnote-number { font: 600 var(--iog-caption)/1.95 var(--font-interface); color: var(--book-accent); }
 .inversion-footnote-text p { margin: 0; text-indent: 0; text-align: left; }
 .inversion-footnote-text p + p { margin-top: .4em; }
 .inversion-footnote-text a { color: var(--book-accent); }
-.inversion-footnote-text sup { font-size: .75em; }
+.inversion-footnote-text sup { font-size: var(--iog-relativeSmall); }
 .inversion-margin-footnote.is-flash { background: color-mix(in srgb, var(--book-accent) 16%, transparent); }
 .markdown-reading-view:not(.notes-margin) .inversion-margin .inversion-margin-footnote,
 body:not(.inversion-margin-footnotes) .inversion-margin .inversion-margin-footnote { display: none; }
@@ -1320,8 +1451,8 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
   font: 600 1em/1.35 var(--book-font); color: var(--book-heading); text-align: left; white-space: normal;
 }
 .inversion-book-reader button.inversion-notes-page-title:hover { color: var(--book-accent); }
-.inversion-notes-page .inversion-margin-note { font-size: 13.5px; color: var(--book-ink); padding-right: 50px; }
-.inversion-notes-page .inversion-margin-note .inversion-footnote-number { font-size: 11px; line-height: 1.95; }
+.inversion-notes-page .inversion-margin-note { font-size: var(--iog-small); color: var(--book-ink); padding-right: 50px; }
+.inversion-notes-page .inversion-margin-note .inversion-footnote-number { font-size: var(--iog-caption); line-height: 1.95; }
 .inversion-book-reader button.inversion-note-corner.is-go { right: 25px; }
 /* Open as a full note: left of the delete x, or of the passage arrow in the Notebook. */
 .inversion-book-reader button.inversion-note-corner.is-open { right: 25px; }
@@ -1340,14 +1471,14 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-notebook { container-type: inline-size; padding: 0 !important; display: flex; flex-direction: column; background: var(--book-workspace); }
 .inversion-book-reader .inversion-book-band.inversion-notebook-band { flex-direction: row; align-items: center; gap: 10px; }
 .inversion-notebook-head { display: contents; }
-.inversion-notebook-title { order: 0; flex: 0 0 auto; font: 600 15px/1.3 var(--font-interface); color: var(--book-heading); white-space: nowrap; }
+.inversion-notebook-title { order: 0; flex: 0 0 auto; font: 600 var(--iog-body)/1.3 var(--font-interface); color: var(--book-heading); white-space: nowrap; }
 .inversion-notebook-bar { order: 1; flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 8px; }
 .inversion-book-reader .inversion-notebook-bar .inversion-book-querybox { flex: 1 1 auto; min-width: 0; margin: 0; }
 .inversion-book-reader .inversion-notebook-bar .inversion-book-querybox > input.inversion-book-query { padding-right: 44px; }
 .inversion-notebook-filters { display: flex; flex: 0 0 auto; padding: 2px; gap: 2px; border-radius: 8px; background: var(--book-hover); }
 .inversion-book-reader button.inversion-notebook-filter {
   width: 34px; height: 30px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 6px; background: none; box-shadow: none;
-  font: 500 13px/1 var(--font-interface); color: var(--book-muted); cursor: pointer; white-space: nowrap;
+  font: 500 var(--iog-small)/1 var(--font-interface); color: var(--book-muted); cursor: pointer; white-space: nowrap;
 }
 .inversion-book-reader button.inversion-notebook-filter:hover { color: var(--book-heading); }
 .inversion-book-reader button.inversion-notebook-filter.is-active { background: var(--book-workspace); color: var(--book-heading); box-shadow: 0 0 0 1px var(--book-border); }
@@ -1364,7 +1495,7 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-notebook-list {
   display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 10.5rem), 1fr)); gap: 12px;
 }
-.inversion-notebook-empty { grid-column: 1 / -1; padding: 24px 0; text-align: center; color: var(--book-muted); font-size: 14px; }
+.inversion-notebook-empty { grid-column: 1 / -1; padding: 24px 0; text-align: center; color: var(--book-muted); font-size: var(--iog-small); }
 .inversion-notebook-card {
   position: relative; min-width: 0; min-height: 10.5rem; display: flex; flex-direction: column; gap: 8px;
   padding: 12px; border: 1px solid var(--book-border); border-radius: 8px;
@@ -1377,7 +1508,7 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
   color: inherit; background: transparent; border: 0; box-shadow: none; cursor: pointer;
 }
 .inversion-notebook-card-title { font: 600 1em/1.35 var(--book-font); color: var(--book-heading); }
-.inversion-notebook-card-text { margin-top: 4px; font-size: 13.5px; line-height: 1.5; }
+.inversion-notebook-card-text { margin-top: 4px; font-size: var(--iog-small); line-height: 1.5; }
 .inversion-notebook-card :is(.inversion-notebook-card-title, .inversion-notebook-card-text, .inversion-margin-text) {
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; max-width: 100%; overflow: hidden;
 }
@@ -1391,23 +1522,23 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-book-reader button.inversion-notebook-section {
   display: block; align-self: stretch; min-width: 0; max-width: 100%; height: auto; margin: 0;
   padding: 0 28px 6px 0; border: 0; border-bottom: 1px solid color-mix(in srgb, var(--book-accent) 35%, transparent); border-radius: 0; box-shadow: none;
-  background: transparent; color: var(--book-heading); font: 600 12.5px/1.35 var(--font-interface); text-align: left;
+  background: transparent; color: var(--book-heading); font: 600 var(--iog-label)/1.35 var(--font-interface); text-align: left;
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap; cursor: pointer;
 }
 .inversion-book-reader button.inversion-notebook-section:is(:hover, :focus-visible) { color: var(--book-accent); background: transparent; }
-.inversion-book-reader .inversion-notebook-open .inversion-notebook-card-title { align-self: stretch; padding-bottom: 6px; border-bottom: 1px solid color-mix(in srgb, var(--book-accent) 35%, transparent); font: 600 12.5px/1.35 var(--font-interface); }
+.inversion-book-reader .inversion-notebook-open .inversion-notebook-card-title { align-self: stretch; padding-bottom: 6px; border-bottom: 1px solid color-mix(in srgb, var(--book-accent) 35%, transparent); font: 600 var(--iog-label)/1.35 var(--font-interface); }
 .inversion-book-reader .inversion-notebook-open .inversion-notebook-card-text { margin-top: 8px; }
 
 /* A note open in the Notebook's pane: back to the Notebook, and the card top on passage notes. */
 .inversion-book-reader button.inversion-note-back {
   flex: 0 0 auto; display: inline-flex; align-items: center; gap: 2px; height: 26px; padding: 0 8px 0 4px; margin-right: 6px;
   border: 1px solid var(--book-border); border-radius: 5px; box-shadow: none; background: var(--book-workspace); color: var(--book-muted);
-  font: 500 12px/1 var(--font-interface); cursor: pointer;
+  font: 500 var(--iog-label)/1 var(--font-interface); cursor: pointer;
 }
 .inversion-book-reader button.inversion-note-back:hover { color: var(--book-accent); }
 .inversion-book-reader button.inversion-note-back svg { width: 14px; height: 14px; }
 .inversion-note-top { flex: 0 0 auto; margin: 0 auto; width: min(var(--file-line-width, 700px), calc(100% - 48px)); padding: 18px 0 10px; border-bottom: 1px solid color-mix(in srgb, var(--book-accent) 35%, transparent); }
-.inversion-book-reader a.inversion-note-where { font: 600 13px/1.35 var(--font-interface); color: var(--book-heading); text-decoration: none; }
+.inversion-book-reader a.inversion-note-where { font: 600 var(--iog-small)/1.35 var(--font-interface); color: var(--book-heading); text-decoration: none; }
 .inversion-book-reader a.inversion-note-where:hover { color: var(--book-accent); }
 .inversion-note-top-quote { margin-top: 6px; font-style: italic; color: var(--book-muted); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .inversion-note-leaf.is-passage-note .metadata-container { display: none; }
@@ -1425,7 +1556,7 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 }
 .inversion-book-reader .inversion-notebook-editor-title {
   flex: 1 1 auto; min-width: 0; width: 100%; height: auto; padding: 4px 0;
-  font: 600 1.1rem/1.3 var(--book-reading-font, var(--book-font)); color: var(--book-heading);
+  font: 600 var(--iog-h5)/1.3 var(--book-reading-font, var(--book-font)); color: var(--book-heading);
   background: transparent; border: 0; box-shadow: none;
 }
 .inversion-notebook-editor-actions { flex: none; display: flex; gap: 6px; }
@@ -1445,17 +1576,17 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 
 /* Footnotes list: numbers link to the citing passage; text whole, as in the margin. */
 /* Each footnote in its own box (author, 2026-12-12). */
-.inversion-notes-page .inversion-footnote-row { font-size: 13.5px; color: var(--book-ink); padding: 8px 12px; margin-top: 6px; border-radius: 8px; background: color-mix(in srgb, var(--book-heading) 5%, var(--book-workspace)); border: 1px solid var(--book-border); }
+.inversion-notes-page .inversion-footnote-row { font-size: var(--iog-small); color: var(--book-ink); padding: 8px 12px; margin-top: 6px; border-radius: 8px; background: color-mix(in srgb, var(--book-heading) 5%, var(--book-workspace)); border: 1px solid var(--book-border); }
 .inversion-book-reader button.inversion-footnote-number {
   height: auto; padding: 0; border: 0; background: none; box-shadow: none; cursor: pointer; align-self: start;
 }
 .inversion-book-reader button.inversion-footnote-number:hover { text-decoration: underline; text-underline-offset: 2px; }
-.inversion-notes-page .inversion-footnote-row .inversion-footnote-number { font-size: 11px; line-height: 1.95; }
+.inversion-notes-page .inversion-footnote-row .inversion-footnote-number { font-size: var(--iog-caption); line-height: 1.95; }
 
 /* The footnote mark as text: [1]. */
-.inversion-text-icon { font: 600 12px/1 var(--font-interface); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.inversion-text-icon { font: 600 var(--iog-label)/1 var(--font-interface); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
 .inversion-book-home-icon.inversion-text-icon { width: 18px; justify-content: center; }
-.inversion-notes-switch.inversion-text-icon[data-mode="footnotes"] { font: 600 12px/1 var(--font-text); letter-spacing: 0; }
+.inversion-notes-switch.inversion-text-icon[data-mode="footnotes"] { font: 600 var(--iog-label)/1 var(--font-text); letter-spacing: 0; }
 
 /* ---------- The reader's notes keep the card look (author, 2026-12-05) ----------
    Footnotes get the quiet numbered style; the reader's own notes are cards with an accent edge,
@@ -1463,7 +1594,7 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-book-reader .inversion-margin-note {
   display: block; padding: 8px 12px; border-left: 2px solid color-mix(in srgb, var(--book-accent) 70%, transparent); border-radius: 0 4px 4px 0;
   background: color-mix(in srgb, var(--book-surface) 55%, transparent);
-  font-size: 13.5px; line-height: 1.55; color: color-mix(in srgb, var(--book-ink) 86%, var(--book-workspace));
+  font-size: var(--iog-small); line-height: 1.55; color: color-mix(in srgb, var(--book-ink) 86%, var(--book-workspace));
 }
 .inversion-book-reader .inversion-margin-note:hover, .inversion-book-reader .inversion-margin-note:focus-visible { border-left-color: var(--book-accent); background: color-mix(in srgb, var(--book-accent) 5%, var(--book-surface)); }
 .inversion-book-reader .inversion-margin-note.is-editing { border-left-color: var(--book-accent); background: color-mix(in srgb, var(--book-surface) 70%, transparent); }
@@ -1474,7 +1605,7 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-type-tag {
   --tag-tone: var(--book-muted);
   display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 999px; vertical-align: 1px;
-  font: 600 10.5px/1.5 var(--font-interface); letter-spacing: .03em; text-transform: lowercase;
+  font: 600 var(--iog-caption)/1.5 var(--font-interface); letter-spacing: .03em; text-transform: lowercase;
   color: var(--tag-tone); background: color-mix(in srgb, var(--tag-tone) 14%, transparent);
 }
 .inversion-type-tag:is([data-type="definition"], [data-type="argument"]) { --tag-tone: var(--book-accent); }
@@ -1521,15 +1652,15 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 /* ---------- Watch the cycle (author, 2026-12-12) ---------- */
 /* The cycle's title reads like the book band's current page (author, 2026-12-12). */
 .inversion-book-reader .workspace-leaf-content[data-type="inversion-cycle"] .view-header-title {
-  font-family: var(--font-interface); font-size: 13px; line-height: 1.3; font-weight: 600; color: var(--book-heading);
+  font-family: var(--font-interface); font-size: var(--iog-small); line-height: 1.3; font-weight: 600; color: var(--book-heading);
 }
 .inversion-book-reader .workspace-leaf-content[data-type="inversion-cycle"] .view-header-title-container { justify-content: flex-start; padding-left: 6px; }
 .workspace-leaf-content[data-type="inversion-cycle"] .view-content.inversion-cycle { position: relative; padding: 0; overflow: hidden; background: #05060b; }
 .inversion-cycle canvas { display: block; cursor: grab; touch-action: none; }
 .inversion-cycle canvas:active { cursor: grabbing; }
-.inversion-cycle-stage { position: absolute; top: 14px; left: 18px; font: 500 13px/1 var(--font-interface); letter-spacing: .04em; color: rgba(222, 214, 198, .72); pointer-events: none; }
+.inversion-cycle-stage { position: absolute; top: 14px; left: 18px; font: 500 var(--iog-small)/1 var(--font-interface); letter-spacing: .04em; color: rgba(222, 214, 198, .72); pointer-events: none; }
 /* In the top band (author, 2026-12-12): labels, sliders and values in one row beside the title. */
-.inversion-cycle-matter { flex: 0 1 auto; display: flex; align-items: center; gap: 8px; min-width: 0; margin: 0 10px 0 auto; overflow: hidden; font: 500 12px/1 var(--font-interface); color: var(--text-muted); white-space: nowrap; }
+.inversion-cycle-matter { flex: 0 1 auto; display: flex; align-items: center; gap: 8px; min-width: 0; margin: 0 10px 0 auto; overflow: hidden; font: 500 var(--iog-label)/1 var(--font-interface); color: var(--text-muted); white-space: nowrap; }
 .inversion-cycle-matter input[type="range"] { width: 96px; min-width: 48px; flex: 0 1 96px; }
 .inversion-cycle-matter .inversion-cycle-count { min-width: 2.6em; }
 .inversion-cycle-matter .inversion-cycle-count.is-matter { min-width: 4.2em; }
@@ -1542,6 +1673,15 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-report textarea { width: 100%; resize: vertical; }
 .inversion-report-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; color: var(--text-faint); font-size: var(--font-ui-small); }
 .inversion-report-name { width: 100%; margin-top: 8px; }
+/* My Reports (author, 2026-12-15): Send at the top of the page, in words. */
+/* Send is the page's main action: a full-size filled button (author, 2026-12-18). */
+body.inversion-book-reader .view-actions > .view-action.inversion-send-report {
+  width: auto; height: var(--input-height, 30px); display: inline-flex; align-items: center; gap: 6px; padding: 0 14px; margin-right: 6px;
+  border-radius: var(--radius-s, 4px); background: var(--book-accent); color: var(--book-on-accent);
+  font-size: var(--font-ui-medium, 14px); font-weight: 700; opacity: 1;
+}
+body.inversion-book-reader .view-actions > .view-action.inversion-send-report svg { color: var(--book-on-accent); }
+body.inversion-book-reader .view-actions > .view-action.inversion-send-report:hover { background: var(--book-accent-hover, var(--book-accent)); color: var(--book-on-accent); }
 
 /* ---------- Buttons: the Notebook's look everywhere (author, 2026-12-12) ----------
    A tray in the hover shade with 2px of room; buttons sit flat in it, and the one that is on lifts
@@ -1562,7 +1702,7 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-book-reader .inversion-margin-switch button.inversion-notes-switch {
   display: inline-flex; align-items: center; justify-content: center; height: 30px; min-width: 34px; padding: 0 8px;
   border: 0; border-radius: 6px; box-shadow: none; background: none; opacity: 1;
-  font: 500 12px/1 var(--font-interface); color: var(--book-muted); cursor: pointer; white-space: nowrap;
+  font: 500 var(--iog-label)/1 var(--font-interface); color: var(--book-muted); cursor: pointer; white-space: nowrap;
 }
 .inversion-book-reader button.inversion-panel-kind { flex: 1 1 0; height: 30px; }
 .inversion-book-reader .inversion-look-switch button.inversion-look-choice + button.inversion-look-choice,
@@ -1612,7 +1752,7 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-book-reader button.inversion-theme-item {
   height: auto; min-height: 38px; padding: 8px 13px 8px 16px; border: 0; border-radius: 5px;
   background: color-mix(in srgb, var(--book-ink) 4%, transparent); color: color-mix(in srgb, var(--book-ink) 70%, transparent);
-  font-size: 15px; font-weight: 400;
+  font-size: var(--iog-body); font-weight: 400;
 }
 .inversion-book-reader :is(.inversion-theme-pop.is-list, .inversion-theme-box) button.inversion-theme-item:hover { background: color-mix(in srgb, var(--book-ink) 8%, transparent); color: var(--book-ink); }
 .inversion-book-reader button.inversion-theme-item.is-active { border: 0; background: color-mix(in srgb, var(--book-ink) 8%, transparent); color: var(--book-accent); font-weight: 400; }
@@ -1633,7 +1773,7 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-book-card.is-line.is-reference .inversion-book-kind { color: var(--row-tone, var(--book-accent)); }
 /* Results order: Book order, A–Z, By type. */
 .inversion-results-order { display: flex; gap: 2px; margin: 0 0 8px; padding: 2px; border: 1px solid var(--background-modifier-border); border-radius: 7px; }
-.inversion-book-reader button.inversion-results-order-choice { flex: 1 1 0; height: 26px; padding: 0 6px; border: 0; border-radius: 5px; background: transparent; box-shadow: none; color: var(--book-muted); font: 500 12px/1 var(--font-interface); cursor: pointer; }
+.inversion-book-reader button.inversion-results-order-choice { flex: 1 1 0; height: 26px; padding: 0 6px; border: 0; border-radius: 5px; background: transparent; box-shadow: none; color: var(--book-muted); font: 500 var(--iog-label)/1 var(--font-interface); cursor: pointer; }
 .inversion-book-reader button.inversion-results-order-choice:hover { color: var(--book-accent); }
 .inversion-book-reader button.inversion-results-order-choice.is-active { background: var(--background-modifier-hover); color: var(--book-heading); }
 /* ---------- Theme picker after Dash's (author, 2026-12-12) ----------
@@ -1643,8 +1783,8 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-theme-pop.is-themes .inversion-theme-box { display: flex; flex-direction: column; gap: 4px; min-width: 0; padding: 0; }
 /* Light set apart from Dark by a rule (author, 2026-12-12). */
 .inversion-theme-pop.is-themes .inversion-theme-box + .inversion-theme-box { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--book-border); }
-.inversion-theme-pop.is-themes .inversion-theme-mode { justify-content: flex-start; padding: 8px 10px 5px; color: var(--book-muted); font: 600 11px/1 var(--font-interface); letter-spacing: .08em; text-transform: uppercase; }
-.inversion-book-reader .inversion-theme-pop.is-themes button.inversion-theme-item { justify-content: space-between; gap: 14px; min-height: 34px; padding: 6px 10px 6px 12px; border: 1px solid transparent; border-radius: 6px; background: color-mix(in srgb, var(--book-ink) 5%, transparent); color: var(--book-ink); font-size: 14px; }
+.inversion-theme-pop.is-themes .inversion-theme-mode { justify-content: flex-start; padding: 8px 10px 5px; color: var(--book-muted); font: 600 var(--iog-caption)/1 var(--font-interface); letter-spacing: .08em; text-transform: uppercase; }
+.inversion-book-reader .inversion-theme-pop.is-themes button.inversion-theme-item { justify-content: space-between; gap: 14px; min-height: 34px; padding: 6px 10px 6px 12px; border: 1px solid transparent; border-radius: 6px; background: color-mix(in srgb, var(--book-ink) 5%, transparent); color: var(--book-ink); font-size: var(--iog-small); }
 .inversion-book-reader .inversion-theme-pop.is-themes button.inversion-theme-item:hover { background: color-mix(in srgb, var(--book-ink) 9%, transparent); }
 .inversion-book-reader .inversion-theme-pop.is-themes button.inversion-theme-item.is-active { background: color-mix(in srgb, var(--book-ink) 10%, transparent); border-color: color-mix(in srgb, var(--book-ink) 28%, transparent); box-shadow: none; color: var(--book-heading); }
 .inversion-book-reader .inversion-theme-swatch { display: inline-flex; flex: none; align-items: center; gap: 3px; height: auto; padding: 0; border-radius: 0; background: none; box-shadow: none; }
@@ -1671,18 +1811,18 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-book-reader .inversion-theme-pop button.inversion-size-step:hover { color: var(--book-heading); }
 .inversion-book-reader .inversion-theme-pop button.inversion-size-step:disabled { opacity: .35; cursor: default; }
 .inversion-book-reader .inversion-theme-pop button.inversion-size-step svg { width: 15px; height: 15px; }
-.inversion-book-reader .inversion-theme-pop .inversion-size-current { display: inline-flex; align-items: center; justify-content: center; font: 600 13px/1 var(--font-interface); }
+.inversion-book-reader .inversion-theme-pop .inversion-size-current { display: inline-flex; align-items: center; justify-content: center; font: 600 var(--iog-small)/1 var(--font-interface); }
 .inversion-text-themes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding-left: 12px; border-left: 1px solid var(--book-border); }
 .inversion-theme-pop.is-text .inversion-text-themes .inversion-theme-box + .inversion-theme-box { margin: 0; padding: 0; border: 0; }
 
 /* ---------- Companion: one page of tiles for the pages a reader comes back to (author, 2026-12-12) ---------- */
 .inversion-companion { padding: 0; }
-.inversion-companion-title { font: 600 15px/1 var(--font-interface); color: var(--book-heading); }
+.inversion-companion-title { font: 600 var(--iog-body)/1 var(--font-interface); color: var(--book-heading); }
 .inversion-companion-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 10px; max-width: 46rem; margin: 18px auto; padding: 0 16px; }
 .inversion-book-reader button.inversion-companion-tile {
   display: flex; align-items: center; justify-content: flex-start; gap: 12px; height: auto; min-height: 56px; padding: 14px 16px; border-radius: 8px; cursor: pointer; text-align: left;
   border: 1px solid var(--book-border); background: color-mix(in srgb, var(--book-heading) 5%, var(--book-workspace)); box-shadow: none;
-  color: var(--book-heading); font: 500 15px/1.3 var(--font-interface);
+  color: var(--book-heading); font: 500 var(--iog-body)/1.3 var(--font-interface);
 }
 .inversion-book-reader button.inversion-companion-tile:is(:hover, :focus-visible) { background: color-mix(in srgb, var(--book-heading) 10%, var(--book-workspace)); }
 .inversion-companion-icon { display: flex; color: var(--book-accent); }
@@ -1715,7 +1855,7 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-theme-pop.is-text.is-theme-only { display: block; width: min(30rem, calc(100vw - 16px)); }
 .inversion-theme-pop.is-theme-only .inversion-text-themes { padding-left: 0; border-left: 0; }
 .inversion-theme-pop.is-text.is-theme-only .inversion-theme-mode {
-  height: auto; gap: 6px; padding: 0 4px 2px; text-transform: none; letter-spacing: 0; font: 600 12px/1.2 var(--font-interface); color: var(--book-muted);
+  height: auto; gap: 6px; padding: 0 4px 2px; text-transform: none; letter-spacing: 0; font: 600 var(--iog-label)/1.2 var(--font-interface); color: var(--book-muted);
 }
 .inversion-theme-pop.is-theme-only .inversion-theme-mode-icon { display: inline-flex; }
 .inversion-theme-pop.is-theme-only .inversion-theme-mode-icon svg { width: 13px; height: 13px; }
@@ -1767,7 +1907,6 @@ body.inversion-book-reader { --box-dissolution: var(--box-neutral) !important; }
   border-bottom: 1px solid var(--book-border);
 }
 .inversion-book-reader .inversion-book-results .inversion-book-card.is-symbol.is-line:hover { background: transparent; }
-.inversion-book-reader .inversion-book-results .inversion-book-card.is-symbol.is-line.is-open .inversion-book-symbol-def { margin-top: 8px; }
 /* The symbol keeps the gold; its name is quiet, as a glossary kind is (author, 2026-12-13). */
 .inversion-book-reader .inversion-book-results .inversion-book-card.is-symbol.is-line .inversion-book-symbol-title { font-weight: 400; color: var(--book-muted); }
 /* ---------- end Symbols rows ---------- */
@@ -1782,18 +1921,23 @@ body.inversion-book-reader { --box-dissolution: var(--box-neutral) !important; }
   border-bottom: 1px solid var(--book-border);
 }
 .inversion-book-reader .inversion-book-results .inversion-book-card.is-reference.is-line .inversion-book-kind { color: var(--book-muted); }
-.inversion-book-reader .inversion-book-results .inversion-book-card.is-reference.is-line.is-open .inversion-book-line-box { margin-top: 8px; }
 /* Every name starts at the same edge: the code sits in a column of one width, wide enough for
    THM 12 or Disj (author, 2026-12-13). */
-.inversion-book-reader .inversion-book-card.is-line.is-reference .inversion-book-line-code { flex: 0 0 3.6em; width: 3.6em; min-width: 3.6em; white-space: nowrap; }
+.inversion-book-reader .inversion-book-card.is-line.has-code .inversion-book-line-code { flex: 0 0 var(--code-col, 3.6em); width: var(--code-col, 3.6em); min-width: var(--code-col, 3.6em); white-space: nowrap; }
+.inversion-book-reader .inversion-book-results.is-measuring-codes .inversion-book-card.is-line.has-code .inversion-book-line-code { flex: 0 0 auto; width: auto; min-width: 0; }
 .inversion-book-reader .inversion-book-card.is-line.is-reference .inversion-book-card-head { gap: 10px; }
 /* ---------- end Boxes rows ---------- */
 
 /* The section feed as one list (author, 2026-12-13): no kind headings and no gap between kinds; a
    Glossary term leads with a quiet book; its kind follows the term after an interpunct, grayed. */
-.inversion-book-group.is-section-run + .inversion-book-group.is-section-run { margin-top: 0; }
-/* The first item sits close under the section's line (author, 2026-12-13). */
-.inversion-book-group.inversion-section-panel + .inversion-book-group.is-section-run { margin-top: 6px; }
+/* The section heading and all row types form one list. Rows supply their own padding. */
+.inversion-book-results:has(> .inversion-section-panel) { row-gap: 0; }
+.inversion-book-group + .inversion-book-group.is-section-run { margin-top: 0; }
+/* The first note sits as far under the section heading as the notes sit from each other (author, 2026-12-19). */
+.inversion-book-results > .inversion-section-panel + .is-section-run:has(> .inversion-section-note) { margin-top: 6px; }
+.inversion-book-results > .is-section-run + .is-section-run > .inversion-footnote-row:first-child {
+  padding-top: .75em;
+}
 .inversion-book-reader .inversion-book-card.is-glossary.is-line .inversion-book-kind { display: flex; flex: 0 0 auto; align-self: center; color: var(--book-muted); opacity: 1; }
 .inversion-book-reader .inversion-book-card.is-glossary.is-line .inversion-book-kind .svg-icon { width: 15px; height: 15px; }
 
@@ -1811,8 +1955,8 @@ body.inversion-book-reader { --box-dissolution: var(--box-neutral) !important; }
 .inversion-book-reader button.inversion-notes-section:hover { color: var(--book-accent); }
 /* The section panel's gold links; the reading view's plain links would otherwise win. */
 .inversion-book-reader .inversion-notes-backpage-body .inversion-footnote-text a:is(.internal-link, .external-link, *) { color: var(--book-accent); }
-.inversion-notes-backpage-body .inversion-footnote-row { font-size: 14px; line-height: 1.55; color: var(--book-ink); }
-.inversion-notes-backpage-body .inversion-footnote-row .inversion-footnote-number { font-size: 11px; line-height: 2; }
+.inversion-notes-backpage-body .inversion-footnote-row { font-size: var(--iog-small); line-height: 1.55; color: var(--book-ink); }
+.inversion-notes-backpage-body .inversion-footnote-row .inversion-footnote-number { font-size: var(--iog-caption); line-height: 2; }
 
 /* The margin mode that is on, footnotes or margin notes, shows its glyph in gold (author, 2026-12-13). */
 .inversion-book-reader .inversion-margin-switch button.inversion-notes-switch.is-active,
@@ -1837,21 +1981,37 @@ body.inversion-book-reader { --box-dissolution: var(--box-neutral) !important; }
 .popover.hover-popover:has(.inversion-card-part) .markdown-preview-pusher { display: none; }
 /* Square corners, as the boxes are on the page (author, 2026-12-13). */
 .popover.hover-popover:has(.inversion-card-part),
-.popover.hover-popover:has(.inversion-card-part) :is(.markdown-embed, .markdown-embed-content, .markdown-preview-view, .markdown-preview-sizer, .callout, .callout-title, .callout-content) { border-radius: 0 !important; }
+.popover.hover-popover:has(.inversion-card-part) :is(.markdown-embed, .markdown-embed-content, .markdown-preview-view, .markdown-preview-sizer, .callout-title, .callout-content) { border-radius: 0 !important; }
 .popover.hover-popover:has(.inversion-card-part) .callout {
-  margin: 0; box-shadow: 0 6px 24px rgba(0, 0, 0, .28);
+  margin: 0; box-shadow: var(--book-card-shadow, 0 6px 25px #0003, 0 1px 4px #0002);
+}
+/* Header and footer spacing and the footer font live in the shared box rules at the end of this file. */
+.inversion-book-reader .callout:is(.inversion-book-result, .inversion-floating-result) > .callout-content > p.inversion-card-footer { margin: .35em 0 0; }
+/* Keep ordinary passage links quiet. Result codes retain their own type color. */
+.inversion-book-reader .hover-popover .inversion-card-part .callout-content a.internal-link:not(.inversion-dep-link) {
+  color: var(--book-muted); text-decoration: none;
+}
+.inversion-book-reader :is(.inversion-card-footer, .callout-content) a.inversion-dep-link {
+  color: var(--dep-tone); font-weight: 600; text-decoration: none;
+}
+.inversion-book-reader .hover-popover .inversion-card-part .callout-content a.internal-link:is(:hover, :focus-visible) {
+  text-decoration: underline; text-underline-offset: 2px;
 }
 /* On the page an argument or disjunction is a rule down the left, no box; in a pop-up there is no page
    behind it, so it gets a box of its own like every other (author, 2026-12-13: not see-through). */
 .popover.hover-popover:has(.inversion-card-part) .callout:is([data-callout="argument"], [data-callout="disjunction"]) {
-  background-color: color-mix(in srgb, var(--box-neutral) 6%, var(--book-workspace));
-  border: 1px solid color-mix(in srgb, var(--box-neutral) 40%, var(--book-workspace));
-  border-left: 4px solid var(--box-neutral);
+  --book-box-tone: var(--box-neutral);
+  background-color: color-mix(in srgb, var(--book-box-tone) var(--book-box-fill, 6%), var(--book-workspace));
+  border: 1px solid color-mix(in srgb, var(--book-box-tone) var(--book-box-edge, 40%), var(--book-workspace));
+  border-left: var(--book-box-bar, 4px) solid var(--book-box-tone);
   padding: .9375em 1.25em;
 }
 .inversion-card-sec {
   margin-left: auto; padding-left: 1em; white-space: nowrap; font-family: var(--font-interface); font-size: var(--font-ui-small);
   font-weight: 400; color: var(--book-muted);
+}
+.inversion-book-reader .callout:is(.inversion-book-result, .inversion-floating-result) {
+  padding: .56em 1em .72em;
 }
 
 /* Symbols and Glossary pages (author, 2026-12-13): each entry's headword in the gold, the symbol on
@@ -1878,12 +2038,14 @@ body.inversion-book-reader { --box-dissolution: var(--box-neutral) !important; }
 .inversion-book-reader .inversion-theme-pop.is-themes .inversion-theme-box button.inversion-theme-item.is-preview:hover { background: color-mix(in srgb, var(--tp) 88%, var(--ti)); color: var(--ti); }
 .inversion-book-reader .inversion-theme-pop.is-themes .inversion-theme-box button.inversion-theme-item.is-preview.is-active { border-color: var(--ta); box-shadow: inset 0 0 0 1px var(--ta); color: var(--ti); font-weight: 600; }
 .inversion-book-reader .inversion-theme-item.is-preview .inversion-theme-swatch > span { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ti) 22%, transparent); }
-.inversion-book-reader .inversion-theme-pop.is-themes .inversion-theme-mode { display: flex; align-items: center; gap: 6px; box-sizing: border-box; height: 34px; margin: 0; padding: 0 13px; border: 0; background: none; color: var(--book-muted); font: 600 12px/1 var(--font-interface); letter-spacing: .04em; text-transform: none; }
+.inversion-book-reader .inversion-theme-pop.is-themes .inversion-theme-mode { display: flex; align-items: center; gap: 6px; box-sizing: border-box; height: 34px; margin: 0; padding: 0 13px; border: 0; background: none; color: var(--book-muted); font: 600 var(--iog-label)/1 var(--font-interface); letter-spacing: .04em; text-transform: none; }
 .inversion-book-reader .inversion-theme-pop.is-themes .inversion-theme-mode svg { width: 13px; height: 13px; }
 
 /* One row of five buttons above the Contents (author, 2026-12-14): Home, Notebook, Companion, Text,
    Theme. Equal tiles left to right; Text and Theme appear here only. */
 .inversion-book-reader .inversion-toc-bar { display: flex; align-items: stretch; gap: 4px; margin: 2px 0 10px; padding: 0 2px; }
+/* The quickest ways in, under the buttons, set off from Front Matter (author, 2026-12-19). */
+.inversion-book-reader .inversion-toc-list.inversion-toc-start { margin: 0 0 12px; }
 .inversion-book-reader .inversion-toc-bar .inversion-toc-look,
 .inversion-book-reader .inversion-toc-bar .inversion-toc-look .inversion-look-tray { display: contents; }
 .inversion-book-reader .inversion-toc-bar button.inversion-toc-tool,
@@ -1898,7 +2060,7 @@ body.inversion-book-reader { --box-dissolution: var(--box-neutral) !important; }
 /* Narrower all round (author, 2026-12-14): the picker as wide as its two columns, rows and squares tighter. */
 .inversion-book-reader .inversion-theme-pop.is-text.is-theme-only { width: max-content; max-width: calc(100vw - 16px); }
 .inversion-book-reader .inversion-theme-pop.is-theme-only .inversion-text-themes { gap: 6px; }
-.inversion-book-reader .inversion-theme-pop.is-themes .inversion-theme-box button.inversion-theme-item.is-preview { min-width: 0; gap: 12px; padding: 0 8px 0 10px; font-size: 13px; }
+.inversion-book-reader .inversion-theme-pop.is-themes .inversion-theme-box button.inversion-theme-item.is-preview { min-width: 0; gap: 12px; padding: 0 8px 0 10px; font-size: var(--iog-small); }
 .inversion-book-reader .inversion-theme-item.is-preview .inversion-theme-swatch { gap: 2px; }
 .inversion-book-reader .inversion-theme-item.is-preview .inversion-theme-swatch > span { width: 9px; height: 9px; }
 .inversion-book-reader .inversion-theme-pop.is-themes .inversion-theme-mode { padding: 0 11px; }
@@ -1978,9 +2140,7 @@ body.inversion-book-reader .inversion-book-results .inversion-book-card.is-line:
 body.inversion-book-reader button.inversion-section-panel-title { border-bottom: var(--book-dotted); }
 body.inversion-book-reader .inversion-toc-part { border-bottom: 1px dotted color-mix(in srgb, var(--book-accent) 40%, transparent); }
 /* Opened, the entry's text sits right under its name with no rule between (author, 2026-12-14, a trial). */
-body.inversion-book-reader .inversion-book-card.is-line :is(.inversion-book-line-box, .inversion-book-symbol-def) { border-top: 0; padding-top: 4px; }
 /* Opened, the text a little closer under its name (author, 2026-12-14). */
-body.inversion-book-reader .inversion-book-results .inversion-book-card.is-line.is-open :is(.inversion-book-line-box, .inversion-book-symbol-def) { margin-top: 2px; padding-top: 2px; }
 /* An opened Glossary entry leads with its compressed form in the accent colour (author, 2026-12-14). */
 body.inversion-book-reader .inversion-glossary-lead { display: block; margin: 0 0 6px; color: var(--book-accent); font-weight: 600; }
 
@@ -1992,13 +2152,12 @@ body.inversion-book-reader .inversion-book-card.is-symbol.is-line > .inversion-b
 body.inversion-book-reader .inversion-book-card.is-symbol.is-line > .inversion-book-card-head { gap: 10px; align-items: flex-start; }
 /* Centred on the row as the book icon is: a flex box the row’s height, the glyph in its middle. */
 body.inversion-book-reader .inversion-book-card.is-symbol.is-line .inversion-book-symbol {
-  flex: 0 0 auto; min-width: 15px; height: var(--row-lh); display: flex; align-items: center; justify-content: center; line-height: 1; font-size: 1.1em;
+  flex: 0 0 auto; min-width: 15px; height: var(--row-lh); display: flex; align-items: center; justify-content: center; line-height: 1; font-size: var(--iog-h5);
 }
 /* Opened, the meaning sits as close under its row as a Glossary entry’s does (2px). */
-body.inversion-book-reader .inversion-book-results .inversion-book-card.is-symbol.is-line.is-open .inversion-book-symbol-def { margin-top: 2px; padding-top: 2px; }
 body.inversion-book-reader .inversion-book-card.is-symbol.is-line .inversion-book-symbol-title { line-height: var(--row-lh); }
 body.inversion-book-reader .inversion-book-results .inversion-book-card.is-symbol.is-line { padding: 9px 4px; }
-body.inversion-book-reader .inversion-book-results > .is-section-run:has(> .is-glossary.is-line) + .is-section-run:has(> .is-symbol.is-line) { margin-top: -8px; }
+body.inversion-book-reader .inversion-book-results > .is-section-run > .inversion-book-card.is-line { padding-block: 9px; }
 /* The reading word as a Glossary term (white), the bracketed name as its type (gray). */
 body.inversion-book-reader .inversion-book-results .inversion-book-card.is-symbol.is-line .inversion-book-symbol-title .inversion-book-symbol-word { color: var(--book-heading); font-weight: 600; }
 body.inversion-book-reader .inversion-book-results .inversion-book-card.is-symbol.is-line .inversion-book-symbol-title .inversion-book-symbol-gloss { color: var(--book-muted); font-weight: 400; }
@@ -2026,7 +2185,6 @@ body.inversion-book-reader.inversion-book-reader .inversion-book-querybox > inpu
 body.inversion-book-reader button.inversion-book-id.is-copy { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 20px; min-width: 0; padding: 0; margin-left: 6px; vertical-align: -4px; border: 0; background: none; box-shadow: none; color: var(--book-muted); cursor: pointer; }
 body.inversion-book-reader button.inversion-book-id.is-copy:hover { color: var(--book-accent); background: none; }
 body.inversion-book-reader button.inversion-book-id.is-copy svg { width: 14px; height: 14px; }
-body.inversion-book-reader .inversion-book-line-box button.inversion-book-id.is-note { margin-left: 2px; }
 /* ---------- end Notebook toggles ---------- */
 
 /* Glossary kinds in the side panel lowercase, as quiet as a symbol's bracketed name (author, 2026-12-14). */
@@ -2083,16 +2241,20 @@ body.inversion-book-reader.inversion-book-reader button.inversion-notebook-new.i
 body.inversion-book-reader.inversion-book-reader button.inversion-notebook-new.inversion-notebook-new svg { width: 17px; height: 17px; }
 
 /* An opened result’s actions: a row of their own under the text, at the right (author, 2026-12-14). */
-body.inversion-book-reader .inversion-book-line-actions { display: flex; justify-content: flex-end; gap: 2px; margin-top: 4px; }
-body.inversion-book-reader .inversion-book-line-actions > button.inversion-book-id.is-copy { margin: 0; vertical-align: baseline; width: 26px; height: 24px; border-radius: 5px; }
-body.inversion-book-reader .inversion-book-line-actions > button.inversion-book-id.is-copy:hover { background: var(--book-hover); }
 
 /* A highlight with no note shows its quote in a Notebook square, in the book's italic (author, 2026-12-14). */
 body.inversion-book-reader .inversion-notebook-card-text.is-quote { font-family: var(--book-reading-font, var(--book-font)); font-style: italic; color: var(--book-muted); }
+/* Notebook (author, 2026-12-15): a corner icon says highlight or note; tags sit as chips along the foot; the filter lights while it hides anything. */
+body.inversion-book-reader .inversion-notebook-card-kind { display: inline-flex; vertical-align: -2px; margin-right: 6px; color: var(--book-muted); }
+body.inversion-book-reader .inversion-notebook-card-kind .svg-icon { width: 14px; height: 14px; }
+body.inversion-book-reader button.inversion-notebook-filter.is-filtered { color: var(--book-accent); background: color-mix(in srgb, var(--book-accent) 18%, transparent); }
+body.inversion-book-reader .inversion-notebook-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: auto; }
+body.inversion-book-reader button.inversion-notebook-tag { height: auto; padding: 1px 7px; border-radius: 999px; font-size: var(--iog-caption); color: var(--book-muted); background: color-mix(in srgb, var(--book-accent) 10%, transparent); box-shadow: none; cursor: pointer; }
+body.inversion-book-reader button.inversion-notebook-tag:hover { color: var(--book-accent); background: color-mix(in srgb, var(--book-accent) 20%, transparent); }
 
 
 /* An open note shows its title, inside the card, above the writing (author, 2026-12-14). */
-body.inversion-book-reader .inversion-note-leaf .inline-title { display: block !important; margin: 0 0 8px; font-size: 1.15em; line-height: 1.35; }
+body.inversion-book-reader .inversion-note-leaf .inline-title { display: block !important; margin: 0 0 8px; font-size: var(--iog-h5); line-height: 1.35; }
 
 /* A note card’s corner buttons sit centred on its first line, a little larger (author, 2026-12-14):
    card padding 8px, line 13.5px x 1.55 = 21px, so the line’s middle is 18.5px down; a 22px button
@@ -2105,19 +2267,20 @@ body.inversion-book-reader .inversion-notebook-card > button.inversion-note-corn
 body.inversion-book-reader .inversion-notebook-card > button.inversion-note-corner svg { width: 15px; height: 15px; }
 
 /* Version in the Contents bar: lit in the accent colour when a new edition is out (author, 2026-12-14). */
-body.inversion-book-reader.inversion-book-reader .inversion-toc-bar button.inversion-toc-tool.is-version.is-new { color: var(--book-accent); background: color-mix(in srgb, var(--book-accent) 22%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--book-accent) 70%, transparent); }
-body.inversion-book-reader.inversion-book-reader .inversion-toc-bar button.inversion-toc-tool.is-version.is-new:hover { background: color-mix(in srgb, var(--book-accent) 32%, transparent); }
+/* A new edition: a gold dot on Home until the reader updates (author, 2026-12-15). */
+/* A new edition: a gold dot after the Home link until the reader updates (author, 2026-12-15; text link 2026-12-19). */
+body.inversion-book-reader.inversion-book-reader .inversion-toc-start .inversion-toc-link.has-update::after { content: ""; display: inline-block; width: 7px; height: 7px; margin-left: 6px; vertical-align: middle; border-radius: 50%; background: var(--book-accent); }
 
 /* Home's title, as on the website (author, 2026-12-14): the book's name, large and centred with
    generous space around it; the page name "Home" gives way to it. */
 body.inversion-book-reader .inversion-home-title {
-  font-family: var(--book-reading-font, var(--book-font)); font-size: 2.25em; font-weight: 700; line-height: 1.2;
+  font-family: var(--book-reading-font, var(--book-font)); font-size: var(--iog-title); font-weight: 700; line-height: 1.2;
   text-align: center; color: var(--book-heading); padding: 2.2em 0 1.9em;
 }
 body.inversion-book-reader .markdown-preview-sizer:has(> .inversion-home-title) > .mod-header .inline-title { display: none; }
 
 /* The subtitle under Home's title, as on the website (author, 2026-12-14). */
-body.inversion-book-reader .inversion-home-subtitle { margin-top: 0.55em; font-size: 0.49em; font-weight: 600; line-height: 1.4; color: var(--book-heading); }
+body.inversion-book-reader .inversion-home-subtitle { margin-top: 0.55em; font-size: var(--iog-subtitle); font-weight: 600; line-height: 1.4; color: var(--book-heading); }
 
 /* A result's code copies it (author, 2026-12-14). */
 body.inversion-book-reader .inversion-book-line-code.is-copy-chip { cursor: copy; border-radius: 3px; }
@@ -2136,3 +2299,482 @@ body.inversion-book-reader .inversion-book-results .inversion-book-group.is-sect
 }
 body.inversion-book-reader .inversion-book-results .inversion-book-group.is-sections > button.inversion-book-row:is(:hover, :focus-visible) .inversion-book-row-label { color: var(--book-accent); }
 /* ---------- end Index and Sections rows ---------- */
+
+body.inversion-book-reader {
+  --iog-caption: 11px;
+  --iog-part: 14px;
+  --iog-small: 13px;
+  --iog-label: 12px;
+  --iog-body: 15px;
+  --iog-card-body: max(var(--iog-body), calc(var(--book-text-size, 16px) * .9));
+  --iog-card-label: max(var(--iog-small), calc(var(--book-text-size, 16px) * .78));
+  --iog-relativeSmall: .82em;
+  --iog-relativeBody: .94em;
+  --iog-h5: 1.1em;
+  --iog-h4: 1.2em;
+  --iog-h3: 1.35em;
+  --iog-h2: 1.5em;
+  --iog-h1: 1.9em;
+  --iog-title: 2.25em;
+  --iog-subtitle: .49em;
+  --iog-glyph: 1.25em;
+}
+.inversion-gloss { text-decoration: underline dotted color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: .18em; cursor: help; }
+.inversion-report textarea { width: 100%; }
+
+/* Reading controls share the margin switch's tray and inset selection. */
+.inversion-book-reader .inversion-page-nav .inversion-look-switch { gap: 4px; margin: 0; }
+.inversion-book-reader .inversion-page-nav .inversion-look-tray {
+  box-sizing: border-box; height: 34px; padding: 2px; gap: 2px; background: var(--book-hover);
+}
+.inversion-book-reader .inversion-page-nav .inversion-look-switch button.inversion-look-choice {
+  box-sizing: border-box; min-width: 34px; height: 30px; padding: 0;
+}
+.inversion-book-reader .inversion-page-nav .inversion-look-switch button.inversion-size-step { min-width: 22px; }
+.inversion-book-reader .inversion-page-nav .inversion-look-tray .inversion-size-current {
+  box-sizing: border-box; min-width: 30px; padding: 0 4px; font-variant-numeric: tabular-nums;
+}
+.inversion-book-reader .inversion-page-nav .inversion-look-tray button[aria-expanded="true"] {
+  background: var(--book-workspace); color: var(--book-heading); box-shadow: 0 0 0 1px var(--book-border);
+}
+.inversion-book-reader .inversion-page-nav .inversion-look-tray button:not(.inversion-size-step) svg {
+  display: block; flex: none; width: 16px; height: 16px; color: inherit;
+}
+
+.iog-cited{padding:12px 14px;border-bottom:1px solid var(--book-border,var(--line));font:var(--iog-body)/1.38 var(--book-font)}
+.iog-person{display:block;color:var(--book-heading,var(--heading,var(--ink)));font-size:var(--iog-h4)}
+.iog-caption{margin:12px 0 4px;font:600 var(--iog-small) var(--book-font);font-variant:small-caps;letter-spacing:.07em;color:var(--book-accent,var(--gold))}
+.iog-work{border-top:1px dotted var(--book-border,var(--line));padding:0 0 2px}
+.iog-work summary{cursor:pointer;display:grid;grid-template-columns:10px 1fr auto;align-items:baseline;gap:6px;padding:9px 0;color:var(--book-heading,var(--heading,var(--ink)));list-style:none}
+.iog-work summary:before{content:'›';color:var(--book-accent,var(--gold))}
+.iog-work[open] summary:before{transform:rotate(90deg)}
+.iog-work small,.iog-by{font:var(--iog-small) var(--font-interface);color:var(--book-muted,var(--muted))}
+.iog-by{margin:0 0 6px 16px}
+.iog-cited button.iog-place,.iog-cited a.iog-place{display:block;box-shadow:none;background:transparent;border:0;white-space:normal;text-align:left;height:auto;width:100%;font:var(--iog-body)/1.35 var(--book-font);padding:6px 5px 6px 16px;color:var(--book-ink,var(--ink));cursor:pointer}
+.iog-cited button.iog-place:hover,.iog-cited a.iog-place:hover{color:var(--book-accent,var(--gold));background:var(--book-hover,var(--fill))}
+
+/* Reading surfaces. Keep the dimensions of the margin and appearance controls fixed. */
+body.inversion-book-reader[data-book-theme="procyon-light"] {
+  --book-workspace: #fffcf2; --book-chrome: #f3efe2; --book-surface: #faf6e9; --book-hover: #eae4d3;
+  --book-border: #d9d0b9; --book-ribbon: #eee8d9; --book-ink: #282924; --book-heading: #191e20;
+  --book-muted: #625f54; --book-accent: #805b14; --book-accent-hover: #61400c;
+  --book-selection: #f0dfae; --book-shadow: 0 3px 10px rgba(68, 54, 24, .08);
+  --box-theorem: #805b14; --box-right: #8b422e;
+}
+body.inversion-book-reader[data-book-theme="procyon-light"] { --book-box-fill: 4%; --book-box-bar: 3px; --book-box-radius: 2px; }
+body.inversion-book-reader[data-book-theme="scroll"] .markdown-reading-view :is(.markdown-preview-sizer, .inversion-continuation) {
+  border-inline-color: transparent;
+  background-image:
+    linear-gradient(90deg, rgba(130, 78, 21, .065), transparent 7%, transparent 93%, rgba(130, 78, 21, .065)),
+    radial-gradient(ellipse at 28% 20%, rgba(255, 252, 224, .34), transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.52 .85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath fill='%23865a2e' opacity='.085' filter='url(%23n)' d='M0 0h160v160H0z'/%3E%3C/svg%3E");
+  background-size: 100% 100%, 100% 100%, 160px 160px;
+}
+body.inversion-book-reader[data-book-theme="scroll"] .callout {
+  border: 1px solid transparent; border-radius: 10px;
+  background-color: color-mix(in srgb, var(--book-box-tone) 8%, transparent);
+  box-shadow: inset 3px 0 color-mix(in srgb, var(--book-box-tone) 70%, transparent), var(--book-shadow);
+}
+body.inversion-book-reader[data-book-theme="tabula-rasa"] .markdown-reading-view :is(.markdown-preview-sizer, .inversion-continuation) {
+  border-inline-color: transparent;
+}
+body.inversion-book-reader[data-book-theme="tabula-rasa"] .markdown-reading-view .el-p > p {
+  margin-block-end: 1em;
+}
+/* Tabula Rasa boxes take the standard frame in its grey (author, 2026-12-19: the bare top and bottom rules looked loose). */
+body.inversion-book-reader[data-book-theme="tabula-rasa"] :is(.inversion-look-tray, .inversion-margin-switch, .inversion-panel-kinds) {
+  border-radius: 3px;
+}
+body.inversion-book-reader[data-book-theme="tabula-rasa"] :is(.inversion-look-tray, .inversion-margin-switch, .inversion-panel-kinds) :is(button, .inversion-size-current) {
+  border-radius: 2px;
+}
+
+
+body.inversion-book-reader .inversion-result-action svg { display: block; width: 14px; height: 14px; }
+
+/* Reference windows stay independent of the scrolling book and section list. */
+.inversion-float, .inversion-note-preview {
+  --float-tone: var(--book-muted);
+  position: fixed; z-index: var(--layer-popover, 30);
+  display: flex; flex-direction: column; box-sizing: border-box;
+  width: 520px; max-width: calc(100vw - 12px); max-height: min(78vh, 44rem);
+  --book-box-tone: var(--float-tone);
+  color: var(--book-ink); background-color: color-mix(in srgb, var(--book-box-tone) var(--book-box-fill, 6%), var(--book-workspace));
+  border: 1px solid color-mix(in srgb, var(--book-box-tone) var(--book-box-edge, 40%), var(--book-workspace));
+  border-left: var(--book-box-bar, 4px) solid var(--book-box-tone); border-radius: var(--book-box-radius, 0); box-shadow: var(--book-card-shadow, 0 6px 25px #0003, 0 1px 4px #0002);
+  padding: .6em 1em .72em; font: var(--iog-body)/1.5 var(--book-reading-font, var(--book-font));
+  overflow-wrap: anywhere; user-select: text;
+}
+.inversion-float { z-index: calc(var(--layer-popover, 30) - 2); padding-top: 0; }
+.inversion-float.is-front { z-index: calc(var(--layer-popover, 30) - 1); }
+/* The card's window bar (author, 2026-12-18): its colour, drag anywhere on it, pin and close at the right. */
+.inversion-float-bar {
+  --bar-ink: var(--book-muted);
+  display: flex; align-items: center; gap: 2px;
+  margin: 0 -1em .55em; padding: 3px 5px 3px 1em;
+  background: color-mix(in srgb, var(--float-tone) 22%, var(--book-workspace)); color: var(--bar-ink);
+  border-bottom: 1px solid color-mix(in srgb, var(--float-tone) 40%, var(--book-border));
+}
+body.inversion-book-reader .inversion-float-bar button.is-go {
+  display: inline-flex; align-items: center; gap: .22em; width: auto; padding: 0 6px;
+  font: 600 var(--iog-card-label)/1 var(--font-interface);
+}
+.inversion-float-bar button.is-go span { display: inline-flex; }
+.inversion-float-bar button.is-go svg { width: 1em; height: 1em; }
+.inversion-float-title { gap: .6em; align-items: baseline; }
+.inversion-float-title .inversion-float-code { flex: none; }
+.inversion-float-handle {
+  flex: 1; display: flex; align-items: center; align-self: stretch; min-width: 0; min-height: 25px; gap: .8em;
+  color: var(--book-heading); cursor: grab; user-select: none; touch-action: none;
+  font: 500 var(--iog-relativeSmall)/1.4 var(--font-interface);
+}
+.inversion-float-title {
+  display: flex; padding-bottom: .5em; margin-bottom: .5em;
+  color: var(--book-heading); font: 500 var(--iog-relativeBody)/1.4 var(--font-interface);
+}
+.inversion-float-title .inversion-proof-title { flex: 1; }
+.inversion-float-grip {
+  position: absolute; right: 1px; bottom: 1px; width: 14px; height: 14px; z-index: 2;
+  cursor: nwse-resize; touch-action: none; user-select: none; opacity: .55;
+  background: linear-gradient(135deg, transparent 0 45%, var(--float-tone) 45% 52%, transparent 52% 64%,
+    var(--float-tone) 64% 71%, transparent 71% 83%, var(--float-tone) 83% 90%, transparent 90%);
+}
+.inversion-float-grip:hover, .inversion-float-grip:active { opacity: 1; }
+.inversion-float-scroll { flex: 1 1 auto; min-height: 0; }
+.inversion-float-footer.is-bibliography { gap: 1.1em; }
+.inversion-float-footer.is-bibliography .is-go ~ .is-go { margin-left: 0 !important; }
+body.inversion-book-reader .inversion-float-footer a.is-go {
+  display: inline-flex; flex: none; align-items: center; gap: .22em; margin: .4em 0 0;
+  font: 500 var(--iog-card-label)/1.6 var(--font-interface); color: var(--book-muted); text-decoration: none;
+}
+.inversion-float-footer a.is-go span { display: inline-flex; }
+.inversion-float-footer a.is-go svg { width: 1em; height: 1em; }
+body.inversion-book-reader .inversion-float-footer a.is-go:hover { color: var(--book-heading); text-decoration: underline; }
+.inversion-float-handle:active { cursor: grabbing; }
+.inversion-book-reader .inversion-proof-title {
+  display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 1em;
+  min-width: 0; overflow: hidden; text-align: left;
+}
+.inversion-book-reader .inversion-proof-title > em {
+  position: relative; color: var(--book-muted); font: inherit; font-style: italic;
+}
+/* The separator sits in the gap. On a wrapped line it falls outside the title. */
+.inversion-book-reader .inversion-proof-title > em::before {
+  content: '·'; position: absolute; left: -.64em; font-style: normal;
+}
+/* Every side-panel row names its entry in the same face and size as the result rows and the open
+   card's title: results, glossary terms and symbols alike (author, 2026-12-18). */
+body.inversion-book-reader .inversion-book-results .inversion-book-card.is-line:is(.is-reference, .is-glossary)
+  .inversion-book-card-head :is(.inversion-book-line-code, .inversion-book-result-label),
+body.inversion-book-reader .inversion-book-results .inversion-book-card.is-symbol.is-line .inversion-book-symbol-title {
+  font: 500 var(--iog-small)/var(--row-lh, 20px) var(--font-interface);
+  font-size: var(--iog-card-label);
+}
+.inversion-book-reader .inversion-float {
+  font-size: var(--iog-card-body);
+}
+/* Depends on and Supports at one size on the card (author, 2026-12-19): Depends on had been .82em of the body text. */
+.inversion-book-reader .inversion-float .inversion-deps,
+.inversion-book-reader .inversion-float .inversion-card-footer,
+.inversion-book-reader .inversion-note-preview {
+  font-size: var(--iog-card-label);
+}
+.inversion-float-bar, .inversion-float-title { flex: none; }
+.inversion-float-edge {
+  position: absolute; top: 0; bottom: 0; width: 10px; z-index: 1;
+  cursor: ew-resize; touch-action: none; user-select: none;
+}
+.inversion-float-edge.is-left { left: -6px; }
+.inversion-float-edge.is-right { right: -4px; }
+.inversion-float-edge::after {
+  content: ''; position: absolute; top: 50%; left: 4px; height: 32px; width: 2px;
+  transform: translateY(-50%); border-radius: 2px; background: var(--float-tone); opacity: 0;
+}
+.inversion-float-edge:hover::after, .inversion-float-edge:active::after { opacity: .85; }
+.inversion-float-footer { display: flex; align-items: flex-end; gap: .75em; }
+.inversion-float-footer .inversion-deps { flex: 1; min-width: 0; }
+body.inversion-book-reader .inversion-float-footer button.is-go {
+  display: inline-flex; flex: none; align-items: center; gap: .22em; margin: .4em 0 0 auto;
+  width: auto; height: auto; padding: 0; background: transparent; box-shadow: none; border: none;
+  font: 500 var(--iog-card-label)/1.6 var(--font-interface); color: var(--book-muted); cursor: pointer;
+}
+.inversion-float-footer button.is-go span { display: inline-flex; }
+.inversion-float-footer button.is-go svg { width: 1em; height: 1em; }
+body.inversion-book-reader .inversion-float-footer button.is-go:hover { color: var(--book-heading); text-decoration: underline; }
+.inversion-float-code { white-space: nowrap; color: var(--float-tone); font-weight: 600; }
+body.inversion-book-reader .inversion-float-bar button {
+  display: inline-grid; place-items: center; flex-shrink: 0; width: 25px; height: 25px; padding: 0;
+  border: none; border-radius: 4px; background: transparent; color: var(--bar-ink); box-shadow: none; cursor: pointer;
+}
+.inversion-float-bar button svg { display: block; width: 15px; height: 15px; }
+body.inversion-book-reader .inversion-float-bar button:hover { background: var(--book-hover); color: var(--book-heading); }
+
+.inversion-float :focus-visible { outline: 2px solid var(--book-accent); outline-offset: -2px; }
+.inversion-float-scroll, .inversion-note-preview {
+  overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; min-width: 0;
+}
+.inversion-float-content :is(p, ol, ul), .inversion-note-preview p { margin: 0 0 .55em; text-align: left; text-indent: 0; }
+.inversion-float-content :last-child, .inversion-note-preview p:last-child { margin-bottom: 0; }
+.inversion-float-content :is(.math-block, pre, table) { max-width: 100%; overflow-x: auto; }
+.inversion-float-content :is(.inversion-box-formula, .is-formula-line) { display: block; margin-top: .5em; text-align: center; }
+.inversion-float .inversion-deps { display: grid; gap: 4px; }
+.inversion-float .inversion-deps:empty { display: none; }
+/* Depends on and Supports read alike (author, 2026-12-18): label in the same bold and colour, codes run on
+   after it and wrap to the left edge (no hanging column), and a line between the two parts. */
+.inversion-float .inversion-deps-row { display: block; }
+.inversion-float .inversion-deps-label::after { content: ':'; }
+/* One even gap between codes on both rows; a wrapped line starts at the edge (author, 2026-12-18). */
+.inversion-float :is(.inversion-deps-list, .inversion-card-footer) .inversion-dep-link.has-code { margin-inline: 0 .3em; }
+.inversion-float a.internal-link:not(.inversion-dep-link), .inversion-note-preview a.internal-link { color: var(--book-muted); }
+.inversion-note-preview {
+  display: block; width: min(410px, calc(100vw - 12px)); max-height: 55vh;
+  border-left-width: 1px; background: var(--book-workspace); font-size: var(--iog-small);
+}
+.inversion-note-preview .inversion-float-code {
+  float: left; margin-right: .65em; font: 600 var(--iog-relativeSmall)/1.75 var(--font-interface);
+}
+.inversion-note-preview :is(a, code) { white-space: normal; overflow-wrap: anywhere; }
+
+.inversion-float.is-preview { z-index: var(--layer-popover, 30); }
+.inversion-float-code.is-copy-chip, .inversion-footnote-row[aria-haspopup] { cursor: pointer; }
+.inversion-float .inversion-book-places { margin: 0; }
+.inversion-float .inversion-book-see-also { margin-top: .5em; }
+body.inversion-book-reader ul.inversion-notation {
+  list-style: none; padding-inline-start: 0; margin: .55em 0 0;
+}
+body.inversion-book-reader ul.inversion-notation > li {
+  position: relative; padding-inline-start: 3.35em; margin: .42em 0; text-align: left;
+}
+.inversion-notation > li > .list-bullet, .inversion-notation > li::marker { display: none; content: ''; }
+.inversion-notation-symbol {
+  position: absolute; inset-inline-start: 0; top: 0; white-space: nowrap;
+  color: var(--book-heading); font-variant-numeric: tabular-nums;
+}
+
+/* ---------- One inner rule for every box (author, 2026-12-18) ----------
+   The lines inside a box (under its title, above Depends on and Supports) are drawn here and nowhere
+   else: the box's own colour, faint, in the fine dots the side panel uses. The page box, the hover card
+   and the floating card all take it from --book-box-rule, so a change made here shows in all three.
+   Before this, each drew its own line: 22%, 25% and 30% box colour, and plain grey above the footers. */
+/* 28% matches the weight of the side panel’s dots (grey at 30%); the box colour is brighter than grey (author, 2026-12-18). */
+body.inversion-book-reader { --book-box-rule-strength: 28%; }
+.inversion-book-reader .callout,
+.inversion-float {
+  --book-box-rule: 1px dotted color-mix(in srgb, var(--book-box-tone, var(--book-accent)) var(--book-box-rule-strength, 28%), transparent);
+}
+.inversion-book-reader .callout-title,
+.inversion-book-reader .callout-content > p:first-child:has(> strong:first-child),
+.inversion-book-reader .callout:is(.inversion-book-result, .inversion-floating-result) > .callout-content > p:first-child:has(> strong:first-child),
+.inversion-float .inversion-float-title {
+  border-bottom: var(--book-box-rule);
+}
+.inversion-book-reader .callout:is(.inversion-book-result, .inversion-floating-result) > .callout-content > :not(.inversion-card-footer) + p.inversion-card-footer,
+.inversion-float .inversion-float-content :not(.inversion-card-footer) + .inversion-card-footer,
+.inversion-float .inversion-deps:has(.inversion-deps-row) {
+  border-top: var(--book-box-rule);
+}
+/* One footer for every box (author, 2026-12-18): "Depends on" reads the same in the page box, the
+   hover card and the floating card; the page box is the model. Supports appears only on the floating
+   card, and follows Depends on there. */
+.inversion-book-reader .callout:is(.inversion-book-result, .inversion-floating-result) > .callout-content > p.inversion-card-footer,
+.inversion-float .inversion-card-footer,
+.inversion-float .inversion-deps {
+  font: 400 var(--iog-relativeSmall)/1.5 var(--font-interface); color: var(--book-muted);
+}
+.inversion-book-reader .callout:is(.inversion-book-result, .inversion-floating-result) > .callout-content > p.inversion-card-footer > strong:first-child,
+.inversion-float :is(.inversion-deps-label, .inversion-card-footer > strong:first-child) {
+  font: inherit; color: var(--book-muted); font-weight: var(--bold-weight, 600); margin-right: .3em;
+  letter-spacing: normal; text-transform: none;
+}
+/* One header, one footer gap, one code style (author, 2026-12-18): the page box and the floating card
+   used .6em and .5em under the header, .8em and .7em above the footer, .8em and .6em between code and
+   name. They now share one set; the statement gets a little more room above and below (author, 2026-12-18: it is what the reader came for). The older per-surface borders and label styles were removed in favour
+   of the shared rules above, so these are the only place to change them. */
+.inversion-book-reader .callout:is(.inversion-book-result, .inversion-floating-result) > .callout-content > p:first-child:has(> strong:first-child),
+.inversion-float .inversion-float-title {
+  padding-bottom: .55em; margin-bottom: .75em; column-gap: .8em; gap: .8em;
+}
+.inversion-book-reader .callout:is(.inversion-book-result, .inversion-floating-result) > .callout-content > :not(.inversion-card-footer) + p.inversion-card-footer,
+.inversion-float .inversion-float-content :not(.inversion-card-footer) + .inversion-card-footer,
+.inversion-float .inversion-deps:has(.inversion-deps-row) {
+  padding-top: .6em; margin-top: .95em;
+}
+.inversion-book-reader .callout:is(.inversion-book-result, .inversion-floating-result) > .callout-content > p:first-child > .inversion-preprint-tag,
+.inversion-float .inversion-float-title .inversion-float-code {
+  font-weight: 600; letter-spacing: .02em; white-space: nowrap;
+}
+
+/* A glossary term with a DEF code reads as the definition row it is: code, name, no icon or kind (author, 2026-12-18). */
+.inversion-book-reader .inversion-book-card.is-line.is-glossary.has-code .inversion-book-card-head { gap: 8px; }
+.inversion-book-reader .inversion-book-card.is-line.is-glossary.has-code .inversion-glossary-kind { display: none; }
+
+/* The key to the codes on the side panel's first screen (author, 2026-12-17): code in its box colour,
+   the kind, what it is. One grid, so the codes and the words line up. */
+.inversion-book-key {
+  display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 10px;
+  margin-top: 18px;
+}
+/* Key reads like a contents heading (author, 2026-12-19): gold small caps with its dotted rule, no line above. */
+.inversion-book-key-title {
+  grid-column: 1 / -1; margin: 0 0 6px; padding-bottom: 4px;
+  font-family: var(--book-font); font-size: var(--iog-caption); font-weight: 600; line-height: 1.4; letter-spacing: .08em; font-variant: small-caps;
+  color: var(--book-accent); border-bottom: 1px dotted color-mix(in srgb, var(--book-accent) 40%, transparent);
+}
+.inversion-book-key-row { display: contents; }
+.inversion-book-key-code {
+  padding: 4px 0; font: 600 var(--iog-label)/1.5 var(--font-interface); letter-spacing: .02em; white-space: nowrap;
+  color: var(--row-tone, var(--book-accent));
+}
+.inversion-book-key-text { padding: 4px 0; font: var(--iog-small)/1.45 var(--font-interface); color: var(--book-muted); }
+.inversion-book-key-name { font-weight: 600; color: var(--book-heading); }
+.inversion-book-reader button.inversion-book-key-more {
+  grid-column: 1 / -1; justify-self: start; height: auto; margin-top: 6px; padding: 4px 0;
+  background: none; border: 0; box-shadow: none; cursor: pointer;
+  font: var(--iog-small) var(--font-interface); color: var(--book-accent);
+}
+.inversion-book-reader button.inversion-book-key-more:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 2px; }
+
+/* The text and theme buttons sit in their tray's colour, like the size arrows and the footnote button, with no
+   raised fill (author, 2026-12-19; replaces the 2026-12-17 fill). Hover brightens the glyph; open, the menu lifts it. */
+.inversion-book-reader .inversion-look-tray button.inversion-look-choice:is(.inversion-text-current, .inversion-theme-button):is(:hover, :focus-visible) {
+  color: var(--book-accent);
+}
+
+/* Trial (author, 2026-12-19): the card's code and name sit in its top bar, like a window title, with no rule
+   beneath; same size as before, centred in the bar; a long name wraps inside it. */
+.inversion-float .inversion-float-bar { align-items: center; margin-bottom: .8em; padding-top: 3px; padding-bottom: 3px; }
+.inversion-float .inversion-float-handle { align-items: center; font-size: var(--iog-card-body); }
+.inversion-float .inversion-float-title.is-in-bar {
+  flex: 1; min-width: 0; flex-wrap: wrap; align-items: baseline; row-gap: 0;
+  margin: 0; padding: 4px 0; border-bottom: 0;
+}
+.inversion-float .inversion-float-title.is-in-bar .inversion-float-name { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+/* Keyboard focus on the bar: a line under it, not a box around the title. */
+.inversion-float .inversion-float-handle:focus-visible { outline: none; }
+.inversion-float .inversion-float-bar:has(.inversion-float-handle:focus-visible) { box-shadow: inset 0 -2px 0 var(--book-accent); }
+
+/* The Index's letter rail (author, 2026-12-19): a thin A-Z column down the panel's right edge, the list
+   leaving room for it; a large letter beside the rail while dragging. */
+.inversion-book-reader .inversion-book-search-body.has-letter-rail { padding-right: 38px; }
+.inversion-letter-rail {
+  position: absolute; right: 12px; z-index: 4; width: 20px; display: flex; flex-direction: column; justify-content: space-between;
+  align-items: center; touch-action: none; user-select: none; cursor: pointer;
+}
+.inversion-book-reader button.inversion-letter-rail-key {
+  flex: 1 1 0; min-height: 0; width: 20px; height: auto; padding: 0; border: 0; border-radius: 4px; background: none; box-shadow: none;
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+  font: 600 var(--iog-caption)/1 var(--font-interface); color: var(--book-muted);
+}
+.inversion-book-reader button.inversion-letter-rail-key:hover { color: var(--book-accent); background: none; }
+.inversion-book-reader button.inversion-letter-rail-key.is-empty { opacity: .3; }
+.inversion-letter-bubble {
+  position: absolute; right: 30px; width: 44px; height: 44px; margin-top: -22px; border-radius: 10px;
+  display: none; align-items: center; justify-content: center; pointer-events: none;
+  background: var(--book-surface); color: var(--book-accent); box-shadow: 0 0 0 1px var(--book-border), var(--book-shadow);
+  font: 600 var(--iog-h3)/1 var(--font-interface);
+}
+.inversion-letter-bubble.is-on { display: flex; }
+.inversion-letter-bubble.is-empty { color: var(--book-muted); }
+
+/* Folding groups in the contents (author, 2026-12-19, matching the website): Appendices, Back Matter,
+   Resources, Drafts and Website open and close from their heading. */
+.inversion-toc-part.is-fold { display: flex; align-items: center; gap: 4px; cursor: pointer; user-select: none; }
+.inversion-toc-part.is-fold:hover { filter: brightness(1.2); }
+.inversion-fold-icon { display: inline-flex; width: 12px; height: 12px; margin-left: -2px; opacity: .8; }
+.inversion-fold-icon svg { width: 12px; height: 12px; transition: transform .12s; }
+.inversion-toc-part.is-fold.is-open .inversion-fold-icon svg { transform: rotate(90deg); }
+.inversion-toc-list.is-folded { display: none; }
+
+/* The contents in the interface face, like the side panel's rows (author, 2026-12-19, matching the
+   website): both panels read as navigation and the serif belongs to the book. Chapters medium. */
+body.inversion-book-reader .inversion-book-reader a.inversion-toc-link,
+.inversion-book-reader a.inversion-toc-link { font-family: var(--font-interface); font-size: var(--iog-small); line-height: 1.45; }
+.inversion-book-reader .inversion-toc-item.depth-0 > .inversion-toc-row .inversion-toc-link { font-weight: 500; }
+.inversion-book-reader .inversion-toc-home .inversion-toc-link { font-weight: 500; }
+
+
+/* ---------- Era themes and finishes (author, 2026-12-19, trials to look at) ----------
+   A theme can change its finish as well as its colours. Bare: Abyss and Tabula Rasa lose their
+   outlines and dotted rules; the column's edge shows only under the pointer. Raised: Stoa
+   sets the column in its dark frame like a sheet, with a soft shadow in place of lines. */
+
+/* Stoa's reading column: the original's cool pale page and slate ink, inside the dark frame (author,
+   2026-12-20). tools/build-web-themes.mjs reads this block for the website's column too. */
+body.inversion-book-reader[data-book-theme="stoa-light"] .markdown-reading-view :is(.markdown-preview-sizer, .inversion-continuation) {
+  --book-workspace: #f6f8f8; --book-surface: #f0f3f4; --book-hover: #e1e7e9;
+  --book-border: #cfd6d8; --book-ink: #2e373d; --book-heading: #27313a;
+  --book-muted: #69767e; --book-accent: #5d6e7d; --book-accent-hover: #4a5966; --book-on-accent: #ffffff;
+  --book-accent-2: #8d5d3d; --book-accent-3: #39678d; --book-selection: #dbe4ea;
+  --box-neutral: #485660; --box-theorem: #65491e; --box-right: #733f2b; --box-dissolution: #6a3744;
+  --box-lemma: #493362; --box-proposition: #2e5171; --box-corollary: #1d545b; --box-identification: #334c3c;
+  background-color: var(--book-workspace); color: var(--book-ink);
+  --background-primary: var(--book-workspace); --background-primary-alt: var(--book-surface); --background-secondary: var(--book-chrome); --background-secondary-alt: var(--book-ribbon); --background-modifier-border: var(--book-border); --background-modifier-border-hover: var(--book-border); --background-modifier-border-focus: var(--book-accent); --background-modifier-hover: var(--book-hover); --background-modifier-active-hover: var(--book-hover); --background-modifier-form-field: var(--book-surface); --text-normal: var(--book-ink); --text-muted: var(--book-muted); --text-faint: color-mix(in srgb, var(--book-muted) 70%, var(--book-workspace)); --text-accent: var(--book-accent); --text-accent-hover: var(--book-accent-hover); --text-on-accent: var(--book-on-accent); --text-selection: var(--book-selection); --interactive-accent: var(--book-accent); --interactive-accent-hover: var(--book-accent-hover); --link-color: var(--book-accent); --link-color-hover: var(--book-accent-hover); --link-external-color: var(--book-accent); --titlebar-background: var(--book-chrome); --titlebar-background-focused: var(--book-chrome); --tab-container-background: var(--book-chrome); --tab-background-active: var(--book-chrome); --tab-text-color-focused-active-current: var(--book-accent); --ribbon-background: var(--book-ribbon); --ribbon-background-collapsed: var(--book-ribbon); --status-bar-background: var(--book-chrome); --divider-color: var(--book-border); --icon-color-active: var(--book-accent); --icon-color-focused: var(--book-accent); --inline-title-color: var(--book-heading); --h1-color: var(--book-heading); --h2-color: var(--book-heading); --h3-color: var(--book-heading); --h4-color: var(--book-heading); --blockquote-border-color: var(--book-accent-2); --hr-color: var(--book-border); --box-principle: color-mix(in oklch, var(--box-identification) 55%, var(--box-corollary)); --box-dissolution: var(--box-neutral) !important; --book-dotted: 1px dotted color-mix(in srgb, var(--book-muted) 30%, transparent); --iog-card-body: max(var(--iog-body), calc(var(--book-text-size, 16px) * .9)); --iog-card-label: max(var(--iog-small), calc(var(--book-text-size, 16px) * .78));
+}
+
+/* Bare: no outlines, no dotted rules. */
+body.inversion-book-reader:is([data-book-theme="abyss"], [data-book-theme="tabula-rasa"]) {
+  --book-dotted: 0 none transparent; --divider-color: transparent;
+}
+body.inversion-book-reader:is([data-book-theme="abyss"], [data-book-theme="tabula-rasa"]) :is(.inversion-toc-part, .inversion-section-panel-title, .markdown-reading-view h2, .iog-work, .inversion-key-title) { border-color: transparent !important; }
+body.inversion-book-reader:is([data-book-theme="abyss"], [data-book-theme="tabula-rasa"]) .markdown-reading-view :is(.markdown-preview-sizer, .inversion-continuation) { border-inline-color: transparent; transition: border-color .15s; }
+body.inversion-book-reader:is([data-book-theme="abyss"], [data-book-theme="tabula-rasa"]) .markdown-reading-view:is(:hover, .is-resizing) :is(.markdown-preview-sizer, .inversion-continuation) { border-inline-color: color-mix(in srgb, var(--book-ink) 10%, transparent); }
+body.inversion-book-reader:is([data-book-theme="abyss"], [data-book-theme="tabula-rasa"]) .workspace-split.mod-left-split, 
+body.inversion-book-reader:is([data-book-theme="abyss"], [data-book-theme="tabula-rasa"]) .workspace-split.mod-right-split { border: 0 !important; }
+
+/* Raised: the column a sheet on the room, shadow for lines. */
+body.inversion-book-reader[data-book-theme="stoa-light"] .markdown-reading-view { background: #f6f8f8; } /* one pale field between the charcoal panels (author, 2026-12-20) */
+body.inversion-book-reader[data-book-theme="stoa-light"] .markdown-reading-view :is(.markdown-preview-sizer, .inversion-continuation) { border-inline-color: transparent; }
+body.inversion-book-reader[data-book-theme="stoa-light"] .markdown-reading-view :is(.markdown-preview-sizer, .inversion-continuation) { box-shadow: none; } /* no shadow (author, 2026-12-20) */
+body.inversion-book-reader[data-book-theme="stoa-light"] .callout { border-radius: 6px; box-shadow: var(--book-shadow); }
+
+/* Bare boxes keep their bar and wash, no outline (author, 2026-12-19). */
+body.inversion-book-reader:is([data-book-theme="abyss"], [data-book-theme="tabula-rasa"]) { --book-box-edge: 0%; }
+body.inversion-book-reader:is([data-book-theme="abyss"], [data-book-theme="tabula-rasa"]) .callout-title { border-bottom-color: transparent !important; }
+
+/* The contents panel's two tabs, Home and Contents (author, 2026-12-19), in the list buttons' look. */
+.inversion-book-reader .inversion-toc-tabs { margin: 8px 8px 4px; align-self: flex-start; width: max-content; }
+.inversion-book-reader button.inversion-panel-kind.inversion-toc-tab { flex: 0 0 auto; width: 34px; }
+.inversion-toc-pane.is-hidden { display: none; }
+
+/* The Home tab as the website sets it (author, 2026-12-20): gold italic headings without the dotted
+   rule, and each entry a full-width button with its icon. */
+body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-part {
+  font-family: "Source Serif 4", Georgia, serif; font-style: italic; font-weight: 600; font-size: var(--iog-h5); line-height: 1.3; font-variant: normal; letter-spacing: 0; text-transform: none;
+  color: var(--book-accent); border-bottom: 0; margin: 20px 0 8px; padding: 0;
+}
+body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-part:first-child { margin-top: 4px; }
+body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-list { display: flex; flex-direction: column; gap: 6px; margin: 0; }
+/* The Notebook button under the title, on both tabs, outside the scrolling list (author, 2026-12-20). */
+body.inversion-book-reader .inversion-toc-pane.inversion-toc-pinned { flex: none; padding: 12px 12px 0; }
+body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-toggle { display: none; }
+body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-row { padding: 0; background: none; }
+body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-link {
+  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 40px; box-sizing: border-box; padding: 9px 13px;
+  border-radius: 6px; background: var(--background-modifier-hover); color: var(--text-normal);
+  font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: var(--iog-body); line-height: 1.3; text-decoration: none;
+}
+body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-link:hover { background: var(--background-modifier-active-hover, var(--background-modifier-hover)); filter: brightness(1.15); }
+body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-row.is-active .inversion-toc-link { color: var(--book-accent); }
+.inversion-home-ico { display: inline-flex; flex: none; color: var(--text-muted); }
+.inversion-home-ico svg { width: 16px; height: 16px; }
+.inversion-contact-email { display: flex; align-items: center; gap: 8px; padding: 7px 8px 7px 11px; border-radius: 6px; background: var(--background-modifier-hover); font-weight: 600; }
+.inversion-contact-email a { flex: 1; text-decoration: none; overflow-wrap: anywhere; }
+
+/* The title band: the house and book pair, then the book's name, in one row (author, 2026-12-20). */
+.inversion-book-reader .inversion-book-band.inversion-book-titleband { flex-direction: row; align-items: center; justify-content: flex-start; gap: 10px; }
+body.inversion-book-reader .inversion-book-band.inversion-book-titleband .inversion-toc-tabs { margin: 0 !important; align-self: center !important; flex: none; cursor: default; }
+.inversion-book-reader .inversion-book-titleband .inversion-book-band-title { min-width: 0; }
+
+/* The card's source button: an arrow alone, as the close button beside it (author, 2026-12-20). */
+body.inversion-book-reader .inversion-float-bar button.inversion-float-source { width: 25px; padding: 0; }
+
+/* Back Matter folds: its heading is the switch, a chevron at its end (author, 2026-12-20). */
+body.inversion-book-reader .inversion-toc-part.is-fold { display: flex; align-items: center; gap: .4em; cursor: pointer; user-select: none; }
+body.inversion-book-reader .inversion-toc-fold-icon { display: inline-flex; opacity: .7; transition: transform .15s; }
+body.inversion-book-reader .inversion-toc-fold-icon svg { width: 11px; height: 11px; }
+body.inversion-book-reader .inversion-toc-part.is-fold[aria-expanded="true"] .inversion-toc-fold-icon { transform: rotate(90deg); }
+body.inversion-book-reader .inversion-toc-part.is-fold:hover .inversion-toc-fold-icon { opacity: 1; }
+body.inversion-book-reader .inversion-toc-list.is-hidden { display: none; }
+
+/* The book's group headings in the contents: 14px, as the website's (author, 2026-12-20). */
+body.inversion-book-reader .inversion-toc-pane.is-book .inversion-toc-part { font-size: var(--iog-part); }

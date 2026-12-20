@@ -5,6 +5,6 @@
 >
 > The theorem is conditional on distributed content, coordinated dependence, and reliable object-directed correction. Important realizations of those conditions appear elsewhere ([[5.6 Reasoning|§5.6]], [[5.12 Language|§5.12]]), but they are not premises available here. The result establishes system-level epistemic capacity under the stated conditions, not literal mutual awareness, benevolence, non-summative normativity, or a guarantee that historically convergent communities track truth.
 >
-> **Depends on:** the invariance of possibility ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]) and [[Reference/Results/Nature is necessary|THM 19]], which together fix the one objective modal structure the network’s correction answers to
+> **Depends on:** [[Reference/Results/Possibility and impossibility never vary|THM 2]] and [[Reference/Results/Nature is necessary|THM 19]], which together fix the one objective modal structure the network’s correction answers to
 
 Stated at [§5.4 — 5.4 Knowledge](../../5.%20Expanding%20the%20Field/5.4%20Knowledge.md).

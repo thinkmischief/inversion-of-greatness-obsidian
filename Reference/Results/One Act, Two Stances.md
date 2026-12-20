@@ -8,4 +8,4 @@
 >
 > The doctrine wants pure-act unity *and* moral differentiation *and* impeccability simultaneously, and these are three commitments joined only by the term *one act*.
 
-Stated at [§11.9.1 — 11.9.1 Benevolence](../../11.%20Reclaiming%20Greatness/11.9.1%20Benevolence.md).
+Stated at [§11.9.1 — 11.9.1 Benevolence](../../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.1%20Benevolence).

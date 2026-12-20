@@ -5,4 +5,4 @@
 >
 > **Depends on:** [[Reference/Definitions/Change|DEF 7]]
 
-Stated at [§3.1.2 — It Was Capacity All Along](../../3.%20Convergence/3.1%20Necessary%20Possibility%20of%20Change%20-%20Stress-Tested.md#3.1.2%20It%20Was%20Capacity%20All%20Along).
+Stated at [§3.1.2 — It Was Capacity All Along](../../3.%20Convergence/3.1%20Change%20Is%20Necessarily%20Possible%20-%20From%20Every%20Angle.md#3.1.2%20It%20Was%20Capacity%20All%20Along).

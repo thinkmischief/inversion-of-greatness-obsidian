@@ -5,4 +5,4 @@
 >
 > **Dependency routes:** concrete actualization: [[Reference/Results/Concrete work incurs the conditions|THM 5]]; concrete bearer: [[Reference/Results/To exist is to occupy time, space, and substance|THM 22]]
 
-Stated at [§11.7.2 — 11.7.2 Causality](../../11.%20Reclaiming%20Greatness/11.7.2%20Causality.md).
+Stated at [§11.7.2 — 11.7.2 Causality](../../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.2%20Causality).

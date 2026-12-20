@@ -7,4 +7,4 @@
 >
 > **Depends on:** [[Reference/Results/The Irrevocable Loss Problem|DSJ 117]]; the doctrine’s own promise of resurrection. Compare [[Reference/Definitions/Mortality|IDN 9]], which the proposition doesn’t rely on.
 
-Stated at [§12.6.2 — 12.6.2 The Greatest Sacrifice](../../12.%20Exodus/12.6.2%20The%20Greatest%20Sacrifice.md).
+Stated at [§12.6.2 — 12.6.2 The Greatest Sacrifice](../../12.%20Exodus/12.6%20The%20Passover%20of%20Christ.md#12.6.2%20The%20Greatest%20Sacrifice).

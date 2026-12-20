@@ -8,3 +8,7 @@
 > **Depends on:** [[Reference/Definitions/Drive|IDN 2]]
 
 Stated at [§5.8 — 5.8 Sexuality](../../5.%20Expanding%20the%20Field/5.8%20Sexuality.md).
+
+## Glossary
+
+*Identification.* One differentiation of drive’s attraction-pole. In lineages whose biological makeup includes sexual reproduction, the possibility of coupling across distinct organisms shapes this embodied and self-modeled register. At sufficient depth it is registered from inside as attraction, desire, orientation, embodied coupling, and sexual identity, including configurations in which sexual attraction is minimal, absent, or conditional. No reproductive aim is imposed on any individual subject or expression. Established in [[5.8 Sexuality|§5.8]].

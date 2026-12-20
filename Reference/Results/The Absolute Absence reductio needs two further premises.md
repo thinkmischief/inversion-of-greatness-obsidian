@@ -1,9 +1,9 @@
 > [!diagnostic]
 > **The Absolute Absence reductio needs two further premises** · *Conditional Diagnostic*
 >
-> Possible change and the three conditions are one fact, but that result takes ¬◇C only to the failure of at least one of T, S, and Φ as the proof specifies them. At a world with no operative change-realizer, the next step is beyond the theorem that the three conditions cannot come apart: its domain is the jointly operative roles within such a realizer, not the modal structure as a whole.
+> Possible change and the three conditions are one fact, but that result tells us only that if change is impossible (¬◇C), at least one of the three conditions must fail. We haven’t shown that all three fail together: time, space, and substance (T, S, and Φ) as the proof specifies them. At a world with no operative change-realizer, the next step is beyond the theorem that the three conditions cannot come apart: its domain is the jointly operative roles within such a realizer, not the modal structure as a whole.
 >
-> The route reaches ∅ only if a separate **Structural Co-Failure** premise is added, together with the no-free-standing-residue thesis. Neither premise is established here. The attempted reductio therefore does not confirm □◇C.
+> To reach Absolute Absence (∅), the failure of any one condition would have to take the other two with it across the whole modal structure (**Structural Co-Failure**). And nothing else, even an abstract structure, could stand on its own once all three were gone (the no-free-standing-residue thesis). Neither premise is established here. The attempted reductio therefore does not confirm the necessary possibility of change (□◇C).
 >
 > **Diagnoses:** the missing structure-wide bridge
 >

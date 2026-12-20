@@ -14,24 +14,24 @@ Every chapter and section in reading order, with each section’s opening line. 
 
 - **1. Groundwork** (`1. Groundwork/1. Groundwork.md`): Before getting into the argument itself, we need to establish the ground it rests on.
 - **1.1 Reality** (`1. Groundwork/1.1 Reality.md`): What is real anyway?
-- **1.2 Modal Status** (`1. Groundwork/1.2 Modal Status.md`): Modality runs through our everyday language: Could you go to the store for me?
+- **1.2 Modal Status** (`1. Groundwork/1.2 Modal Status.md`): Modality runs through our everyday language: Can you go to the store in a bit?
 - **1.3 Change** (`1. Groundwork/1.3 Change.md`): Change is pretty ordinary, honestly.
 - **1.4 Three Conditions** (`1. Groundwork/1.4 Three Conditions.md`): What does it take to change anyone’s mind?
-- **1.5 Being** (`1. Groundwork/1.5 Being.md`): What does it mean for anything to be?
+- **1.5 Being** (`1. Groundwork/1.5 Being.md`): A cat could be anywhere in the house.
 
 ## 2. The Argument
 
 - **2. The Argument** (`2. The Argument/2. The Argument.md`): Change needs time, space, and substance, all three, and they hold throughout Reality.
 - **2.1 The S5 Bottleneck** (`2. The Argument/2.1 The S5 Bottleneck.md`): Do possibilities come and go?
 - **2.2 Cartesian Certainty** (`2. The Argument/2.2 Cartesian Certainty.md`): Whatever is possible, its possibility is necessary (§2.1.5).
-- **2.3 Necessary Possibility of Change** (`2. The Argument/2.3 Necessary Possibility of Change.md`): Getting wet proves it can rain (§1.3).
+- **2.3 Necessary Possibility of Change** (`2. The Argument/2.3 Necessary Possibility of Change.md`): The doubting in §2.2 is itself a change.
 - **2.4 What Change Needs** (`2. The Argument/2.4 What Change Needs.md`): Change is possible, and necessarily so.
-- **2.5 Triconditional Necessity** (`2. The Argument/2.5 Triconditional Necessity.md`): A cake has to rise, and rising takes heat.
+- **2.5 Triconditional Necessity** (`2. The Argument/2.5 Triconditional Necessity.md`): Time, space, and substance are necessary for change.
 - **2.6 Three Conditions, One Change** (`2. The Argument/2.6 Three Conditions, One Change.md`): Time, space, and substance are each necessary.
 - **2.7 Nothing to Consider** (`2. The Argument/2.7 Nothing to Consider.md`): Could there have been nothing at all?
-- **2.8 Reality–Nature Identity** (`2. The Argument/2.8 Reality–Nature Identity.md`): Count everyone in a room, then count them again.
+- **2.8 Reality–Nature Identity** (`2. The Argument/2.8 Reality–Nature Identity.md`): Time, space, and substance together constitute Reality’s modal structure of necessity.
 - **2.9 Together** (`2. The Argument/2.9 Together.md`): Reality and Nature are one (§2.8).
-- **2.10 Neighbors** (`2. The Argument/2.10 Neighbors.md`): Other arguments stand near the argument that Nature is necessary.
+- **2.10 Neighbors** (`2. The Argument/2.10 Neighbors.md`): Several thinkers have come near the conclusion that Nature is necessary.
 - **2.11 Three Logical Strata** (`2. The Argument/2.11 Three Logical Strata.md`): What happened first?
 
 ## 3. Convergence
@@ -42,8 +42,8 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **3.3 Time, Space, and Substance - No Structureless Way Out** (`3. Convergence/3.3 Time, Space, and Substance - No Structureless Way Out.md`): Building up from facts is one way to test order, difference, and bearing (§3.2).
 - **3.4 Reality Is Nature - Nothing Left Over** (`3. Convergence/3.4 Reality Is Nature - Nothing Left Over.md`): Could anything real lie outside Nature?
 - **3.5 What Math and Physics Confirm** (`3. Convergence/3.5 What Math and Physics Confirm.md`): What can mathematics and physics confirm?
-- **3.6 What the Convergence Shows** (`3. Convergence/3.6 What the Convergence Shows.md`): Some parts of the argument now have more than one route behind them.
-- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): The capacity for change belongs to Nature itself, and Reality has it necessarily.
+- **3.6 What the Convergence Shows** (`3. Convergence/3.6 What the Convergence Shows.md`): Some parts of the argument have more than one route behind them.
+- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): For centuries, necessity hung from the top of the Great Chain of Being: God first, then angels, then people, then animals, plants, and stones, each link held up by the one above <sup>45</sup>.
 
 ## 4. Nature Alone
 
@@ -63,16 +63,16 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **5. Expanding the Field** (`5. Expanding the Field/5. Expanding the Field.md`): Everything a person does, a living body does.
 - **5.1 Consciousness** (`5. Expanding the Field/5.1 Consciousness.md`): Are you awake right now?
 - **5.2 Drive** (`5. Expanding the Field/5.2 Drive.md`): Skip lunch, and by three o’clock the vending machine starts looking like a good idea all on its own.
-- **5.3 Feeling** (`5. Expanding the Field/5.3 Feeling.md`): Fear can make a sound feel threatening before there is time to decide what made it.
+- **5.3 Feeling** (`5. Expanding the Field/5.3 Feeling.md`): Who decides to be afraid of a noise in the bush?
 - **5.4 Knowledge** (`5. Expanding the Field/5.4 Knowledge.md`): After years of walking a neighborhood, someone can find the way home in the dark, and can say which streets flood when it rains.
 - **5.5 Imagination** (`5. Expanding the Field/5.5 Imagination.md`): Put a few people in a dark room with an elephant.
 - **5.6 Reasoning** (`5. Expanding the Field/5.6 Reasoning.md`): Every math teacher says it: “Show your work.” A right answer with no work might be a lucky guess.
 - **5.7 Identity** (`5. Expanding the Field/5.7 Identity.md`): A child tells her father about the frog she saw at the park the day before.
 - **5.8 Sexuality** (`5. Expanding the Field/5.8 Sexuality.md`): Across a crowded room, one person catches someone’s eye and the rest don’t.
-- **5.9 Mortality** (`5. Expanding the Field/5.9 Mortality.md`): Every living thing we know of eventually dies.
-- **5.10 Meaning** (`5. Expanding the Field/5.10 Meaning.md`): Ask anyone what they’d grab from a burning house.
+- **5.9 Mortality** (`5. Expanding the Field/5.9 Mortality.md`): Children learn early that everyone dies.
+- **5.10 Meaning** (`5. Expanding the Field/5.10 Meaning.md`): Meaning is the sense that what a person is doing matters and points somewhere: that some things are worth pursuing, some worth protecting, and some worth avoiding.
 - **5.11 Will** (`5. Expanding the Field/5.11 Will.md`): Hand someone a menu in a language they can’t read.
-- **5.12 Language** (`5. Expanding the Field/5.12 Language.md`): Distress vocalizations are older than words.
+- **5.12 Language** (`5. Expanding the Field/5.12 Language.md`): What does a rabbit’s scream tell the rest of the field?
 - **5.13 Technology** (`5. Expanding the Field/5.13 Technology.md`): A crow drops a walnut on the road and lets the traffic crack it.
 - **5.14 Morality** (`5. Expanding the Field/5.14 Morality.md`): Someone in line drops a twenty without noticing.
 - **5.15 Art** (`5. Expanding the Field/5.15 Art.md`): A song comes on in the grocery store, and someone stops in the cereal aisle.
@@ -89,7 +89,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **6.4 Information** (`6. Maximum Possibility/6.4 Information.md`): A parent searches online to learn whether a vaccine is safe for a child.
 - **6.5 Economy** (`6. Maximum Possibility/6.5 Economy.md`): A company pays its full-time workers less than they need to live on, and the public makes up the difference through food and medical assistance.
 - **6.6 Environment** (`6. Maximum Possibility/6.6 Environment.md`): A neighborhood sits beside a refinery.
-- **6.7 Agriculture** (`6. Maximum Possibility/6.7 Agriculture.md`): Many of the animals raised for food can feel and suffer, and a community’s decisions about how they are raised and killed reach creatures that have no part in making them.
+- **6.7 Agriculture** (`6. Maximum Possibility/6.7 Agriculture.md`): A sow in a gestation crate can’t turn around for most of her pregnancy.
 - **6.8 Housing** (`6. Maximum Possibility/6.8 Housing.md`): A stable home gives a person somewhere to sleep, keep their belongings, and plan for the week ahead.
 - **6.9 Education** (`6. Maximum Possibility/6.9 Education.md`): A student can pass every test and still leave school unable to read a lease, work out what a loan will cost, or tell a sound claim from a sales pitch.
 - **6.10 Healthcare** (`6. Maximum Possibility/6.10 Healthcare.md`): A working person breaks an arm and skips the emergency room because they can’t afford the deductible.
@@ -126,7 +126,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **9.6 Whiteheadian Process Metaphysics** (`9. Physics and Mind/9.6 Whiteheadian Process Metaphysics.md`): Heraclitus held that nothing ever is, that everything becomes.
 - **9.7 Non-Locality, Branching, and the Particle Concept** (`9. Physics and Mind/9.7 Non-Locality, Branching, and the Particle Concept.md`): In 1964, John Bell wrote down an inequality any local hidden-variables theory of quantum mechanics (one on which unobserved local properties settle the measurement outcomes) must satisfy.
 - **9.8 The Unreasonable Effectiveness of Mathematics** (`9. Physics and Mind/9.8 The Unreasonable Effectiveness of Mathematics.md`): Riemann’s 1854 habilitation lecture generalized geometry beyond Euclidean space and introduced the concepts later developed into Riemannian curvature.
-- **9.9 Mathematical Universe Hypothesis** (`9. Physics and Mind/9.9 Mathematical Universe Hypothesis.md`): Tegmark <sup>97,98</sup> proposes that physical reality is a mathematical structure.
+- **9.9 Mathematical Universe Hypothesis** (`9. Physics and Mind/9.9 Mathematical Universe Hypothesis.md`): Tegmark <sup>98,99</sup> proposes that physical reality is a mathematical structure.
 - **9.10 Structural Realism** (`9. Physics and Mind/9.10 Structural Realism.md`): Worrall proposed that the structural relations encoded in science’s mathematics, not the entities science postulates, survive across theory change in physics.
 - **9.11 What the Rivals Carried** (`9. Physics and Mind/9.11 What the Rivals Carried.md`): The rivals don’t fall under a single verdict.
 
@@ -147,7 +147,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **10.1.11 The Design Argument** (`10. Rival Ultimates/10.1.11 The Design Argument.md`): Living systems contain parts that work together.
 - **10.1.12 The Moral Argument** (`10. Rival Ultimates/10.1.12 The Moral Argument.md`): Hurting a child for fun is wrong, and it would stay wrong if everyone voted otherwise.
 - **10.1.13 Non-Skepticism and Moral Knowledge** (`10. Rival Ultimates/10.1.13 Non-Skepticism and Moral Knowledge.md`): Two epistemic arguments meet here.
-- **10.1.14 Pascal’s Wager** (`10. Rival Ultimates/10.1.14 Pascal’s Wager.md`): A smoke alarm costs a few dollars, and nobody buys one because they expect a fire.
+- **10.1.14 Pascal’s Wager** (`10. Rival Ultimates/10.1.14 Pascal’s Wager.md`): Pascal’s Pensées <sup>177</sup> advances a prudential (self-interested) argument for theistic belief that has shaped the apologetic literature for three and a half centuries.
 - **10.1.15 The Argument from Beauty** (`10. Rival Ultimates/10.1.15 The Argument from Beauty.md`): Why should the world be beautiful, and beautiful nearly everywhere rather than in isolated places?
 - **10.1.16 Religious Experience and Miracles** (`10. Rival Ultimates/10.1.16 Religious Experience and Miracles.md`): What if God is met, not inferred?
 - **10.2 Doctrines of the Divine Nature** (`10. Rival Ultimates/10.2 Doctrines of the Divine Nature.md`): Ask what God is made of, and the classical answer is that God isn’t made of anything.
@@ -156,7 +156,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **10.2.3 The Changeless Ground** (`10. Rival Ultimates/10.2.3 The Changeless Ground.md`): Could a changeless being ground the conditions that make change possible?
 - **10.3 Non-Classical Ultimates** (`10. Rival Ultimates/10.3 Non-Classical Ultimates.md`): Spinoza identifies God with immanent Nature, the one infinite substance that exists in distinct ways as finite things (§10.3.1).
 - **10.3.1 Spinozist Pantheism** (`10. Rival Ultimates/10.3.1 Spinozist Pantheism.md`): Spinoza’s Ethics (Part I) identifies God with substance: the single, infinite, necessarily existing reality of which all finite things are modes (particular ways that substance is).
-- **10.3.2 Neoplatonism** (`10. Rival Ultimates/10.3.2 Neoplatonism.md`): Plotinus <sup>239</sup> and the Neoplatonic tradition place the ultimate ground beyond being itself.
+- **10.3.2 Neoplatonism** (`10. Rival Ultimates/10.3.2 Neoplatonism.md`): Plotinus <sup>241</sup> and the Neoplatonic tradition place the ultimate ground beyond being itself.
 - **10.3.3 Process Theology** (`10. Rival Ultimates/10.3.3 Process Theology.md`): Process theology holds that God can be affected by what happens in the world and can change as the world changes.
 - **10.3.4 Madhyamaka Emptiness** (`10. Rival Ultimates/10.3.4 Madhyamaka Emptiness.md`): Nāgārjuna’s Mūlamadhyamakakārikā (MMK, c.
 - **10.3.5 Axiarchism** (`10. Rival Ultimates/10.3.5 Axiarchism.md`): Could the world exist because it’s good?
@@ -182,7 +182,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **12.1 Creation to Salvation** (`12. Exodus/12.1 Creation to Salvation.md`): What is a human being to God?
 - **12.2 Messiah and Judgment** (`12. Exodus/12.2 Messiah and Judgment.md`): Did Jesus fill the role that was promised?
 - **12.3 Divine Authority** (`12. Exodus/12.3 Divine Authority.md`): Does God steer what happens, answer when asked, and step in where everyone can see?
-- **12.4 Problems of Evil** (`12. Exodus/12.4 Problems of Evil.md`): Harm raises three different questions about a creator’s responsibility.
+- **12.4 Problems of Evil** (`12. Exodus/12.4 Problems of Evil.md`): Epicurus’s old question, as Hume’s Philo restates it, treats harm as one problem: is God willing to prevent evil, but not able?
 - **12.5 Theodicies** (`12. Exodus/12.5 Theodicies.md`): Grant the classical claim that God is goodness itself and wills the good of creatures (§11.9.1).
 - **12.6 The Passover of Christ** (`12. Exodus/12.6 The Passover of Christ.md`): Two sections here work as one construction instead of pressing one doctrine at a time.
 - **12.7 What About a Novel God** (`12. Exodus/12.7 What About a Novel God.md`): One question remains.
@@ -191,17 +191,18 @@ Every chapter and section in reading order, with each section’s opening line. 
 ## 14. Appendices
 
 - **Appendix A - Modal Logic Primer** (`14. Appendices/Appendix A - Modal Logic Primer.md`): Is there a treasure chest buried in Central Park?
-- **Appendix B - Summary of the Formal Proof** (`14. Appendices/Appendix B - Summary of the Formal Proof.md`): The argument’s logical skeleton, compressed for reference.
+- **Appendix B - The Formal Proof** (`14. Appendices/Appendix B - The Formal Proof.md`): The argument’s logical skeleton, compressed for reference.
 - **Appendix C - Derivation Map** (`14. Appendices/Appendix C - Derivation Map.md`): This appendix traces the argument’s dependency structure.
 - **Appendix D - Empirical Predictions** (`14. Appendices/Appendix D - Empirical Predictions.md`): This appendix consolidates claims that connect the structural framework with empirical inquiry.
-- **Appendix E - The Mathematical Research Program** (`14. Appendices/Appendix E - The Mathematical Research Program.md`): Mathematics describes what can be quantified in Nature.
+- **Appendix E - Mathematical Research Program** (`14. Appendices/Appendix E - Mathematical Research Program.md`): Mathematics describes what can be quantified in Nature.
 - **Appendix F - What the Program Has Proved** (`14. Appendices/Appendix F - What the Program Has Proved.md`): Appendix E states a research program.
 
 ## 15. Back Matter
 
-- **Bibliography** (`15. Back Matter/Bibliography.md`): 1829\.
+- **Arguments** (`15. Back Matter/Arguments.md`): The book’s 79 arguments and 118 disjunctions, in book order.
+- **Bibliography** (`15. Back Matter/Bibliography.md`): Aalberg, Toril, Peter van Aelst, and James Curran.
 - **Glossary** (`15. Back Matter/Glossary.md`): Absolute Absence · Definition.
-- **Index** (`15. Back Matter/Index.md`): Albert, David Z., §4.2.3, §4.6.5, §8.1.2
+- **Index** (`15. Back Matter/Index.md`): A-theory of time, §4.2.1, §4.2.2, §11.3.2; see also B-theory of time; Presentism
 - **Notes** (`15. Back Matter/Notes.md`): 5.
 - **Results** (`15. Back Matter/Results.md`): Reality either has the capacity for something, or it doesn’t · C1p · Corollary · §2.1.1
 - **Symbols** (`15. Back Matter/Symbols.md`): The notation used throughout the argument, collected for reference.

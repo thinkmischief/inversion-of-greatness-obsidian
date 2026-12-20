@@ -15,4 +15,4 @@
 >
 > *Scope.* The diagnostic doesn’t decide which salvation account is true. It fixes the set of commitments each account carries forward so that one account cannot answer an objection by borrowing a different account’s gate and then return to its original gate afterward.
 
-Stated at [§12.1.8 — 12.1.8 Salvation](../../12.%20Exodus/12.1.8%20Salvation.md).
+Stated at [§12.1.8 — 12.1.8 Salvation](../../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.8%20Salvation).
