@@ -8,7 +8,7 @@ This vault contains the Obsidian Edition of *The Inversion of Greatness: From th
 - A **search** panel on the right, for quick access to results, terms, symbols, index, and notes.
 - Highlighting and room in the margins for personal notes.
 - **Notebook.** Margin notes, highlights, and a Notebook to keep them in. They live in `My Notes/`, and an update never touches them.
-- Customizable reading experience. Drag the edges of the reading column or margin rail to adjust the width. You can also change the typeface and font size.
+- Adjustable reading: the width of the reading column and the margin, the typeface, and the font size.
 
 ## For use with AI
 

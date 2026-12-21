@@ -6,6 +6,10 @@ const MARGIN_ICON = 'inversion-margin-notes';
 // The Boxes button (author, 2026-12-12: a box with lines in it, like the book's own boxes).
 const BOXES_ICON = 'inversion-boxes';
 const BOXES_ICON_SVG = '<g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="14" width="80" height="72" rx="12"/><path d="M28 36h44"/><path d="M28 51h44"/><path d="M28 66h28"/></g>';
+// The Index (author, 2026-12-20): an arrow down beside A over Z. Drawn here, since some Obsidian
+// versions lack the A-to-Z icon and left the button blank.
+const INDEX_ICON = 'inversion-index';
+const INDEX_ICON_SVG = '<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="scale(4.1667)"><path d="m3 16 4 4 4-4"/><path d="M7 20V4"/><path d="M20 8h-5"/><path d="M15 10V6.5a2.5 2.5 0 0 1 5 0V10"/><path d="M15 14h5l-5 6h5"/></g>';
 const MARGIN_ICON_SVG = '<g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"><path d="M16 8v84"/><path d="M36 22h48"/><path d="M36 41h48"/><path d="M36 60h48"/><path d="M36 79h32"/></g>';
 
 const TITLE = 'The Inversion of Greatness';
@@ -45,8 +49,7 @@ const RESOURCE_NOTES = [
   ['Changelog', 'Changelog.md'],
   ['Copyright', '0. Front Matter/Copyright.md'],
   ['License', 'License.md'],
-  // The page is Boxes (author, 2026-12-18: not Reading the Boxes); an edition built before then still has the old file.
-  ['Boxes', 'Boxes.md', 'Reading the Boxes.md'],
+  // Boxes left the list (author, 2026-12-20): How to Read's code table shows a box of each kind on a point.
 ];
 // The page that explains the boxes shows the book's first box of each kind it names (author, 2026-12-11).
 const BOX_GUIDE = 'Boxes.md';
@@ -68,6 +71,22 @@ const CODE_KEY = [
   ['DGN', 'diagnostic', 'Diagnostic', 'a test run on one claim, and where it stops showing anything.'],
   ['DSL', 'dissolution', 'Dissolution', 'what a view pictures can’t exist, though the picture can still be drawn.'],
 ];
+// A table of box codes (How to Read's key: Code | Box | What it does) shows each code in its box's
+// colour, as the boxes themselves do (author, 2026-12-20).
+function colourCodeTable(el) {
+  for (const table of el.querySelectorAll('table')) {
+    const heads = [...table.querySelectorAll('thead th')].map(th => th.textContent.trim());
+    if (heads[0] !== 'Code' || heads[1] !== 'Box') continue;
+    for (const row of table.querySelectorAll('tbody tr')) {
+      const cell = row.cells[0];
+      const entry = cell && CODE_KEY.find(([code]) => code === cell.textContent.trim());
+      if (!entry) continue;
+      cell.addClass('inversion-code-cell');
+      cell.style.color = `var(--box-${entry[1]}, var(--box-neutral, var(--book-accent)))`;
+      cell.style.fontWeight = '600';
+    }
+  }
+}
 const BOX_KINDS = ['theorem', 'proposition', 'corollary', 'lemma', 'identification', 'right', 'dissolution', 'definition',
   'premise', 'condition', 'principle', 'disjunction', 'argument', 'diagnostic', 'note', 'question'];
 // The quickest ways in, listed at the top of the contents under its buttons (author, 2026-12-19).
@@ -87,6 +106,13 @@ function resourceNotes(vault, writing) {
       .find(candidate => vault.getAbstractFileByPath(candidate) instanceof TFile);
     return path ? [{ label, path, heading: '', children: [] }] : [];
   });
+  // The Obsidian Edition has no How to Read, whose code table replaced the Boxes page, so there
+  // Boxes keeps its place at the end of the list (2026-12-20).
+  const guide = (writing ? ['Site/How to Read.md', 'How to Read.md'] : ['How to Read.md']).some(file => vault.getAbstractFileByPath(file) instanceof TFile);
+  if (!guide) {
+    const boxes = (writing ? ['Site/Boxes.md', 'Boxes.md'] : ['Boxes.md']).find(file => vault.getAbstractFileByPath(file) instanceof TFile);
+    if (boxes) notes.push({ label: 'Boxes', path: boxes, heading: '', children: [] });
+  }
   return notes;
 }
 const CONTENTS = '0. Front Matter/Table of Contents.md';
@@ -111,14 +137,14 @@ const REFERENCE_PAGES = new Set([GLOSSARY, RESULTS, ARGUMENTS, INDEX, SYMBOLS, B
 // so no generated page enters the manuscript (author, 2026-12-13). Its key is no vault path.
 const NOTES_PAGE = 'inversion:notes';
 // The tabs follow the Contents order, Symbols beside the Glossary (author, 2026-12-13).
-const BACK_MATTER = [['sigma', 'Symbols', SYMBOLS], ['book-open', 'Glossary', GLOSSARY], ['list', 'Results', RESULTS], ['list-tree', 'Arguments', ARGUMENTS], ['[1]', 'Footnotes', NOTES_PAGE], ['library', 'Bibliography', BIBLIOGRAPHY], ['list-ordered', 'Index', INDEX]];
+const BACK_MATTER = [['sigma', 'Symbols', SYMBOLS], ['book-open', 'Glossary', GLOSSARY], ['list', 'Results', RESULTS], ['list-tree', 'Arguments', ARGUMENTS], ['[1]', 'Footnotes', NOTES_PAGE], ['library', 'Bibliography', BIBLIOGRAPHY], [INDEX_ICON, 'Index', INDEX]];
 // Readers' own notes live in one folder that the book never writes to.
 const NOTES = 'My Notes';
 // The search panel's filters: icon, name, the kind of entry it lists, and the box's prompt.
 const FILTERS = [
   ['search', 'All', '', 'Search the book'],
   ['book-open', 'Glossary', 'glossary', 'Filter the glossary'],
-  ['list-ordered', 'Index', 'index', 'Filter the index'],
+  [INDEX_ICON, 'Index', 'index', 'Filter the index'],
   ['sigma', 'Symbols', 'symbol', 'Filter the symbols'],
   ['library', 'Bibliography', 'bibliography', 'Filter the bibliography'],
 ];
@@ -176,14 +202,14 @@ const HOME = [[BOXES_ICON, 'Results', 'results'], ['book-open', 'Glossary', 'glo
 // every entry of that kind, and a search looks only there. None chosen, the panel gathers every kind
 // from the section being read, with the reader's notes.
 // Index beside the other lists (author, 2026-12-14).
-const PANEL_KINDS = [['results', 'Results', BOXES_ICON], ['glossary', 'Glossary', 'book-open'], ['symbol', 'Symbols', 'sigma'], ['index', 'Index', 'list-ordered']];
+const PANEL_KINDS = [['results', 'Results', BOXES_ICON], ['glossary', 'Glossary', 'book-open'], ['symbol', 'Symbols', 'sigma'], ['index', 'Index', INDEX_ICON]];
 // Include numbered definitions alongside results. Individual proofs also
 // appear in their own section, without changing the full Results filter.
 const BOX_FOLDERS = new Set(['Result', 'Definition']);
 const inSearchList = (block, kind) => kind === 'results'
   ? block.kind === 'reference' && BOX_FOLDERS.has(referenceKind(block.path))
   : block.kind === kind;
-const CARD_ICONS = { footnote: '¹', glossary: 'book-open', index: 'list-ordered', bibliography: 'library', symbol: 'sigma', reference: BOXES_ICON, note: MARGIN_ICON };
+const CARD_ICONS = { footnote: '¹', glossary: 'book-open', index: INDEX_ICON, bibliography: 'library', symbol: 'sigma', reference: BOXES_ICON, note: MARGIN_ICON };
 // The footnote mark is the book's own, a number in brackets, as on the website (author, 2026-12-05).
 // Keep Obsidian's glyphs. A missing icon registration should never leave a blank button.
 function appearanceIcon(button, name) {
@@ -376,6 +402,9 @@ const SIZES = [15, 16, 17, 18, 20, 22, 24];
 // the margin's edge; theme.css reads --book-margin-width).
 const MARGIN_GAP = 14;
 const BASE_SIZE = 16;
+// The reader's notes have their own size, a step scale on the text's (author, 2026-12-20).
+const NOTE_SCALES = [0.85, 0.92, 1, 1.1, 1.2, 1.35, 1.5];
+const noteStep = scale => NOTE_SCALES.reduce((best, s, i) => Math.abs(s - scale) < Math.abs(NOTE_SCALES[best] - scale) ? i : best, 0);
 const sizeStep = size => SIZES.reduce((best, s, i) => Math.abs(s - size) < Math.abs(SIZES[best] - size) ? i : best, 0);
 // Reader themes: key, name, Obsidian mode, and the sample's page, accent and ink. The drop-down
 // holds them in a dark column and a light column, each under its moon or sun; every theme has its own name (Procyon is Quill's dark
@@ -387,6 +416,8 @@ const NATIVE_THEMES = { dark: OBSIDIAN_THEME, light: OBSIDIAN_LIGHT };
 const THEMES = [
   ['procyon-dark', 'Procyon', 'dark', '#141414', '#b29154', '#bcbdbf'],
   ['procyon-light', 'Quill', 'light', '#fffcf2', '#805b14', '#282924'],
+  // Procyon Light: the website's first light look, Procyon's dark panels around a white page with the darker gold (author, 2026-12-20).
+  ['procyon-paper', 'Procyon Light', 'light', '#ffffff', '#916600', '#1a1a1a'],
   ['occam', 'Occam', 'dark', '#191c20', '#7fb5b0', '#cdd3d9'],
   // Stoa: the original, a near-black frame around a pale column (author, 2026-12-20).
   ['stoa-light', 'Stoa', 'light', '#0d0f12', '#5d6e7d', '#e8ebed'],
@@ -419,13 +450,16 @@ const THEMES = [
 const THEME_PAIRS = [
   // Stoa and Lyceum taken out for now (author, 2026-12-20).
   // Thales after Occam and Nebula higher, so Thales and The Cave, both orange, sit apart (author, 2026-12-20).
-  ['procyon-dark', 'procyon-light'],
+  // Procyon Light pairs with Procyon and is the light default; Quill keeps its own row (author, 2026-12-20).
+  ['procyon-dark', 'procyon-paper'],
+  [null, 'procyon-light'],
   ['abyss', 'tabula-rasa'],
   ['occam', null],
   ['thales', null],
   ['nebula', 'diotima'],
   [null, 'natura'],
-  ['cave', 'scroll'],
+  // Scroll retired into Quill (author, 2026-12-20).
+  ['cave', null],
   [null, 'marys-room'],
   ['reach', 'access'],
 ];
@@ -446,7 +480,7 @@ const themeSwatch = (parent, [, , , page, accent, ink]) => {
 // In the picker each row is a small preview of its theme: its own page, its own text colour, and
 // its four squares (author, 2026-12-14: keep the squares; tell dark from light at a glance).
 const THEME_INK = {
-  obsidian: '#dadada', 'obsidian-light': '#222222', 'procyon-dark': '#bcbdbf', 'procyon-light': '#282924',
+  obsidian: '#dadada', 'obsidian-light': '#222222', 'procyon-dark': '#bcbdbf', 'procyon-light': '#282924', 'procyon-paper': '#1a1a1a',
   occam: '#e1e5e9', cave: '#d6cfbc', abyss: '#c9c9c9', cosmos: '#d9d8f0', nebula: '#e3def2', lyceum: '#d3ddd4', reach: '#ffffff', 'twin-earth': '#dde4f0', 'blue-sky': '#d8e2f0', thales: '#e0e6dc', symposium: '#ebdeda', neurath: '#d5dadb', diotima: '#3a2430', heraclitus: '#233934',
   'stoa-light': '#e8ebed', scroll: '#392b1e', spinoza: '#173229', natura: '#25372b',
   'marys-room': '#1a1a1a', 'tabula-rasa': '#1a1a1a', access: '#0a0a0a',
@@ -929,10 +963,11 @@ function labelBoxHeaders(el, labels, codes) {
       tag.textContent = ` · ${shownLabel(code)}`;
       name.after(tag);
     }
-    // A constitutive premise also carries its condition symbol between the dots.
-    const symbol = type === 'premise' && first.querySelector(':scope > strong:nth-of-type(2)');
+    // A constitutive premise and a condition carry their condition symbol between the dots; it goes with
+    // the kind, so the code still finds its place (author, 2026-12-20: CON 1 was missing on Temporality).
+    const symbol = (type === 'premise' || type === 'condition') && first.querySelector(':scope > strong:nth-of-type(2)');
     const qualifier = symbol && first.querySelector(':scope > em');
-    if (qualifier && /^[TSΦ]$/u.test(symbol.textContent.trim()) && qualifier.textContent.trim() === 'Constitutive Premise' &&
+    if (qualifier && /^[TSΦ]$/u.test(symbol.textContent.trim()) && ['Constitutive Premise', 'Condition'].includes(qualifier.textContent.trim()) &&
         symbol.nextSibling?.nodeType === 3 && /^\s*·\s*$/u.test(symbol.nextSibling.textContent)) {
       qualifier.prepend(symbol, symbol.nextSibling);
     }
@@ -1390,40 +1425,48 @@ class ContentsView extends ItemView {
   async onOpen() {
     this.contentEl.empty();
     this.contentEl.addClass('inversion-book-sidebar', 'inversion-book-contents-pane');
-    const band = this.contentEl.createDiv({
-      cls: 'inversion-book-band inversion-book-titleband is-clickable',
-      attr: { role: 'button', tabindex: '0', 'aria-label': 'Open Home' },
-    });
-    // The house and book pair sits left of the title, as on the website; the title alone, no subtitle (author, 2026-12-20).
+    // The band holds every control and no title (author, 2026-12-20): the tabs that switch the list
+    // on the left, the reader's tools on the right. The book's name starts the trail over the page.
+    const band = this.contentEl.createDiv({ cls: 'inversion-book-band inversion-book-titleband inversion-toc-controls' });
     const tabs = band.createDiv({ cls: 'inversion-panel-kinds inversion-toc-tabs', attr: { role: 'tablist', 'aria-label': 'Contents panel' } });
-    tabs.addEventListener('click', event => event.stopPropagation());
-    tabs.addEventListener('keydown', event => event.stopPropagation());
-    band.createSpan({ cls: 'inversion-book-band-title', text: TITLE });
-    const openHome = () => {
-      const page = homePage(this.app.vault);
-      const target = this.app.vault.getAbstractFileByPath(page) instanceof TFile ? page : CONTENTS;
-      void this.reader.openPage(target);
-    };
-    band.addEventListener('click', openHome);
-    band.addEventListener('keydown', event => {
-      if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openHome(); }
-    });
-    // Two tabs (author, 2026-12-19): Guide (not Home, which would read as a link home) holds the guide to the book (Home, How to Read, the
-    // resources), Contents the book itself. The panel shows the tab holding the open page.
-    // A pair of icons (author, 2026-12-20): a house for the Guide, a closed book for Contents.
-    this.tabButtons = [['home', 'Home', 'house'], ['book', 'Book', 'book']].map(([tab, name, icon]) => {
-      const button = tabs.createEl('button', { cls: 'inversion-panel-kind inversion-toc-tab', attr: { type: 'button', role: 'tab', 'data-tab': tab, 'aria-label': name } });
+    // Three tabs (author, 2026-12-20): the house for Home and the guides, the notebook for the reader's
+    // own notes, then the closed book with its expand arrows at the end. The panel shows the tab holding
+    // the open page.
+    this.tabButtons = [['home', 'Home', 'house'], ['notes', 'Notes', HOME_ICONS.Notebook], ['book', 'Book', 'book']].map(([tab, name, icon]) => {
+      // The book sits in its own box with the expand arrows, lit as one piece when the book is open
+      // (author, 2026-12-20).
+      const host = tab === 'book' ? (this.bookPair = tabs.createDiv({ cls: 'inversion-toc-bookpair' }))
+        : tab === 'notes' ? (this.notesPair = tabs.createDiv({ cls: 'inversion-toc-bookpair is-notes' })) : tabs;
+      const button = host.createEl('button', { cls: 'inversion-panel-kind inversion-toc-tab', attr: { type: 'button', role: 'tab', 'data-tab': tab, 'aria-label': name } });
       setIcon(button, icon);
-      // The house opens Home and the book the place last read in the book; each brings its list
-      // (author, 2026-12-20), so the list has no Home row.
+      // The house opens Home and the book the place last read in the book; the notebook only shows
+      // the notes, each opening in a window on the right (author, 2026-12-20).
       button.addEventListener('click', () => this.go(tab));
       return [tab, button];
     });
-    // The Notebook is the reader's own, not one of the book's guides, and it opens its own window rather
-    // than switching the list. It stays under the title on both tabs, outside the scrolling list, so it
-    // can be reached from inside the book (author, 2026-12-20).
-    const pinned = this.contentEl.createDiv({ cls: 'inversion-toc-pane is-home inversion-toc-pinned' });
-    this.addItem(pinned.createDiv({ cls: 'inversion-toc-list' }), { label: 'Notebook', icon: HOME_ICONS.Notebook, path: '', heading: '', children: [], run: () => void this.reader.openNotebook() }, 0, null);
+    // One button opens every chapter or folds the list back to where the reader is; the path to the
+    // page being read stays open (author, 2026-12-20). Its arrows show what a click will do.
+    // With the notebook open, its box holds a plus that starts a new note (author, 2026-12-20).
+    this.addNote = this.notesPair.createEl('button', { cls: 'inversion-panel-kind inversion-toc-foldall inversion-toc-addnote', attr: { type: 'button', 'aria-label': 'New note' } });
+    setIcon(this.addNote, 'plus');
+    this.addNote.addEventListener('click', () => { this.showTab('notes', true); void this.reader.newNote(); });
+    this.foldAll = this.bookPair.createEl('button', { cls: 'inversion-panel-kind inversion-toc-foldall', attr: { type: 'button' } });
+    this.foldAll.addEventListener('click', () => { if (this.tab !== 'book') this.showTab('book', true); this.toggleFoldAll(); });
+    // Text, Theme and How to Read, here only (author, 2026-12-20): the trail over the page has the room.
+    const tools = band.createDiv({ cls: 'inversion-band-tray inversion-toc-tools', attr: { role: 'group', 'aria-label': 'Reading' } });
+    const text = tools.createEl('button', { cls: 'inversion-toc-tool', attr: { type: 'button', 'aria-label': 'Text', 'aria-expanded': 'false' } });
+    appearanceIcon(text, 'type');
+    text.addEventListener('click', () => this.reader.toggleReadingMenu(text, 'Text', (pop, option) => this.reader.fillTextMenu(pop, option)));
+    const theme = tools.createEl('button', { cls: 'inversion-toc-tool', attr: { type: 'button', 'aria-label': 'Theme', 'aria-expanded': 'false' } });
+    appearanceIcon(theme, 'palette');
+    theme.addEventListener('click', () => this.reader.toggleReadingMenu(theme, 'Theme', (pop, option) => this.reader.fillThemeMenu(pop, option)));
+    const help = tools.createEl('button', { cls: 'inversion-toc-tool', attr: { type: 'button', 'aria-label': 'How to Read' } });
+    setIcon(help, 'circle-help');
+    if (!help.querySelector('svg')) setIcon(help, 'help-circle'); // the older name for the same icon
+    help.addEventListener('click', () => {
+      const guide = startNotes(this.app.vault, this.reader.authorWriting).find(item => item.label === 'How to Read');
+      if (guide) void this.reader.openPage(guide.path);
+    });
     this.tree = this.contentEl.createDiv({ cls: 'inversion-book-search-body inversion-book-tree' });
     // The book's home, contact and support, always at the foot of the panel.
     const links = this.contentEl.createDiv({ cls: 'inversion-book-links' });
@@ -1441,12 +1484,26 @@ class ContentsView extends ItemView {
     const version = links.createEl('button', { cls: 'inversion-book-version-button', attr: { type: 'button', 'aria-label': 'Version' } });
     version.addEventListener('click', event => this.reader.versionMenu(event));
     this.reader.markHome();
-    this.registerEvent(this.app.workspace.on('file-open', file => this.mark(file && file.path)));
+    this.registerEvent(this.app.workspace.on('file-open', file => {
+      this.mark(file && file.path);
+      if (file && this.reader.where && this.reader.where.has(file.path) && file.path !== this.herePath) {
+        this.herePath = file.path;
+        window.clearTimeout(this.notesTimer);
+        this.notesTimer = window.setTimeout(() => this.renderNotes(), 200);
+      }
+    }));
     const refreshDrafts = file => {
       if (this.reader.authorWriting && file && /^(15\. Back Matter\/Drafts|Site)\//u.test(file.path)) {
         void this.render().catch(error => console.error(TITLE, error));
       }
     };
+    // The Notes tab keeps up with the notes: made, renamed, deleted or written in.
+    const refreshNotes = (file, oldPath) => {
+      if (!(file && isNotePath(file.path)) && !(oldPath && isNotePath(oldPath))) return;
+      window.clearTimeout(this.notesTimer);
+      this.notesTimer = window.setTimeout(() => this.renderNotes(), 400);
+    };
+    for (const name of ['create', 'delete', 'rename', 'modify']) this.registerEvent(this.app.vault.on(name, refreshNotes));
     this.registerEvent(this.app.vault.on('create', refreshDrafts));
     this.registerEvent(this.app.vault.on('delete', refreshDrafts));
     this.registerEvent(this.app.vault.on('rename', (file, oldPath) => {
@@ -1472,6 +1529,8 @@ class ContentsView extends ItemView {
     this.rows.clear();
     this.homePane = this.tree.createDiv({ cls: 'inversion-toc-pane is-home' });
     this.bookPane = this.tree.createDiv({ cls: 'inversion-toc-pane is-book' });
+    this.notesPane = this.tree.createDiv({ cls: 'inversion-toc-pane is-home is-notes' });
+    this.renderNotes();
     this.pane = this.homePane;
     // Contents keeps navigation. Reading controls sit beside the margin buttons.
     const resources = resourceNotes(this.app.vault, this.reader.authorWriting);
@@ -1575,13 +1634,67 @@ class ContentsView extends ItemView {
     }
     let saved = null;
     try { saved = window.localStorage.getItem('inversion-toc-tab'); } catch (err) { saved = null; }
-    this.showTab(saved === 'home' ? 'home' : 'book', false);
+    this.showTab(['home', 'notes'].includes(saved) ? saved : 'book', false);
     const active = this.app.workspace.getActiveFile();
     this.mark(active && active.path);
   }
 
+  // The Notes tab (author, 2026-12-20): a new note and the whole Notebook, then the reader's notes,
+  // newest first. A note opens in the window on the right, beside the book.
+  renderNotes() {
+    const pane = this.notesPane;
+    if (!pane) return;
+    for (const [key, entry] of [...this.rows]) if (pane.contains(entry.row)) this.rows.delete(key);
+    const hidden = pane.hasClass('is-hidden');
+    pane.empty();
+    pane.toggleClass('is-hidden', hidden);
+    // Where the reader is (author, 2026-12-20): the page last read heads the list, with its notes and
+    // highlights in page order; a click goes to the place on the page. The Notebook holds all of them.
+    if (!this.herePath) {
+      // Before any page opens, the place last read.
+      try { this.herePath = (JSON.parse(window.localStorage.getItem('inversion-book-place') || 'null') || {}).path || null; } catch (err) { this.herePath = null; }
+    }
+    const here = this.herePath && this.reader.where && this.reader.where.get(this.herePath);
+    // Where the reader is (author, 2026-12-20): the page last read, one click back to it, and its notes
+    // and highlights in page order, each going to its place on the page.
+    if (here) {
+      const trail = here.trail || [];
+      const title = (trail[trail.length - 1] || {}).label || this.herePath.split('/').pop().replace(/\.md$/u, '');
+      pane.createDiv({ cls: 'inversion-toc-part', text: 'Where you are' });
+      const list = pane.createDiv({ cls: 'inversion-toc-list inversion-toc-here' });
+      const page = this.herePath;
+      this.addItem(list, { label: title, icon: 'bookmark', path: '', heading: '', children: [], run: () => void this.reader.openPage(page, 0, '') }, 0, null);
+      const onPage = [...(this.reader.notes ? this.reader.notes.values() : [])].filter(note => note.page === page).sort((a, b) => a.line - b.line);
+      for (const note of onPage) {
+        const label = String(note.text || note.mark || note.quote || '').split(/\r?\n/u).find(line => line.trim()) || 'Note';
+        this.addItem(list, { label: label.trim(), icon: note.highlight ? 'highlighter' : 'sticky-note', path: '', heading: '', children: [],
+          run: () => void this.reader.openPage(note.page, note.line) }, 0, null);
+      }
+    }
+    // Recent notes and recent highlights apart (author, 2026-12-20): the reader's own writing in one,
+    // the words marked in the book in the other. The Notebook holds them all.
+    const files = this.app.vault.getFiles().filter(file => isNotePath(file.path)).sort((a, b) => b.stat.mtime - a.stat.mtime);
+    const isHighlight = file => { const note = this.reader.notes && this.reader.notes.get(file.path); return Boolean(note && note.highlight); };
+    const groups = [['Recent notes', files.filter(file => !isHighlight(file)).slice(0, 8), 'sticky-note'],
+      ['Recent highlights', files.filter(isHighlight).slice(0, 8), 'highlighter']];
+    if (!files.length) pane.createDiv({ cls: 'inversion-book-status', text: 'No notes yet.' });
+    for (const [name, group, icon] of groups) {
+      if (!group.length) continue;
+      pane.createDiv({ cls: 'inversion-toc-part', text: name });
+      const list = pane.createDiv({ cls: 'inversion-toc-list inversion-toc-recent' });
+      for (const file of group) {
+        this.addItem(list, { label: file.basename.replace(STAMPED_NOTE, ''), icon, path: file.path, heading: '', children: [], run: () => void this.reader.openNoteFile(file.path) }, 0, null);
+      }
+    }
+    const active = this.app.workspace.getActiveFile();
+    if (active && isNotePath(active.path)) this.mark(active.path);
+  }
+
   go(tab) {
     this.showTab(tab, true);
+    // The notebook opens the Notebook itself, in the main window, as the house opens Home and the book
+    // the place last read (author, 2026-12-20); the panel lists the notes.
+    if (tab === 'notes') { void this.reader.openNotebook(); return; }
     if (tab === 'home') { if (this.homePath) void this.reader.openPage(this.homePath, 0, ''); return; }
     const active = this.app.workspace.getActiveFile();
     const here = active && this.rows.get(active.path);
@@ -1598,8 +1711,15 @@ class ContentsView extends ItemView {
   showTab(tab, save) {
     if (!this.homePane) return;
     this.tab = tab;
+    // The plus and the arrows stay in place on every tab, so nothing flips on and off; only the open
+    // tab's box is lit (author, 2026-12-20).
+    if (this.foldAll) this.foldIcon();
+    if (this.bookPair) this.bookPair.toggleClass('is-active', tab === 'book');
+    if (this.notesPair) this.notesPair.toggleClass('is-active', tab === 'notes');
+    if (this.reader.fitDocks) window.setTimeout(this.reader.fitDocks, 0);
     this.homePane.toggleClass('is-hidden', tab !== 'home');
     this.bookPane.toggleClass('is-hidden', tab !== 'book');
+    if (this.notesPane) this.notesPane.toggleClass('is-hidden', tab !== 'notes');
     for (const [name, button] of this.tabButtons || []) {
       button.toggleClass('is-active', name === tab);
       button.setAttr('aria-selected', String(name === tab));
@@ -1642,7 +1762,12 @@ class ContentsView extends ItemView {
     const row = wrap.createDiv({ cls: 'inversion-toc-row' });
     const toggle = row.createSpan({ cls: 'inversion-toc-toggle' });
     const link = row.createEl('a', { cls: 'inversion-toc-link', text: item.label, href: '#' });
-    if (item.icon) { const icon = createSpan({ cls: 'inversion-home-ico' }); setIcon(icon, item.icon); link.prepend(icon); }
+    // A row with an icon holds its name in a span of its own, so a long name ends in an ellipsis.
+    if (item.icon) {
+      link.empty();
+      setIcon(link.createSpan({ cls: 'inversion-home-ico' }), item.icon);
+      link.createSpan({ cls: 'inversion-toc-label', text: item.label });
+    }
     link.addEventListener('click', event => { event.preventDefault(); if (item.run) return item.run(); void (item.path === NOTES_PAGE ? this.reader.openNotesPage() : this.reader.openPage(item.path, 0, item.heading)); });
     const entry = { wrap, row, owner };
     if (item.path) this.rows.set(item.heading ? `${item.path}#${item.heading}` : item.path, entry);
@@ -1652,10 +1777,29 @@ class ContentsView extends ItemView {
       setIcon(toggle, 'chevron-right');
       toggle.setAttr('role', 'button');
       toggle.setAttr('aria-label', 'Show sections');
-      toggle.addEventListener('click', () => wrap.toggleClass('is-collapsed', !wrap.hasClass('is-collapsed')));
+      toggle.addEventListener('click', () => { wrap.toggleClass('is-collapsed', !wrap.hasClass('is-collapsed')); this.foldIcon(); });
       const children = wrap.createDiv({ cls: 'inversion-toc-children' });
       for (const child of item.children) this.addItem(children, child, depth + 1, entry);
     }
+  }
+
+  // The fold-all button's arrows: apart while any chapter is folded, together once all are open.
+  foldIcon() {
+    if (!this.foldAll || !this.bookPane) return;
+    const closed = !!this.bookPane.querySelector('.inversion-toc-item.is-collapsed');
+    setIcon(this.foldAll, closed ? 'chevrons-up-down' : 'chevrons-down-up');
+    this.foldAll.setAttr('aria-label', closed ? 'Expand all' : 'Collapse');
+  }
+
+  toggleFoldAll() {
+    if (!this.bookPane) return;
+    const closed = !!this.bookPane.querySelector('.inversion-toc-item.is-collapsed');
+    this.bookPane.querySelectorAll('.inversion-toc-item').forEach(item => {
+      if (!item.querySelector(':scope > .inversion-toc-children')) return;
+      const here = !!item.querySelector('.inversion-toc-row.is-active');
+      item.toggleClass('is-collapsed', !closed && !here);
+    });
+    this.foldIcon();
   }
 
   // The row for the page, or for the subsection being read when there is one.
@@ -1665,11 +1809,14 @@ class ContentsView extends ItemView {
     if (path && path === this.homePath) { this.showTab('home', false); return; }
     const entry = path && ((heading && this.rows.get(`${path}#${heading}`)) || this.rows.get(path));
     if (!entry) return;
+    // A note lights its row but never pulls the list away from the book (author, 2026-12-20).
+    if (this.notesPane && this.notesPane.contains(entry.row)) { entry.row.addClass('is-active'); return; }
     if (this.bookPane && this.bookPane.contains(entry.row)) {
       try { window.localStorage.setItem('inversion-book-place', JSON.stringify({ path, heading: heading || '' })); } catch (err) { /* private storage */ }
     }
     entry.row.addClass('is-active');
     for (let up = entry; up; up = up.owner) up.wrap.removeClass('is-collapsed');
+    this.foldIcon();
     if (this.foldList && this.foldList.contains(entry.row) && this.foldOpen) this.foldOpen();
     // The tab holding the open page comes forward.
     if (this.homePane) this.showTab(this.homePane.contains(entry.row) ? 'home' : 'book', false);
@@ -1910,7 +2057,7 @@ class NotebookView extends ItemView {
     this.tagChips(card, live.text);
     open.addEventListener('click', () => void this.reader.openNoteFile(note.path));
     const remove = card.createEl('button', { cls: 'inversion-note-corner', attr: { 'aria-label': 'Delete' } });
-    setIcon(remove, 'x');
+    setIcon(remove, 'trash-2');
     remove.addEventListener('click', event => { event.stopPropagation(); this.reader.deleteNote(live); });
   }
 
@@ -1948,7 +2095,7 @@ class NotebookView extends ItemView {
     this.tagChips(card, note.text);
     open.addEventListener('click', () => void this.reader.openNoteFile(note.path || (note.file && note.file.path)));
     const remove = card.createEl('button', { cls: 'inversion-note-corner', attr: { 'aria-label': 'Delete' } });
-    setIcon(remove, 'x');
+    setIcon(remove, 'trash-2');
     remove.addEventListener('click', async () => {
       try { await this.app.fileManager.trashFile(note.file); }
       catch (error) { new Notice('The note could not be deleted.'); console.error(TITLE, error); }
@@ -2654,6 +2801,16 @@ class SearchView extends ItemView {
     });
     // The box says how much it searches: every Glossary, Index, Symbols and Bibliography entry and named result.
     const kinds = band.createDiv({ cls: 'inversion-panel-kinds', attr: { role: 'group', 'aria-label': 'Show and search' } });
+    // Current page first (author, 2026-12-20): the section's own things, lit while they are shown, so
+    // the way back from a list is always in sight. Words in the box search the whole book.
+    this.hereButton = kinds.createEl('button', { cls: 'inversion-panel-kind inversion-panel-here', attr: { type: 'button', 'aria-label': 'Current page', 'data-kind': 'here' } });
+    setIcon(this.hereButton, 'map-pin');
+    this.hereButton.addEventListener('click', () => {
+      window.clearTimeout(this.pending);
+      this.input.value = '';
+      box.removeClass('has-text');
+      if (this.filter) this.setFilter(''); else { this.syncKinds(); void this.refresh(); }
+    });
     this.kindButtons = PANEL_KINDS.map(([kind, name, icon]) => {
       const button = kinds.createEl('button', { cls: 'inversion-panel-kind', attr: { type: 'button', 'aria-label': name, 'data-kind': kind } });
       drawIcon(button, icon);
@@ -2690,6 +2847,7 @@ class SearchView extends ItemView {
       // never miss because a button was on).
       window.clearTimeout(this.pending);
       if (this.filter && this.input.value.trim()) { this.setFilter(''); return; }
+      this.syncKinds();
       this.pending = window.setTimeout(() => void this.refresh(), 140);
     });
     this.registerDomEvent(this.input, 'keydown', event => {
@@ -2708,6 +2866,11 @@ class SearchView extends ItemView {
       const lit = kind === this.filter;
       button.toggleClass('is-active', lit);
       button.setAttr('aria-pressed', String(lit));
+    }
+    if (this.hereButton) {
+      const here = !this.filter && !(this.input && this.input.value.trim());
+      this.hereButton.toggleClass('is-active', here);
+      this.hereButton.setAttr('aria-pressed', String(here));
     }
     // Every search box says only Search (author, 2026-12-12).
     this.homePrompt = 'Search';
@@ -2793,21 +2956,8 @@ class SearchView extends ItemView {
       button.createSpan({ cls: 'inversion-book-home-count', text: total.toLocaleString() });
       button.addEventListener('click', () => this.setFilter(kind));
     }
-    const codeKey = this.results.createDiv({ cls: 'inversion-book-key' });
-    codeKey.createDiv({ cls: 'inversion-book-key-title', text: 'Key' });
-    for (const [code, type, name, gloss] of CODE_KEY) {
-      const row = codeKey.createDiv({ cls: 'inversion-book-key-row' });
-      row.style.setProperty('--row-tone', `var(--box-${type}, var(--box-neutral))`);
-      row.createSpan({ cls: 'inversion-book-key-code', text: code });
-      const text = row.createSpan({ cls: 'inversion-book-key-text' });
-      text.createSpan({ cls: 'inversion-book-key-name', text: name });
-      text.appendText(': ' + gloss);
-    }
-    const keyVault = this.app.vault;
-    const guide = resourceNotes(keyVault, this.reader.authorWriting).find(item => item.label === 'Boxes')?.path ||
-      [BOX_GUIDE, 'Site/Boxes.md', 'Reading the Boxes.md'].find(path => keyVault.getAbstractFileByPath(path) instanceof TFile);
-    // No "More about the boxes" link under the key (author, 2026-12-19).
-    void guide;
+    // No Key here: How to Read's "Reading the Boxes" table is the key, its codes in their colours
+    // (author, 2026-12-20).
   }
 
   async onClose() { this.generation++; window.clearTimeout(this.pending); }
@@ -3556,7 +3706,7 @@ class InversionBookReader extends Plugin {
   // Panels are not detached on unload: Obsidian keeps them where the reader left them.
   onload() {
     this.setupFloatingCards();
-    if (typeof addIcon === 'function') { addIcon(MARGIN_ICON, MARGIN_ICON_SVG); addIcon(BOXES_ICON, BOXES_ICON_SVG); }
+    if (typeof addIcon === 'function') { addIcon(MARGIN_ICON, MARGIN_ICON_SVG); addIcon(BOXES_ICON, BOXES_ICON_SVG); addIcon(INDEX_ICON, INDEX_ICON_SVG); }
     // Wiki-link targets on a contents page resolve the way Obsidian resolves them.
     this.resolveWikiTarget = name => {
       const file = this.app.metadataCache.getFirstLinkpathDest(name, CONTENTS);
@@ -3604,6 +3754,12 @@ class InversionBookReader extends Plugin {
       if (labels) decorateDependencyLabels(el, labels, target =>
         this.app.metadataCache.getFirstLinkpathDest(target, ctx.sourcePath)?.path);
       labelBoxHeaders(el, labels, codes);
+      colourCodeTable(el);
+      this.previewCodeTable(el);
+      for (const heading of el.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        const last = heading.lastChild;
+        if (last && last.nodeType === 3 && /\s*\{#[\w-]+\}\s*$/u.test(last.textContent)) last.textContent = last.textContent.replace(/\s*\{#[\w-]+\}\s*$/u, '');
+      }
       setFormulaLines(el);
       layoutBookBoxes(el, ctx.sourcePath);
       if (REFERENCE.test(ctx.sourcePath) || isBookFile(ctx.sourcePath)) {
@@ -3660,6 +3816,192 @@ class InversionBookReader extends Plugin {
     this.addRibbonIcon('notebook-pen', 'Notebook', () => void this.ribbonNotebook());
     this.register(() => this.closeReadingMenu());
     this.app.workspace.onLayoutReady(() => void this.startReading().catch(error => console.error(TITLE, error)));
+    this.app.workspace.onLayoutReady(() => this.setupDockFloors());
+    this.app.workspace.onLayoutReady(() => this.setupCornerButtons());
+  }
+
+  // The book and the glass float just under the page's bar (author, 2026-12-20): the book in the reading
+  // area's top left corner, the glass in its top right. Each shows only while its panel is shut, to say
+  // the panel is there, and a press opens it. Not over the Notebook or a note.
+  setupCornerButtons() {
+    if (this.app.isMobile) return;
+    const workspace = this.app.workspace;
+    const corners = [
+      ['left', 'book', 'Contents', workspace.leftSplit, () => this.toggleContentsPanel()],
+      ['right', 'search', 'Search', workspace.rightSplit, () => this.toggleSearchPanel()],
+    ].filter(([, , , side]) => side && side.containerEl).map(([name, icon, label, side, run]) => {
+      const button = document.body.createEl('button', { cls: `inversion-corner is-${name}`, attr: { type: 'button', 'aria-label': label } });
+      setIcon(button, icon);
+      button.addEventListener('click', () => void run().then(() => follow()));
+      this.register(() => button.remove());
+      return { name, side, button };
+    });
+    const notebookShowing = () => {
+      const leaf = workspace.getMostRecentLeaf ? workspace.getMostRecentLeaf(workspace.rootSplit) : null;
+      const view = leaf && leaf.view;
+      if (!view) return false;
+      return view.getViewType() === NOTEBOOK_VIEW || Boolean(view.file && isNotebookPage(view.file.path));
+    };
+    const place = () => {
+      const root = workspace.rootSplit && workspace.rootSplit.containerEl;
+      const r = root ? root.getBoundingClientRect() : null;
+      const bar = root && (root.querySelector('.workspace-leaf.mod-active .view-header') || root.querySelector('.view-header'));
+      const under = bar ? bar.getBoundingClientRect().bottom : r ? r.top + 40 : 0;
+      const hidden = !r || !r.width || notebookShowing();
+      for (const { name, side, button } of corners) {
+        const show = !hidden && side.collapsed;
+        button.toggleClass('is-shown', show);
+        if (!show) continue;
+        button.style.top = `${Math.round(under + 12)}px`;
+        // Clear of the page's scroll bar on the right.
+        button.style.left = `${Math.round(name === 'left' ? r.left + 14 : r.right - 44 - 24)}px`;
+      }
+    };
+    // Obsidian slides a panel open or shut, so the buttons follow the reading area for the slide.
+    let until = 0;
+    const follow = () => {
+      const running = performance.now() < until;
+      until = performance.now() + 450;
+      if (running) return;
+      const step = () => { place(); if (performance.now() < until) window.requestAnimationFrame(step); };
+      window.requestAnimationFrame(step);
+    };
+    for (const { side } of corners) {
+      const observer = new MutationObserver(follow);
+      observer.observe(side.containerEl, { attributes: true, attributeFilter: ['style', 'class'] });
+      this.register(() => observer.disconnect());
+    }
+    this.registerDomEvent(window, 'resize', follow);
+    this.registerEvent(workspace.on('layout-change', follow));
+    this.registerEvent(workspace.on('active-leaf-change', follow));
+    this.registerEvent(workspace.on('resize', follow));
+    place();
+    follow();
+  }
+
+  // The book corner: opens the contents on the book, or closes them when they are showing.
+  // A new note of the reader's own, opened to be written in (author, 2026-12-20).
+  async newNote() {
+    try { await this.openNoteFile(await this.saveOwnNote('Untitled', '')); }
+    catch (error) { new Notice('The note could not be made.'); console.error(TITLE, error); }
+  }
+
+  async toggleContentsPanel() {
+    const side = this.app.workspace.leftSplit;
+    const showing = side && !side.collapsed && this.app.workspace.getLeavesOfType(CONTENTS_VIEW)
+      .some(leaf => leaf.view && leaf.view.containerEl.getBoundingClientRect().width > 0);
+    if (showing) { side.collapse(); return; }
+    const leaf = await this.app.workspace.ensureSideLeaf(CONTENTS_VIEW, 'left', { active: false, reveal: true });
+    if (side && side.collapsed) side.expand();
+    const view = leaf && leaf.view;
+    if (view && view.tab !== 'book' && typeof view.showTab === 'function') view.showTab('book', true);
+  }
+
+  async toggleSearchPanel() {
+    const side = this.app.workspace.rightSplit;
+    const showing = side && !side.collapsed && this.app.workspace.getLeavesOfType(VIEW)
+      .some(leaf => leaf.view && leaf.view.containerEl.getBoundingClientRect().width > 0);
+    if (showing) side.collapse();
+    else {
+      await this.openSearch(false);
+      if (side && side.collapsed) side.expand();
+    }
+  }
+
+  // A side panel goes no narrower than its controls need (author, 2026-12-20): it holds where they
+  // would start to touch, and dragged on past that it fades and closes when let go.
+  setupDockFloors() {
+    if (this.app.isMobile) return;
+    const SNAP = 64;
+    const shown = el => el && el.getBoundingClientRect().width > 0;
+    const sides = () => [this.app.workspace.leftSplit, this.app.workspace.rightSplit].filter(side => side && side.containerEl);
+    const need = side => {
+      const el = side.containerEl;
+      const width = el.getBoundingClientRect().width;
+      let floor = 0;
+      for (const band of el.querySelectorAll('.inversion-toc-controls')) {
+        if (!shown(band)) continue;
+        const style = getComputedStyle(band);
+        const kids = [...band.children].filter(shown);
+        const gap = parseFloat(style.columnGap) || 0;
+        const content = kids.reduce((sum, kid) => sum + kid.getBoundingClientRect().width, 0) + gap * Math.max(0, kids.length - 1) + 8;
+        floor = Math.max(floor, Math.ceil(width - band.clientWidth + parseFloat(style.paddingLeft) + parseFloat(style.paddingRight) + content));
+      }
+      // The search box keeps room for its clear button and count, so the measure is the typing space:
+      // wide enough to show the word Search.
+      for (const input of el.querySelectorAll('.inversion-book-searchband input.inversion-book-query')) {
+        if (!shown(input)) continue;
+        const style = getComputedStyle(input);
+        const typing = input.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+        floor = Math.max(floor, Math.ceil(width - typing + 64));
+      }
+      if (side === this.app.workspace.leftSplit) floor = Math.max(floor, headFloor);
+      return floor;
+    };
+    // The book's part headings never wrap: the contents panel holds at the widest of them on one line
+    // ("Religion, Theology & Doctrine"), measured on hidden copies so the list itself never moves.
+    let headFloor = 0;
+    const measureHeads = () => {
+      const left = this.app.workspace.leftSplit;
+      if (!left || left.collapsed || !left.containerEl) return headFloor;
+      const el = left.containerEl;
+      const pane = [...el.querySelectorAll('.inversion-toc-pane')].find(shown);
+      const parts = [...el.querySelectorAll('.inversion-toc-pane.is-book .inversion-toc-part')];
+      if (!pane || !parts.length) return headFloor;
+      const probe = (parts[0].closest('.inversion-toc-pane')?.parentElement || pane).createDiv({ cls: 'inversion-toc-pane is-book' });
+      probe.style.cssText = 'position:absolute;visibility:hidden;pointer-events:none;height:0;width:max-content;padding:0;margin:0';
+      let widest = 0;
+      for (const part of parts) {
+        const copy = probe.createDiv({ cls: 'inversion-toc-part', text: part.textContent.trim() });
+        copy.style.cssText = 'display:inline-block;white-space:nowrap;margin:0';
+        widest = Math.max(widest, copy.getBoundingClientRect().width);
+      }
+      probe.remove();
+      const style = getComputedStyle(pane);
+      const content = pane.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+      return Math.ceil(el.getBoundingClientRect().width - content + widest + 16);
+    };
+    const fit = side => {
+      if (side.collapsed) return 0;
+      const floor = need(side);
+      const value = floor ? `${floor}px` : '';
+      if (side.containerEl.style.getPropertyValue('--inversion-dock-min') !== value) side.containerEl.style.setProperty('--inversion-dock-min', value);
+      return floor;
+    };
+    this.fitDocks = () => { headFloor = measureHeads(); sides().forEach(fit); };
+    for (const side of sides()) {
+      const el = side.containerEl;
+      // Only a drag of the panel's own edge can close it: opening the panel restores its last width,
+      // which may sit under the floor, and that must never read as a drag (author, 2026-12-20).
+      let dragging = false;
+      let closing = false;
+      const observer = new MutationObserver(() => {
+        const floor = fit(side);
+        closing = dragging && !side.collapsed && !!floor && parseFloat(el.style.width) < floor - SNAP;
+        el.toggleClass('inversion-dock-closing', closing);
+      });
+      observer.observe(el, { attributes: true, attributeFilter: ['style'] });
+      this.register(() => observer.disconnect());
+      this.registerDomEvent(window, 'pointerdown', event => {
+        const handle = event.target instanceof Element ? event.target.closest('.workspace-leaf-resize-handle') : null;
+        dragging = !!handle && el.contains(handle) && !side.collapsed;
+      }, { capture: true });
+      // Obsidian ends its own drag, so the release is caught on the window before anything else sees
+      // it; a pointer that moves with no button held counts as a release that was missed.
+      const release = () => {
+        if (!dragging) return;
+        dragging = false;
+        el.removeClass('inversion-dock-closing');
+        if (!closing) return;
+        closing = false;
+        side.collapse();
+      };
+      for (const type of ['pointerup', 'mouseup']) this.registerDomEvent(window, type, release, { capture: true });
+      this.registerDomEvent(window, 'pointermove', event => { if (dragging && event.buttons === 0) release(); }, { capture: true });
+    }
+    this.registerEvent(this.app.workspace.on('layout-change', () => window.setTimeout(this.fitDocks, 50)));
+    this.registerEvent(this.app.workspace.on('resize', () => this.fitDocks()));
+    window.setTimeout(this.fitDocks, 300);
   }
 
 
@@ -3736,6 +4078,117 @@ class InversionBookReader extends Plugin {
     else void this.openPage(path);
   }
 
+  // How to Read's code table (author, 2026-12-20: in place of a Boxes page): pointing at a row shows that
+  // kind of box itself just above the row, so the row's words stay in sight; a tap shows it on a phone.
+  // The box is the Boxes page's own example, set as the book sets it, with a sample code (LEM 1), so its
+  // Depends on and Feeds into lines show how the examples lean on one another.
+  previewCodeTable(el) {
+    for (const row of el.querySelectorAll('tr')) {
+      const cell = row.querySelector('.inversion-code-cell');
+      const entry = cell && CODE_KEY.find(([code]) => code === cell.textContent.trim());
+      if (!entry || row.hasClass('inversion-code-row')) continue;
+      row.addClass('inversion-code-row');
+      let timer = 0, x = 0;
+      const show = () => void this.showBoxPop(row, entry[0], entry[1], x);
+      row.addEventListener('pointermove', event => { x = event.clientX; });
+      row.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'touch') return;
+        x = event.clientX;
+        window.clearTimeout(timer);
+        timer = window.setTimeout(show, 120);
+      });
+      row.addEventListener('pointerleave', () => { window.clearTimeout(timer); this.hideBoxPop(row); });
+      row.addEventListener('click', event => {
+        x = event.clientX; if (this.boxPop?.row === row) this.hideBoxPop(row); else show(); });
+    }
+  }
+
+  hideBoxPop(row = null) {
+    const pop = this.boxPop;
+    if (!pop || (row && pop.row !== row)) return;
+    pop.el.remove();
+    window.removeEventListener('scroll', pop.away, true);
+    this.boxPop = null;
+  }
+
+  async showBoxPop(row, code, type, x = 0) {
+    this.hideBoxPop();
+    const el = document.body.createDiv({ cls: 'inversion-box-pop' });
+    const away = () => this.hideBoxPop();
+    const pop = this.boxPop = { el, row, away };
+    window.addEventListener('scroll', away, true);
+    await this.renderBoxSample(el, code, type);
+    if (this.boxPop !== pop || !row.isConnected) { el.remove(); return; }
+    // A loose card at the pointer, not the table's width (author, 2026-12-20).
+    const r = row.getBoundingClientRect();
+    el.style.width = Math.min(420, window.innerWidth - 16) + 'px';
+    const middle = x || r.left + r.width / 2;
+    el.style.left = Math.max(8, Math.min(middle - el.offsetWidth / 2, window.innerWidth - el.offsetWidth - 8)) + 'px';
+    const above = r.top - el.offsetHeight - 6;
+    el.style.top = (above > 70 ? above : r.bottom + 6) + 'px';
+    el.addClass('is-shown');
+  }
+
+  boxGuidePath() {
+    for (const file of [BOX_GUIDE, 'Reading the Boxes.md']) {
+      for (const path of [this.authorWriting ? `Site/${file}` : file, file]) {
+        if (this.app.vault.getAbstractFileByPath(path) instanceof TFile) return path;
+      }
+    }
+    return null;
+  }
+
+  // The example box of one kind, as the Boxes page sets it: its callout, every quoted line of it.
+  // The book's first box of each kind, in book order (Chapters 1 to 12), found once and kept.
+  async firstBoxes() {
+    if (this.firstBoxCache) return this.firstBoxCache;
+    const chapter = path => { const n = /^(\d+)\. [^/]+\//u.exec(path); return n && Number(n[1]) >= 1 && Number(n[1]) <= 12; };
+    const files = this.app.vault.getMarkdownFiles().filter(file => chapter(file.path))
+      .sort((x, y) => x.path.localeCompare(y.path, undefined, { numeric: true }));
+    const found = {};
+    const wanted = new Set(CODE_KEY.map(entry => entry[1]));
+    for (const file of files) {
+      const lines = (await this.app.vault.cachedRead(file)).split(/\r?\n/u);
+      for (let i = 0; i < lines.length; i++) {
+        const kind = (/^>\s*\[!([a-z]+)\]/u.exec(lines[i]) || [])[1];
+        if (!kind || !wanted.has(kind) || found[kind]?.plain) continue;
+        let end = i + 1;
+        while (end < lines.length && /^>/u.test(lines[end])) end++;
+        // The first box labelled plainly by its kind; a one-off label (Simplified Preview, Conditional
+        // Diagnostic) only if the kind has no plain one. Arguments are labelled by name, never plainly.
+        const label = ((lines[i + 1] || '').match(/·\s*\*([^*]+)\*\s*$/u) || [])[1] || '';
+        const plain = label.trim().toLowerCase() === kind || (kind === 'argument' && !/preview/iu.test(label));
+        if (!found[kind] || plain) found[kind] = { path: file.path, text: lines.slice(i, end).join('\n'), plain };
+      }
+      if (Object.values(found).filter(entry => entry.plain).length === wanted.size) break;
+    }
+    return (this.firstBoxCache = found);
+  }
+
+  // A real box from the book, cut down to its frame (author, 2026-12-20): the title line with its code,
+  // the first lines of what it says, fading out, and its Depends on and Feeds into lines. Nothing written for it.
+  async renderBoxSample(body, code, type) {
+    const sample = (await this.firstBoxes())[type];
+    if (!sample) return;
+    await MarkdownRenderer.render(this.app, sample.text, body, sample.path, this);
+    const box = body.querySelector('.callout');
+    if (!box) return;
+    const name = box.querySelector('.callout-content > p > strong');
+    if (name && !name.parentElement.querySelector('.inversion-box-meta')) keepHeaderMeta(name);
+    layoutResultBox(box, false);
+    const content = box.querySelector(':scope > .callout-content');
+    if (!content) return;
+    const parts = [...content.children];
+    const foot = part => part.classList.contains('inversion-card-footer') || /^(Depends on|Feeds into|Dependency routes)\b/u.test(part.textContent.trim());
+    const middle = parts.slice(1).filter(part => !foot(part));
+    parts.slice(1).filter(foot).forEach(part => part.addClass('inversion-box-pop-foot'));
+    if (!middle.length) return;
+    const wrap = createDiv({ cls: 'inversion-box-pop-body' });
+    middle[0].before(wrap);
+    middle.forEach(part => wrap.appendChild(part));
+    if (wrap.scrollHeight > wrap.clientHeight + 2) wrap.addClass('is-cut');
+  }
+
   bindCardRow(row, hit, render) {
     const embedded = event => event.target.closest('a,button') && event.target.closest('a,button') !== row;
     row.setAttr('aria-haspopup', 'dialog');
@@ -3765,6 +4218,55 @@ class InversionBookReader extends Plugin {
         this.openFloatingCard(hit, row, false, render);
       }
     });
+  }
+
+  // A note popped out of the margin (author, 2026-12-20): a card like the definitions', that stays while
+  // the page scrolls, moves and sizes like them, and writes as it is typed, so closing it loses nothing.
+  // Its arrow opens the whole note in the Notebook.
+  openNoteCard(note) {
+    if (!note || !note.path) return;
+    const title = (note.path.split('/').pop() || '').replace(/\.md$/u, '').replace(STAMPED_NOTE, '').replace(/^[^·]+ · /u, '');
+    const hit = { kind: 'note', path: note.path, line: 0, label: title || 'Note' };
+    const key = JSON.stringify([hit.kind, hit.path, hit.line, hit.label]);
+    let current = (this.notes && this.notes.get(note.path)) || note;
+    let area = null;
+    let timer = 0;
+    const save = async () => {
+      window.clearTimeout(timer);
+      if (!area) return;
+      const text = area.value.trim();
+      if (text === (current.text || '').trim()) return;
+      const file = this.app.vault.getAbstractFileByPath(current.path);
+      if (!(file instanceof TFile)) return;
+      current = { ...current, text };
+      try {
+        await this.app.vault.modify(file, current.page ? noteFile(current) : text);
+        if (this.notes && current.page) this.notes.set(current.path, current);
+      } catch (error) { new Notice('The note could not be saved.'); console.error(TITLE, error); }
+    };
+    const had = this.floatingCards.has(key);
+    this.openFloatingCard(hit, null, false, body => {
+      if (current.mark) body.createDiv({ cls: 'inversion-note-card-quote', text: `“${current.mark}”` });
+      area = body.createEl('textarea', { cls: 'inversion-note-card-input', attr: { placeholder: 'Your note', 'aria-label': 'Note' } });
+      area.value = current.text || '';
+      area.addEventListener('input', () => { window.clearTimeout(timer); timer = window.setTimeout(() => void save(), 500); });
+      area.addEventListener('blur', () => void save());
+      window.setTimeout(() => { if (!area.isConnected) return; area.focus(); area.setSelectionRange(area.value.length, area.value.length); }, 60);
+    });
+    const entry = this.floatingCards.get(key);
+    if (!entry || had) return;
+    // However the card closes (its x, Escape), the last words are kept.
+    const gone = new MutationObserver(() => { if (!entry.layer.isConnected) { gone.disconnect(); void save(); } });
+    gone.observe(document.body, { childList: true });
+    entry.layer.addClass('is-note-card');
+    entry.layer.style.setProperty('--float-tone', 'var(--book-accent)');
+    const go = entry.layer.querySelector('.inversion-float-source');
+    if (go) {
+      const fresh = go.cloneNode(true);
+      go.replaceWith(fresh);
+      fresh.setAttribute('aria-label', 'Open');
+      fresh.addEventListener('click', () => void save().then(() => this.openNoteFile(current.path)));
+    }
   }
 
   openFloatingCard(hit, origin, preview = false, render = null) {
@@ -4373,7 +4875,7 @@ class InversionBookReader extends Plugin {
     if (this.reading.theme === 'stoa') this.reading.theme = 'stoa-light';
     if (this.reading.theme === 'occam-light') this.reading.theme = 'stoa-light';
     // Retired themes (author, 2026-12-20) open on their nearest.
-    const RETIRED = { electron: 'nebula', heraclitus: 'natura', enlightenment: 'procyon-light', postmodern: 'procyon-light', symposium: 'cave', salon: 'procyon-dark', 'stoa-light': 'procyon-light', lyceum: 'procyon-dark' };
+    const RETIRED = { electron: 'nebula', heraclitus: 'natura', enlightenment: 'procyon-light', postmodern: 'procyon-light', symposium: 'cave', salon: 'procyon-dark', 'stoa-light': 'procyon-light', lyceum: 'procyon-dark', scroll: 'procyon-light' };
     if (RETIRED[this.reading.theme]) this.reading.theme = RETIRED[this.reading.theme];
     this.marginMode = ['off', 'footnotes', 'notes'].includes(prior.marginMode) ? prior.marginMode : (prior.notesOpen ? 'notes' : 'off');
     if (workspace.getLeavesOfType('markdown').some(leaf => leaf.view.bookEditing)) this.marginMode = 'off';
@@ -4438,7 +4940,7 @@ class InversionBookReader extends Plugin {
     const existing = this.referenceLeaf();
     // The lookup layout goes on the column before the page draws, so the page opens where it settles.
     if (existing) { existing.containerEl.addClass('inversion-reference-leaf'); this.fitReferenceWidth(existing, true); return existing; }
-    const leaf = this.app.workspace.createLeafBySplit(this.readingLeaf(), 'vertical');
+    const leaf = this.app.workspace.createLeafBySplit(this.readingLeaf(false), 'vertical');
     leaf.containerEl.addClass('inversion-reference-leaf');
     this.referenceLeafId = leaf.id;
     await this.saveSettings({ referenceLeafId: leaf.id });
@@ -4469,17 +4971,32 @@ class InversionBookReader extends Plugin {
   }
 
   // The reading column: the book leaf the reader was last in, never the reference column.
-  readingLeaf() {
+  // A tab showing the book; null when the only one shows the Notebook or a note.
+  freeReadingLeaf(except = null) {
     const { workspace } = this.app;
     const reference = this.referenceLeaf();
-    // The notebook keeps its tab: the book opens beside it, never over it.
-    const usable = leaf => leaf && leaf !== reference && !leaf.bookNotebookPane && !leaf.bookCompanionPane
+    const usable = leaf => leaf && leaf !== except && leaf !== reference && !leaf.bookNotebookPane && !leaf.bookCompanionPane
       && ![NOTEBOOK_VIEW, COMPANION_VIEW].includes(leaf.view?.getViewType?.());
     const recent = workspace.getMostRecentLeaf(workspace.rootSplit);
     if (usable(recent)) return recent;
     let found = null;
     workspace.iterateRootLeaves(leaf => { if (!found && usable(leaf)) found = leaf; });
+    return found;
+  }
+
+  // The Notebook shares the reading tab, as Home and the book do (author, 2026-12-20): a page opened
+  // while it shows takes the tab back. A split asks without taking it (opening false).
+  readingLeaf(opening = true) {
+    const { workspace } = this.app;
+    const reference = this.referenceLeaf();
+    const found = this.freeReadingLeaf();
     if (found) return found;
+    let shared = null;
+    workspace.iterateRootLeaves(leaf => {
+      if (!shared && leaf !== reference && !leaf.bookCompanionPane && leaf.view?.getViewType?.() !== COMPANION_VIEW) shared = leaf;
+    });
+    if (shared) { if (opening) shared.bookNotebookPane = false; return shared; }
+    const recent = workspace.getMostRecentLeaf(workspace.rootSplit);
     if (recent && recent !== reference) { workspace.setActiveLeaf(recent, { focus: false }); return workspace.getLeaf('tab'); }
     return reference ? workspace.createLeafBySplit(reference, 'vertical', true) : workspace.getLeaf(false);
   }
@@ -4546,7 +5063,7 @@ class InversionBookReader extends Plugin {
   // top saying where it belongs (and the words it quotes), ruled off from the writing (author, 2026-12-12).
   decorateNote(view) {
     const { headerEl: header, containerEl: box, leaf } = view;
-    header.querySelectorAll('.inversion-crumb, .inversion-page-nav, .inversion-backmatter-tabs').forEach(el => el.remove());
+    header.querySelectorAll('.inversion-crumb, .inversion-page-nav, .inversion-backmatter-tabs, .inversion-panel-openers').forEach(el => el.remove());
     const note = this.notes && this.notes.get(view.file.path);
     box.addClass('inversion-note-leaf');
     // A note is open to be written in (author, 2026-12-14): always editing (Live Preview), and where
@@ -4567,6 +5084,21 @@ class InversionBookReader extends Plugin {
         else leaf.detach();
       });
       actions.prepend(close);
+    }
+    // A trash can beside the close (author, 2026-12-20): the X only closes, the can deletes, after the
+    // same short question as everywhere else, then the note's pane goes back to the Notebook.
+    if (actions && !actions.querySelector('.inversion-note-trash')) {
+      const trash = createEl('button', { cls: 'clickable-icon view-action inversion-note-trash', attr: { type: 'button', 'aria-label': 'Delete' } });
+      setIcon(trash, 'trash-2');
+      trash.addEventListener('click', () => {
+        const path = view.file && view.file.path;
+        if (!path) return;
+        this.deleteNote((this.notes && this.notes.get(path)) || { path }, () => {
+          if (leaf.bookNotebookPane) void leaf.setViewState({ type: NOTEBOOK_VIEW, active: true });
+          else leaf.detach();
+        });
+      });
+      actions.prepend(trash);
     }
     box.toggleClass('is-passage-note', Boolean(note));
     let back = header.querySelector('.inversion-note-back');
@@ -4598,7 +5130,11 @@ class InversionBookReader extends Plugin {
     box.querySelectorAll(':scope > .inversion-note-top').forEach(el => el.remove());
     if (!note || !note.mark) return;
     const top = createDiv({ cls: 'inversion-note-top' });
-    top.createDiv({ cls: 'inversion-note-top-quote', text: `“${note.mark}”` });
+    // The quoted words are the way back to them in the book (author, 2026-12-20).
+    const quote = top.createEl('a', { cls: 'inversion-note-top-quote is-link', href: '#', attr: { 'aria-label': 'Go to the passage' } });
+    quote.setText(`“${note.mark}”`);
+    setIcon(quote.createSpan({ cls: 'inversion-note-top-go' }), 'arrow-up-right');
+    quote.addEventListener('click', event => { event.preventDefault(); void this.openPassage(note); });
     box.insertBefore(top, view.contentEl);
   }
 
@@ -4626,6 +5162,7 @@ class InversionBookReader extends Plugin {
     if (view.file && isNotebookPage(view.file.path)) { this.decorateNote(view); return; }
     // A link followed from a note in the Notebook's pane: the page opens in the reading column and
     // the pane goes back to the note.
+    if (view.leaf.bookNotebookPane && view.file && !view.leaf.bookRedirecting && !this.freeReadingLeaf(view.leaf)) view.leaf.bookNotebookPane = false;
     if (view.leaf.bookNotebookPane && view.file && !view.leaf.bookRedirecting) {
       const leaf = view.leaf, file = view.file;
       leaf.bookRedirecting = true;
@@ -4641,13 +5178,13 @@ class InversionBookReader extends Plugin {
     }
     view.containerEl.removeClass('inversion-note-leaf', 'is-passage-note');
     view.containerEl.querySelectorAll(':scope > .inversion-note-top').forEach(el => el.remove());
-    view.headerEl.querySelectorAll('.inversion-note-back, .inversion-note-crumb, .inversion-note-close').forEach(el => el.remove());
+    view.headerEl.querySelectorAll('.inversion-note-back, .inversion-note-crumb, .inversion-note-close, .inversion-note-trash').forEach(el => el.remove());
     view.headerEl.querySelectorAll('.inversion-note-mode-hidden').forEach(el => el.removeClass('inversion-note-mode-hidden'));
     this.followEditing(view);
     this.drawEditionLine(view);
     const header = view.headerEl;
     const place = view.file && this.where.get(view.file.path);
-    header.querySelectorAll('.inversion-crumb, .inversion-page-nav, .inversion-backmatter-tabs').forEach(el => el.remove());
+    header.querySelectorAll('.inversion-crumb, .inversion-page-nav, .inversion-backmatter-tabs, .inversion-panel-openers').forEach(el => el.remove());
     if (view.bookPath !== (view.file && view.file.path)) { view.bookPath = view.file && view.file.path; view.bookCurrent = null; }
     // Glossary, Index, Symbols, Bibliography and named results are looked up, not read through.
     view.containerEl.toggleClass('inversion-reference-page', Boolean(view.file && isReferencePath(view.file.path)));
@@ -4688,7 +5225,7 @@ class InversionBookReader extends Plugin {
       // Footnotes or the reader's notes, joined because the margin shows one or the other; editing
       // stands apart beside them. Editing still empties the margin (author, 2026-12-07).
       nav.toggleClass('is-editing-page', Boolean(view.bookEditing));
-      this.buildReadingControls(nav.createDiv({ cls: 'inversion-look-switch', attr: { role: 'group', 'aria-label': 'Reading appearance' } }));
+      // Text and Theme are in the left panel's band now (author, 2026-12-20), so the trail has the room.
       const group = nav.createDiv({ cls: 'inversion-margin-switch', attr: { role: 'group', 'aria-label': 'Margin' } });
       for (const [mode, icon] of [['footnotes', '[1]'], ['notes', MARGIN_ICON]]) {
         const button = group.createEl('button', { cls: 'inversion-notes-switch', attr: { 'data-mode': mode } });
@@ -4800,7 +5337,8 @@ class InversionBookReader extends Plugin {
   markHome() {
     const book = this.bookVersion();
     document.querySelectorAll('.inversion-book-version-button').forEach(button => button.setText(book || `v${this.manifest.version}`));
-    document.querySelectorAll('.inversion-toc-start .inversion-toc-item.is-home .inversion-toc-link').forEach(button => {
+    // The dot sits on the house tab, which replaced the Home row (author, 2026-12-20).
+    document.querySelectorAll('.inversion-toc-tab[data-tab="home"]').forEach(button => {
       button.toggleClass('has-update', !!this.newEdition);
       button.setAttribute('aria-label', this.newEdition ? 'Home · Update available' : 'Home');
     });
@@ -4997,8 +5535,25 @@ class InversionBookReader extends Plugin {
 
   // A note whose paragraph an update reworded follows it: the passage that reads most like the
   // note's saved opening, on the same page, takes it. Only notes on pages the update changed move.
-  reanchorNotes(page, key, text) {
-    if (!this.unplaced || !this.unplaced.size || !this.notes) return;
+  reanchorNotes(page, key, text, lineOf) {
+    if (!this.notes) return;
+    // A note that marks words follows them: when the page is edited and its passage's key changes,
+    // the passage that holds the marked words and reads like the note's saved opening takes it, so a
+    // highlight never drops off its words (author, 2026-12-20).
+    const words = normalizeSpace(text);
+    for (const [path, note] of this.notes) {
+      if (note.page !== page || note.key === key || !note.mark) continue;
+      if (!words.includes(normalizeSpace(note.mark))) continue;
+      if (passageLikeness(note.quote, text.slice(0, 140)) < 0.5) continue;
+      note.key = key;
+      note.quote = text.slice(0, 140);
+      const line = typeof lineOf === 'function' ? lineOf() : null;
+      if (typeof line === 'number') note.line = line;
+      if (this.unplaced) this.unplaced.delete(path);
+      const file = this.app.vault.getAbstractFileByPath(path);
+      if (file instanceof TFile) void this.app.vault.modify(file, noteFile(note));
+    }
+    if (!this.unplaced || !this.unplaced.size) return;
     let moved = false;
     for (const path of [...this.unplaced]) {
       const note = this.notes.get(path);
@@ -5146,7 +5701,7 @@ class InversionBookReader extends Plugin {
     // A heading holds notes on its section as a whole, added from the band (author, 2026-12-12).
     if (el.matches('h1, h2, h3, h4, h5, h6') || el.querySelector(':scope > :is(h1, h2, h3, h4, h5, h6)')) el.addClass('is-heading');
     const key = passageKey(text);
-    this.reanchorNotes(ctx.sourcePath, key, text);
+    this.reanchorNotes(ctx.sourcePath, key, text, () => { const info = ctx.getSectionInfo(el); return info ? info.lineStart : null; });
     el.addClass('inversion-notable');
     // The margin holds the passage's notes and, under them, the + where a new one would go.
     const margin = el.createDiv({ cls: 'inversion-margin' });
@@ -5601,12 +6156,13 @@ class InversionBookReader extends Plugin {
       const linktext = link.getAttr('data-href') || link.getAttr('href') || '';
       this.app.workspace.trigger('hover-link', { event, source: 'preview', hoverParent, targetEl: link, linktext, sourcePath: note.path || '' });
     });
-    // In the margin, the pencil sits beside the corner x, the same size: it opens the whole note in a
-    // split beside the book; a click on the note itself edits it in place (author, 2026-12-13).
+    // In the margin, the sticky note beside the trash can pops the note out into a card that stays
+    // while the book scrolls (author, 2026-12-20: no split window); a click on the note itself edits it
+    // in place (author, 2026-12-13).
     if (inMargin) {
-      const edit = card.createEl('button', { cls: 'inversion-note-corner is-open', attr: { 'aria-label': 'Open' } });
-      setIcon(edit, 'pencil');
-      edit.addEventListener('click', event => { event.stopPropagation(); if (note.path) void this.openNoteFile(note.path); else open(); });
+      const edit = card.createEl('button', { cls: 'inversion-note-corner is-open', attr: { 'aria-label': 'Pop out' } });
+      setIcon(edit, 'sticky-note');
+      edit.addEventListener('click', event => { event.stopPropagation(); if (note.path) this.openNoteCard(note); else open(); });
     }
     // The whole note in Obsidian's own editor: link suggestions, backlinks, the graph. A note in the
     // right panel opens that way from a click anywhere on it, so it carries no icon for it (author, 2026-12-13).
@@ -5623,7 +6179,7 @@ class InversionBookReader extends Plugin {
       full.addEventListener('click', event => { event.stopPropagation(); void this.openNoteFile(note.path); });
     }
     const remove = card.hasClass('inversion-notes-item') ? null : card.createEl('button', { cls: 'inversion-note-corner', attr: { 'aria-label': 'Delete' } });
-    if (remove) setIcon(remove, 'x');
+    if (remove) setIcon(remove, 'trash-2');
     // One short question first, so a slip cannot lose the words (author, 2026-12-13).
     remove?.addEventListener('click', event => {
       event.stopPropagation();
@@ -5644,14 +6200,20 @@ class InversionBookReader extends Plugin {
   }
 
   // Delete from a Notebook square: the same question and the same care as on a margin card.
-  deleteNote(note) {
+  deleteNote(note, after) {
     new DeleteNoteModal(this.app, async yes => {
       if (!yes) return;
       const file = this.app.vault.getAbstractFileByPath(note.path);
       try {
         if (note.highlight && note.text) { if (file instanceof TFile) await this.app.vault.modify(file, noteFile({ ...note, text: '' })); }
-        else if (file instanceof TFile) await this.app.fileManager.trashFile(file);
-      } catch (error) { new Notice('The note could not be deleted.'); console.error(TITLE, error); }
+        else {
+          // The pane leaves the note before its file goes, so it never shows a missing file.
+          if (after) after();
+          if (file instanceof TFile) await this.app.fileManager.trashFile(file);
+          return;
+        }
+      } catch (error) { new Notice('The note could not be deleted.'); console.error(TITLE, error); return; }
+      if (after) after();
     }).open();
   }
 
@@ -5669,7 +6231,7 @@ class InversionBookReader extends Plugin {
     const file = this.app.vault.getAbstractFileByPath(path);
     if (!(file instanceof TFile)) { new Notice('This note is no longer in the vault.'); return; }
     const { workspace } = this.app;
-    const leaf = this.notebookPane() || workspace.createLeafBySplit(this.readingLeaf(), 'vertical');
+    const leaf = this.notebookPane() || this.mainTab();
     this.markNotebookPane(leaf);
     await leaf.openFile(file, isCanvasPath(path) ? { active: true } : { state: { mode: 'source' }, active: true });
     workspace.revealLeaf(leaf);
@@ -5695,6 +6257,14 @@ class InversionBookReader extends Plugin {
     setIcon(done, 'pencil');
     const drop = card.createEl('button', { cls: 'inversion-note-corner', attr: { type: 'button', 'aria-label': 'Delete' } });
     setIcon(drop, 'x');
+    // A note being written for the first time has one button, Save; once saved, it opens or deletes
+    // (author, 2026-12-20). The trash can deletes; an X only ever closes.
+    setIcon(drop, 'trash-2');
+    if (!note && !card.hasClass('inversion-notes-item')) {
+      done.removeClass('is-open'); done.addClass('is-save'); done.setAttr('aria-label', 'Save');
+      setIcon(done, 'check');
+      drop.style.display = 'none';
+    }
     // In the side panel, the same single arrow as the resting card, and no x (author, 2026-12-14).
     if (card.hasClass('inversion-notes-item')) {
       done.removeClass('is-open'); done.addClass('is-go'); done.setAttr('aria-label', 'Open');
@@ -5761,10 +6331,16 @@ class InversionBookReader extends Plugin {
     // Pressed before the box loses focus, so neither races the blur.
     done.addEventListener('pointerdown', event => event.preventDefault());
     drop.addEventListener('pointerdown', event => event.preventDefault());
+    if (done.hasClass('is-open')) { setIcon(done, 'sticky-note'); done.setAttr('aria-label', 'Pop out'); }
     done.addEventListener('click', async event => {
       event.stopPropagation();
+      const saveOnly = done.hasClass('is-save');
+      const popOut = done.hasClass('is-open');
       await finish();
-      if (saved && saved.path && this.app.vault.getAbstractFileByPath(saved.path)) void this.openNoteFile(saved.path);
+      if (saveOnly) return;
+      if (!(saved && saved.path && this.app.vault.getAbstractFileByPath(saved.path))) return;
+      if (popOut) this.openNoteCard((this.notes && this.notes.get(saved.path)) || current || { path: saved.path });
+      else void this.openNoteFile(saved.path);
     });
     const remove = async () => {
       if (finished) return;
@@ -5823,11 +6399,17 @@ class InversionBookReader extends Plugin {
       this.syncNotebookSwitches();
       return;
     }
-    const leaf = workspace.createLeafBySplit(this.readingLeaf(), 'vertical');
+    const leaf = this.mainTab();
     this.markNotebookPane(leaf);
     await leaf.setViewState({ type: NOTEBOOK_VIEW, active: true });
     workspace.revealLeaf(leaf);
     this.syncNotebookSwitches();
+  }
+
+  // The Notebook and its notes open in the reading tab itself, as Home and the book do, never in a
+  // pane at the side (author, 2026-12-20). The house and the book take the tab back.
+  mainTab() {
+    return this.readingLeaf();
   }
 
   // From the ribbon: opens the Notebook, returns to it from an open note or canvas, closes it when it shows.
@@ -5839,8 +6421,13 @@ class InversionBookReader extends Plugin {
 
   async toggleNotebook() {
     const pane = this.notebookPane();
-    if (pane) { pane.detach(); this.syncNotebookSwitches(); }
-    else await this.openNotebook();
+    if (!pane) { await this.openNotebook(); return; }
+    // Closing the Notebook brings the book back to its tab, at the place last read.
+    let place = null;
+    try { place = JSON.parse(window.localStorage.getItem('inversion-book-place') || 'null'); } catch (err) { place = null; }
+    if (place && this.app.vault.getAbstractFileByPath(place.path)) await this.openPage(place.path, 0, place.heading || '');
+    if (this.notebookPane() === pane) pane.detach();
+    this.syncNotebookSwitches();
   }
 
   // The Notebook's pane is remembered by its id, so after a restart a note reopened there still
@@ -5856,6 +6443,9 @@ class InversionBookReader extends Plugin {
     if (this.notebookLeafId === undefined) this.notebookLeafId = ((await this.loadData()) || {}).notebookLeafId;
     const leaf = this.notebookLeafId && this.app.workspace.getLeafById(this.notebookLeafId);
     if (!leaf || !leaf.view) return;
+    // After a restart the shared tab may be back on the book.
+    const type = leaf.view.getViewType();
+    if (!(type === NOTEBOOK_VIEW || type === 'canvas' || (leaf.view instanceof MarkdownView && leaf.view.file && isNotebookPage(leaf.view.file.path)))) return;
     leaf.bookNotebookPane = true;
     if (leaf.view instanceof MarkdownView && leaf.view.file && isNotebookPage(leaf.view.file.path)) this.decorateNote(leaf.view);
     this.syncNotebookSwitches();
@@ -5925,9 +6515,12 @@ class InversionBookReader extends Plugin {
     set('--book-text-size', size && `${SIZES[sizeStep(size)]}px`);
     set('--file-line-width', width && `${width}px`);
     set('--book-margin-width', this.reading.margin && `${this.reading.margin}px`);
+    set('--book-note-scale', this.reading.notes && this.reading.notes !== 1 && String(this.reading.notes));
     set('--book-reading-font', face && (FACES.find(f => f[0] === face) || [])[2]);
     document.body.style.removeProperty('--book-leading');
     const theme = THEMES.find(t => t[0] === this.reading.theme);
+    // With none chosen, Procyon in Obsidian's own mode: Procyon Light in light mode (author, 2026-12-20: no first visit lands on Quill).
+    if (!theme && document.body.hasClass('theme-light')) { document.body.setAttribute('data-book-theme', 'procyon-paper'); this.syncBand(); return; }
     if (theme) {
       document.body.setAttribute('data-book-theme', theme[0]);
       if (theme[2]) {
@@ -5949,10 +6542,9 @@ class InversionBookReader extends Plugin {
     this.savingReading = window.setTimeout(() => void this.saveSettings({ reading: this.reading }), 300);
   }
 
-  buildReadingControls(group) {
-    if (!this.reading) this.reading = {};
-    // The number in the middle, one step smaller on the left, larger on the right.
-    const size = group.createDiv({ cls: 'inversion-look-tray is-size' });
+  // The size, one step smaller on the left, larger on the right, the number between.
+  buildSizeTray(parent) {
+    const size = parent.createDiv({ cls: 'inversion-look-tray is-size' });
     const stepSize = by => {
       const at = sizeStep(this.reading.size || BASE_SIZE);
       this.updateReading({ size: SIZES[Math.max(0, Math.min(SIZES.length - 1, at + by))] });
@@ -5963,24 +6555,30 @@ class InversionBookReader extends Plugin {
       setIcon(step, icon);
       step.addEventListener('click', () => stepSize(by));
     }
-    const textTray = group.createDiv({ cls: 'inversion-look-tray is-text' });
-    const textButton = textTray.createEl('button', {
-      cls: 'inversion-look-choice inversion-text-current',
-      attr: { type: 'button', 'aria-label': 'Font', 'aria-expanded': 'false' },
-    });
-    appearanceIcon(textButton, 'type');
-    textButton.addEventListener('click', () => this.toggleReadingMenu(textButton, 'Text', (pop, option) => this.fillTextMenu(pop, option)));
-    const themeTray = group.createDiv({ cls: 'inversion-look-tray is-theme' });
-    const themeButton = themeTray.createEl('button', {
-      cls: 'inversion-look-choice inversion-theme-button',
-      attr: { type: 'button', 'aria-label': 'Theme', 'aria-expanded': 'false' },
-    });
-    appearanceIcon(themeButton, 'palette');
-    themeButton.addEventListener('click', () => this.toggleReadingMenu(themeButton, 'Theme', (pop, option) => this.fillThemeMenu(pop, option)));
-    this.syncBand();
+  }
+
+  // The notes' size under the text's: the same tray, named, so the two are never mistaken.
+  buildNoteSizeTray(parent) {
+    const row = parent.createDiv({ cls: 'inversion-note-size' });
+    row.createSpan({ cls: 'inversion-note-size-label', text: 'Notes' });
+    const tray = row.createDiv({ cls: 'inversion-look-tray is-size is-notes' });
+    const stepNotes = by => {
+      const at = noteStep(this.reading.notes || 1);
+      this.updateReading({ notes: NOTE_SCALES[Math.max(0, Math.min(NOTE_SCALES.length - 1, at + by))] });
+    };
+    for (const [by, icon, label, cls] of [[-1, 'chevron-left', 'Reduce size', 'is-down'], [0], [1, 'chevron-right', 'Enlarge size', 'is-up']]) {
+      if (!by) { tray.createSpan({ cls: 'inversion-size-current is-notes', attr: { 'aria-label': 'Notes size', 'aria-live': 'polite' } }); continue; }
+      const step = tray.createEl('button', { cls: `inversion-look-choice inversion-size-step is-notes ${cls}`, attr: { type: 'button', 'aria-label': label } });
+      setIcon(step, icon);
+      step.addEventListener('click', () => stepNotes(by));
+    }
   }
 
   fillTextMenu(pop, option) {
+    // The size heads the Text menu now that the menu opens from the left band (author, 2026-12-20).
+    if (!this.reading) this.reading = {};
+    this.buildSizeTray(pop);
+    this.buildNoteSizeTray(pop);
     const faces = pop.createDiv({ cls: 'inversion-text-faces' });
     for (const [key, name, family] of FACES) {
       const item = option(faces, (this.reading.face || 'book') === key, { face: key === 'book' ? null : key });
@@ -6134,7 +6732,7 @@ class InversionBookReader extends Plugin {
   }
 
   keepEditInHeader(header, edit) {
-    header.querySelectorAll('.inversion-note-close').forEach(el => el.remove());
+    header.querySelectorAll('.inversion-note-close, .inversion-note-trash').forEach(el => el.remove());
     if (!edit) return;
     edit.removeClass('inversion-edit-switch', 'inversion-note-mode-hidden');
     const actions = header.querySelector('.view-actions');
@@ -6182,7 +6780,7 @@ class InversionBookReader extends Plugin {
     if (!leaf) {
       const notebook = this.notebookPane();
       if (notebook) { workspace.setActiveLeaf(notebook, { focus: false }); leaf = workspace.getLeaf('tab'); }
-      else leaf = workspace.createLeafBySplit(this.readingLeaf(), 'vertical');
+      else leaf = workspace.createLeafBySplit(this.readingLeaf(false), 'vertical');
       leaf.bookCompanionPane = true;
     }
     if (leaf.view?.getViewType?.() !== COMPANION_VIEW) await leaf.setViewState({ type: COMPANION_VIEW, active: true });
@@ -6198,15 +6796,19 @@ class InversionBookReader extends Plugin {
 
   // With no theme chosen, the theme for Obsidian's current mode is the one in use.
   currentTheme() {
-    return this.reading.theme || (document.body.hasClass('theme-light') ? 'procyon-light' : 'procyon-dark');
+    return this.reading.theme || (document.body.hasClass('theme-light') ? 'procyon-paper' : 'procyon-dark');
   }
 
   syncBand() {
     const step = sizeStep(this.reading.size || BASE_SIZE);
     const face = this.reading.face || 'book';
-    document.querySelectorAll('.inversion-size-current').forEach(b => b.setText(String(SIZES[step])));
-    document.querySelectorAll('.inversion-size-step.is-down').forEach(b => { b.disabled = step === 0; });
-    document.querySelectorAll('.inversion-size-step.is-up').forEach(b => { b.disabled = step === SIZES.length - 1; });
+    document.querySelectorAll('.inversion-size-current:not(.is-notes)').forEach(b => b.setText(String(SIZES[step])));
+    document.querySelectorAll('.inversion-size-step.is-down:not(.is-notes)').forEach(b => { b.disabled = step === 0; });
+    document.querySelectorAll('.inversion-size-step.is-up:not(.is-notes)').forEach(b => { b.disabled = step === SIZES.length - 1; });
+    const notes = noteStep(this.reading.notes || 1);
+    document.querySelectorAll('.inversion-size-current.is-notes').forEach(b => b.setText(`${Math.round(NOTE_SCALES[notes] * 100)}%`));
+    document.querySelectorAll('.inversion-size-step.is-notes.is-down').forEach(b => { b.disabled = notes === 0; });
+    document.querySelectorAll('.inversion-size-step.is-notes.is-up').forEach(b => { b.disabled = notes === NOTE_SCALES.length - 1; });
     const theme = this.currentTheme();
     const named = FACES.find(f => f[0] === face) || FACES[0];
     document.querySelectorAll('.inversion-face-current').forEach(b => { b.setText(`${named[1]} ▾`); b.style.fontFamily = named[2]; });
@@ -6331,9 +6933,16 @@ class InversionBookReader extends Plugin {
 
   drawCrumb(crumb, place, sub) {
     crumb.empty();
+    // The book's name starts the trail and goes Home (author, 2026-12-20): the left band has no title.
+    const home = homePage(this.app.vault);
+    const book = crumb.createEl('a', { cls: 'inversion-crumb-link inversion-crumb-book', text: TITLE });
+    book.addEventListener('click', event => {
+      event.preventDefault();
+      void this.openPage(this.app.vault.getAbstractFileByPath(home) instanceof TFile ? home : CONTENTS);
+    });
     const trail = sub ? sub.trail : place.trail;
     trail.forEach((item, i) => {
-      if (i) crumb.createSpan({ cls: 'inversion-crumb-sep', text: '›' });
+      crumb.createSpan({ cls: 'inversion-crumb-sep', text: '›' });
       const last = i === trail.length - 1;
       const step = crumb.createEl(last ? 'span' : 'a', { cls: last ? 'inversion-crumb-here' : 'inversion-crumb-link', text: item.label });
       if (!last) step.addEventListener('click', event => { event.preventDefault(); void this.openPage(item.path, 0, item.heading); });

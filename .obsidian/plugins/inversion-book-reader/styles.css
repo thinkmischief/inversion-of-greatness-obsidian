@@ -798,6 +798,9 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 
 /* ---------- Contents panel (left) ---------- */
 .inversion-book-tree { padding: 6px 8px 24px; }
+/* The scrollbar's room is kept whether or not the list scrolls, so Home, Notes and Book hold the panel at
+   one width (author, 2026-12-20). */
+.inversion-book-tree { scrollbar-gutter: stable; }
 .inversion-toc-part {
   margin: 18px 6px 6px; padding-bottom: 4px;
   font-family: var(--book-font); font-size: var(--iog-caption); font-weight: 600; letter-spacing: .08em; font-variant: small-caps;
@@ -924,7 +927,7 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 /* The reader's notes look like the book's footnotes: a letter, then the note (author, 2026-12-05). */
 .inversion-margin-note {
   display: grid; grid-template-columns: auto 1fr; gap: 0 7px; padding: 1px 4px 1px 2px; border-radius: 4px;
-  font-family: var(--book-reading-font, var(--book-font)); font-size: var(--iog-small); line-height: 1.5;
+  font-family: var(--book-reading-font, var(--book-font)); font-size: var(--iog-note); line-height: 1.5;
   color: var(--book-muted); text-indent: 0; text-align: left; hyphens: manual; cursor: text;
 }
 .inversion-margin-note:hover, .inversion-margin-note:focus-visible { outline: none; background: color-mix(in srgb, var(--book-accent) 6%, transparent); }
@@ -1451,7 +1454,7 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
   font: 600 1em/1.35 var(--book-font); color: var(--book-heading); text-align: left; white-space: normal;
 }
 .inversion-book-reader button.inversion-notes-page-title:hover { color: var(--book-accent); }
-.inversion-notes-page .inversion-margin-note { font-size: var(--iog-small); color: var(--book-ink); padding-right: 50px; }
+.inversion-notes-page .inversion-margin-note { font-size: var(--iog-note); color: var(--book-ink); padding-right: 50px; }
 .inversion-notes-page .inversion-margin-note .inversion-footnote-number { font-size: var(--iog-caption); line-height: 1.95; }
 .inversion-book-reader button.inversion-note-corner.is-go { right: 25px; }
 /* Open as a full note: left of the delete x, or of the passage arrow in the Notebook. */
@@ -1508,7 +1511,12 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
   color: inherit; background: transparent; border: 0; box-shadow: none; cursor: pointer;
 }
 .inversion-notebook-card-title { font: 600 1em/1.35 var(--book-font); color: var(--book-heading); }
-.inversion-notebook-card-text { margin-top: 4px; font-size: var(--iog-small); line-height: 1.5; }
+.inversion-notebook-card-text { margin-top: 4px; font-size: var(--iog-note); line-height: 1.5; }
+/* The Notes size in the Text menu (author, 2026-12-20): the text's tray, its name before it. */
+.inversion-book-reader .inversion-theme-pop .inversion-note-size { display: flex; align-items: center; gap: 8px; }
+.inversion-book-reader .inversion-theme-pop .inversion-note-size-label { flex: none; font: 600 var(--iog-caption)/1 var(--font-interface); color: var(--book-muted); padding-left: 4px; }
+.inversion-book-reader .inversion-theme-pop .inversion-note-size > .inversion-look-tray.is-size { flex: 1 1 auto; display: flex; box-sizing: border-box; height: 34px; margin: 0; }
+.inversion-book-reader .inversion-theme-pop .inversion-note-size .inversion-size-current { flex: 1 1 auto; height: 30px; }
 .inversion-notebook-card :is(.inversion-notebook-card-title, .inversion-notebook-card-text, .inversion-margin-text) {
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; max-width: 100%; overflow: hidden;
 }
@@ -1541,6 +1549,34 @@ body.inversion-margin-footnotes .markdown-reading-view.notes-margin section.foot
 .inversion-book-reader a.inversion-note-where { font: 600 var(--iog-small)/1.35 var(--font-interface); color: var(--book-heading); text-decoration: none; }
 .inversion-book-reader a.inversion-note-where:hover { color: var(--book-accent); }
 .inversion-note-top-quote { margin-top: 6px; font-style: italic; color: var(--book-muted); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+/* A note popped out of the margin (author, 2026-12-20): the marked words, then a box to write in that
+   fills the card. */
+.inversion-float.is-note-card .inversion-float-content { display: flex; flex-direction: column; gap: 8px; }
+.inversion-note-card-quote { font-style: italic; color: var(--book-muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.inversion-book-reader textarea.inversion-note-card-input {
+  display: block; box-sizing: border-box; width: 100%; min-height: 9em; margin: 0; padding: 6px 2px; resize: vertical;
+  font: inherit; line-height: 1.55; color: var(--book-ink); background: transparent; border: 0; border-radius: 0; box-shadow: none;
+}
+.inversion-book-reader textarea.inversion-note-card-input:focus { outline: none; border: 0; box-shadow: none; }
+/* How to Read's code rows show their box on a point (author, 2026-12-20). */
+body.inversion-book-reader tr.inversion-code-row { cursor: pointer; }
+body.inversion-book-reader tr.inversion-code-row:hover > td { background: var(--book-hover); }
+/* The box itself, floating just above its row: no window around it. */
+.inversion-box-pop { position: fixed; z-index: var(--layer-popover, 30); pointer-events: none; visibility: hidden; font-family: var(--book-font); font-size: var(--iog-body); line-height: 1.55; color: var(--book-ink); background: var(--book-workspace); border-radius: 4px; }
+.inversion-box-pop .callout-content > p { text-indent: 0; text-align: left; }
+/* The book's own box, cut short: a few lines of what it says, then its links, each on one line. */
+.inversion-box-pop .inversion-box-pop-body { max-height: calc(1.55em * 4); overflow: hidden; }
+.inversion-box-pop .inversion-box-pop-body.is-cut { -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent); mask-image: linear-gradient(to bottom, #000 55%, transparent); }
+.inversion-box-pop .inversion-box-pop-body > :last-child { margin-bottom: 0; }
+.inversion-box-pop .inversion-box-pop-foot { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.inversion-box-pop :is(.inversion-margin, .inversion-margin-add, .inversion-note-mark-button) { display: none; }
+.inversion-box-pop.is-shown { visibility: visible; }
+.inversion-box-pop > .callout { margin: 0; box-shadow: 0 14px 32px rgba(0, 0, 0, .4), 0 2px 8px rgba(0, 0, 0, .3); }
+/* The quoted words lead back to the passage (author, 2026-12-20): the pointer lights them. */
+.inversion-book-reader a.inversion-note-top-quote.is-link { text-decoration: none; cursor: pointer; }
+.inversion-book-reader a.inversion-note-top-quote.is-link:hover { color: var(--book-accent); }
+.inversion-note-top-go { display: inline-flex; vertical-align: -2px; margin-left: 4px; opacity: .7; }
+.inversion-note-top-go svg { width: 14px; height: 14px; }
 .inversion-note-leaf.is-passage-note .metadata-container { display: none; }
 .inversion-book-reader .modal.inversion-notebook-modal {
   width: min(48rem, calc(100vw - 32px)); height: min(38rem, 74vh); max-height: calc(100vh - 32px);
@@ -1729,6 +1765,9 @@ body.inversion-book-reader .view-actions > .view-action.inversion-send-report:ho
 /* The Notebook's mark beside its search, and the same tray on an open note as the way back. */
 .inversion-band-tray.inversion-notebook-mark { order: 0; margin: 0; flex: 0 0 auto; }
 .inversion-book-reader .view-header > .inversion-band-tray.inversion-note-back { margin: 0 8px 0 0; flex: 0 0 auto; }
+/* The way back sits exactly where the Notebook's own icon does, 14px in like every band, so the icon holds still
+   between the Notebook and a note (author, 2026-12-20). */
+.inversion-book-reader .workspace-leaf-content > .view-header:has(> .inversion-note-back) { padding-left: 14px; }
 .inversion-notebook-title { display: none; }
 /* An open note's title: its own name, without the folder it lives in. */
 .inversion-note-leaf :is(.view-header-breadcrumb, .view-header-breadcrumb-separator) { display: none; }
@@ -2304,6 +2343,8 @@ body.inversion-book-reader {
   --iog-caption: 11px;
   --iog-part: 14px;
   --iog-small: 13px;
+  /* The reader's notes: the small size on the Notes scale from the Text menu (author, 2026-12-20). */
+  --iog-note: calc(var(--iog-small) * var(--book-note-scale, 1));
   --iog-label: 12px;
   --iog-body: 15px;
   --iog-card-body: max(var(--iog-body), calc(var(--book-text-size, 16px) * .9));
@@ -2736,25 +2777,15 @@ body.inversion-book-reader:is([data-book-theme="abyss"], [data-book-theme="tabul
 .inversion-book-reader button.inversion-panel-kind.inversion-toc-tab { flex: 0 0 auto; width: 34px; }
 .inversion-toc-pane.is-hidden { display: none; }
 
-/* The Home tab as the website sets it (author, 2026-12-20): gold italic headings without the dotted
-   rule, and each entry a full-width button with its icon. */
-body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-part {
-  font-family: "Source Serif 4", Georgia, serif; font-style: italic; font-weight: 600; font-size: var(--iog-h5); line-height: 1.3; font-variant: normal; letter-spacing: 0; text-transform: none;
-  color: var(--book-accent); border-bottom: 0; margin: 20px 0 8px; padding: 0;
-}
+/* The Home tab (author, 2026-12-20): its headings in the book's part style, small capitals over the
+   dotted rule, so switching tabs changes only the list. Its entries are plain rows; see the shared rows
+   for Home and Notes below. */
+/* No gap under a heading's rule: its first row sits as far below that rule as every row below its own
+   (author, 2026-12-20). */
+body.inversion-book-reader .inversion-toc-pane:is(.is-home, .is-notes) .inversion-toc-part { font-size: var(--iog-part); margin: 20px 0 0; }
 body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-part:first-child { margin-top: 4px; }
-body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-list { display: flex; flex-direction: column; gap: 6px; margin: 0; }
-/* The Notebook button under the title, on both tabs, outside the scrolling list (author, 2026-12-20). */
-body.inversion-book-reader .inversion-toc-pane.inversion-toc-pinned { flex: none; padding: 12px 12px 0; }
 body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-toggle { display: none; }
 body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-row { padding: 0; background: none; }
-body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-link {
-  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 40px; box-sizing: border-box; padding: 9px 13px;
-  border-radius: 6px; background: var(--background-modifier-hover); color: var(--text-normal);
-  font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: var(--iog-body); line-height: 1.3; text-decoration: none;
-}
-body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-link:hover { background: var(--background-modifier-active-hover, var(--background-modifier-hover)); filter: brightness(1.15); }
-body.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-row.is-active .inversion-toc-link { color: var(--book-accent); }
 .inversion-home-ico { display: inline-flex; flex: none; color: var(--text-muted); }
 .inversion-home-ico svg { width: 16px; height: 16px; }
 .inversion-contact-email { display: flex; align-items: center; gap: 8px; padding: 7px 8px 7px 11px; border-radius: 6px; background: var(--background-modifier-hover); font-weight: 600; }
@@ -2778,3 +2809,100 @@ body.inversion-book-reader .inversion-toc-list.is-hidden { display: none; }
 
 /* The book's group headings in the contents: 14px, as the website's (author, 2026-12-20). */
 body.inversion-book-reader .inversion-toc-pane.is-book .inversion-toc-part { font-size: var(--iog-part); }
+
+/* ---------- The left band (author, 2026-12-20) ----------
+   No title: the three tabs that switch the list on the left (Home, Book, Notes), the reader's tools on the
+   right (Text, Theme, How to Read), each group in the soft tray the side panel's switches use. */
+.inversion-book-reader .inversion-book-band.inversion-toc-controls { justify-content: space-between; gap: 8px; padding: 0 10px; }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-tools {
+  display: inline-flex; align-items: center; flex: none; box-sizing: border-box; height: 34px; padding: 0; gap: 0; border-radius: 0; background: none;
+}
+body.inversion-book-reader.inversion-book-reader .inversion-toc-tools > button.inversion-toc-tool {
+  width: 28px; min-width: 28px; height: 30px; padding: 0; border: 0; border-radius: 6px; background: none; box-shadow: none; color: var(--book-muted);
+}
+body.inversion-book-reader.inversion-book-reader .inversion-toc-tools > button.inversion-toc-tool:hover { color: var(--book-heading); background: none; }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-tools > button.inversion-toc-tool[aria-expanded="true"] { background: var(--book-workspace); color: var(--book-accent); box-shadow: 0 0 0 1px var(--book-border); }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-tools svg { width: 17px; height: 17px; }
+/* A new edition: a gold dot on the house (author, 2026-12-15; on the tab since 2026-12-20). */
+body.inversion-book-reader button.inversion-toc-tab { position: relative; }
+body.inversion-book-reader button.inversion-toc-tab.has-update::after { content: ""; position: absolute; top: 3px; right: 3px; width: 7px; height: 7px; border-radius: 50%; background: var(--book-accent); }
+/* The Notes tab: New note and Notebook as buttons, the notes as a plain list under Recent. */
+body.inversion-book-reader .inversion-toc-pane.is-notes .inversion-toc-note-actions { margin-top: 4px; }
+/* Home and Notes lists, one look (author, 2026-12-20): plain rows in the book list's type, each with its
+   icon, a dotted rule between them; no tiles. The icon and the name take the accent on hover and when open. */
+body.inversion-book-reader .inversion-toc-pane:is(.is-home, .is-notes) .inversion-toc-list:not(.inversion-toc-note-actions) { display: flex; flex-direction: column; gap: 0; margin: 0; }
+body.inversion-book-reader .inversion-toc-pane:is(.is-home, .is-notes) .inversion-toc-list:not(.inversion-toc-note-actions) > .inversion-toc-item:not(:last-child) { border-bottom: var(--book-dotted); }
+body.inversion-book-reader .inversion-toc-pane:is(.is-home, .is-notes) .inversion-toc-list:not(.inversion-toc-note-actions) .inversion-toc-toggle { display: none; }
+body.inversion-book-reader .inversion-toc-pane:is(.is-home, .is-notes) .inversion-toc-list:not(.inversion-toc-note-actions) .inversion-toc-row { padding: 0; background: none; }
+body.inversion-book-reader .inversion-toc-pane:is(.is-home, .is-notes) .inversion-toc-list:not(.inversion-toc-note-actions) .inversion-toc-link {
+  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 0; box-sizing: border-box; padding: 8px 6px; border-radius: 0;
+  background: none; filter: none; color: var(--book-heading); font-family: var(--font-interface); font-weight: 500; font-size: var(--iog-small);
+  line-height: 1.45; text-decoration: none; white-space: nowrap; overflow: hidden;
+}
+body.inversion-book-reader .inversion-toc-pane:is(.is-home, .is-notes) .inversion-toc-list:not(.inversion-toc-note-actions) .inversion-toc-link:hover,
+body.inversion-book-reader .inversion-toc-pane:is(.is-home, .is-notes) .inversion-toc-list:not(.inversion-toc-note-actions) .inversion-toc-row.is-active .inversion-toc-link { background: none; color: var(--book-accent); }
+body.inversion-book-reader .inversion-toc-pane:is(.is-home, .is-notes) .inversion-toc-list:not(.inversion-toc-note-actions) .inversion-toc-link:hover .inversion-home-ico,
+body.inversion-book-reader .inversion-toc-pane:is(.is-home, .is-notes) .inversion-toc-list:not(.inversion-toc-note-actions) .inversion-toc-row.is-active .inversion-home-ico { color: var(--book-accent); }
+body.inversion-book-reader .inversion-toc-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---------- Procyon Light (author, 2026-12-20) ----------
+   The website's first light look: Procyon's dark top bar and panels, as the site's navbar and sidebars
+   were, around a white page with near-black text and the darker gold. These are the panels' colours;
+   the page's own are in the block on its column below, which tools/build-web-themes.mjs also reads. */
+body.inversion-book-reader.inversion-book-reader[data-book-theme="procyon-paper"] {
+  --book-workspace: #1c1c1c; --book-chrome: #1c1c1c; --book-surface: #242424; --book-hover: #2e2e2e;
+  --book-border: #3a3a3a; --book-ribbon: #141414; --book-ink: #e6e7e9; --book-heading: #f0f1f3;
+  --book-muted: #9a9ba0; --book-accent: #b29154; --book-accent-hover: #c4a468; --book-on-accent: #0f0f0f;
+  --book-accent-2: #8b96a8; --book-accent-3: #c47a6a; --book-selection: #3a3326;
+  --book-shadow: 0 6px 12px -10px rgba(0, 0, 0, .6);
+  --box-neutral: #a7a9ac;
+  --box-theorem: oklch(0.674 0.089 81.4); --box-right: oklch(0.675 0.089 41.5);
+  --box-dissolution: oklch(0.624 0.115 13.3); --box-lemma: oklch(0.674 0.089 303.6);
+  --box-proposition: oklch(0.674 0.089 246.4); --box-corollary: oklch(0.674 0.089 211.8);
+  --box-identification: oklch(0.673 0.089 140.6);
+}
+/* The page's colours also on what opens over it or beside it: the pop-up cards, the link previews, the
+   Notebook and the Companion (author, 2026-12-20). */
+body.inversion-book-reader[data-book-theme="procyon-paper"] .markdown-reading-view,
+body.inversion-book-reader[data-book-theme="procyon-paper"] .markdown-source-view,
+body.inversion-book-reader[data-book-theme="procyon-paper"] :is(.inversion-float, .inversion-note-preview, .hover-popover, .inversion-notebook, .inversion-companion),
+body.inversion-book-reader[data-book-theme="procyon-paper"] .markdown-reading-view :is(.markdown-preview-sizer, .inversion-continuation) {
+  --book-workspace: #ffffff; --book-surface: #faf9f7; --book-hover: #ece8e0;
+  --book-border: #cfc3ad; --book-ink: #1a1a1a; --book-heading: #1a1a1a;
+  --book-muted: #6b6560; --book-accent: #916600; --book-accent-hover: #7a5600; --book-on-accent: #ffffff;
+  --book-accent-2: #4a5568; --book-accent-3: #9b4a3c; --book-selection: #efe3c4;
+  --box-neutral: #6b6b6b; --box-theorem: oklch(0.651 0.119 81.4); --box-right: oklch(0.561 0.119 41.5);
+  --box-dissolution: oklch(0.465 0.140 13.3); --box-lemma: oklch(0.501 0.119 303.6);
+  --box-proposition: oklch(0.508 0.119 246.4); --box-corollary: oklch(0.526 0.091 211.8);
+  --box-identification: oklch(0.499 0.119 140.6);
+  background-color: var(--book-workspace); color: var(--book-ink);
+  --background-primary: var(--book-workspace); --background-primary-alt: var(--book-surface); --background-secondary: var(--book-chrome); --background-secondary-alt: var(--book-ribbon); --background-modifier-border: var(--book-border); --background-modifier-border-hover: var(--book-border); --background-modifier-border-focus: var(--book-accent); --background-modifier-hover: var(--book-hover); --background-modifier-active-hover: var(--book-hover); --background-modifier-form-field: var(--book-surface); --text-normal: var(--book-ink); --text-muted: var(--book-muted); --text-faint: color-mix(in srgb, var(--book-muted) 70%, var(--book-workspace)); --text-accent: var(--book-accent); --text-accent-hover: var(--book-accent-hover); --text-on-accent: var(--book-on-accent); --text-selection: var(--book-selection); --interactive-accent: var(--book-accent); --interactive-accent-hover: var(--book-accent-hover); --link-color: var(--book-accent); --link-color-hover: var(--book-accent-hover); --link-external-color: var(--book-accent); --titlebar-background: var(--book-chrome); --titlebar-background-focused: var(--book-chrome); --tab-container-background: var(--book-chrome); --tab-background-active: var(--book-chrome); --tab-text-color-focused-active-current: var(--book-accent); --ribbon-background: var(--book-ribbon); --ribbon-background-collapsed: var(--book-ribbon); --status-bar-background: var(--book-chrome); --divider-color: var(--book-border); --icon-color-active: var(--book-accent); --icon-color-focused: var(--book-accent); --inline-title-color: var(--book-heading); --h1-color: var(--book-heading); --h2-color: var(--book-heading); --h3-color: var(--book-heading); --h4-color: var(--book-heading); --blockquote-border-color: var(--book-accent-2); --hr-color: var(--book-border); --box-principle: color-mix(in oklch, var(--box-identification) 55%, var(--box-corollary)); --box-dissolution: var(--box-neutral) !important; --book-dotted: 1px dotted color-mix(in srgb, var(--book-muted) 30%, transparent); --iog-card-body: max(var(--iog-body), calc(var(--book-text-size, 16px) * .9)); --iog-card-label: max(var(--iog-small), calc(var(--book-text-size, 16px) * .78));
+}
+body.inversion-book-reader[data-book-theme="procyon-paper"] :is(.markdown-reading-view, .markdown-source-view, .inversion-notebook, .inversion-companion) { background: #ffffff; }
+body.inversion-book-reader[data-book-theme="procyon-paper"] .markdown-reading-view :is(.markdown-preview-sizer, .inversion-continuation) { border-inline-color: transparent; box-shadow: none; }
+
+/* Side panels hold at their controls' width (author, 2026-12-20); one dragged on past it fades, and
+   closes when let go. */
+body.inversion-book-reader .workspace-split:is(.mod-left-split, .mod-right-split):not(.is-sidedock-collapsed) { min-width: var(--inversion-dock-min, 0px); }
+body.inversion-book-reader .workspace-split.inversion-dock-closing > * { opacity: .4; transition: opacity .12s; }
+
+/* The book and the glass under the page's bar, at the reading area's top corners (author, 2026-12-20):
+   a quiet rounded square, the gold in the glyph only, shown only while its panel is shut. */
+body.inversion-book-reader button.inversion-corner {
+  position: fixed; z-index: 25; display: none; align-items: center; justify-content: center; box-sizing: border-box;
+  width: 44px; height: 44px; min-width: 0; margin: 0; padding: 0; border: 1px solid var(--book-border); border-radius: 12px;
+  background: var(--book-chrome); color: var(--book-accent); box-shadow: 0 2px 8px rgba(0, 0, 0, .22); cursor: pointer;
+}
+body.inversion-book-reader button.inversion-corner.is-shown { display: inline-flex; }
+body.inversion-book-reader button.inversion-corner:hover { background: color-mix(in srgb, var(--book-accent) 12%, var(--book-chrome)); }
+body.inversion-book-reader button.inversion-corner svg { width: 20px; height: 20px; }
+body:not(.inversion-book-reader) button.inversion-corner, body.is-mobile button.inversion-corner { display: none !important; }
+
+/* The expand arrows inside the book's box (author, 2026-12-20): with the book open, the lit square
+   grows into a rectangle holding the book and its arrows, so the two read as one control. */
+body.inversion-book-reader .inversion-toc-bookpair { display: inline-flex; align-items: center; height: 30px; border-radius: 6px; }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-bookpair.is-active { background: var(--book-workspace); box-shadow: 0 0 0 1px var(--book-border); }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-bookpair.is-active > button.inversion-panel-kind.inversion-panel-kind { background: none; box-shadow: none; }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-bookpair > button.inversion-panel-kind.inversion-toc-foldall { width: 26px; min-width: 26px; margin-right: 2px; color: var(--book-muted); }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-bookpair > button.inversion-panel-kind.inversion-toc-foldall:hover { color: var(--book-heading); }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-bookpair > button.inversion-toc-foldall svg { width: 15px; height: 15px; }

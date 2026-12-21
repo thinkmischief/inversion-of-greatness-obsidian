@@ -1,6 +1,6 @@
 # Arguments by Conclusion
 
-Choose a conclusion or question. Open a question in each guide to test a premise, follow an entry to its card, or select a section number to read the passage in the book.
+Each guide starts from a conclusion or a question. Its questions test the premises, each entry links to its card, and each section number links to the passage in the book.
 
 ## Contents
 
