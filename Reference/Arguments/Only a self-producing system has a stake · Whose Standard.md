@@ -3,7 +3,7 @@
 >
 > 1. **A system registers a condition as better or worse only against a standard.** Without one there is difference but no bearing.
 > 1. **The standard is the system’s own, or a builder, a user, or an observer gave it.**
-> 1. **A given standard tells us how well the mechanism performs the task set for it.** Oil reduces wear on the bearing whether anyone cares about the machine or not. By specifying when the pump should run, the builder has supplied a criterion for judging its performance. Meeting that criterion alone leaves open whether the machine has a stake of its own.
+> 1. **A given standard says how well the mechanism performs the task set for it.** Oil reduces wear on the bearing whether anyone cares about the machine or not. By specifying when the pump should run, the builder has supplied a criterion for judging its performance. Meeting that criterion alone leaves open whether the machine has a stake of its own.
 > 1. **A standard is a system’s own only where the system exists by meeting it.** Its activity produces the organization that carries the activity on, and the organization ends when it loses the capacity to sustain or resume the activity that keeps it going.
 > 1. **A system of that kind is a living closure** ([[4.8 Life|§4.8]]).
 > 1. **∴ Only a living closure registers anything as better or worse for itself.**

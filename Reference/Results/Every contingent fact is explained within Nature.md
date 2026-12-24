@@ -9,6 +9,6 @@
 >
 > It ranges over contingent facts only, so the necessary structural conditions lie outside its scope and it neither grounds nor threatens □(T ∧ S ∧ Φ). Its scope within Nature is fixed in [[2.7 Nothing to Consider|§2.7]].
 >
-> **Feeds into:** [[Reference/Results/The First-State Dilemma|DSJ 3]]
+> **Feeds into:** [[Reference/Results/The First-State Dilemma|DSJ 3]] and [[Reference/Results/The Last-State Dilemma|DSJ 4]]
 
 Stated at [§4.6 — 4.6 Singularity](../../4.%20Nature%20Alone/4.6%20Singularity.md).

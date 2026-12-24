@@ -303,7 +303,7 @@
     },
     {
       "code": "ARG 71",
-      "name": "Lines 1–5 of the Cogito-to-S5 Pipeline",
+      "name": "Lines 8–12 of the Cogito-to-S5 Pipeline",
       "kind": "Argument",
       "section": "2.5"
     },
@@ -411,7 +411,7 @@
     },
     {
       "code": "ARG 73",
-      "name": "Line 8 of the Cogito-to-S5 Pipeline",
+      "name": "Line 15 of the Cogito-to-S5 Pipeline",
       "kind": "Argument",
       "section": "2.8"
     },
@@ -957,7 +957,7 @@
     },
     {
       "code": "PRO 29",
-      "name": "An option is open only if it is within reach and mapped",
+      "name": "An option is open only if it is mapped and within reach",
       "kind": "Proposition",
       "section": "6"
     },
@@ -1491,7 +1491,7 @@
     },
     {
       "code": "PRO 72",
-      "name": "Momentarism’s evidence concerns the self-model, not the bearer",
+      "name": "The self can be momentary and the bearer still last",
       "kind": "Proposition",
       "section": "8.3.2"
     },
@@ -2727,7 +2727,7 @@
     },
     {
       "code": "PRO 129",
-      "name": "No one could consent to a trial that risks final loss",
+      "name": "Risking someone’s final loss without consent must be justified",
       "kind": "Proposition",
       "section": "12.6.1"
     },

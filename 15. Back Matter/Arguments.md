@@ -11,7 +11,7 @@ The book’s 79 arguments and 118 disjunctions, in book order. Its diagnostics a
 
 **[[Possibility and impossibility never vary · The S5 Bottleneck|The S5 Bottleneck]]** · *[[Outline|The S5 Pipeline]]* · [[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]
 
-**[[The Necessity of Nature · The Cogito-to-S5 Pipeline|The Cogito-to-S5 Pipeline]]** · *[[Outline|The S5 Pipeline]]* · [[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]]
+**[[The Necessity of Nature · The Cogito-to-S5 Pipeline|The Cogito-to-S5 Pipeline]]** · *[[Outline|The S5 Pipeline]]* · [[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]
 
 **Possibility and impossibility are never empty** · *[[Possibility and impossibility are never empty · The Positive Direction|The Positive Direction]]* · [[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]] · *[[Possibility and impossibility are never empty · The Negative Direction|The Negative Direction]]* · [[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]
 
@@ -47,9 +47,9 @@ The book’s 79 arguments and 118 disjunctions, in book order. Its diagnostics a
 
 **[[Nothing differs by nothing]]** · *Disjunction* · [[2.8 Reality–Nature Identity#2.8.4 What Could Remain Alongside Nature?|§2.8.4]]
 
-**The Necessity of Nature** · *[[The Necessity of Nature · The Cogito-to-S5 Pipeline|The Cogito-to-S5 Pipeline]]* · [[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]]
+**The Necessity of Nature** · *[[The Necessity of Nature · The Cogito-to-S5 Pipeline|The Cogito-to-S5 Pipeline]]* · [[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]
 
-**Subsistent Grounding** · *[[Subsistent Grounding · Substantiality Is Not Fundamental|Substantiality Is Not Fundamental]]* · [[2.9 Together#2.9.6 No Privileged Floor|§2.9.6]]
+**Subsistent Grounding** · *[[Subsistent Grounding · Substantiality Is Not Fundamental|Substantiality Is Not Fundamental]]* · [[2.9 Necessity of Nature#2.9.6 No Privileged Floor|§2.9.6]]
 
 ## Chapter 3 · Convergence
 
@@ -129,7 +129,7 @@ The book’s 79 arguments and 118 disjunctions, in book order. Its diagnostics a
 
 **Equal Votes for All Who Are Bound** · *[[Equal Votes for All Who Are Bound · Bound Alike, Weighed Alike|Bound Alike, Weighed Alike]]* · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]
 
-**Authority answers to those it binds** · *[[Authority answers to those it binds · Reasons, Hearing, Review|Reasons, Hearing, Review]]* · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]
+**Coercion is legitimate only with reasons, a hearing, review, and remedy** · *[[Coercion is legitimate only with reasons, a hearing, review, and remedy · Reasons, Hearing, Review|Reasons, Hearing, Review]]* · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]
 
 **Majority Among the Admissible** · *[[Majority Among the Admissible · Screen, Then Count|Screen, Then Count]]* · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]
 

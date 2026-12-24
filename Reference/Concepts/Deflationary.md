@@ -1,1 +1,1 @@
-**Deflationary** · *Concept.* Said of views on which a kind of talk (here, modal talk) describes no real structure of its own beyond the practice of talking that way. Quietism, fictionalism and metaontological deflationism are examples ([[7.1 Modal Semantics and Its Skeptics|§7.1]]).
+**Deflationary** · *Concept.* Said of views on which a kind of talk (here, modal talk) describes no real structure of its own beyond the practice of talking that way. Quietism, fictionalism, and metaontological deflationism are examples ([[7.1 Modal Semantics and Its Skeptics|§7.1]]).

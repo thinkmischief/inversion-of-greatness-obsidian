@@ -1,7 +1,7 @@
 > [!lemma]
 > **What carries a change need not be one object** · *Lemma*
 >
-> Cross-Interval Persistence requires a real continuity structure spanning the transition, not numerical identity of a privileged object or particle trajectory. Endurantist objects, perduring wholes, counterpart relations, fields, permutation-invariant states, conserved quantities, and process structures may each occupy the bearer-role if they make the later state a continuation of the same change. The modal proof is neutral among those realizers.
+> Persistence across an interval needs something real running continuously through the transition, not one privileged object or particle keeping its identity. An enduring object, a whole spread out over time, counterparts across moments, a field, a configuration unchanged when identical particles swap, a conserved quantity, or a process can each fill the role, as long as it makes the later state a continuation of the same change. The proof takes no side among them.
 >
 > **Depends on:** [[Reference/Results/Substance is cross-interval persistence|PRE 5]]
 >

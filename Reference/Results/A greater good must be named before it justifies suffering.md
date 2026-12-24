@@ -7,7 +7,7 @@
 > - who receives it
 > - whether and how it may be compared with the suffering
 > - whether gains to one person may justify losses imposed on another
-> - the less harmful counterfactual alternatives being excluded
+> - the less harmful alternatives being ruled out
 > - any rights or side constraints that outcome improvement may not override
 > - whether the suffering causes, enables, risks, accompanies, or is merely followed by the nominated good
 >

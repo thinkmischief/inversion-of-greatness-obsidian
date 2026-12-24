@@ -1,7 +1,7 @@
 > [!principle]
 > **Logic is grounded in Reality** · *Principle*
 >
-> A position *about* logic rather than a contribution within it: no axiom, no operator, no semantic clause is added here. Four commitments. Logic is *metaphysically grounded* in Reality’s determinacy and in existence-axes along which LEM and bivalence hold. Logic is *structurally individuated*, three formal disciplines answering to those axes rather than to domains or pragmatic choice. Logic has *real referents*, so its claims are determinately true or false. And logic is *foundational to the sciences*: physics is empirical-nomological work conducted within the three logics, not the ground beneath them.
+> A position *about* logic, not a contribution within it: no axiom, operator, or semantic clause is added here. Four commitments. Logic is *grounded in Reality*: in its determinacy and in the axes of existence along which LEM and bivalence hold. Logic is *told apart by structure*: three formal disciplines answering to those axes, not to subject areas or pragmatic choice. Logic has *real referents*, so its claims are definitely true or false. And logic is *foundational to the sciences*: physics is empirical work on laws done within the three logics, not the ground beneath them.
 >
 > Across those commitments, the three disciplines share *classical logic*: one logic at the base and several axiom-systems above it, the several dictated by Reality’s existence-axes rather than by convention.
 >

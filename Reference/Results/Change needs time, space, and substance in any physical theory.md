@@ -1,15 +1,15 @@
 > [!proposition]
 > **Change needs time, space, and substance in any physical theory** · *Proposition*
 >
-> Change requires time, space, and substance whichever physical theory turns out to be true. The conditional ◇C → (T ∧ S ∧ Φ) holds across every adequate theory of Reality **provided its stated premises are true**: the three constitutive premises (Ordered Succession, Relational Distinctness with Movement at the S-limb, and Cross-Interval Persistence) and Capacity Constitution ([[2.4 What Change Needs|§2.4]]).
+> Change requires time, space, and substance whichever physical theory turns out true. The conditional ◇C → (T ∧ S ∧ Φ) holds in every adequate theory of Reality **provided its stated premises are true**: time is ordered succession, space is relational distinctness (with *Movement is really possible*), substance is cross-interval persistence, and capacity is the structure that allows a change ([[2.4 What Change Needs|§2.4]]).
 >
-> A timeless quantum-gravity program still needs ordered transition between distinguishable states, however that transition is expressed; an information-only substrate still needs determinate rules by which informational states are exchanged; a pure relational ontology still needs ordered dependence among terms. Each may eliminate a familiar physical realizer.
+> A timeless quantum-gravity program still needs ordered transitions between states that can be told apart, however it expresses them. An information-only substrate still needs definite rules for exchanging informational states. A purely relational ontology still needs ordered dependence among its terms. Each may remove a familiar physical realizer.
 >
-> None eliminates the relevant structural role without rejecting the premise that identifies that role. The premises carry across theories; calling them structural does not by itself prove them.
+> None removes the structural role without rejecting the premise that identifies it. The premises carry across theories; calling them structural doesn’t by itself prove them.
 >
-> *Scope.* The invariance is not uniform across the three conditions. Temporality and spatiality are framework-invariant without qualification, holding under Humean and non-Humean specifications alike, since even bare regularity requires distinguishable states in succession, and the Humean mosaic is itself a spatiotemporal arrangement of local matters of fact.
+> *Scope.* The three conditions don’t carry across theories in the same way. Temporality and spatiality hold in every framework without qualification, on any view of laws, but for different reasons. Even bare regularity needs states in succession, and that is temporality. Spatiality rests on the premise that [[Movement is really possible|movement is really possible]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]), not on states merely being distinguishable. The Humean mosaic is itself an arrangement of local facts in space and time.
 >
-> Substantiality is framework-invariant at the bearing role (even Humean regularities are regularities *of* states of something), but the further strengthening to causal transmission is conditional, since it concerns what fills the role. A Humean may reject that strengthening, and the rejection unseats neither the bearing role nor the theorem.
+> Substantiality holds in every framework at the level of the carrying role (even Humean regularities are regularities *of* states of something). Strengthening it to causal transmission is conditional, since that concerns what fills the role. A Humean may reject the strengthening, and the rejection unseats neither the carrying role nor the theorem.
 >
 > **Depends on:** [[Reference/Results/Change requires time, space, and substance|THM 4]]
 

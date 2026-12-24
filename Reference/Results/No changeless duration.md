@@ -7,7 +7,7 @@
 >
 > That single moment can’t stand as a bare terminus, a last instant with no successor: time has no last moment ([[4.2 Time#4.2.2 Requirements|§4.2.2]]). □◇C alone wouldn’t give that state a locally available successor; passage does.
 >
-> **Depends on:** [[Reference/Results/Moments differ only by what fills them|LEM 4]]
+> **Depends on:** [[Reference/Results/Moments differ only by what fills them|LEM 4]]; no last moment ([[4.2 Time#4.2.2 Requirements|§4.2.2]])
 >
 > **Feeds into:** [[Reference/Results/The Far-Future Partition|DSJ 6]]
 

@@ -12,7 +12,7 @@ Source files and build tooling are licensed under the MIT License; the full lice
 
 Scripture quotations are from the New Revised Standard Version Updated Edition (NRSVUE) unless otherwise noted, and are cited by the standard abbreviations for the biblical books.
 
-Quotations from third-party works are reproduced under fair use / fair dealing for purposes of criticism, comment, and scholarship, and are attributed to their sources in the References.
+Quotations from third-party works are reproduced under fair use / fair dealing for purposes of criticism, comment, and scholarship, and are attributed to their sources in the Bibliography.
 
 Published online and free to read at [https://inversionofgreatness.org](https://inversionofgreatness.org/). Pre-release versions are archived on Zenodo under version DOIs; the concept DOI [10.5281/zenodo.22242970](https://doi.org/10.5281/zenodo.22242970) identifies the book across pre-release deposits, numbered editions, and any future print edition. The deposited files are also mirrored on GitHub at [inversion-of-greatness-deposit](https://github.com/thinkmischief/inversion-of-greatness-deposit).
 

@@ -261,7 +261,7 @@ Keep the scope of §2.6 in view. The question concerns what is at work in one co
 > [!question] Is one condition doing all the work?
 > Try specifying the proposed fundamental condition in operation while removing the other two. The conclusion depends on the account of existence used in §2.6.
 >
-> [[Reference/Arguments/Subsistent Grounding · Substantiality Is Not Fundamental|Subsistent Grounding]] · [[2.9 Together#2.9.6 No Privileged Floor|§2.9.6]]
+> [[Reference/Arguments/Subsistent Grounding · Substantiality Is Not Fundamental|Subsistent Grounding]] · [[2.9 Necessity of Nature#2.9.6 No Privileged Floor|§2.9.6]]
 
 **The conditions at work**
 
@@ -274,7 +274,7 @@ Keep the scope of §2.6 in view. The question concerns what is at work in one co
 
 **What is fundamental?**
 
-- [[Reference/Arguments/Subsistent Grounding · Substantiality Is Not Fundamental|Subsistent Grounding]] · [[2.9 Together#2.9.6 No Privileged Floor|§2.9.6]]
+- [[Reference/Arguments/Subsistent Grounding · Substantiality Is Not Fundamental|Subsistent Grounding]] · [[2.9 Necessity of Nature#2.9.6 No Privileged Floor|§2.9.6]]
 
 **Read alongside**
 
@@ -377,7 +377,7 @@ Read §2.8.3 first. Then ask what the proposed addition would distinguish or gro
 
 - [[Reference/Arguments/Time, space, and substance are necessary · Lines 8–12 of the Cogito-to-S5 Pipeline|Lines 8–12 of the Cogito-to-S5 Pipeline]] · [[2.5 Triconditional Necessity|§2.5]]
 - [[Reference/Arguments/No independent abstract realm · The Abstract Object Fork|No independent abstract realm]] · [[2.8 Reality–Nature Identity#2.8.1 No Independent Abstract Realm|§2.8.1]]
-- [[Reference/Arguments/The Necessity of Nature · The Cogito-to-S5 Pipeline|The Necessity of Nature]] · [[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]]
+- [[Reference/Arguments/The Necessity of Nature · The Cogito-to-S5 Pipeline|The Necessity of Nature]] · [[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]
 - [[Reference/Results/With no surplus feature, the conditions can’t diverge from their roles|With no surplus feature, the conditions can’t diverge from their roles]] · [[7.1 Modal Semantics and Its Skeptics#7.1.2 Two-Dimensional Semantics|§7.1.2]]
 - [[Reference/Results/The PSR route to an outside ground dissolves before it starts|The PSR route to an outside ground dissolves before it starts]] · [[8.2 Contingency, Necessity, and Nothingness#8.2.1 The Principle of Sufficient Reason|§8.2.1]]
 
@@ -402,15 +402,15 @@ Line 9 combines the necessity of the conditions with the identity of Reality and
 > [!question] Does necessity settle every event?
 > Line 9 specifies what any configuration requires. To deduce a particular configuration one would need a further premise selecting it.
 >
-> [[Reference/Arguments/The Necessity of Nature · The Cogito-to-S5 Pipeline|The Necessity of Nature]] · [[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]]
+> [[Reference/Arguments/The Necessity of Nature · The Cogito-to-S5 Pipeline|The Necessity of Nature]] · [[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]
 
 **The full argument**
 
-- [[Reference/Arguments/The Necessity of Nature · The Cogito-to-S5 Pipeline|The Necessity of Nature]] · [[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]] · [[Reference/Results/Nature is necessary|Result]]
+- [[Reference/Arguments/The Necessity of Nature · The Cogito-to-S5 Pipeline|The Necessity of Nature]] · [[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]] · [[Reference/Results/Nature is necessary|Result]]
 
 **The S5 Pipeline**
 
-- [[Outline#The Cogito-to-S5 Pipeline|The Cogito-to-S5 Pipeline · The S5 Pipeline]] · [[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]]
+- [[Outline#The Cogito-to-S5 Pipeline|The Cogito-to-S5 Pipeline · The S5 Pipeline]] · [[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]
 
 **Read alongside**
 
@@ -686,7 +686,7 @@ The order matters. Decide whose standing is at issue, which choices are admissib
 - [[Reference/Arguments/Counting stakes requires hearing them · First-Person Evidence|Counting stakes requires hearing them]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]
 - [[Reference/Arguments/No Weigher Above the Voters · The Weighting Regress|No Weigher Above the Voters]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]
 - [[Reference/Arguments/Equal Votes for All Who Are Bound · Bound Alike, Weighed Alike|Equal Votes for All Who Are Bound]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]
-- [[Reference/Arguments/Authority answers to those it binds · Reasons, Hearing, Review|Authority answers to those it binds]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]] · [[Reference/Results/Authority answers to those it binds|Result]]
+- [[Reference/Arguments/Coercion is legitimate only with reasons, a hearing, review, and remedy · Reasons, Hearing, Review|Coercion is legitimate only with reasons, a hearing, review, and remedy]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]
 - [[Reference/Arguments/Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]
 - [[Reference/Arguments/The option that beats each rival wins · Pairwise Majority|The option that beats each rival wins]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]
 - [[Reference/Arguments/Force protects rights, and goes no further · Protective Separation|Force protects rights, and goes no further]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]
@@ -805,7 +805,7 @@ Separate the conditions for being a candidate from the comparison that ranks can
 
 **Read alongside**
 
-- [[Reference/Arguments/The Necessity of Nature · The Cogito-to-S5 Pipeline|The Necessity of Nature]] · [[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]]
+- [[Reference/Arguments/The Necessity of Nature · The Cogito-to-S5 Pipeline|The Necessity of Nature]] · [[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]
 - [[Reference/Arguments/No Way Possible · The Conditions Route|No Way Possible]] · [[11.10 What Remains of God#11.10.1 How the Predicates Divide|§11.10.1]]
 
 [[#Contents|Back to contents]]

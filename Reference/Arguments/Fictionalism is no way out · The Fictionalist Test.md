@@ -2,7 +2,7 @@
 > **Fictionalism is no way out** · *The Fictionalist Test*
 >
 > 1. Modal fictionalism treats the claim that time, space, and substance are necessary (□(T ∧ S ∧ Φ)) as internal to the possible-worlds fiction.
-> 1. Formulating that position is an actual change: the thinker, or the process that produces the text, passes from not having formulated it to having formulated it while retaining and distinguishing its content.
+> 1. Formulating that position is an actual change: the thinker, or the process that produces the text, passes from not having formulated it to having done so, while keeping hold of its content and telling it apart.
 > 1. Every actual change requires temporality, spatiality, and substantiality (*[[Change requires time, space, and substance]]*, [[2.4 What Change Needs|§2.4]]; *[[Concrete work incurs the conditions]]*, [[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]).
 > 1. Wherever modal fictionalism is formulated, the formulation instantiates T, S, and Φ. Fictionalism supplies no escape from the conditions through the act of representing.
 > 1. The conditions of the formulation do not by themselves become conditions of the represented object. A fiction may represent impossible or inconsistent contents.

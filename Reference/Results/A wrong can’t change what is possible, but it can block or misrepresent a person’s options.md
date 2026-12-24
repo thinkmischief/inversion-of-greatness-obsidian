@@ -1,5 +1,5 @@
 > [!theorem]
-> **Wronging narrows what a person can reach or see** · *Theorem*
+> **A wrong can’t change what is possible, but it can block or misrepresent a person’s options** · *Theorem*
 >
 > No agent alters whether R can admit a line merely by wronging someone. Two especially important mechanisms of wronging can nevertheless be distinguished without treating them as an exhaustive moral theory.
 >

@@ -7,7 +7,7 @@
 > - **If inclusivist,** anyone is saved who responds to the light they have, which revises the New Testament’s apparent insistence on explicit faith.
 > - **If postmortem opportunity,** the biblical support is thin, the stress on this-life response is qualified, and the asymmetry of this-life conditions goes unexplained.
 > - **If universalist,** the asymmetry dissolves by removing the eternal verdict, and the universalist has to drop the historical mainstream and the doctrine of judgment.
-> - **If hard exclusivist,** all deserve condemnation, and under uniform deserving *just* tracks nothing differential.
+> - **If hard exclusivist,** all deserve condemnation, and equal desert leaves unexplained why some hear the message and others never do.
 >
 > Each response keeps the predicate only by revising a commitment the standard set holds. The set can’t retain explicit-faith exclusivism (salvation only through explicit faith), this-life urgency, universally available opportunity, libertarian freedom, and non-arbitrary eternal judgment without revising at least one commitment. That is a forced revision, not a finding that any response is internally incoherent, and the remaining dispute is which commitment to revise.
 

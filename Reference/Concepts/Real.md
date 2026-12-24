@@ -1,1 +1,1 @@
-**Real** · *Concept.* What is the case. The real and Reality are co-extensive: there is nothing real outside Reality, and Reality is exhausted by what is real.
+**Real** · *Concept.* Whatever is part of Reality, in any capacity, physical or otherwise. The real and Reality are co-extensive: there is nothing real outside Reality, and Reality is exhausted by what is real.

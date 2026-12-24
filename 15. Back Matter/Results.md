@@ -2,6 +2,8 @@
 
 [**Reality either has the capacity for something, or it doesn’t**](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.1%20Possible%20or%20Not) · C1p · *Corollary* · [§2.1.1](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.1%20Possible%20or%20Not)
 
+[**A constraint allows some changes and rules out others**](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.2%20Two%20Verdicts) · *Principle* · [§2.1.2](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.2%20Two%20Verdicts)
+
 [**To be possible is to be within Reality’s capacity**](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.3%20The%20Room%2C%20Not%20What%20Fills%20It) · C2p · *Corollary* · [§2.1.3](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.3%20The%20Room%2C%20Not%20What%20Fills%20It)
 
 [**Possibility and impossibility are never empty**](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.3%20The%20Room%2C%20Not%20What%20Fills%20It) · T1p · *Theorem* · [§2.1.3](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.3%20The%20Room%2C%20Not%20What%20Fills%20It)
@@ -13,6 +15,8 @@
 [**A possibility doesn’t lapse when its occasion passes**](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.7%20What%20Reality%20Allows%20Is%20the%20Same%20Everywhere%20and%20Always) · *Proposition* · [§2.1.7](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.7%20What%20Reality%20Allows%20Is%20the%20Same%20Everywhere%20and%20Always)
 
 [**Change is necessarily possible**](../2.%20The%20Argument/2.3%20Necessary%20Possibility%20of%20Change.md) · T3p · *Theorem* · [§2.3](../2.%20The%20Argument/2.3%20Necessary%20Possibility%20of%20Change.md)
+
+[**Capacity is the structure that allows a change**](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md) · *Principle* · [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md)
 
 [**What carries a change need not be one object**](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.3%20Something%20Has%20to%20Carry%20It) · L1p · *Lemma* · [§2.4.3](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.3%20Something%20Has%20to%20Carry%20It)
 
@@ -72,6 +76,8 @@
 
 [**Nature is time, space, and substance**](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.10%20Not%20Three%20Facts%20but%20One) · T14p · *Theorem* · [§2.6.10](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.10%20Not%20Three%20Facts%20but%20One)
 
+[**A condition needs a role and an opposite**](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.11%20No%20Fourth%20Condition) · *Principle* · [§2.6.11](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.11%20No%20Fourth%20Condition)
+
 [**The nature of anything within Nature is a feature of Nature**](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.12%20The%20Nature%20of%20X) · T15p · *Theorem* · [§2.6.12](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.12%20The%20Nature%20of%20X)
 
 [**Describing a thing’s conditions describes its essence**](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.12%20The%20Nature%20of%20X) · *Dissolution* · [§2.6.12](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.12%20The%20Nature%20of%20X)
@@ -86,31 +92,33 @@
 
 [**Mathematics fits Nature because it describes Nature**](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.1%20No%20Independent%20Abstract%20Realm) · *Dissolution* · [§2.8.1](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.1%20No%20Independent%20Abstract%20Realm)
 
+[**Every difference is a difference in something**](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.2%20Existence%20Has%20One%20Sense) · *Principle* · [§2.8.2](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.2%20Existence%20Has%20One%20Sense)
+
 [**Reality is Nature**](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.3%20Reality%20Is%20Nature) · T17p · *Theorem* · [§2.8.3](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.3%20Reality%20Is%20Nature)
 
 [**A quiddity is not a residue**](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.4%20What%20Could%20Remain%20Alongside%20Nature%3F) · T18p · *Theorem* · [§2.8.4](../2.%20The%20Argument/2.8%20Reality%E2%80%93Nature%20Identity.md#2.8.4%20What%20Could%20Remain%20Alongside%20Nature%3F)
 
-[**Nature is necessary**](../2.%20The%20Argument/2.9%20Together.md#2.9.1%20Necessity%20of%20Nature) · T19p · *Theorem* · [§2.9.1](../2.%20The%20Argument/2.9%20Together.md#2.9.1%20Necessity%20of%20Nature)
+[**Nature is necessary**](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.1%20The%20S5%20Pipeline) · T19p · *Theorem* · [§2.9.1](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.1%20The%20S5%20Pipeline)
 
-[**Necessarily, something changes**](../2.%20The%20Argument/2.9%20Together.md#2.9.1%20Necessity%20of%20Nature) · C10p · *Corollary* · [§2.9.1](../2.%20The%20Argument/2.9%20Together.md#2.9.1%20Necessity%20of%20Nature)
+[**Necessarily, something changes**](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.1%20The%20S5%20Pipeline) · C10p · *Corollary* · [§2.9.1](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.1%20The%20S5%20Pipeline)
 
-[**No unconditioned ground**](../2.%20The%20Argument/2.9%20Together.md#2.9.2%20Exclusivity%20of%20Nature) · T20p · *Theorem* · [§2.9.2](../2.%20The%20Argument/2.9%20Together.md#2.9.2%20Exclusivity%20of%20Nature)
+[**No unconditioned ground**](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.2%20Exclusivity%20of%20Nature) · T20p · *Theorem* · [§2.9.2](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.2%20Exclusivity%20of%20Nature)
 
-[**Only time, space, and substance can ground change**](../2.%20The%20Argument/2.9%20Together.md#2.9.2%20Exclusivity%20of%20Nature) · T21p · *Theorem* · [§2.9.2](../2.%20The%20Argument/2.9%20Together.md#2.9.2%20Exclusivity%20of%20Nature)
+[**Only time, space, and substance can ground change**](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.2%20Exclusivity%20of%20Nature) · T21p · *Theorem* · [§2.9.2](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.2%20Exclusivity%20of%20Nature)
 
-[**To exist is to occupy time, space, and substance**](../2.%20The%20Argument/2.9%20Together.md#2.9.2%20Exclusivity%20of%20Nature) · T22p · *Theorem* · [§2.9.2](../2.%20The%20Argument/2.9%20Together.md#2.9.2%20Exclusivity%20of%20Nature)
+[**To exist is to occupy time, space, and substance**](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.2%20Exclusivity%20of%20Nature) · T22p · *Theorem* · [§2.9.2](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.2%20Exclusivity%20of%20Nature)
 
-[**Nothing stands beside the necessary conditions**](../2.%20The%20Argument/2.9%20Together.md#2.9.2%20Exclusivity%20of%20Nature) · C11p · *Corollary* · [§2.9.2](../2.%20The%20Argument/2.9%20Together.md#2.9.2%20Exclusivity%20of%20Nature)
+[**Nothing stands beside the necessary conditions**](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.2%20Exclusivity%20of%20Nature) · C11p · *Corollary* · [§2.9.2](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.2%20Exclusivity%20of%20Nature)
 
-[**Nature’s basic laws are built in, not imposed**](../2.%20The%20Argument/2.9%20Together.md#2.9.3%20Laws%20as%20Constitutive) · *Proposition* · [§2.9.3](../2.%20The%20Argument/2.9%20Together.md#2.9.3%20Laws%20as%20Constitutive)
+[**Nature’s basic laws are built in, not imposed**](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.3%20Laws%20as%20Constitutive) · *Proposition* · [§2.9.3](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.3%20Laws%20as%20Constitutive)
 
-[**Metaphysically sufficient conditions bind necessarily**](../2.%20The%20Argument/2.9%20Together.md#2.9.4%20Necessity%20Precedes%20Contingency) · T23p · *Theorem* · [§2.9.4](../2.%20The%20Argument/2.9%20Together.md#2.9.4%20Necessity%20Precedes%20Contingency)
+[**Metaphysically sufficient conditions bind necessarily**](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.4%20Necessity%20Precedes%20Contingency) · T23p · *Theorem* · [§2.9.4](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.4%20Necessity%20Precedes%20Contingency)
 
-[**A realized metaphysically sufficient condition guarantees its result**](../2.%20The%20Argument/2.9%20Together.md#2.9.4%20Necessity%20Precedes%20Contingency) · C12p · *Corollary* · [§2.9.4](../2.%20The%20Argument/2.9%20Together.md#2.9.4%20Necessity%20Precedes%20Contingency)
+[**A realized metaphysically sufficient condition guarantees its result**](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.4%20Necessity%20Precedes%20Contingency) · C12p · *Corollary* · [§2.9.4](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.4%20Necessity%20Precedes%20Contingency)
 
-[**Necessity permits contingency**](../2.%20The%20Argument/2.9%20Together.md#2.9.4%20Necessity%20Precedes%20Contingency) · *Proposition* · [§2.9.4](../2.%20The%20Argument/2.9%20Together.md#2.9.4%20Necessity%20Precedes%20Contingency)
+[**Necessity permits contingency**](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.4%20Necessity%20Precedes%20Contingency) · *Proposition* · [§2.9.4](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.4%20Necessity%20Precedes%20Contingency)
 
-[**Possibility precedes probability**](../2.%20The%20Argument/2.9%20Together.md#2.9.5%20Possibility%20Precedes%20Probability) · T24p · *Theorem* · [§2.9.5](../2.%20The%20Argument/2.9%20Together.md#2.9.5%20Possibility%20Precedes%20Probability)
+[**Possibility precedes probability**](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.5%20Possibility%20Precedes%20Probability) · T24p · *Theorem* · [§2.9.5](../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.5%20Possibility%20Precedes%20Probability)
 
 [**Logic is grounded in Reality**](../2.%20The%20Argument/2.11%20Three%20Logical%20Strata.md#2.11.3%20A%20Claim%20About%20Logic%2C%20Not%20in%20It) · *Principle* · [§2.11.3](../2.%20The%20Argument/2.11%20Three%20Logical%20Strata.md#2.11.3%20A%20Claim%20About%20Logic%2C%20Not%20in%20It)
 
@@ -302,7 +310,7 @@
 
 [**Wrong**](../5.%20Expanding%20the%20Field/5.14%20Morality.md) · *Proposition* · [§5.14](../5.%20Expanding%20the%20Field/5.14%20Morality.md)
 
-[**Wronging narrows what a person can reach or see**](../5.%20Expanding%20the%20Field/5.14%20Morality.md) · T64p · *Theorem* · [§5.14](../5.%20Expanding%20the%20Field/5.14%20Morality.md)
+[**A wrong can’t change what is possible, but it can block or misrepresent a person’s options**](../5.%20Expanding%20the%20Field/5.14%20Morality.md) · T64p · *Theorem* · [§5.14](../5.%20Expanding%20the%20Field/5.14%20Morality.md)
 
 [**No arbitrary self-exemption**](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.3%20Predictions) · T65p · *Theorem* · [§5.14.3](../5.%20Expanding%20the%20Field/5.14%20Morality.md#5.14.3%20Predictions)
 
@@ -328,7 +336,7 @@
 
 ## Chapter 6 · Maximum Possibility
 
-[**An option is open only if it is within reach and mapped**](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md) · *Proposition* · Chapter 6
+[**An option is open only if it is mapped and within reach**](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md) · *Proposition* · Chapter 6
 
 [**Justified authority counts similar stakes alike**](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md) · *Proposition* · Chapter 6
 
@@ -343,6 +351,8 @@
 [**Shared institutions owe the foundation first**](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md) · *Proposition* · Chapter 6
 
 [**Politics owes equal standing, the foundation first, and duties by role**](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md) · T68p · *Theorem* · Chapter 6
+
+[**Distinct lives can share one foundation they all keep up**](../6.%20Maximum%20Possibility/6.%20Maximum%20Possibility.md) · *Principle* · Chapter 6
 
 [**An offered exit can’t stand in for the foundation owed**](../6.%20Maximum%20Possibility/6.1%20Rights.md#6.1.2%20Requirements) · *Proposition* · [§6.1.2](../6.%20Maximum%20Possibility/6.1%20Rights.md#6.1.2%20Requirements)
 
@@ -428,6 +438,8 @@
 
 [**Humeanism either misses necessity or concedes it**](../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.8%20Sider%E2%80%99s%20Structuralism) · *Proposition* · [§7.2.8](../7.%20Modality/7.2%20The%20Grounds%20of%20Modality.md#7.2.8%20Sider%E2%80%99s%20Structuralism)
 
+[**Only a self-contradiction proves impossibility**](../7.%20Modality/7.3%20Modal%20Logic%20and%20Modal%20Knowledge.md#7.3.2%20Modal%20Epistemology%20and%20the%20Remoteness%20Objection) · *Principle* · [§7.3.2](../7.%20Modality/7.3%20Modal%20Logic%20and%20Modal%20Knowledge.md#7.3.2%20Modal%20Epistemology%20and%20the%20Remoteness%20Objection)
+
 [**The chain stops at the individual**](../7.%20Modality/7.3%20Modal%20Logic%20and%20Modal%20Knowledge.md#7.3.3%20Chisholm%E2%80%99s%20Paradox%3A%20Chained%20Origins) · *Proposition* · [§7.3.3](../7.%20Modality/7.3%20Modal%20Logic%20and%20Modal%20Knowledge.md#7.3.3%20Chisholm%E2%80%99s%20Paradox%3A%20Chained%20Origins)
 
 [**The chain fills the range it was meant to split**](../7.%20Modality/7.3%20Modal%20Logic%20and%20Modal%20Knowledge.md#7.3.3%20Chisholm%E2%80%99s%20Paradox%3A%20Chained%20Origins) · *Proposition* · [§7.3.3](../7.%20Modality/7.3%20Modal%20Logic%20and%20Modal%20Knowledge.md#7.3.3%20Chisholm%E2%80%99s%20Paradox%3A%20Chained%20Origins)
@@ -468,7 +480,7 @@
 
 [**Temporary intrinsics asks how continuity holds, not whether**](../8.%20Metaphysics/8.3%20Objects%2C%20Parts%2C%20and%20Identity.md#8.3.1%20The%20Problem%20of%20Temporary%20Intrinsics) · *Proposition* · [§8.3.1](../8.%20Metaphysics/8.3%20Objects%2C%20Parts%2C%20and%20Identity.md#8.3.1%20The%20Problem%20of%20Temporary%20Intrinsics)
 
-[**Momentarism’s evidence concerns the self-model, not the bearer**](../8.%20Metaphysics/8.3%20Objects%2C%20Parts%2C%20and%20Identity.md#8.3.2%20Stage%20Theory) · *Proposition* · [§8.3.2](../8.%20Metaphysics/8.3%20Objects%2C%20Parts%2C%20and%20Identity.md#8.3.2%20Stage%20Theory)
+[**The self can be momentary and the bearer still last**](../8.%20Metaphysics/8.3%20Objects%2C%20Parts%2C%20and%20Identity.md#8.3.2%20Stage%20Theory) · *Proposition* · [§8.3.2](../8.%20Metaphysics/8.3%20Objects%2C%20Parts%2C%20and%20Identity.md#8.3.2%20Stage%20Theory)
 
 [**Theories of substance fill the role, not replace it**](../8.%20Metaphysics/8.3%20Objects%2C%20Parts%2C%20and%20Identity.md#8.3.3%20Bundle%20and%20Trope%20Theory) · *Proposition* · [§8.3.3](../8.%20Metaphysics/8.3%20Objects%2C%20Parts%2C%20and%20Identity.md#8.3.3%20Bundle%20and%20Trope%20Theory)
 
@@ -626,6 +638,8 @@
 
 ## Chapter 12 · Exodus
 
+[**A reply that fits every outcome explains none**](../12.%20Exodus/12.%20Exodus.md) · *Principle* · Chapter 12
+
 [**No break where the image would have to sit**](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.3%20Imago%20Dei) · *Proposition* · [§12.1.3](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.3%20Imago%20Dei)
 
 [**A necessary fall leaves only the designer to answer**](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.4%20The%20Fall) · *Dissolution* · [§12.1.4](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.4%20The%20Fall)
@@ -635,6 +649,8 @@
 [**Guilt does not travel**](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.6%20Inherited%20Guilt) · T77p · *Theorem* · [§12.1.6](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.6%20Inherited%20Guilt)
 
 [**A redirected debt is not a remitted one**](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.7%20Atonement) · *Proposition* · [§12.1.7](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.7%20Atonement)
+
+[**A doctrine of salvation must say what saves, how, and whom**](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.8%20Salvation) · *Diagnostic* · [§12.1.8](../12.%20Exodus/12.1%20Creation%20to%20Salvation.md#12.1.8%20Salvation)
 
 [**A resurrection claim must name who raises, how, and who returns**](../12.%20Exodus/12.2%20Messiah%20and%20Judgment.md#12.2.4%20The%20Resurrection) · *Diagnostic* · [§12.2.4](../12.%20Exodus/12.2%20Messiah%20and%20Judgment.md#12.2.4%20The%20Resurrection)
 
@@ -648,21 +664,27 @@
 
 [**Belief can’t be commanded as a condition of salvation**](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.7%20Faith%20and%20Belief) · *Proposition* · [§12.3.7](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.7%20Faith%20and%20Belief)
 
+[**A saving message must pass four tests**](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.8%20The%20Four%20Insufficiencies) · *Diagnostic* · [§12.3.8](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.8%20The%20Four%20Insufficiencies)
+
 [**A real event doesn’t bring its own report to everyone**](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.8%20The%20Four%20Insufficiencies) · *Dissolution* · [§12.3.8](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.8%20The%20Four%20Insufficiencies)
 
 [**A moral gap needs a specified bridge before it points to God**](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.9%20The%20Moral%20Gap) · *Diagnostic* · [§12.3.9](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.9%20The%20Moral%20Gap)
 
 [**A command account must separate goodness from obligation**](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.11%20Divine%20Command%20Theory) · *Diagnostic* · [§12.3.11](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.11%20Divine%20Command%20Theory)
 
+[**Divine punishment must be specified before it is called just**](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.12%20Divine%20Punishment) · *Diagnostic* · [§12.3.12](../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.12%20Divine%20Punishment)
+
 [**A duty-bearer need not have designed the harm**](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.1%20Teleological%20Evil) · *Proposition* · [§12.4.1](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.1%20Teleological%20Evil)
 
 [**Captivity rules out consent**](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.3%20Divinely%20Commanded%20Evil) · *Proposition* · [§12.4.3](../12.%20Exodus/12.4%20Problems%20of%20Evil.md#12.4.3%20Divinely%20Commanded%20Evil)
+
+[**A greater good must be named before it justifies suffering**](../12.%20Exodus/12.5%20Theodicies.md#12.5.1%20Greatest%20Good) · *Diagnostic* · [§12.5.1](../12.%20Exodus/12.5%20Theodicies.md#12.5.1%20Greatest%20Good)
 
 [**No scarcity excuse for an omnipotent duty-bearer**](../12.%20Exodus/12.5%20Theodicies.md#12.5.3%20Soul-Making%20Theodicy) · *Proposition* · [§12.5.3](../12.%20Exodus/12.5%20Theodicies.md#12.5.3%20Soul-Making%20Theodicy)
 
 [**A mirrorable defense discriminates nothing**](../12.%20Exodus/12.5%20Theodicies.md#12.5.6%20Evil%20God%20Redux) · *Proposition* · [§12.5.6](../12.%20Exodus/12.5%20Theodicies.md#12.5.6%20Evil%20God%20Redux)
 
-[**No one could consent to a trial that risks final loss**](../12.%20Exodus/12.6%20The%20Passover%20of%20Christ.md#12.6.1%20The%20Greatest%20Loophole) · *Proposition* · [§12.6.1](../12.%20Exodus/12.6%20The%20Passover%20of%20Christ.md#12.6.1%20The%20Greatest%20Loophole)
+[**Risking someone’s final loss without consent must be justified**](../12.%20Exodus/12.6%20The%20Passover%20of%20Christ.md#12.6.1%20The%20Greatest%20Loophole) · *Proposition* · [§12.6.1](../12.%20Exodus/12.6%20The%20Passover%20of%20Christ.md#12.6.1%20The%20Greatest%20Loophole)
 
 [**Guaranteed recovery is not irrevocable loss**](../12.%20Exodus/12.6%20The%20Passover%20of%20Christ.md#12.6.2%20The%20Greatest%20Sacrifice) · *Proposition* · [§12.6.2](../12.%20Exodus/12.6%20The%20Passover%20of%20Christ.md#12.6.2%20The%20Greatest%20Sacrifice)
 

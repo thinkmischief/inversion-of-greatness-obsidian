@@ -1,7 +1,7 @@
 > [!disjunction]
 > **The Onset Fork** · *Disjunction*
 >
-> Take time, space, or substance as X. A candidate history is incoherent if X emerges in it from domain-external ¬X. Where does the negation sit?
+> Take time, space, or substance as X. A history in which X arises from its total absence (¬X outside X’s own domain) makes no sense. Where does the absence sit?
 >
 > - **If the negation is domain-internal,** then X remains instantiated. An empty stretch of road still takes up space.
 > - **If it is not,** then the proposed onset already uses X. Getting from no space at all to space would itself be a change, and change requires space.

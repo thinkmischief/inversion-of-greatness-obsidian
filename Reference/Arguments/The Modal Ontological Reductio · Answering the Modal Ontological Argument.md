@@ -9,6 +9,6 @@
 > 1. **The candidate would both have to be able to exercise those powers and be unable to exercise them.** The contradiction holds wherever the candidate is supposed to exist, so nothing possible answers to MGB₀ (¬◇MGB₀).
 > 1. **∴ MGB₀ so described necessarily does not exist (□¬MGB₀).** Modal duality makes the two claims equivalent.
 >
-> *Scope.* This refutes the fully withdrawn conjunction, not the thinner maximal-greatness predicate on its own.
+> *Scope.* This refutes the whole combination, personal powers with every condition withdrawn, not the thinner description, maximal greatness on its own.
 
 Stated at [§10.1.1 — 10.1.1 Ontological Arguments](../../10.%20Rival%20Ultimates/10.1.1%20Ontological%20Arguments.md).

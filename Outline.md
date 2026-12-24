@@ -39,7 +39,7 @@ The **S5** system of modal logic sets the rules for weighing possibilities: what
 
 5. **There is no real way to be except in Reality.**  
    Reality’s capacity doesn’t depend on what fills it.  
-   *Premise, [[To be possible is to be within Reality’s capacity|Modal Constitution]] · [[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]*
+   *Premise, [[To be possible is to be within Reality’s capacity]] · [[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]*
 
 6. **∴ What is and isn’t possible cannot vary.**  
    There’s only one Reality to check against, and nothing outside it to make an exception. Whether something is possible comes out the same from anywhere.  
@@ -74,18 +74,18 @@ The **S5** system of modal logic sets the rules for weighing possibilities: what
 
 13. **Nature is time, space, and substance, working as one.**  
    Nature is the joint work of all three. Take any one away, and the rest go with it.  
-   *Definition, with co-entailment premise · [[1.4 Three Conditions#1.4.4 Triconditional Structure|§1.4.4]], [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]], [[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]] · Lean `natureNamesJointComplex`, `conditionsMutuallyImplicateInRealizers`*
+   *Definition, with co-entailment premise · [[1.4 Three Conditions#1.4.4 Triconditional Structure|§1.4.4]], [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]], [[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]] · Lean `conditionsMutuallyImplicateInRealizers`*
 
 14. **∴ Absolute Absence never was and never could be.**  
    *∅* is no time, no space, and no substance at all. All three are necessary, so that absence is impossible. And putting it in the past already uses a time.  
-   *From 12 · ¬◇∅ ∧ ¬Past(∅) · [[2.7 Nothing to Consider|§2.7]] · Lean `absoluteAbsenceImpossible`*
+   *From 12 · ¬◇∅ ∧ ¬Past(∅) · [[2.7 Nothing to Consider|§2.7]] · Lean `jointAbsenceImpossibleFromNecessity`, `absenceNeverPast`*
 
 15. **∴ Reality is Nature.**  
    Abstract order doesn’t order anything around. It only tells us how things would be ordered, if anything were there to order. If the foundation does concrete work, it already has a before and after, a here and there, and something carried between them.  
    *From 12 and 13, with the premises of [[2.8 Reality–Nature Identity|§2.8]] · N = R · Lean `realityIsNature`*
 
 16. **∴ Reality is Nature, and Nature is necessary.**  
-   *From 12 and 15 · (N = R) ∧ □(T ∧ S ∧ Φ) · [[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]] · Lean `natureIsNecessaryFromOneRange`*
+   *From 12 and 15 · (N = R) ∧ □(T ∧ S ∧ Φ) · [[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]] · Lean `natureIsNecessaryByEitherRoute`*
 
 ## Push and Pull
 
@@ -105,10 +105,10 @@ Key: *Phase* is one stage of the cycle (the bounce, the expansion, or the contra
 
 20. **Same complete state, same laws, same next phase.**  
    If each stage starts the same, under the same laws, it leads into the same next stage. What happens inside a stage can still go many ways.  
-   *Premise · □(Phase → Next(Phase)) · [[2.9 Together#2.9.4 Necessity Precedes Contingency|§2.9.4]], [[4.6 Singularity#4.6.3 Predictions|§4.6.3]], [[4.6 Singularity#4.6.5 Conclusions|§4.6.5]] · Lean `sufficientConditionsBindNecessarily`, `realizedSufficientConditionGuaranteesResult`*
+   *Premise · □(Phase → Next(Phase)) · [[2.9 Necessity of Nature#2.9.4 Necessity Precedes Contingency|§2.9.4]], [[4.6 Singularity#4.6.3 Predictions|§4.6.3]], [[4.6 Singularity#4.6.5 Conclusions|§4.6.5]] · Lean `sufficientConditionsBindNecessarily`, `realizedSufficientConditionGuaranteesResult`*
 
 21. **Every squeeze packs everything to the same limit.**  
-   The pull draws everything together until there’s no space left between. Once the whole is fully packed, it can’t get any smaller. Even if everything built before dissolves in the squeeze, the same laws set the same limit every time. If the same history goes on and there’s no way to keep changing at that size, the next change has to make it larger. The outward push is just the release: once the between collapses, there’s no pull between left, only push against. A full physical account still has to show that release across the whole, and track the energy carried by motion, matter, and fields.  
+   The pull draws everything together until there’s no space left between. Once the whole is fully packed, it can’t get any smaller. Even if everything built before dissolves in the squeeze, the same laws set the same limit every time. At that size, the only change left is coming apart. The outward push is just the release: once the between collapses, the pull has nothing left to close, only something to press against. A full physical account still has to show that release across the whole, and track the energy carried by motion, matter, and fields.  
    *Physical premise, with 17 · [[4.6 Singularity#4.6.3 Predictions|§4.6.3]], [[4.6 Singularity#4.6.5 Conclusions|§4.6.5]], [[3.5 What Math and Physics Confirm|§3.5]]*
 
 22. **No single phase fills the whole past.**  
@@ -117,11 +117,11 @@ Key: *Phase* is one stage of the cycle (the bounce, the expansion, or the contra
 
 23. **A contraction came before this expansion.**  
    Suppose the Bang opened from a full squeeze. It wasn’t a first moment, and it wasn’t a static state. Something about it had to change, and that change had somewhere to come from: something hadn’t compacted into place *yet*. Something on the far side of the Bang was converging.  
-   *From 19, with [[A contraction came before the bounce|Earlier-Side Convergence]] · [[4.6 Singularity#4.6.5 Conclusions|§4.6.5]]*
+   *From 17, 19 and 21, with [[A contraction came before the bounce]] · [[4.6 Singularity#4.6.5 Conclusions|§4.6.5]]*
 
 24. **There is no first cycle.**  
    Time had no first moment, and no one stage fills the whole past. Bounce, expansion, and contraction are the only stages there are. Trace any contraction back, and there’s an expansion before it and a bounce before that, with no end to the tracing.  
-   *From 19 and 22, [[Every state of the whole is expanding, contracting, or bouncing|Total Phase Quotient]] · [[4.6 Singularity#4.6.5 Conclusions|§4.6.5]] · Lean `finitePastDepthRecurrence`*
+   *From 19 and 22, [[Every state of the whole is expanding, contracting, or bouncing]] · [[4.6 Singularity#4.6.5 Conclusions|§4.6.5]] · Lean `expansionTurnedBeforeContraction`, `occupiedPastChain`*
 
 25. **There is no last cycle.**  
    Things are already pulling together even as the whole expands. If the pull slows the spreading enough, it brings it to a stop and turns it back inward. The bounce comes later, at the tightest squeeze. If each squeeze restores the laws and conditions that turned the last expansion around, there’s no way it can end.  
@@ -143,7 +143,7 @@ How much the bounce restores is a question for physics; the corollary doesn’t 
 
 28. **Life regulates toward its own continuation.**  
    Life is the same push and pull folded back on itself. A living system makes and repairs what keeps it going.  
-   *Premise, [[Life regulates toward its own continuation|Living Directionality]] · [[4.8 Life|§4.8]], [[5.1 Consciousness|§5.1]]*
+   *[[Life regulates toward its own continuation|Premise]] · [[4.8 Life|§4.8]], [[5.1 Consciousness|§5.1]]*
 
 29. **Only a self-producing system has a stake.**  
    Better or worse needs a standard: a machine’s is given by its builder, while a living system’s is its own continuation.  
@@ -165,13 +165,13 @@ How much the bounce restores is a question for physics; the corollary doesn’t 
 
 33. **Wronging works against what a person can reach or what they can see.**  
    Coercion, confinement, and deprivation take real options out of reach; deception corrupts the map a person chooses by.  
-   *Analysis, [[Wronging narrows what a person can reach or see|Two Modes of Wronging]] · [[5.14 Morality|§5.14]]*
+   *[[A wrong can’t change what is possible, but it can block or misrepresent a person’s options|Analysis]] · [[5.14 Morality|§5.14]]*
 
 ## Maximum Possibility
 
-34. **An option is open only if it is within reach and mapped.**  
+34. **An option is open only if it is mapped and within reach.**  
    A person has to be able to reach it, and to see how it compares.  
-   *Analysis, [[An option is open only if it is within reach and mapped|The Two Axes of Participation]] · [[6. Maximum Possibility|Chapter 6]]*
+   *[[An option is open only if it is mapped and within reach|Analysis]] · [[6. Maximum Possibility|Chapter 6]]*
 
 35. **Authority answers to those it binds.**  
    A rule backed by force is legitimate only if the people it binds agree to it or could be given reasons they can accept, with like stakes counted alike, whoever bears them.  
@@ -179,15 +179,15 @@ How much the bounce restores is a question for physics; the corollary doesn’t 
 
 36. **No one’s foundation is traded for others’ gains above it.**  
    If an institution can secure everyone’s foundation, the reach and the map no one can choose without, it can’t deny one person theirs just to raise others higher.  
-   *Principle, [[No one’s foundation is traded for others’ gains above it|Foundation Priority]] · [[6. Maximum Possibility|Chapter 6]]*
+   *[[No one’s foundation is traded for others’ gains above it|Principle]] · [[6. Maximum Possibility|Chapter 6]]*
 
 37. **Shared institutions owe the foundation first.**  
    First in line, not alone: individuals keep their own duties.  
-   *Principle, [[Shared institutions owe the foundation first|The First Duty]] · [[6. Maximum Possibility|Chapter 6]]*
+   *[[Shared institutions owe the foundation first|Principle]] · [[6. Maximum Possibility|Chapter 6]]*
 
 38. **∴ Maximum Possibility: a secured foundation for everyone, and distinct lives above it.**  
    People keep their own ends and plenty of room, and keep the foundation up together, through institutions they can hold to account.  
-   *From 34–37, [[Distinct lives can share one foundation they all keep up|Convergent Individuality]] · [[6. Maximum Possibility|Chapter 6]]*
+   *From 34–37, [[Distinct lives can share one foundation they all keep up]] · [[6. Maximum Possibility|Chapter 6]]*
 
 ## Dependencies
 
@@ -197,7 +197,7 @@ The Bottleneck rests on the definitions of Chapter 1.
 - **Lines 17–19** rest on Chapter 2’s results and the account of time ([[4.2 Time|§4.2]]). These strict exclusions hold even if the cosmic history in lines 20–26 fails.
 - **Lines 20–26** take the bounce route. What we see is a hot early expansion. The premises are that every stage is a bounce, an expansion, or a contraction, and that every squeeze reaches the same limit, restores what sets the next stage, and opens outward ([[4.6 Singularity#4.6.3 Predictions|§4.6.3]]).
 - **A forward route** is weighed in Chapter 4 too: things would have to pull together enough to turn the expansion around, and the whole would have to contract all the way to that limit. Whether physics bears those out is still open ([[4.6 Singularity#4.6.3 Predictions|§4.6.3]]).
-- **A second route** to lines 19 and 22 runs through *[[Every contingent fact is explained within Nature|Modal PSR Within Nature]]*. It is a second route, not the only one.
+- **A second route** to lines 19 and 22 runs through *[[Every contingent fact is explained within Nature]]*. It is a second route, not the only one.
 - **Lines 27–38** add the account of life ([[4.8 Life|§4.8]]). Line 30’s identity is abductive, not strict; line 32 binds only agents who make claims on others; lines 35–37 govern institutions that set shared rules and can secure the foundation.
 
 Chapter 3 tests these results by other roads. Without lines 8 and 11, anything in view, an act, a fact, or an arrangement, shows order, difference, and bearing. Getting from those to time, space, and substance still takes line 11 ([[3.6 What the Convergence Shows#3.6.3 From Roles to Time, Space, and Substance|§3.6.3]]).

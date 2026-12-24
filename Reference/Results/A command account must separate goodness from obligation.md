@@ -14,7 +14,5 @@
 > *Scope.* The diagnostic doesn’t restore the simple Euthyphro dilemma, deny that social relations can generate duties, or assume that every obligation must be reducible to welfare. It tests the distinct authority step on which modified divine command theory depends.
 >
 > Issuance and unlimited power do not establish jurisdiction. Until the authority-conferring relation, its scope, the command’s contribution, and the source’s authentication are independently supplied, no obligation follows from the bare fact of command; a supplied account survives only at the scope it earns.
->
-> **Depends on:** [[Reference/Results/A reply that fits every outcome explains none|PRI 10]] ([[12. Exodus|Chapter 12]])
 
 Stated at [§12.3.11 — 12.3.11 Divine Command Theory](../../12.%20Exodus/12.3%20Divine%20Authority.md#12.3.11%20Divine%20Command%20Theory).

@@ -1,7 +1,7 @@
 > [!theorem]
 > **Physics cannot vary apart from its invariants** · *Theorem*
 >
-> A complete physical profile cannot vary independently of its proved invariants. If $M\models Q$, every really possible physical realization of *M* carries *Q*: $\Box\forall x(\operatorname{Realizes}(x,M)\rightarrow Q(x))$. If an *M*-realization is really possible, an *M*-with-*Q* realization is necessarily possible. If *M* is actual, *Q* is actual in that realization. Only if *M* is independently proved necessary does the further conclusion follow, that *Q* is necessarily instantiated.
+> A complete physical profile cannot vary independently of its proved invariants. If $M\models Q$, every really possible physical realization of *M* carries *Q*: $\Box\forall x(\operatorname{Realizes}(x,M)\rightarrow Q(x))$. If an *M*-realization is really possible, an *M*-with-*Q* realization is necessarily possible. If *M* is actual, *Q* is actual in that realization. If it’s also proved that *M* must be realized, then *Q* must be instantiated too. That takes a separate proof.
 >
 > **Dependency routes:** invariant consequence: [[Reference/Results/Whatever realizes a structure carries its theorems|THM 28]]; availability: [[Reference/Results/Possibility and impossibility never vary|THM 2]]; actual realization: [[Reference/Results/A realized metaphysically sufficient condition guarantees its result|COR 12]]
 

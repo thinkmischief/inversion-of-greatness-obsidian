@@ -7,7 +7,7 @@
 > - whether the incapacity is natural, acquired, culpable, or universal
 > - what change would make compliance possible
 > - how the proposed assistance produces that change
-> - what discriminates divine assistance from social formation, habituation, institutional support, revised understanding, or grace working through those same means
+> - what tells divine assistance from social formation, habituation, institutional support, revised understanding, or grace working through those same means
 >
 > If the demand is revised, the original Kantian gap hasn’t been bridged but declined. If assistance is retained, the existence of the gap establishes a need for a bridge only conditionally; it doesn’t identify the bridge by itself.
 >

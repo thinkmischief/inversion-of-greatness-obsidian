@@ -1,7 +1,7 @@
 > [!diagnostic]
 > **“Unchanging” names three claims with three burdens** · *Diagnostic*
 >
-> Invariance of character or essence, strict absence of intrinsic change, and invariance of the structural conditions are three different claims, carrying three different burdens. The doctrine’s force has depended on their traveling under one word. Each of the five pressures on the doctrine is answerable, and each answer moves the burden rather than removing it, so together they establish a distinction rather than a verdict.
+> Invariance of character or essence, strict absence of intrinsic change, and invariance of the structural conditions are three different claims, carrying three different burdens. The doctrine’s force has depended on their traveling under one word. Each claim has its own outcome. A character can stay constant in someone who changes. A God with no intrinsic change either does concrete work, and incurs the conditions at it, or does none, and is Nature’s own structure. Only the invariance of the conditions themselves belongs to Nature as a whole.
 >
 > **Depends on:** [[Reference/Results/Change requires time, space, and substance|THM 4]] and [[Reference/Results/Concrete work incurs the conditions|THM 5]]; [[Reference/Results/No unconditioned ground|THM 20]]
 

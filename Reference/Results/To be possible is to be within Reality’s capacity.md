@@ -1,10 +1,7 @@
 > [!corollary]
 > **To be possible is to be within Reality’s capacity** · *Corollary*
 >
-> 1. To be possible is to be within Reality’s capacity, and Reality’s range is the complete span of that capacity ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]).
-> 1. Capacity is standing room, not an occasion: what fills it depends on how things are arranged, and the room does not ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]).
-> 1. Every real thing belongs to Reality, with nothing beyond it for a further capacity to belong to ([[1.1 Reality|§1.1]]).
-> 1. ∴ Modal status answers to Reality’s complete permitting and precluding boundary, not to how any particular configuration is arranged.
+> Whether something is possible answers to one complete boundary, what Reality’s capacity allows and what it rules out, not to how things happen to be arranged. A claim is possible just when that capacity has room for it ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]), and the room is the same whatever fills it. No second boundary lies outside the first: every real thing belongs to Reality, with nothing beyond it for a further capacity to belong to ([[1.1 Reality|§1.1]]).
 >
 > *Scope.* It fixes what a modal verdict is about, not yet that the verdict never varies ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]). If modal facts are held to be brute, they still answer to Reality’s boundary; bruteness denies them a ground, not this.
 >

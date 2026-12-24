@@ -1,1 +1,1 @@
-**Substantial logic** · *Concept.* The book’s name for formal work on substance (formal ontology, mereology, and logic with identity), beside temporal logic for time and spatial logic for space. Named in [[2.10 Neighbors|§2.10]].
+**Substantial logic** · *Concept.* The book’s name for formal work on substance (formal ontology, mereology, and logic with identity), beside temporal logic for time and spatial logic for space. Named in [[2.10 Affinities|§2.10]]; set out in [[2.11 Three Logical Strata#2.11.1 Three Distinct Logics|§2.11.1]].

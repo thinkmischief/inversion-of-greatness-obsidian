@@ -1,7 +1,7 @@
 > [!theorem]
 > **Each condition brings the other two** · *Theorem*
 >
-> Nature read from the cross-entailment among the three operative roles: when temporality, spatiality, or substantiality does its characteristic work in a concrete change-realizer, the succession, extension, and persistence pivots co-instantiate the other two in that same realizer, given the premise that formal descriptions depend on operative work. The roles are mutually implicating there without being reducible to one another.
+> Nature read from how the three working roles bring one another: when temporality, spatiality, or substantiality does its work in a concrete thing that changes, the succession, extension, and persistence pivots show the other two in that same realizer, given the operative-work premise. There the roles require each other without reducing to one another.
 >
 > Formally, for any realizer g in the operative domain: T(g) ↔ (S(g) ∧ Φ(g)), S(g) ↔ (T(g) ∧ Φ(g)), Φ(g) ↔ (T(g) ∧ S(g)). No unrestricted biconditional among abstract predicates is claimed.
 >

@@ -1,10 +1,10 @@
 > [!disjunction]
 > **The Self-Application Fork** · *Disjunction*
 >
-> What is the modal status of a global deflation of modality? The theory owes a coherent account of its own.
+> If a theory explains all modality away (a *global deflation*), it applies to itself. What is its own modal status? It owes a coherent answer.
 >
-> - **If it is contingent,** then it may still be true of the actual world. It owes an explanation of why a configuration at which it fails does not unmake it as an account of what modality is.
-> - **If it is necessary,** then the object-language/meta-theory distinction must be drawn before that necessity is treated as an exception that unmakes the thesis: the theory’s own standing may be a further claim, not automatically another piece of the deflated object language.
+> - **If it is contingent,** then it may still be true of the actual world. But things could have been such that it fails, and it must explain why that does not unmake it as an account of what modality is.
+> - **If it is necessary,** then it looks like an exception to itself. Before that counts against it, the talk being explained (the object language) must be told apart from the theory explaining it (the meta-theory): the theory’s own standing may be a further claim, not another piece of the talk it deflates.
 >
 > The restricted claim survives. The global one is not thereby refuted; it still owes an account of its own standing.
 

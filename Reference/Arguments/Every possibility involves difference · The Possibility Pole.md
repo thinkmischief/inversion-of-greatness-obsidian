@@ -1,7 +1,7 @@
 > [!argument]
 > **Every possibility involves difference** · *The Possibility Pole*
 >
-> 1. Every possibility-candidate must have determinate content, so every adequate world-description employs D (determinate difference). This is a constraint on candidate content within the modal structure, not yet a claim that each world’s local inventory contains spatiality.
+> 1. Every candidate possibility must have determinate content, so every adequate description of a world uses D (determinate difference). The constraint falls on candidate content within the modal structure; it doesn’t yet say that what each world holds locally includes spatiality.
 > 1. If a world is additionally understood as a directed arrangement, O (directed order) is engaged.
 > 1. If its determinate content must be borne or realized rather than merely listed, B (bearing or realization) is engaged.
 > 1. ∴ The full O ∧ D ∧ B conclusion follows only with the directed-arrangement and bearer premises made explicit. Modal vocabulary alone establishes D, not the whole conjunction.

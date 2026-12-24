@@ -1,7 +1,7 @@
 > [!argument]
 > **Modal availability cannot be tuned** · *Selection Presupposes Availability*
 >
-> 1. Selection is selection among alternatives only if those alternatives are already possible; an act of selection may actualize an alternative, but it cannot first make that alternative available for selection.
+> 1. Selection among alternatives requires that they already be possible. An act of selection may make one of them actual, but it can’t first make it available to select.
 > 1. If a real realization of a physical profile *M* is actual, that realization is possible: $\exists x\,\operatorname{Realizes}(x,M)\rightarrow\Diamond\exists x\,\operatorname{Realizes}(x,M)$.
 > 1. If a real *M*-realization is possible, that availability is fixed throughout Reality’s modal range, since possibility and impossibility never vary: $\Diamond\exists x\,\operatorname{Realizes}(x,M)\rightarrow\Box\Diamond\exists x\,\operatorname{Realizes}(x,M)$.
 > 1. ∴ Every actual physical profile is necessarily available: $\exists x\,\operatorname{Realizes}(x,M)\rightarrow\Box\Diamond\exists x\,\operatorname{Realizes}(x,M)$.

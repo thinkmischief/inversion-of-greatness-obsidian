@@ -47,7 +47,7 @@ All of the book’s argument boxes, in book order: 79 arguments, 118 disjunction
 | --- | --- |
 | *As the proof derives them* | T, S, and Φ at the full strength Chapter 2 earns, not just order, difference, and bearing. |
 | *Concrete work* | Changing, acting, causing, or sustaining. Whatever does any of these has a when, a where, and a what at that work (§2.4.7). |
-| *The Difference Principle* | A difference in nothing is no difference (§2.8.2). |
+| *Differs in nothing* | No difference at all: every difference is a difference in something (§2.8.2). |
 | *Locally reachable* | What can happen from a particular starting point, which is narrower than what is possible. |
 
 # Chapter 2 · The Argument
@@ -74,7 +74,7 @@ All of the book’s argument boxes, in book order: 79 arguments, 118 disjunction
 
 5. **There is no real way to be except in Reality.**  
    Reality’s capacity doesn’t depend on what fills it.  
-   *Premise, [[To be possible is to be within Reality’s capacity|Modal Constitution]] · [[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]*
+   *Premise, [[To be possible is to be within Reality’s capacity]] · [[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]*
 
 6. **∴ What is and isn’t possible cannot vary.**  
    There’s only one Reality to check against, and nothing outside it to make an exception. Whether something is possible comes out the same from anywhere.  
@@ -87,7 +87,7 @@ All of the book’s argument boxes, in book order: 79 arguments, 118 disjunction
 
 ## The Cogito-to-S5 Pipeline
 
-*[[Outline|The S5 Pipeline]] · [[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]]*
+*[[Outline|The S5 Pipeline]] · [[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]*
 
 8. **Change is happening.**  
    One state, then another. No denial can stop it.  
@@ -111,18 +111,18 @@ All of the book’s argument boxes, in book order: 79 arguments, 118 disjunction
 
 13. **Nature is time, space, and substance, working as one.**  
    Nature is the joint work of all three. Take any one away, and the rest go with it.  
-   *Definition, with co-entailment premise · [[1.4 Three Conditions#1.4.4 Triconditional Structure|§1.4.4]], [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]], [[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]] · Lean `natureNamesJointComplex`, `conditionsMutuallyImplicateInRealizers`*
+   *Definition, with co-entailment premise · [[1.4 Three Conditions#1.4.4 Triconditional Structure|§1.4.4]], [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]], [[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]] · Lean `conditionsMutuallyImplicateInRealizers`*
 
 14. **∴ Absolute Absence never was and never could be.**  
    *∅* is no time, no space, and no substance at all. All three are necessary, so that absence is impossible. And putting it in the past already uses a time.  
-   *From 12 · ¬◇∅ ∧ ¬Past(∅) · [[2.7 Nothing to Consider|§2.7]] · Lean `absoluteAbsenceImpossible`*
+   *From 12 · ¬◇∅ ∧ ¬Past(∅) · [[2.7 Nothing to Consider|§2.7]] · Lean `jointAbsenceImpossibleFromNecessity`, `absenceNeverPast`*
 
 15. **∴ Reality is Nature.**  
    Abstract order doesn’t order anything around. It only tells us how things would be ordered, if anything were there to order. If the foundation does concrete work, it already has a before and after, a here and there, and something carried between them.  
    *From 12 and 13, with the premises of [[2.8 Reality–Nature Identity|§2.8]] · N = R · Lean `realityIsNature`*
 
 16. **∴ Reality is Nature, and Nature is necessary.**  
-   *From 12 and 15 · (N = R) ∧ □(T ∧ S ∧ Φ) · [[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]] · Lean `natureIsNecessaryFromOneRange`*
+   *From 12 and 15 · (N = R) ∧ □(T ∧ S ∧ Φ) · [[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]] · Lean `natureIsNecessaryByEitherRoute`*
 
 ## Possibility and impossibility are never empty
 
@@ -148,13 +148,13 @@ Let P range over propositions.
 
 1. Anything is real or not real; there is no third option. Reality is what anything real belongs to ([[Reality]], [[1.1 Reality|§1.1]])
 1. ∴ Reality has no beyond: what isn’t in Reality isn’t real at all (*No Beyond*, [[1.1 Reality|§1.1]])
-1. To be possible is to have a real way to be. Held to one meaning, every claim is possible or not: ◇P ∨ ¬◇P (*[[Reality either has the capacity for something, or it doesn’t|Every claim is possible or not]]*, [[2.1 The S5 Bottleneck#2.1.1 Possible or Not|§2.1.1]])
+1. To be possible is to have a real way to be. Held to one meaning, every claim is possible or not: ◇P ∨ ¬◇P (*[[Reality either has the capacity for something, or it doesn’t]]*, [[2.1 The S5 Bottleneck#2.1.1 Possible or Not|§2.1.1]])
 1. There is a real way to be if it fits in Reality’s range, whether or not it is locally reachable: ◇P means P is inside that range, ¬◇P that it is outside ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]], [[2.1 The S5 Bottleneck#2.1.4 Why Real Possibility Can’t Change|§2.1.4]])
-1. There is no real way apart from Reality’s range: its capacity doesn’t depend on what fills it (*[[To be possible is to be within Reality’s capacity|Modal Constitution]]*, [[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]])
-1. ∴ Possibility and impossibility cannot vary. A real exception would already belong to Reality’s complete range, so the same range answers from every starting point, and whichever verdict applies holds throughout: (◇P → □◇P) ∧ (¬◇P → □¬◇P) (from lines 2 and 4; line 3 covers every case; line 5 explains the boundary)
+1. There is no real way apart from Reality’s range: its capacity doesn’t depend on what fills it (*[[To be possible is to be within Reality’s capacity]]*, [[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]])
+1. ∴ Possibility and impossibility cannot vary. Whether P is possible depends only on whether P fits in Reality’s one range, and that range is the same whichever configuration obtains, so every configuration gives the same verdict. A real exception would already belong to Reality’s complete range. Whichever verdict applies holds throughout: (◇P → □◇P) ∧ (¬◇P → □¬◇P) (from lines 2 and 4; line 3 covers every case; line 5 explains the boundary)
 1. ∴ Whatever is possible, its possibility is necessary: ◇P → □◇P (from line 6)
 
-*Scope.* P keeps one content throughout, whether qualitative or singular. Local reachability, evaluation anchors, and counterpart standards may vary within the range; the verdict for that fixed P doesn’t. Treating a world-indexed modality as ◇ rejects line 4 rather than supplying a countermodel ([[2.1 The S5 Bottleneck#2.1.6 Local Horizons|§2.1.6]]).
+*Scope.* P keeps one meaning throughout, whether it is about a kind or about one particular thing. What can be reached, where a claim is checked from, and what counts as the same thing elsewhere may all vary; the verdict for that fixed P doesn’t. Reading ◇ as possibility from one world rejects line 4 rather than giving a counterexample, and comparing what is possible from two worlds already places both in Reality’s one range ([[2.1 The S5 Bottleneck#2.1.6 Local Horizons|§2.1.6]]).
 
 ## Modal Stability
 
@@ -162,7 +162,7 @@ Let P range over propositions.
 
 1. Whatever is possible, its possibility is necessary; whatever is impossible, its impossibility is necessary: (◇P → □◇P) ∧ (¬◇P → □¬◇P) (*[[Possibility and impossibility never vary]]*)
 1. If P is necessary, Reality has no capacity for P to fail. Had it failed, the failure would prove the capacity. So P holds: □P → P (*reflexivity*)
-1. Necessity is fixed by the same boundary, so whatever is necessary is necessarily necessary: □P → □□P (*transitivity*)
+1. Whatever is necessary, its failure is impossible, and by line 1 that impossibility is necessary, so whatever is necessary is necessarily necessary: □P → □□P (*transitivity*)
 1. Whatever is actual is possible, and by line 1 its possibility is necessary: P → □◇P (*symmetry*)
 1. ∴ Added to the standard base logic **K**, reflexivity, transitivity, and symmetry make the modal logic called **S5**.
 
@@ -171,7 +171,7 @@ Let P range over propositions.
 *[[Change is necessarily possible · The Lift|The Lift]] · [[2.3 Necessary Possibility of Change|§2.3]]*
 
 1. Whatever is possible, its possibility is necessary. ◇P → □◇P (*[[Possibility and impossibility never vary]]*, [[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]])
-1. Change is possible, and certain at the very level of its own denial (to deny it would itself be a change, given that the doubting had an actual predecessor, [[2.2 Cartesian Certainty|§2.2]]). ◇C (*[[Change is really possible]]*, [[2.2 Cartesian Certainty|§2.2]])
+1. Change is possible; denying it would itself be one, granted that the doubting had an actual predecessor ([[2.2 Cartesian Certainty|§2.2]]). ◇C (*[[Change is really possible]]*, [[2.2 Cartesian Certainty|§2.2]])
 1. ∴ The possibility of change is necessary. □◇C
 
 ## Change requires time, space, and substance
@@ -180,11 +180,11 @@ Let P range over propositions.
 
 Let Begin(x) mean *x begins*.
 1. Any beginning requires temporality, since *begins* presupposes a before/after distinction (∀x(Begin(x) → T)).
-1. Something has begun: there is at least one beginning, demonstrably the present argument’s own utterance (∃xBegin(x)).
+1. Something has begun: the present argument’s own utterance is one beginning (∃xBegin(x)).
 1. Temporality is instantiated (∴ T; from 1, 2).
 1. If temporality had ever been absent, it would have to begin, since a transition from its absence to its presence is itself a beginning (Begin(T)).
-1. **Time cannot have begun from its own absence, because a beginning needs a before.** Any beginning of temporality would require temporality already instantiated on the before side of its own onset, since line 1’s warrant (that *begins* presupposes a before/after distinction spanning the onset) applies to T itself (Begin(T) → T-before-Begin(T)).
-1. ∴ Temporality was never absent: the supposed onset entails T before the first instantiation of T (T-prior-to-T), a contradiction (from 4, 5 by reductio).
+1. **Time cannot have begun from its own absence, because a beginning needs a before.** A beginning of temporality would need temporality already there on the before side of its own start, because line 1’s reason, that *begins* presupposes a before and an after on either side of the start, applies to T itself (Begin(T) → T-before-Begin(T)).
+1. ∴ Temporality was never absent: the supposed start puts T before the first T (T-prior-to-T), a contradiction (from 4 and 5, by reductio).
 
 ## Change requires time, space, and substance
 
@@ -193,7 +193,7 @@ Let Begin(x) mean *x begins*.
 1. Movement is really possible. ◇M (*[[Movement is really possible]]*)
 1. Whatever is really possible, its possibility is necessary. ◇P → □◇P (*[[Possibility and impossibility never vary]]*, [[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]])
 1. From (1) and (2), the possibility of movement is necessary. □◇M.
-1. Necessarily, if displacement is really possible, Reality’s constitution includes the real separation a displacement crosses. □(◇M → S) (*Displacement*, with *[[Capacity is the structure that allows a change|Capacity Constitution]]*)
+1. Necessarily, if displacement is really possible, Reality’s constitution includes the real separation a displacement crosses. □(◇M → S) (*Displacement*, with *[[Capacity is the structure that allows a change]]*)
 1. ∴ From (3) and (4): what a necessary truth necessarily brings is necessary too (axiom K and modus ponens). Space is necessary. □S.
 
 ## Change requires time, space, and substance
@@ -203,10 +203,10 @@ Let Begin(x) mean *x begins*.
 Let Place(x) mean *x is placed*.
 
 1. Any placing requires spatiality, since *placed* presupposes a relational interval between positions (∀x(Place(x) → S)).
-1. Something is placed: there is at least one placing, demonstrably any actual displacement (*[[Movement is really possible]]*) (∃xPlace(x)).
+1. Something is placed: any actual displacement is a placing (*[[Movement is really possible]]*) (∃xPlace(x)).
 1. Spatiality is instantiated (∴ S; from 1, 2).
 1. Suppose spatiality emerged from its total absence. That emergence would be a real transition from no spatiality to spatiality.
-1. **Any real transition requires spatiality.** *From Displacement* establishes that space is necessary (□S), so no change occurs where Reality lacks the crossable separation that is S as the proof derives it (*[[Space is relational distinctness|Relational Distinctness]]*). The step doesn’t rest on the bare distinctness of the transition’s terms: a change of quality crosses no interval between red and blue, and □S supplies the spatiality, not that difference.
+1. **Any real transition requires spatiality.** *From Displacement* establishes that space is necessary (□S), so no change occurs where Reality lacks the crossable separation that is S as the proof derives it (*[[Space is relational distinctness]]*). The step doesn’t rest on the bare distinctness of the transition’s terms: a change of quality crosses no interval between red and blue, and □S supplies the spatiality, not that difference.
 1. ∴ Spatiality cannot emerge from no spatiality. The alleged onset would instantiate S in the very transition by which S was supposed first to appear.
 
 ## Change requires time, space, and substance
@@ -216,17 +216,17 @@ Let Place(x) mean *x is placed*.
 Let Borne(x) mean *x is borne across an interval*.
 
 1. Any bearing requires substantiality, since *borne* presupposes something that persists across the interval it is carried over (∀x(Borne(x) → Φ)).
-1. Something is borne: there is at least one bearing, demonstrably the thinker holding the present thought across its occurring (∃xBorne(x)).
+1. Something is borne: the thinker holding the present thought while it occurs is one bearing (∃xBorne(x)).
 1. Substantiality is instantiated (∴ Φ; from 1, 2).
 1. Suppose substantiality emerged from its total absence. That emergence would be a real transition from no substantiality to substantiality.
-1. **Any real transition requires substantiality.** Something must make the later state a continuation of the earlier state rather than an unrelated replacement; if something occupies that cross-interval bearer-role, it satisfies Φ as the proof derives it (*[[Substance is cross-interval persistence|Cross-Interval Persistence]]*).
+1. **Any real transition requires substantiality.** Something has to make the later state carry on the earlier one instead of merely replacing it, and whatever fills that role of bearing across the interval satisfies Φ as the proof derives it (*[[Substance is cross-interval persistence]]*).
 1. ∴ Substantiality cannot emerge from no substantiality. The alleged onset would instantiate Φ in the very transition by which Φ was supposed first to appear.
 
 ## The Onset Fork
 
 *[[The Onset Fork|Disjunction]] · [[2.4 What Change Needs#2.4.4 Nothing Starts from Nothing|§2.4.4]]*
 
-Take time, space, or substance as X. A candidate history is incoherent if X emerges in it from domain-external ¬X. Where does the negation sit?
+Take time, space, or substance as X. A history in which X arises from its total absence (¬X outside X’s own domain) makes no sense. Where does the absence sit?
 
 - **If the negation is domain-internal,** then X remains instantiated. An empty stretch of road still takes up space.
 - **If it is not,** then the proposed onset already uses X. Getting from no space at all to space would itself be a change, and change requires space.
@@ -242,7 +242,7 @@ No third onset is available.
 1. Movement is really possible. ◇M (*[[Movement is really possible]]*, [[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]])
 1. Whatever is really possible, its possibility is necessary. ◇P → □◇P (*[[Possibility and impossibility never vary]]*, [[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]])
 1. From (1) and (2): the possibility of movement is necessary. □◇M
-1. A displacement occupies a before and an after (T), crosses an interval between positions (S), and is undergone by what persists across it (Φ). Necessarily, if movement is really possible, the three conditions hold. □(◇M → T ∧ S ∧ Φ) (*Containment*, by *[[Capacity is the structure that allows a change|Capacity Constitution]]*)
+1. A displacement occupies a before and an after (T), crosses an interval between positions (S), and is undergone by what persists across it (Φ). Necessarily, if movement is really possible, the three conditions hold. □(◇M → T ∧ S ∧ Φ) (*Containment*, by *[[Capacity is the structure that allows a change]]*)
 1. ∴ From (3) and (4): what a necessary truth necessarily brings is necessary too (axiom K and modus ponens). The three conditions hold of necessity. □(T ∧ S ∧ Φ)
 
 ## What tells things apart is structure
@@ -250,17 +250,17 @@ No third onset is available.
 *[[What tells things apart is structure · The Concrete Individuation Fork|The Concrete Individuation Fork]] · [[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]*
 
 1. **Let x and y be two concrete items.** By [[Any plurality has real difference]], x ≠ y is a determinate difference.
-1. **Each is concrete, standing in a when, a where, and a what: it has them of its own, or it does concrete work and incurs all three at that work** ([[Concrete work incurs the conditions]], [[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]). **Its existing is its occupying, nothing added on top** ([[1.5 Being|§1.5]])**; for a concrete thing, that occupying is the standing just named, not an extra ingredient a thing could have or lack while those stay fixed.**
+1. **Each is concrete, so it stands in a when, a where, and a what: it has them of its own, or it takes on all three in the work it does** ([[Concrete work incurs the conditions]], [[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]). **Its existing is its occupying, nothing added on top** ([[1.5 Being|§1.5]]). **For a concrete thing, that occupying is the standing just named, not an extra ingredient it could have or lack while the standing stays fixed.**
 1. **Either x and y differ in some temporal, spatial, substantial, or relational respect, or they differ in none.**
 1. **If they differ in one,** that difference individuates them, whether it is an order (T), an interval (S), a difference in what is borne (Φ), or a difference in how they stand to other things (the difference role D). It is structure.
 1. **If they differ in none, they share one when, one where, one what, and every relation.** Two moments are two by their order, and two positions are two by a real interval between them, or else they are one position wearing two names ([[1.4 Three Conditions#1.4.2 Space|§1.4.2]]).
-1. **Then, counted as step 2 counts existing, there is one standing.** By step 2 a concrete thing’s existing is its standing in a when, a where, and a what, and a standing is counted by its when, where, and what, not by the occupant it is assigned to. If the whens, wheres, and whats are not two, the existing is not two.
-1. **To count two regardless is to count two at work with one work between them.** Every moment is an after ([[1.4 Three Conditions#1.4.1 Time|§1.4.1]]), so anything with a when is in change and at work, with a when, where, and what ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]). Two at work would each take in what reaches it, and so take in different things; sharing all three, two take in the same things from the same place: one work counted twice. Counting occupants apart from their work counts nothing: sharing every when, where, and what, neither has anything of its own for *this* to apply to, and the count adds to the definition of existence (§1.5) a count it doesn’t make.
+1. **Then, counting existing as step 2 does, there is one standing.** By step 2, a concrete thing’s existing is its standing in a when, a where, and a what. A standing is counted by those, not by the occupant it is assigned to, so if the whens, wheres, and whats aren’t two, neither is the existing.
+1. **To count two anyway is to count one standing twice.** Step 2 left nothing on top of that standing: apart from it and the work done in it ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]), neither occupant has anything of its own for *this* to apply to. Two that share every when, where, what, and relation stand to everything else in exactly the same way. The extra count is empty, and the definition of existence (§1.5) never makes it.
 1. **Even granted, the count leaves the conditions untouched.** Each of the alleged two still has its when, its where, and its what; a bare plurality needs time, space, and substance as much as any other, so the count would sit inside Nature, not add an item or a domain outside it.
 1. **And nothing could count for two over one.** Evidence favors one hypothesis over another only where they predict or explain something differently, and by hypothesis one and two predict and explain the same.
 1. **∴ One concrete item is individuated from another only by a difference in T, S, or Φ, or a relational difference of some kind: structure, belonging to their complete profile.** A count apart from structure counts nothing (step 7).
 
-*Scope.* Every physical plurality lands in structure (steps 1–4). A count apart from structure counts nothing (step 7), and even granted it would stand inside Nature (step 8), with □(T ∧ S ∧ Φ) untouched.[^physical-plurality-cases] Bare thisness for instants is a separate question carried by *moments differ only by what fills them* ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]).
+*Scope.* The fork counts things that stand somewhere or do some work. A thing may be able to act and never do so. If it also has no when, where, or what, it comes to no more than Reality’s capacity for the act ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]). Every physical plurality lands in structure (steps 1–4). Even if such a count were granted, it would stand inside Nature (step 8), with □(T ∧ S ∧ Φ) untouched.[^physical-plurality-cases] Bare thisness for instants is a separate question carried by *moments differ only by what fills them* ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]).
 
 **Depends on:** [[Any plurality has real difference]] ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]); [[Concrete work incurs the conditions]] ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]); [[Existence]] ([[1.5 Being|§1.5]]); the temporality and spatiality conditions, on which moments are distinct by order and positions by a real interval ([[1.4 Three Conditions#1.4.1 Time|§1.4.1]], [[1.4 Three Conditions#1.4.2 Space|§1.4.2]])
 
@@ -270,33 +270,33 @@ No third onset is available.
 
 *[[A frozen world has no history|Dissolution]] · [[2.4 What Change Needs#2.4.10 The Frozen-World Test|§2.4.10]]*
 
-A permanently frozen world isn’t a world instantiating T, S, and Φ with change subtracted; it is a description whose clauses delete one another. Where no occupant ever differs, its moments are one moment, and temporality, spatiality, and substantiality fall with the succession.
+A permanently frozen world isn’t a world instantiating T, S, and Φ with change subtracted; it is a description whose clauses delete one another. Where no occupant ever differs, its moments are one moment, and temporality and substantiality fall with the succession. Where nothing can move, no gap can be crossed, and spatiality falls as well.
 
-**Depends on:** [[Moments differ only by what fills them]] ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]])
+**Depends on:** [[Moments differ only by what fills them]] ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]); [[Space is relational distinctness]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]])
 
-**Dissolves:** the frozen-world countermodel to the converse at [[2.4 What Change Needs#2.4.9 All Three Are Enough|Sufficiency of Structure (§2.4.9)]]
+**Dissolves:** the frozen-world countermodel to the converse, [[Time, space, and substance make change possible]] ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]])
 
 ## The conditions cannot be universally masked
 
 *[[The conditions cannot be universally masked|Dissolution]] · [[2.4 What Change Needs#2.4.11 The Masking Test|§2.4.11]]*
 
-The conditions can’t be universally masked. Masking relates a disposition to an interfering condition, and both operate *within* a structural context: something bears the disposition (Φ) at a place (S) over time (T). T, S, and Φ are that context rather than dispositions inside it, so a mask for them would need a structural outside to operate from, and there is none.
+The conditions can’t be masked everywhere. Masking relates a disposition to an interference, and both work *within* a structural setting: something bears the disposition (Φ) at a place (S) over time (T). T, S, and Φ are that setting, not dispositions inside it, so a mask for them would need a structural outside to work from, and there is none.
 
-The global-constraint variant needs no outside and fails differently: if it prevents every change, what distinguishes one moment from the next? By the lemma that moments differ only by what fills them, there’s no succession left for the constraint to govern.
+The global-constraint version needs no outside and fails another way. If it prevents every change, what tells one moment from the next? By the lemma that moments differ only by what fills them, no succession is left for the constraint to govern.
 
 **Depends on:** [[Moments differ only by what fills them]] ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]])
 
-**Dissolves:** the dispositionalist masking reply to [[2.4 What Change Needs#2.4.9 All Three Are Enough|Sufficiency of Structure (§2.4.9)]], in both its local and global-constraint forms
+**Dissolves:** the dispositionalist masking reply to the converse, [[Time, space, and substance make change possible]] ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]), in both its local and global-constraint forms
 
 ## Change has no hidden essence
 
 *[[Change has no hidden essence|Dissolution]] · [[2.4 What Change Needs#2.4.14 No Room for a Gap|§2.4.14]]*
 
-The objection to constitutive necessity needs a gap between concept and essence, and at the structural level no such gap opens. The Kripkean case turns on a surface description whose deep nature is discovered elsewhere: *water* fixes reference by clear-and-drinkable while the microstructure stays hidden behind the appearance. *Change* has no place to hide. It picks out the presence of a before-state and an after-state, one giving way to the other, and that distinction isn’t a superficial feature awaiting explanation by a deeper essence; it is what change consists in.
+The objection to constitutive necessity needs a gap between concept and essence, and at the structural level none opens. The Kripkean case turns on a surface description whose deep nature is found elsewhere: *water* fixes reference by clear-and-drinkable while the microstructure stays hidden behind the appearance. *Change* has no place to hide. It refers to a before-state and an after-state, one giving way to the other, and that distinction isn’t a surface feature waiting for a deeper essence to explain it; it is what change consists in.
 
-One test separates the two cases: whether the role admits a counterfactual different filler. *The clear drinkable liquid in our lakes* is filled by H₂O here and could have been filled by XYZ, which is what makes the definition descriptive: the role underspecifies the essence. *Ordered succession* admits no such alternative, since any filler of the role *is* ordered succession, and the same holds of relational extension and cross-interval bearing.
+One test separates the two cases: could something else have filled the role? *The clear drinkable liquid in our lakes* is H₂O here and could have been XYZ, which is what makes that definition descriptive: the role leaves the essence open. *Ordered succession* has no such alternative, since anything filling the role *is* ordered succession, and the same holds of relational extension and cross-interval bearing.
 
-Where role and essence coincide, the definition isn’t a description of the nature but the nature itself, and *outside the conditions* doesn’t name an undiscovered essence standing behind the role.
+Where role and essence coincide, the definition doesn’t describe the nature; it is the nature, and *outside the conditions* names no undiscovered essence behind the role.
 
 *Scope.* The result holds for any realizable essence. It doesn’t by itself reach the reading on which a simple ground holds the dependence-role eminently or virtually rather than filling it, which is engaged as dialectical work in Chapter 10.
 
@@ -309,7 +309,7 @@ Where role and essence coincide, the definition isn’t a description of the nat
 8. **Things change even in the *doubting*.** C ([[2.2 Cartesian Certainty|§2.2]])
 9. **Therefore, change is possible.** Whatever is actual is possible ([[1.2 Modal Status#1.2.4 Actuality|§1.2.4]]). ◇C (*[[Change is really possible]]*, [[2.2 Cartesian Certainty|§2.2]]; *[[Movement is really possible]]*, [[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]])
 10. **Therefore, the possibility of change is necessary.** The S5 Bottleneck carries it across every evaluation. □◇C (*[[Change is necessarily possible]]*, from line 9 and *[[Possibility and impossibility never vary]]* ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]), [[2.3 Necessary Possibility of Change|§2.3]])
-11. **Without time, space, or substance, there is no possibility of change.** □(◇C → (T ∧ S ∧ Φ)) (*[[Change requires time, space, and substance]]*: [[Time is ordered succession|Ordered Succession]], [[Space is relational distinctness|Relational Distinctness]] met by displacement (*From Displacement*, [[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]), [[Substance is cross-interval persistence|Cross-Interval Persistence]], and Capacity Constitution, [[2.4 What Change Needs|§2.4]])
+11. **Without time, space, or substance, there is no possibility of change.** □(◇C → (T ∧ S ∧ Φ)) (*[[Change requires time, space, and substance]]*: [[Time is ordered succession]]; [[Space is relational distinctness]], met by displacement (*From Displacement*, [[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]); [[Substance is cross-interval persistence]]; and [[Capacity is the structure that allows a change]], [[2.4 What Change Needs|§2.4]])
 12. **∴ Time, space, and substance are necessary.** □(T ∧ S ∧ Φ) (*[[Time, space, and substance are necessary]]*, from 10 and 11: what a necessary truth necessarily brings is necessary too)
 
 ## Each condition brings the other two
@@ -317,7 +317,7 @@ Where role and essence coincide, the definition isn’t a description of the nat
 *[[Each condition brings the other two · The Ground’s Instantiation|The Ground’s Instantiation]] · [[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]*
 
 1. **An ongoing experience has phases that occur in order.** That succession is part of the experience itself, even when the experience represents something motionless ([[2.2 Cartesian Certainty|§2.2]]).
-1. **That succession is temporality doing its work in a concrete change.** Spatiality and substantiality must already be at work in that same change by the theorem that [[Each condition brings the other two|each condition brings the other two]].
+1. **That succession is temporality doing its work in a concrete change.** Its phases don’t only follow one another. A later one takes up what an earlier one left ([[2.4 What Change Needs#2.4.3 Something Has to Carry It|§2.4.3]]), so something does the changing and something is changed ([[2.6 Three Conditions, One Change#2.6.2 Succession’s Two Conditions|§2.6.2]]). Spatiality and substantiality must already be at work in that same change by the theorem that [[Each condition brings the other two|each condition brings the other two]].
 1. **If the experience is a state of its ground, the ground itself undergoes that change.** The structure of the experience is therefore instantiated by the ground in that state ([[A state’s structure belongs to what it is a state of]]).
 1. ∴ **If an ongoing experience is a state of its ground, the ground instantiates all three conditions in that state.**
 
@@ -327,19 +327,19 @@ Where role and essence coincide, the definition isn’t a description of the nat
 
 *[[The nature of anything within Nature is a feature of Nature · The Nature of Anything|The Nature of Anything]] · [[2.6 Three Conditions, One Change#2.6.12 The Nature of X|§2.6.12]]*
 
-1. **Nature names the joint operative structure T ∧ S ∧ Φ.** This is the definitional clause of the theorem that Nature is time, space, and substance; the biconditional ◇C ↔ T ∧ S ∧ Φ fixes the same structure from the side of change ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]; [[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]]).
-1. **Restrict X to a structural feature, instance, or abstraction of N.** Within that domain, its constitutive relation to T, S, and Φ fixes what X is, not merely its being described or known by structurally situated speakers.
-1. **“The nature of X” terminates in the feature of N that X spells out.** In the limit case, *[[Nature is necessary]]* is predication, while *the nature of necessity* identifies the invariant structure in which that necessity consists ([[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]]).
-1. **This schema doesn’t absorb a candidate claimed wholly outside N.** It instead owes a determinate constitutive relation by which its nature-talk refers; an epistemic relation alone does not meet that burden ([[2.7 Nothing to Consider|§2.7]]; [[8.1 Time, Change, and the Changeless#8.1.5 Platonism|§8.1.5]]).
-1. ∴ For any X within the stated structural domain, the nature of X is the X-describable feature of N. For an alleged external X, only a burden of specification follows, not the same identity theorem.
+1. **Nature names time, space, and substance working together, T ∧ S ∧ Φ.** That is the defining clause of the theorem that Nature is time, space, and substance; the biconditional ◇C ↔ T ∧ S ∧ Φ fixes the same structure from the side of change ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]; [[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]]).
+1. **Restrict X to a structural feature, instance, or abstraction of N.** Within that range, X is what it is by how it stands to T, S, and Φ, not merely by how speakers inside the structure describe or know it.
+1. **“The nature of X” comes down to the feature of N that X spells out.** In the limit case, *[[Nature is necessary]]* is a predication, while *the nature of necessity* names the invariant structure that necessity consists in ([[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]).
+1. **The schema doesn’t take in a candidate said to lie wholly outside N.** Such a candidate owes a definite constitutive relation by which talk of its nature refers; a relation of knowing alone doesn’t meet that burden ([[2.7 Nothing to Consider|§2.7]]; [[8.1 Time, Change, and the Changeless#8.1.5 Platonism|§8.1.5]]).
+1. ∴ For any X within that range, the nature of X is the feature of N that X describes. An alleged X outside it gets only a burden to specify, not the same identity theorem.
 
 ## Describing a thing’s conditions describes its essence
 
 *[[Describing a thing’s conditions describes its essence|Dissolution]] · [[2.6 Three Conditions, One Change#2.6.12 The Nature of X|§2.6.12]]*
 
-For any X that spells out a structural region of N, the essence of X is exhausted by the X-essential conditions on T, S, and Φ, provided the structural-region criterion survives Fine’s hyperintensional tests ([[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]).
+For any X that spells out a region of N’s structure, the essence of X is fully given by the conditions on T, S, and Φ that X requires, provided that criterion survives Fine’s hyperintensional tests ([[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]).
 
-Within that scope, the Lockean gap between *real essence* (the hidden inner constitution) and *nominal essence* (the description that picks out a thing by its properties) collapses. If a description picks out the conditional profile, it describes essence, not an approximation to an inaccessible essence behind it. The result doesn’t decide the essence of a candidate wholly outside N by definition.
+Within that scope, the Lockean gap between *real essence* (the hidden inner constitution) and *nominal essence* (the description by which a thing is identified through its properties) closes. If a description captures the profile of conditions, it describes the essence itself, not an approximation to some inaccessible essence behind it. The result doesn’t settle the essence of a candidate wholly outside N by definition.
 
 **Dissolves:** the Lockean real/nominal gap
 
@@ -348,17 +348,17 @@ Within that scope, the Lockean gap between *real essence* (the hidden inner cons
 *[[Nothing never was and never could be · The Modal Form|The Modal Form]] · [[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]]*
 
 1. A possible world is a determinate way Reality could be.
-1. A determinate way must be capable of serving as an evaluation point: it must support at least one fact (something obtaining rather than not) and thereby a truth about how Reality is ([[3.2 Time, Space, and Substance - All the Way Down#3.2.1 Something Is the Case|§3.2.1]]; [[2.4 What Change Needs#2.4.16 Something Must Be|§2.4.16]]).
+1. A definite way has to be able to serve as a point of evaluation: it has to hold at least one fact (something obtaining rather than not), and so a truth about how Reality is ([[3.2 Time, Space, and Substance - All the Way Down#3.2.1 Something Is the Case|§3.2.1]]; [[2.4 What Change Needs#2.4.16 Something Must Be|§2.4.16]]).
 1. ∅ is the joint absence of T, S, and Φ ([[2.7 Nothing to Consider#2.7.1 Absolute Absence (∅)|§2.7.1]]). Read as the absence of the three conditions the proof derives, it is ruled out by □(T ∧ S ∧ Φ) ([[2.5 Triconditional Necessity|§2.5]]): if all three are necessary, their joint absence is impossible, a step valid in the basic modal logic **K**. Read as absolute nothingness, with no fact at all, it fails step 2.
 1. ∴ On the proof’s reading, ∅ is not a possible world because it is excluded by the necessity already in hand. On the absolute-nothingness reading, it is not a possible world because it supplies no determinate way Reality could be. Either way: ¬◇∅.
 
-*Scope.* That the two readings coincide is the no-free-standing-residue thesis ([[2.7 Nothing to Consider#2.7.4 What Stays Open|§2.7.4]]), not drawn on here. An empty world where ‘nothing exists’ is true still supports that fact, so it counts as ∅ only on the proof’s reading, and only if it lacks T, S, and Φ.
+*Scope.* That the two readings come to the same thing is the no-free-standing-residue thesis ([[2.7 Nothing to Consider#2.7.4 What Stays Open|§2.7.4]]), which isn’t used here. An empty world where ‘nothing exists’ is true still supports that fact, so it counts as ∅ only on the proof’s reading, and only if it lacks T, S, and Φ.
 
 ## Nothing never was and never could be
 
 *[[Nothing never was and never could be · The Temporal Form|The Temporal Form]] · [[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]]*
 
-1. For t to be a past time at all is for t to stand in succession-relations (temporality-facts at t). Past(∅) entails T at t.
+1. To be a past time at all, t has to stand in relations of succession, which are facts of temporality at t. Past(∅) entails T at t.
 1. By definition, ∅ is the joint absence of T, S, and Φ; for ∅ to obtain at t is for temporality to be absent at t. Past(∅) entails ¬T at t.
 1. ∴ If there was once Absolute Absence, time both existed and didn’t exist at that very moment. Past(∅) entails both T and ¬T at the same evaluation point t. ∅ obtained at no past time: ¬Past(∅).
 
@@ -366,27 +366,27 @@ Within that scope, the Lockean gap between *real essence* (the hidden inner cons
 
 *[[Nothing isn’t an alternative to something|Dissolution]] · [[2.7 Nothing to Consider#2.7.3 Why Something Rather Than Nothing?|§2.7.3]]*
 
-*Why is there something rather than nothing?* presupposes a coherent alternative for existence to be measured against. ∅ is not one ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]]), so the question carries no contrast class and asks for the dissolution of its own presupposition rather than an answer. Three further demands are separate questions, met elsewhere:
+*Why is there something rather than nothing?* assumes a coherent alternative to measure existence against. ∅ isn’t one ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]]), so the question has nothing to contrast with, and what it calls for is giving up its own assumption, not an answer. Three further demands are separate questions, met elsewhere:
 
 - PSR within Nature, over contingent configurations
 - Pruss’s Big Conjunctive Contingent Fact, which draws its force from the contingency of the totality rather than from comparison with an empty world
-- the question why there are concrete occupants rather than none, which Baldwin’s subtraction argument presses: necessarily something changes, and change needs a concrete bearer ([[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]])
-
-**Dissolves:** the structure-versus-nothing form of the demand for a Sufficient Reason
+- the question why there are concrete occupants rather than none, which Baldwin’s subtraction argument presses: necessarily something changes, and change needs a concrete bearer ([[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]])
 
 **Depends on:** [[Nothing never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]])
+
+**Dissolves:** the structure-versus-nothing form of the demand for a Sufficient Reason
 
 ## The Absolute Absence reductio needs two further premises
 
 *[[The Absolute Absence reductio needs two further premises|Conditional Diagnostic]] · [[2.7 Nothing to Consider#2.7.4 What Stays Open|§2.7.4]]*
 
-Possible change and the three conditions are one fact, but that result tells us only that if change is impossible (¬◇C), at least one of the three conditions must fail. We haven’t shown that all three fail together: time, space, and substance (T, S, and Φ) as the proof specifies them. At a world with no operative change-realizer, the next step is beyond the theorem that the three conditions cannot come apart: its domain is the jointly operative roles within such a realizer, not the modal structure as a whole.
+Possible change and the three conditions are one fact, but that result says only that if change is impossible (¬◇C), at least one of the three conditions fails. It doesn’t show that all three fail together. At a world where nothing is changing, the next step goes beyond the theorem that the three conditions cannot come apart, which covers the roles at work together inside a thing that changes, not the modal structure as a whole.
 
 To reach Absolute Absence (∅), the failure of any one condition would have to take the other two with it across the whole modal structure (**Structural Co-Failure**). And nothing else, even an abstract structure, could stand on its own once all three were gone (the no-free-standing-residue thesis). Neither premise is established here. The attempted reductio therefore does not confirm the necessary possibility of change (□◇C).
 
-**Diagnoses:** the missing structure-wide bridge
-
 **Depends on:** [[Possible change and the three conditions are one fact]] ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]]); [[The three conditions cannot come apart]] ([[2.6 Three Conditions, One Change#2.6.5 Each Brings the Other Two|§2.6.5]]), for the limit of its domain; [[Nothing never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]])
+
+**Diagnoses:** the missing structure-wide bridge
 
 ## The Absolute Absence reductio needs two further premises
 
@@ -394,7 +394,7 @@ To reach Absolute Absence (∅), the failure of any one condition would have to 
 
 1. Suppose ¬□◇C. Then there is a possible world w₀ in which ◇C fails: change isn’t even possible at w₀.
 1. Since possible change and the three conditions are one fact ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]]), □(◇C ↔ (T ∧ S ∧ Φ)), with the three conditions read as the proof derives them ([[2.4 What Change Needs|§2.4]]). At w₀, ¬◇C entails ¬(T ∧ S ∧ Φ): at least one of T, S, and Φ as the proof specifies them fails. This isn’t yet the absence of directed order, difference, and bearing, and therefore not yet ∅.
-1. The argument stops here. When any one condition operates in a concrete change-realizer, the other two are implicated in that same realizer ([[2.6 Three Conditions, One Change#2.6.5 Each Brings the Other Two|§2.6.5]]). At w₀, however, no change-realizer is available. Nothing in that result says that any one structure-wide failure entails all three failures, or permits transfer from an empty operative domain to the modal structure.
+1. The argument stops here. When any one condition is at work in a concrete thing that changes, the other two are at work in that same thing ([[2.6 Three Conditions, One Change#2.6.5 Each Brings the Other Two|§2.6.5]]). At w₀, though, nothing is changing. That result doesn’t say that one condition failing across the whole structure makes all three fail, and it doesn’t license a move from an empty domain of work to the modal structure.
 1. **Conditional continuation only.** Add Structural Co-Failure: across the whole modal structure, the failure of any one of T, S, and Φ as the proof specifies them entails the failure of all three. Then w₀ lacks temporality, spatiality, and substantiality together.
 1. Add the further no-free-standing-residue thesis: nothing abstract, analogical, or otherwise structured can stand when all three conditions as the proof specifies them fail. Only then does w₀ collapse into ∅; the theorem that [[Nothing never was and never could be|Absolute Absence never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]]) excludes it.
 1. ∴ **Conditionally**, Structural Co-Failure plus no free-standing residue yields the necessary possibility of change (□◇C). Without those added premises, no reductio follows.
@@ -403,17 +403,17 @@ To reach Absolute Absence (∅), the failure of any one condition would have to 
 
 *[[No independent abstract realm · The Abstract Object Fork|The Abstract Object Fork]] · [[2.8 Reality–Nature Identity#2.8.1 No Independent Abstract Realm|§2.8.1]]*
 
-1. **For A to differentiate Reality from Nature, A must have determinate identity.** Numerals, counting acts, and proofs are real configurations; the Platonist claims something further: A as *this* abstractum rather than another.
+1. **To tell Reality apart from Nature, an abstractum A must have a definite identity.** Numerals, counting acts, and proofs are real configurations. The Platonist claims something more: A as *this* abstractum rather than another.
 1. **A’s identity is fixed either by its position in a structure, or by something over and above that position.** The two are exhaustive.
-1. **First horn, instantiated.** If A’s identity is its structural position, A belongs to a structure existing things have, considered apart from them, individuated by its relations to other positions ([[1.5 Being|§1.5]]): an abstraction of Nature’s articulations, and Nature includes those (premise 6a of [[Reality is Nature]], [[2.8 Reality–Nature Identity#2.8.3 Reality Is Nature|§2.8.3]]).
-1. **First horn, uninstantiated.** If no actual plurality bears the structure, A is what things *could* have: Nature’s own modal standing, since real possibility is Reality’s standing capacity with no outside ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]). If no concrete things could bear the structure, it is content fixed by formal specifications (axioms, definitions, proofs) whose logical consequences were always fixed in Nature’s modal standing ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]). Holding A determinate beyond every specification either enters the second horn or refuses the account of existence in [[1.5 Being|§1.5]].
-1. **Second horn.** Anything fixing A’s identity over and above its structural position carries no mathematical content (primality, successor, and order belong to the first horn). On [[1.5 Being|§1.5]], a difference between abstracta describes a difference among things that have or could have the structure; an extra individuator marking A off from a structural duplicate describes no such difference and leaves nothing over to mark them as two ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]]).
+1. **First horn, instantiated.** If A’s identity is its position in a structure, A belongs to one that existing things have, considered apart from them, and is distinguished from other positions by its relations to them ([[1.5 Being|§1.5]]). It is then an abstraction from the ways Nature is articulated, and Nature includes those ([[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§§2.6.10]], [[2.6 Three Conditions, One Change#2.6.12 The Nature of X|2.6.12]]).
+1. **First horn, uninstantiated.** If nothing actual has the structure, A is what things *could* have: Nature’s own modal standing, since real possibility is Reality’s standing capacity and has no outside ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]). If no concrete things could have it, the structure is content fixed by formal specifications (axioms, definitions, proofs), and their logical consequences were always fixed in Nature’s modal standing ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]). To hold A definite beyond every specification is either to enter the second horn or to refuse the account of existence in [[1.5 Being|§1.5]].
+1. **Second horn.** Whatever fixes A’s identity beyond its place in the structure carries no mathematical content, since being prime, being a successor, and order all belong to the first horn. On the account in [[1.5 Being|§1.5]], a difference between abstracta is a difference among things that have or could have the structure. An extra marker setting A apart from a structural duplicate describes no such difference, and nothing is left to make them two ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]]).
 1. **The sui generis reply collapses into the first horn.** Denying that A is a set sidesteps Benacerraf’s competing reductions <sup>[[Bibliography#^ref-benacerraf1965|7]]</sup> yet still distinguishes a sui generis seven from an eight only by its place in the sequence, which is structural position again.
 1. **∴ Every real abstractum is an abstraction of Nature’s articulations or Nature’s own modal standing, and none is a positive differentiator between Reality and Nature.** No individuator survives beyond its structural position.
 
-*Scope.* The fork rests on the account of abstracta in [[1.5 Being|§1.5]]. Holding a number real in its own right outside time, space, and substance either denies [[Every difference is a difference in something|the Difference Principle]] (*[[Existence has one sense · The Univocity of Existence|Existence has one sense]]*, step 5) or, on Gödel’s uninstantiable horn, posits a structure outside Reality’s capacity, standing beyond Reality where there is no beyond ([[1.1 Reality|§1.1]]).[^abstracta-fork-scope]
+*Scope.* The fork rests on the account of abstracta in [[1.5 Being|§1.5]]. Holding a number real in its own right outside time, space, and substance either denies that [[Every difference is a difference in something|every difference is a difference in something]] (*[[Existence has one sense · The Univocity of Existence|Existence has one sense]]*, step 5) or, on Gödel’s uninstantiable horn, posits a structure outside Reality’s capacity, standing beyond Reality where there is no beyond ([[1.1 Reality|§1.1]]).[^abstracta-fork-scope]
 
-**Depends on:** premise 6a of [[Reality is Nature]] ([[2.8 Reality–Nature Identity#2.8.3 Reality Is Nature|§2.8.3]]), whose no-surplus clause is [[Necessary co-extension is uninformative]] ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]]); [[Possibility]] ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]), with real possibility entailing logical possibility ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]); [[Possibility and impossibility never vary]] ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]); the account of abstracta in [[1.5 Being|§1.5]]
+**Depends on:** [[Nature is time, space, and substance]] ([[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]]) and [[The nature of anything within Nature is a feature of Nature]] ([[2.6 Three Conditions, One Change#2.6.12 The Nature of X|§2.6.12]]), for Nature including its articulations and their abstractions; [[Necessary co-extension is uninformative]] ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]]); [[Possibility]] ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]), with real possibility entailing logical possibility ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]); [[Possibility and impossibility never vary]] ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]); the account of abstracta in [[1.5 Being|§1.5]]
 
 [^abstracta-fork-scope]: Writing formal axioms doesn’t make their theorems true: because every real possibility is logically possible ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]), whatever specifies the axioms fixes what follows from them necessarily, and because specifying them is really possible it was always really possible ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]), so their consequences were fixed in Nature’s modal standing before anyone wrote them down. Formally specified systems can still be investigated without proving their structures really possible; the Platonist rivals face full tests in [[8.1 Time, Change, and the Changeless#8.1.5 Platonism|§8.1.5]]. On Gödel’s uninstantiable horn, mathematical structure tracks what can be counted and measured, whereas a structure no possible plurality could ever have falls outside Reality’s capacity, neither actual nor really possible ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]), and so would have to stand beyond Reality, where there is no beyond ([[1.1 Reality|§1.1]]).
 
@@ -421,7 +421,7 @@ To reach Absolute Absence (∅), the failure of any one condition would have to 
 
 *[[Mathematics fits Nature because it describes Nature|Dissolution]] · [[2.8 Reality–Nature Identity#2.8.1 No Independent Abstract Realm|§2.8.1]]*
 
-Given that there is no independent abstract realm, mathematics and Nature aren’t two domains whose alignment requires explanation: mathematics spells out the quantifiable aspect of Nature, so its applicability to Nature is constitutive rather than a coincidence between independent realms. Given that result, the puzzle of mathematics’ unreasonable effectiveness in the natural sciences <sup>[[Bibliography#^ref-wigner1960|8]]</sup> dissolves at the level of presupposition. Empirical work settles which mathematics applies to which physical domain.
+Given that there is no independent abstract realm, mathematics and Nature aren’t two domains whose fit needs explaining. Mathematics spells out the quantifiable aspect of Nature, so it applies there by what it is, not by a coincidence between separate realms. The puzzle of mathematics’ unreasonable effectiveness in the natural sciences <sup>[[Bibliography#^ref-wigner1960|8]]</sup> then dissolves at the level of what it assumes. Empirical work settles which mathematics applies to which physical domain.
 
 **Dissolves:** the Wigner applicability puzzle
 
@@ -430,33 +430,35 @@ Given that there is no independent abstract realm, mathematics and Nature aren�
 *[[Existence has one sense · The Univocity of Existence|The Univocity of Existence]] · [[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]*
 
 1. **A rival holds that some g exists with no when, where, or what of its own**: a Platonic object or an atemporal ground. Either *exists* here has the sense in which a stone exists, or another.
-1. **If another, the second sense is no exit.** If g does concrete work, it incurs time, space, and substance at that work regardless of label ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]; inside one bearer, spatiality follows by cross-entailment, [[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]). If g does no concrete work, it falls under *abstract existence* in [[1.5 Being|§1.5]], sorted at step 4.
+1. **If another, the second sense is no exit.** If g does concrete work, it takes on time, space, and substance in that work, whatever it is called ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]; inside one bearer, spatiality follows by cross-entailment, [[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]). If g does no concrete work, it falls under *abstract existence* in [[1.5 Being|§1.5]], sorted at step 4.
 1. **If the same, the rival holds that something exists as a stone does while lacking any when, where, or what.** The witnesses of [[2.2 Cartesian Certainty|§2.2]], [[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]], and [[2.5 Triconditional Necessity|§2.5]] don’t settle the rival’s case; steps 4 and 5 ask what making that case good requires.
-1. **Any offered case makes a difference in and of itself, or only in what depends on it, or none.** Making a difference in and of itself (change, action, experience, production, or productive sustaining) is an operation incurring the full conditions ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]). Making no difference anywhere is no difference at all by the Difference Principle. In the middle case (non-productive grounding, granted as sui generis <sup>[[Bibliography#^ref-fine2012|9]],[[Bibliography#^ref-schaffer2009|10]]</sup>), g is registered solely in its dependents, which are structure the conditions already characterize.
-1. **In that middle case, claimed concreteness marks no difference.** Beside the matching structure, g differs in no when, where, bearing, operation, or content—nor in grounding direction. A non-productive ground shows up only in the same dependents (for classical theism, the mixed relation <sup>[[Bibliography#^ref-aquinas1947|11]]</sup>), so whatever fixes direction for g fixes it for the structure; if that content is a way those configurations are, g depends on what it is meant to ground ([[1.5 Being#1.5.4 Ground and Dependence|§1.5.4]]). A bare count gives *this* g nothing to apply to ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]), and by the Difference Principle g returns to structure.
+1. **Any offered case makes a difference in and of itself, or only in what depends on it, or none.** Making a difference in and of itself is doing something (changing, acting, experiencing, producing, or sustaining productively), and that incurs the full conditions ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]). Making no difference anywhere is no difference at all, since every difference is a difference in something. An item said to do nothing and yet have a content of its own goes with the middle case: beside the structure with that same content, it differs in nothing (step 5). In the middle case, grounding that produces nothing (granted as its own kind <sup>[[Bibliography#^ref-fine2012|9]],[[Bibliography#^ref-schaffer2009|10]]</sup>), g shows up only in what depends on it, and that is structure the conditions already describe.
+1. **In that middle case, calling g concrete marks no difference.** Set beside the matching structure, g differs in no when, where, bearing, operation, or content, and not in the direction of grounding either. Such a ground shows up only in the same dependents (for classical theism, the mixed relation <sup>[[Bibliography#^ref-aquinas1947|11]]</sup>), so whatever fixes the direction for g fixes it for the structure. If that content is a way those configurations are, g depends on what it is meant to ground ([[1.5 Being#1.5.4 Ground and Dependence|§1.5.4]]). A bare count gives *this* g nothing to apply to ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]), and since a difference in nothing is no difference, g comes back to structure.
 1. **∴ Existence is univocal: its one sense is occupying Reality ([[1.5 Being|§1.5]]),** and to occupy Reality is to stand in time, space, and substance. Any alleged exception either relabels concrete work or collapses into structure under another name.
 
-*Scope.* The defense deferred in [[1.5 Being|§1.5]] rests on the Difference Principle rather than confirmation. Sui generis grounding is granted throughout. Subsistence differs from structure only as pure act, where every way of holding it ends in structure or in Nature under another name ([[10.2.2 Via Negativa|§10.2.2]]).[^univocity-grounding-and-subsistence]
+*Scope.* The defense deferred in [[1.5 Being|§1.5]] rests on every difference being a difference in something, not on confirmation. Sui generis grounding is granted throughout. Subsistence differs from structure only as pure act, and steps 4 and 5 sort that case too. Pure act incurs the conditions if it makes a difference in itself, and comes back to structure if it shows up only in its dependents: either way, Nature under another name. [[10.2.2 Via Negativa|§10.2.2]] works this through against Aquinas.[^univocity-grounding-and-subsistence]
 
-**Depends on:** [[Existence]] ([[1.5 Being|§1.5]]); [[Grounding]] ([[1.5 Being#1.5.4 Ground and Dependence|§1.5.4]]); [[Change is really possible]] ([[2.2 Cartesian Certainty|§2.2]]); [[Space is relational distinctness|Relational Distinctness]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]); [[Time, space, and substance are necessary]] ([[2.5 Triconditional Necessity|§2.5]]); [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); [[Every difference is a difference in something|The Difference Principle]] ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]); [[No independent abstract realm|No Independent Abstract Realm]] ([[2.8 Reality–Nature Identity#2.8.1 No Independent Abstract Realm|§2.8.1]]); [[Necessary co-extension is uninformative]] ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]])
+**Depends on:** [[Existence]] ([[1.5 Being|§1.5]]); [[Grounding]] ([[1.5 Being#1.5.4 Ground and Dependence|§1.5.4]]); [[Time, space, and substance are necessary]] ([[2.5 Triconditional Necessity|§2.5]]); [[Each condition brings the other two]] ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]); [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); [[What tells things apart is structure]] ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]); [[Every difference is a difference in something]] ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]); *[[No independent abstract realm · The Abstract Object Fork|The Abstract Object Fork]]* ([[2.8 Reality–Nature Identity#2.8.1 No Independent Abstract Realm|§2.8.1]]); [[Necessary co-extension is uninformative]] ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]])
 
-[^univocity-grounding-and-subsistence]: Grounding direction is fixed by what the terms are (as {Socrates} depends on Socrates because a singleton is the set whose member he is [<sup>[[Bibliography#^ref-fine1994|1]]</sup>; [[1.5 Being#1.5.4 Ground and Dependence|§1.5.4]]]) or by the relation itself. Where a non-productive ground shares every content and stands in the same relation to the same dependents as the matching structure, nothing in either term or in the relation picks out the ground over the structure (nothing could confirm the ground over its absence either, a further epistemic point rather than the basis of the proof). On classical subsistence (existing in itself rather than in another), Nature shares two of the marks: it exists in no other ([[1.1 Reality|§1.1]]), and its necessity is unreceived ([[2.4 What Change Needs#2.4.5 Possible Change Needs All Three|§2.4.5]]). Pure act is the sole remaining mark, and every way of holding pure act ends either in differentiated structure or in Nature under another name ([[10.2.2 Via Negativa|§10.2.2]]; particular divine descriptions face direct tests in [[10.2 Doctrines of the Divine Nature|§10.2]]).
+[^univocity-grounding-and-subsistence]: Grounding direction is fixed by what the terms are (as {Socrates} depends on Socrates because a singleton is the set whose member he is [<sup>[[Bibliography#^ref-fine1994|1]]</sup>; [[1.5 Being#1.5.4 Ground and Dependence|§1.5.4]]]) or by the relation itself. Where a non-productive ground shares every content with the matching structure and stands in the same relation to the same dependents, nothing in either term or in the relation favors the ground over the structure. (Nothing could confirm the ground over its absence either, but that is a further epistemic point, not the basis of the proof.) On classical subsistence (existing in itself, not in another), Nature shares two of the marks: it exists in no other ([[1.1 Reality|§1.1]]), and its necessity is unreceived ([[2.4 What Change Needs#2.4.5 Possible Change Needs All Three|§2.4.5]]). Pure act is the one mark left, and every way of holding it ends either in differentiated structure or in Nature under another name ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]], steps 4–5; [[10.2.2 Via Negativa|§10.2.2]]; particular divine descriptions face direct tests in [[10.2 Doctrines of the Divine Nature|§10.2]]).
 
 ## Univocal Existence
 
 *[[Univocal Existence · The Concreteness Fork|The Concreteness Fork]] · [[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]*
 
-1. **Let g be any real candidate other than the field itself.** Either g has a when, a where, and a what of its own, or it is assigned a concrete operation (change, action, experience, creation, sustaining, intervention, efficient production), or it has neither.
+1. **Let g be any real candidate other than the field itself.** Either g has a when, a where, and a what of its own, or it is assigned a concrete operation (change, action, experience, creation, sustaining, intervention, efficient production), or it has one or two of the three and no operation, or it has neither.
 1. **If it has a when, a where, and a what,** it stands in time, space, and substance and is an occupant ([[1.5 Being|§1.5]]).
-1. **If it is assigned a concrete operation,** it incurs the full conditions at that operation: order, separation, and bearing ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]; inside one bearer, spatiality by cross-entailment, [[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]). It too is an occupant.
-1. **If it has neither but has determinate content,** it lacks both marks of concreteness. Determinate abstract content with no operation is an abstractum placed within Nature by the Abstract Object Fork. Non-productive grounding is registered only in its dependents, which are structure the conditions already characterize (*[[Existence has one sense · The Univocity of Existence|Existence has one sense]]*, step 4).
-1. **Calling such a candidate concrete adds nothing.** Concreteness consisting in no location and no operation differs in nothing from the matching structure, and by the Difference Principle is no real difference.
-1. **If it has no determinate content,** it is no candidate at all but Absolute Absence ([[2.7 Nothing to Consider|§2.7]]).
+1. **If it is assigned a concrete operation,** it takes on the full conditions in that operation: order, separation, and bearing ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]; inside one bearer, spatiality by cross-entailment, [[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]). It too is an occupant.
+1. **If it has neither but has determinate content,** it lacks both marks of concreteness. Definite abstract content with no operation is an abstractum, which the Abstract Object Fork places within Nature. Grounding that produces nothing shows up only in what depends on it, and that is structure the conditions already describe (*[[Existence has one sense · The Univocity of Existence|Existence has one sense]]*, step 4).
+1. **Calling such a candidate concrete adds nothing.** A concreteness with no location and no operation differs in nothing from the matching structure, and a difference in nothing is no real difference.
+1. **If it has neither but is said to be able to act,** the ability is no third mark. In the act itself it would take on the full conditions (step 3). With the act never performed, and no when, where, or what of its own, it differs from Reality’s standing capacity for that act only in being called *this* one, and *this* has nothing to apply to ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]). The ability is then Nature’s own modal standing ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]). Whatever can make or undergo a real change is therefore an occupant.
+1. **If it has one or two of the three and no operation,** either the rest come with them or it has none. *With a where*, it stands apart from other places across a gap that can be crossed ([[1.4 Three Conditions#1.4.2 Space|§1.4.2]]). Time, space, and substance allow a crossing only together ([[2.4 What Change Needs#2.4.5 Possible Change Needs All Three|§2.4.5]]). Structure isn’t a thing apart from what it structures ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]), and none of the three is a vacancy waiting to be filled ([[1.4 Three Conditions#1.4.4 Triconditional Structure|§1.4.4]]). The candidate therefore has a when and a what as well, and it is an occupant. *With no where*, nothing ties it to any moment: it does nothing, and it stands near nothing that does. Every item and every relation would be the same whether it had a when or not, and a difference in nothing is no difference. If its what carries nothing from one state to the next, that is content alone, and steps 4 to 6 sort it.
+1. **If it has no determinate content,** it is no candidate at all: to exist is to occupy Reality ([[1.5 Being|§1.5]]), and nothing is there to occupy it.
 1. **∴ Every real item other than the field is an occupant standing in time, space, and substance, or an abstractum within Nature.** That derives Univocal Existence, premise 4a of [[Reality is Nature]] ([[2.8 Reality–Nature Identity#2.8.3 Reality Is Nature|§2.8.3]]), rather than assuming it.
 
-*Scope.* Non-causal grounding falls under step 4 as structure and cannot stand as a rival ground ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]).
+*Scope.* Non-causal grounding falls under step 4 as structure and cannot stand as a rival ground ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]).
 
-**Depends on:** [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); [[No independent abstract realm|No Independent Abstract Realm]] ([[2.8 Reality–Nature Identity#2.8.1 No Independent Abstract Realm|§2.8.1]]); [[Every difference is a difference in something|The Difference Principle]] and Existence has one sense ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]); [[Existence]] ([[1.5 Being|§1.5]]); [[Nothing never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]])
+**Depends on:** [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); *[[No independent abstract realm · The Abstract Object Fork|The Abstract Object Fork]]* ([[2.8 Reality–Nature Identity#2.8.1 No Independent Abstract Realm|§2.8.1]]); [[Every difference is a difference in something]] and Existence has one sense ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]); [[Existence]] ([[1.5 Being|§1.5]]); [[Concrete]] ([[1.5 Being#1.5.7 Concrete and Abstract|§1.5.7]]); [[Possibility]] ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]); [[Change requires time, space, and substance]] ([[2.4 What Change Needs#2.4.5 Possible Change Needs All Three|§2.4.5]]); [[Spatiality]] ([[1.4 Three Conditions#1.4.2 Space|§1.4.2]]); the account of a condition ([[1.4 Three Conditions#1.4.4 Triconditional Structure|§1.4.4]]); the account of structure ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]); [[What tells things apart is structure]] ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]); [[Each condition brings the other two]] ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]])
 
 ## Reality is Nature
 
@@ -467,7 +469,7 @@ Given that there is no independent abstract realm, mathematics and Nature aren�
 3. **A concrete occupant within change-realizing structure is not a second ingredient added to the conditions.** It is those conditions in determinate operation, articulating Nature rather than standing alongside it ([[2.6 Three Conditions, One Change#2.6.8 Read as Being|§2.6.8]]).
 4. **Abstracta belong to Nature** (the Abstract Object Fork, [[2.8 Reality–Nature Identity#2.8.1 No Independent Abstract Realm|§2.8.1]]). Every real abstractum is an abstraction of Nature’s articulations or Nature’s own modal standing, with no individuator beyond structural position ([[2.6 Three Conditions, One Change#2.6.12 The Nature of X|§2.6.12]]).
 
-4a. **Any real non-abstract item besides the modal structure is an occupant in time, space, and substance** (*[[Univocal Existence · The Concreteness Fork|Univocal Existence]]*, [[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]], via the Concreteness Fork from [[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]], [[Every difference is a difference in something|the Difference Principle]], and [[1.5 Being|§1.5]]). The modal structure is what existents stand in, not another occupant ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]); every other non-abstract item stands in ordered succession, crossable separation, and cross-interval bearing, placing it under premise 3 whether or not it changes. Every other real item is therefore an occupant (premise 3) or an abstractum (premise 4).
+4a. **Any real non-abstract item besides the modal structure is an occupant in time, space, and substance** (*[[Univocal Existence · The Concreteness Fork|Univocal Existence]]*, [[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]], via the Concreteness Fork from [[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]], [[Every difference is a difference in something]], and [[1.5 Being|§1.5]]). The modal structure is what existents stand in, not another occupant ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]); every other non-abstract item stands in ordered succession, crossable separation, and cross-interval bearing, placing it under premise 3 whether or not it changes. Every other real item is therefore an occupant (premise 3) or an abstractum (premise 4).
 
 5. **A putative internal residue cannot be both positively individuating and absent from the complete structure.** Any positive differentiator belongs to the complete structural profile (in the [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]] sense); without one, two realizers share one when, where, and what, and what tells things apart is structure excludes their being two ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]).
 6. **Calling a candidate Nature’s ground does not move it outside the field.** Any real ground g still needs a determinate way to be inside Nature’s modal structure ([[1.5 Being#1.5.4 Ground and Dependence|§1.5.4]]), and any asserted grounding relation is itself structured dependence.
@@ -493,12 +495,12 @@ Either way the refusal adds no operative residue: nothing that could ground Natu
 
 ## The Necessity of Nature
 
-*[[The Necessity of Nature · The Cogito-to-S5 Pipeline|The Cogito-to-S5 Pipeline]] · [[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]]*
+*[[The Necessity of Nature · The Cogito-to-S5 Pipeline|The Cogito-to-S5 Pipeline]] · [[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]*
 
 8. **Things change even in the *doubting*.** C ([[2.2 Cartesian Certainty|§2.2]])
 9. **Therefore, change is possible.** Whatever is actual is possible ([[1.2 Modal Status#1.2.4 Actuality|§1.2.4]]). ◇C (*[[Change is really possible]]*, [[2.2 Cartesian Certainty|§2.2]]; *[[Movement is really possible]]*, [[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]])
 10. **Therefore, the possibility of change is necessary.** The S5 Bottleneck carries it across every evaluation. □◇C (*[[Change is necessarily possible]]*, from line 9 and *[[Possibility and impossibility never vary]]* ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]), [[2.3 Necessary Possibility of Change|§2.3]])
-11. **Without time, space, or substance, there is no possibility of change.** □(◇C → (T ∧ S ∧ Φ)) (*[[Change requires time, space, and substance]]*: [[Time is ordered succession|Ordered Succession]], [[Space is relational distinctness|Relational Distinctness]] met by displacement (*From Displacement*, [[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]), [[Substance is cross-interval persistence|Cross-Interval Persistence]], and [[Capacity is the structure that allows a change|Capacity Constitution]], [[2.4 What Change Needs|§2.4]])
+11. **Without time, space, or substance, there is no possibility of change.** □(◇C → (T ∧ S ∧ Φ)) (*[[Change requires time, space, and substance]]*: [[Time is ordered succession]]; [[Space is relational distinctness]], met by displacement (*From Displacement*, [[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]); [[Substance is cross-interval persistence]]; and [[Capacity is the structure that allows a change]], [[2.4 What Change Needs|§2.4]])
 12. **Therefore, time, space, and substance are necessary.** □(T ∧ S ∧ Φ) (*[[Time, space, and substance are necessary]]*, from 10 and 11: what a necessary truth necessarily brings is necessary too, [[2.5 Triconditional Necessity|§2.5]])
 13. **Nature is the one structure the three conditions make together.** Given the premise that formal descriptions depend on operative work, wherever the three operate in a concrete change they are three sides of that structure, each bringing the other two, not three requirements that happen to coincide. The naming is definitional ([[1.4 Three Conditions#1.4.4 Triconditional Structure|§1.4.4]]); the premise is stated in [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]] (*[[Nature is time, space, and substance]]*, [[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]])
 14. **Therefore, Absolute Absence never was and never could be.** Absolute Absence is the total absence of time, space, and substance. All three are necessary, so that absence is impossible, and putting it in the past already uses a time. ¬◇∅ ∧ ¬Past(∅) (*[[Nothing never was and never could be]]*, from 12, [[2.7 Nothing to Consider|§2.7]])
@@ -507,17 +509,17 @@ Either way the refusal adds no operative residue: nothing that could ground Natu
 
 ## Subsistent Grounding
 
-*[[Subsistent Grounding · Substantiality Is Not Fundamental|Substantiality Is Not Fundamental]] · [[2.9 Together#2.9.6 No Privileged Floor|§2.9.6]]*
+*[[Subsistent Grounding · Substantiality Is Not Fundamental|Substantiality Is Not Fundamental]] · [[2.9 Necessity of Nature#2.9.6 No Privileged Floor|§2.9.6]]*
 
-1. **Nature just is the three conditions taken together.** Nature names the joint structural complex T ∧ S ∧ Φ (*[[Nature is time, space, and substance]]*, [[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]])
-1. **No one operative condition stands under the other two inside a concrete change-realizer.** Under the premise that formal descriptions depend on operative work, Φ doing bearing-work requires T and S, and each operative condition likewise co-instantiates the other two (*[[Each condition brings the other two]]*, [[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]])
-1. **That mutual requirement is co-constitutive, not merely symmetric.** Each operative condition fails its own role without the other two: “a bearer with nothing to persist through isn’t a reduced Φ; it fails the role’s own specification” ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]), and likewise for T and S. Bare symmetric necessitation isn’t enough, since things that necessitate each other can still stand in one-way grounding, as Socrates and his singleton do <sup>[[Bibliography#^ref-fine1994|1]]</sup>. Fundamentality physicalism needs substance specified on its own, without time and space; co-constitution rules that out.
+1. **Nature just is the three conditions taken together.** Nature names time, space, and substance taken together, T ∧ S ∧ Φ (*[[Nature is time, space, and substance]]*, [[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]])
+1. **Inside anything concrete that changes, no condition at work stands under the other two.** Under the premise that formal descriptions depend on operative work, Φ doing its work of bearing requires T and S, and each condition at work likewise brings the other two (*[[Each condition brings the other two]]*, [[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]])
+1. **That mutual requirement is co-constitutive, not merely symmetric.** Each operative condition fails its own role without the other two. A bearer with nothing to last through isn’t a lesser Φ; it isn’t a bearer at all ([[2.6 Three Conditions, One Change#2.6.4 Persistence’s Two Conditions|§2.6.4]]), and the same holds for T and S. Bare symmetric necessitation isn’t enough, since things that necessitate each other can still stand in one-way grounding, as Socrates and his singleton do <sup>[[Bibliography#^ref-fine1994|1]]</sup>. Fundamentality physicalism needs substance specified on its own, without time and space; co-constitution rules that out.
 1. **Fundamentality physicalism needs exactly the asymmetry the conditions don’t have.** In the form targeted here, it requires an asymmetric priority claim: substance (Φ) grounds time (T) and space (S) while not being co-grounded or co-constituted by them.
-1. **∴ Substantiality isn’t fundamental.** That priority claim is incompatible with the co-constitutive structure in which each condition brings the other two. Therefore the present view isn’t fundamentality physicalism and cannot privilege Φ as solely fundamental.
+1. **∴ Substantiality isn’t fundamental.** That priority claim is incompatible with the co-constitutive structure in which each condition brings the other two. The view here is therefore not fundamentality physicalism, and it can’t make Φ alone fundamental.
 
-*Scope.* This doesn’t by itself refute every thesis called *physicalism*; it rejects the specific one-way fundamentality thesis for concrete change-realizers by the theorem that each condition brings the other two.
+*Scope.* This doesn’t by itself refute every thesis called *physicalism*. It rejects the specific thesis that one condition is fundamental and the others derive from it, for things that really change, by the theorem that each condition brings the other two.
 
-Refusing the premise would leave bearing doing concrete work across differentiated stages with no ordered interval and no operative positions, and concrete work incurs both ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]). The premise is earned from the account of existence ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]), so the result rests on it rather than on the predicate Φ alone.
+Refusing the premise would leave bearing at work across distinct stages with no ordered interval and no positions to work across, yet concrete work brings both ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]). The premise is earned from the account of existence ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]), so the result rests on it, not on the predicate Φ alone.
 
 # Chapter 3 · Convergence
 
@@ -525,13 +527,13 @@ Refusing the premise would leave bearing doing concrete work across differentiat
 
 *[[Grounding requires differentiated terms · The Ground Is Not Exempt|The Ground Is Not Exempt]] · [[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]*
 
-1. **Grounding anything already requires difference and a bearer; grounding change also requires order.** Any grounding relation Grounds(x,y) requires real differentiation of x from y (D) and a real fact or realizer in which the relation obtains (B): even on symmetric-dependence views, mutually dependent relata are two, and their dependence obtains. Add **G-Order**: grounding of change is a strict partial order, so if g grounds c, c doesn’t ground g, and no item grounds itself. If c also grounded g, citing g wouldn’t explain why c obtains rather than not, since g’s own obtaining would await c. A ground of change also has asymmetric priority (O).
-1. **That requirement holds at every level of the stack, including the bottom one.** If Grounds(x,y) holds, at any level of an ontological stack, the ground is one of the terms in those roles: it is the distinct term (D) of a dependence that obtains (B) and, under G-Order, its prior term (O). These are features of the relation the ground stands in, not intrinsic properties ascribed to it.
-1. **∴ A ground of change cannot be exempt from what grounding requires.** Any coherent ground of actual change is one of the terms in directed order, differentiation, and bearing, written O ∧ D ∧ B ([[3.2 Time, Space, and Substance - All the Way Down|§3.2]]), not T, S, and Φ as the proof specifies them.
+1. **Grounding anything already requires difference and a bearer; grounding change also requires order.** Any grounding relation Grounds(x,y) needs x really distinct from y (D) and a real fact or realizer in which the relation obtains (B). Even where two things depend on each other, they are two, and their dependence obtains. Add **G-Order**: grounding of change is a strict partial order, so if g grounds c, c doesn’t ground g, and no item grounds itself. If c also grounded g, citing g wouldn’t explain why c obtains rather than not, since g’s own obtaining would await c. A ground of change therefore also has a priority that runs one way (O).
+1. **That requirement holds at every level of the stack, including the bottom one.** Wherever Grounds(x,y) holds, at any level of the stack, the ground fills those roles: it is distinct from what it grounds (D), stands in a dependence that obtains (B), and, under G-Order, comes first (O). These roles belong to the relation it stands in, not to any inner character of its own.
+1. **∴ A ground of change cannot be exempt from what grounding requires.** Any coherent ground of actual change fills the roles of directed order, difference, and bearing, written O ∧ D ∧ B ([[3.2 Time, Space, and Substance - All the Way Down|§3.2]]). These roles are not yet T, S, and Φ as the proof specifies them.
 
-*Scope.* The line doesn’t by itself identify their concrete types. Temporal succession, spatial extension, and cross-interval persistence require the separate realizer arguments developed later.
+*Scope.* The argument fixes the roles, not what kind of thing fills them. Temporal succession, spatial extension, and persistence across a change take separate realizer arguments.
 
-G-Order is contested for grounding in general. Jenkins <sup>[[Bibliography#^ref-jenkins2011|12]]</sup> questions irreflexivity, a dissent confined to weak ground in [[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]; Rodriguez-Pereyra <sup>[[Bibliography#^ref-rodriguezpereyra2015|13]]</sup> and Barnes <sup>[[Bibliography#^ref-barnes2018|14]]</sup> defend symmetric grounding, which the explanatory asymmetry in step 1 answers. Without G-Order’s asymmetry the D ∧ B half of the conclusion still stands.
+G-Order is contested for grounding in general. Jenkins <sup>[[Bibliography#^ref-jenkins2011|12]]</sup> questions irreflexivity, but whatever grounds itself in that sense gains no further source ([[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]); Rodriguez-Pereyra <sup>[[Bibliography#^ref-rodriguezpereyra2015|13]]</sup> and Barnes <sup>[[Bibliography#^ref-barnes2018|14]]</sup> defend symmetric grounding, which the explanatory asymmetry in step 1 answers. Without G-Order’s asymmetry the D ∧ B half of the conclusion still stands.
 
 ## A ground with no structure grounds nothing
 
@@ -539,13 +541,13 @@ G-Order is contested for grounding in general. Jenkins <sup>[[Bibliography#^ref-
 
 1. Suppose a *changeless* ground, a being or principle on which changes depend but which doesn’t itself undergo transition.
 1. Its changelessness doesn’t imply ¬◇C: if grounded changes occur or are possible, they themselves witness ◇C.
-1. The open question is whether the ground can perform a grounding role while lacking every structural role involved in that role.
+1. The open question is whether it can ground anything while lacking every structural role that grounding involves.
 1. Grounding is a relation, so the fork runs on the candidate’s relation to the changes, and its three branches are exhaustive.
     - **(a)** The changes don’t depend on it: then, whatever intrinsic character it has, it grounds nothing and isn’t a ground of change.
     - **(b)** They depend on it and it also depends on them, as on symmetric or mutual-dependence views: it is still a distinct relatum (D) of a dependence that obtains (B).
     - **(c)** They depend on it and it doesn’t depend on them: it is then also the prior relatum (O).
 
-    The theorem’s G-Order premise ([[3. Convergence/3.1 Necessary Possibility of Change - Stress-Tested|§3.1]]) puts every ground of change on (c); without it, (b) stays open and still concedes D ∧ B. On (b) and (c) the candidate is one of the terms in order, difference, and bearing, D ∧ B on every grounding branch and O ∧ D ∧ B on the directed one. That doesn’t yet establish full temporal succession, spatial extension, or cross-interval persistence in the ground itself.
+    The theorem’s G-Order premise ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]) puts every ground of change on (c); without it, (b) stays open and still concedes D ∧ B. On (b) and (c) the candidate is one of the terms in order, difference, and bearing, D ∧ B on every grounding branch and O ∧ D ∧ B on the directed one. That doesn’t yet establish full temporal succession, spatial extension, or cross-interval persistence in the ground itself.
 1. ∴ A wholly unstructured changeless ground cannot ground change: a candidate concedes difference and bearing (D ∧ B) on every branch on which it grounds anything, and order (O) where the grounding runs one way. A structured but non-changing ground remains a live type-level proposal, engaged in [[10.2.3 The Changeless Ground|§10.2.3]]. The mixed-relations reply, on which the relation is real only on the side of what is grounded, is met in [[10.2.1 Divine Simplicity|§10.2.1]]. The dilemma therefore reinforces the requirement of order, difference, and bearing.
 
 ## A state that can’t change can’t start changing
@@ -553,18 +555,18 @@ G-Order is contested for grounding in general. Jenkins <sup>[[Bibliography#^ref-
 *[[A state that can’t change can’t start changing · Capacity Cannot Switch On|Capacity Cannot Switch On]] · [[3.1 Change Is Necessarily Possible - From Every Angle#3.1.2 It Was Capacity All Along|§3.1.2]]*
 
 1. Suppose an initial state s₀ with no local transition-capacity: no transition available from s₀ realizes C.
-1. For the capacity to be acquired within the same history, s₀ must be followed by some state s₁ that has it: local transition-capacity passing from absent at s₀ to present at s₁.
+1. For the capacity to arrive within the same history, some state s₁ that has it must follow s₀, so local transition-capacity passes from absent at s₀ to present at s₁.
 1. That passage is itself a change, one state and then another ([[1.3 Change|§1.3]]).
-1. But s₀ is stipulated to host no transition realizing change. It therefore cannot host the very passage by which local transition-capacity would be acquired.
+1. But s₀ was stipulated to host no transition that realizes change, so it cannot host the passage that would bring local transition-capacity.
 1. ∴ Local transition-capacity cannot originate, within a single history, from a state that lacks it. Brute onset doesn’t help: an uncaused passage is still a passage, and s₀ still cannot host it.
 
-*Scope.* This closes only the local claim. If some later state in the same history exhibits change, a transition was available in that history all along, one realizing C, so the world’s global status was already ◇C. The history doesn’t move from ¬◇C to ◇C, but exercises, later, a ◇C that held from the start.
+*Scope.* Only the local claim is closed. If a later state in the same history changes, a transition realizing C was available all along, so the world was already ◇C. The history doesn’t move from ¬◇C to ◇C; it uses, at a later point, a ◇C that held from the start.
 
 ## A proposed ground matches Nature, does nothing, or owes an account
 
 *[[A proposed ground matches Nature, does nothing, or owes an account|Diagnostic]] · [[3.1 Change Is Necessarily Possible - From Every Angle#3.1.3 Whatever the Ground, It Has to Be Possible|§3.1.3]]*
 
-If a proposed ground has time, space, and substance (T, S, and Φ) as the proof derives them, it confirms Nature’s structural profile. A zero-content ground leaves nothing to perform grounding work. A ground with only order, difference, and bearing, or an analogue of them, isn’t ruled out by the test. It owes an account of how that determinacy reaches concrete Reality without taking on T, S, and Φ in disguise, and [[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]] rules it out as a rival ground. The partition is a burden map, not a definition-level elimination or a proof that the surviving candidate is possible.
+If a proposed ground has time, space, and substance (T, S, and Φ) as the proof derives them, it confirms Nature’s structural profile. A zero-content ground leaves nothing to perform grounding work. A ground with only order, difference, and bearing, or an analogue of them, isn’t ruled out by the test. It owes an account of how that determinacy reaches concrete Reality without taking on T, S, and Φ in disguise, and [[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]] rules it out as a rival ground. The partition is a burden map, not a definition-level elimination or a proof that the surviving candidate is possible.
 
 **Depends on:** [[Possibility and impossibility never vary]] ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]); the distinction between T, S, and Φ as the proof derives them and order, difference, and bearing, fixed in [[2.4 What Change Needs|§2.4]]
 
@@ -574,20 +576,20 @@ If a proposed ground has time, space, and substance (T, S, and Φ) as the proof 
 
 1. Something is the case ([[2.4 What Change Needs#2.4.16 Something Must Be|§2.4.16]]).
 1. Any state is *borne, not merely described*: there is a fact or realizer in which its obtaining consists. That is bearing, not yet persistence across an interval.
-1. Any state of affairs is *this rather than that*, and the distinction is real, not merely a contrast with a non-obtaining alternative. That is already the determinate-difference role, not yet spatiality, whose positional, occupiable kind [[1.4 Three Conditions|§1.4]] distinguishes from difference without position.
-1. Any state *obtains rather than not*: this supplies exclusion and polarity, but not yet temporal succession or influence-carrying direction. The contrast between P and ¬P isn’t a before/after order.
-1. ∴ Facthood alone secures difference and bearing of some kind. Directed order requires a separate directed-dependence or succession premise; time, space, and substance as the proof derives them require Chapter 2’s bilateral identification.
+1. Any state of affairs is *this rather than that*, and the distinction is real, not merely a contrast with a non-obtaining alternative. That is already the role of determinate difference, not yet spatiality: [[1.4 Three Conditions|§1.4]] sets spatiality’s kind, with positions that can be occupied, apart from difference without position.
+1. Any state *obtains rather than not*. That supplies exclusion, but not yet succession in time or a direction for influence to travel: the contrast between P and ¬P isn’t a before and an after.
+1. ∴ Facthood alone secures difference and bearing of some kind. Directed order needs a further premise, of directed dependence or of succession, and time, space, and substance as the proof derives them need Chapter 2’s bilateral identification.
 
-*Scope.* The thinker-free ∅ result is narrower: possibility ranges over ways Reality could be, while ∅ withdraws not merely occupants but the way and worldhood themselves. This yields ¬◇∅ ([[3.2 Time, Space, and Substance - All the Way Down#3.2.6 Subtract Everything|§3.2.6]]), not □(T ∧ S ∧ Φ) from facthood alone.
+*Scope.* The result about ∅, which needs no thinker, is narrower. Possibility ranges over ways Reality could be, and ∅ takes away not only the occupants but the way itself and the world. That yields ¬◇∅ ([[3.2 Time, Space, and Substance - All the Way Down#3.2.6 Subtract Everything|§3.2.6]]), not □(T ∧ S ∧ Φ) from facthood alone.
 
 ## Determinate worlds require difference and bearing
 
 *[[Determinate worlds require difference and bearing · No Bare Possibilities|No Bare Possibilities]] · [[3.2 Time, Space, and Substance - All the Way Down#3.2.2 No Bare Possibilities|§3.2.2]]*
 
-1. A possible world just is a total way things could be; being total, it is fully determinate: it leaves no relevant matter open.
+1. A possible world is a total way things could be, and being total, it is fully determinate: it leaves no relevant matter open.
 1. *The representation distinction* ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]): keep apart the representation, its represented content, and the instantiation of what is represented. Structure in the representation alone proves nothing about what the represented way instantiates.
-1. A determinate represented way must nonetheless specify contrasts and subject matter of which its truths hold. Logical obtaining rather than not is alethic exclusion, not by itself ordered succession (T).
-1. ∴ A world’s determinate content supplies some of order, difference, and bearing. Where the represented way contains change or ordered variation, the independent role analysis supplies T as the proof derives it and the associated S/Φ realizers; the necessity of the full conjunction isn’t re-derived from determinacy alone.
+1. A determinate way, even as represented, must still specify contrasts and a subject matter for its truths to hold of. A truth’s obtaining rather than not is an exclusion between true and false, not by itself ordered succession (T).
+1. ∴ A world’s determinate content supplies some of order, difference, and bearing. Where the represented way contains change or ordered variation, the separate analysis of the roles supplies T as the proof derives it, with the S and Φ realizers that go with it. Determinacy alone doesn’t re-derive the necessity of the full conjunction.
 
 **Depends on:** [[Each condition brings the other two]] ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]])
 
@@ -596,9 +598,9 @@ If a proposed ground has time, space, and substance (T, S, and Φ) as the proof 
 *[[Determinate content requires difference · This Rather Than That|This Rather Than That]] · [[3.2 Time, Space, and Substance - All the Way Down#3.2.3 This, Not That|§3.2.3]]*
 
 1. Take anything that is the case at all. Its content must be determinate: *this*, excluding *not-this*. That exclusion doesn’t require both alternatives to be really possible.
-1. ∴ That settled contrast establishes a distinction requirement: determinate content can’t be an undifferentiated blank. It therefore supports difference of some kind; spatiality’s positional kind requires [[Space is relational distinctness|Relational Distinctness]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]).
+1. ∴ The settled contrast means determinate content needs distinction: it can’t be a blank with no differences in it. It therefore supports difference of some kind, and the positional kind needs the premise that [[Space is relational distinctness|space is relational distinctness]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]).
 
-*Scope.* Determination alone supplies difference; temporality and substantiality need the further bridges of [[2.4 What Change Needs|§2.4]]. The neighboring lines supply further partial thin-role support and the absolute-absence backstop; Chapter 2 supplies the bilateral identification with T, S, and Φ and the full theorem for Nature’s three conditions.
+*Scope.* Settled content alone supplies difference; temporality and substantiality need the further bridges of [[2.4 What Change Needs|§2.4]]. The neighboring lines add partial support for order, difference, and bearing, and the backstop against Absolute Absence. Chapter 2 supplies the bilateral identification with T, S, and Φ and the full theorem for Nature’s three conditions.
 
 ## Nihilism preserves articulation
 
@@ -606,11 +608,11 @@ If a proposed ground has time, space, and substance (T, S, and Φ) as the proof 
 
 1. Suppose mereological nihilism: only simples, no composites.
 1. If simples are arranged or contrasted, they are individuated from one another.
-1. The arrangement’s obtaining rather than not supplies an alethic contrast, not by itself ordered succession (T).
-1. If the arrangement is instantiated rather than merely encoded, its features are borne by the simples or mosaic. Cross-interval persistence is the independent burden, Φ as the proof derives it, developed in [[2.4 What Change Needs#2.4.3 Something Has to Carry It|§2.4.3]]; its productive strengthening is tested against Humean contingency in [[8.2 Contingency, Necessity, and Nothingness#8.2.2 Humean Contingency|§8.2.2]].
-1. ∴ Nihilism doesn’t eliminate distinction or bearing. A static arrangement supplies no independent T-limb.
+1. The arrangement’s obtaining rather than not supplies a contrast between true and false, not by itself ordered succession (T).
+1. If the arrangement is instantiated rather than merely encoded, its features are borne by the simples or mosaic. Persistence across an interval, Φ as the proof derives it, is a separate burden, developed in [[2.4 What Change Needs#2.4.3 Something Has to Carry It|§2.4.3]]; its stronger, productive form is tested against Humean contingency in [[8.2 Contingency, Necessity, and Nothingness#8.2.2 Humean Contingency|§8.2.2]].
+1. ∴ Nihilism doesn’t eliminate distinction or bearing. A static arrangement gives no independent support for T.
 
-*Scope.* Mereological nihilism isn’t a counterexample to order, difference, and bearing in part; the full theorem that time, space, and substance are necessary continues to depend on the separate change, direction, and co-instantiation bridges.
+*Scope.* Mereological nihilism leaves difference and bearing standing, so it is no counterexample to them. The full theorem that time, space, and substance are necessary still rests on the separate bridges for change, direction, and co-instantiation.
 
 ## Possibility requires a determinate way
 
@@ -624,7 +626,7 @@ If a proposed ground has time, space, and substance (T, S, and Φ) as the proof 
 
 *[[Every possibility involves difference · The Possibility Pole|The Possibility Pole]] · [[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]*
 
-1. Every possibility-candidate must have determinate content, so every adequate world-description employs D (determinate difference). This is a constraint on candidate content within the modal structure, not yet a claim that each world’s local inventory contains spatiality.
+1. Every candidate possibility must have determinate content, so every adequate description of a world uses D (determinate difference). The constraint falls on candidate content within the modal structure; it doesn’t yet say that what each world holds locally includes spatiality.
 1. If a world is additionally understood as a directed arrangement, O (directed order) is engaged.
 1. If its determinate content must be borne or realized rather than merely listed, B (bearing or realization) is engaged.
 1. ∴ The full O ∧ D ∧ B conclusion follows only with the directed-arrangement and bearer premises made explicit. Modal vocabulary alone establishes D, not the whole conjunction.
@@ -633,40 +635,40 @@ If a proposed ground has time, space, and substance (T, S, and Φ) as the proof 
 
 *[[Contentful necessity requires a contrast-space · The Necessity Pole|The Necessity Pole]] · [[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]*
 
-1. **The symbol □ can be interpreted on a reflexive one-point modal frame.** There’s only one case to check, and it counts itself among the possibilities. In that frame, however, □P and P have the same extension: necessity marks no contrast with actuality.
-1. **For “necessarily P” to say something substantively modal beyond “P,” it must hold P fixed across admissible alternatives.** The contrast need not include a ¬P-world; P may hold throughout. The range across which its invariance is assessed must be non-trivial.
-1. **Substantively contentful necessity therefore commits its user to a contrast-space of admissible ways.** This conceptual commitment points to a non-trivial modal range; operator-usage alone doesn’t show that the range is metaphysically populated.
-1. **Since possible means there is a way, each admissible possibility is a determinate way.** Determinacy supplies D (determinate difference). O (directed order) requires the separately defended directed-way premise; B (bearing or realization) requires the separate bearer/realizer premise.
-1. **∴ The necessity pole also reaches the difference-role and conditionally reaches O ∧ D ∧ B when the direction and bearer premises are added.** It does not establish □(T ∧ S ∧ Φ), identify order, difference, and bearing with the conditions, or prove a plurality of admissible ways; a separate result ([[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]) proves that both modal poles are non-vacuously occupied.
+1. **The symbol □ can be interpreted on a reflexive one-point modal frame.** There’s only one case to check, and it counts itself among the possibilities. In that frame, however, □P and P hold in exactly the same cases: necessity marks no contrast with actuality.
+1. **For “necessarily P” to say more than “P,” it must hold P fixed across admissible alternatives.** The contrast need not include a ¬P-world; P may hold throughout. But the range over which P stays fixed must hold more than one case.
+1. **Necessity with real content therefore commits whoever uses it to a range of admissible ways to contrast.** The commitment points to a modal range of more than one case, but using the operator doesn’t by itself show that the range really has those ways in it.
+1. **Since possible means there is a way, each admissible possibility is a determinate way.** Determinacy supplies D (determinate difference). O (directed order) needs the premise, defended on its own, that the way is directed; B (bearing or realization) needs the separate premise of a bearer or realizer.
+1. **∴ The necessity pole also reaches the role of difference, and O ∧ D ∧ B too once the direction and bearer premises are added.** It does not establish □(T ∧ S ∧ Φ), identify order, difference, and bearing with the conditions, or prove that there is more than one admissible way. A separate result ([[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]) proves that neither modal pole is empty.
 
 ## Possibility rests on structure
 
 *[[Possibility rests on structure · One Complete Boundary|One Complete Boundary]] · [[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]*
 
 1. **Reality’s modal structure has two occupied sides: the possible and the impossible.** However Reality could be, at least one claim is possible and at least one is impossible ([[Possibility and impossibility are never empty]], [[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]).
-1. **Every claim held to one definite meaning lands on one of those two sides.** Every claim is possible or not, making the two sides exhaustive, while keeping the meaning fixed ensures the same claim stays in view throughout ([[2.1 The S5 Bottleneck#2.1.1 Possible or Not|§2.1.1]]; [[2.1 The S5 Bottleneck#2.1.4 Why Real Possibility Can’t Change|§2.1.4]]).
-1. **One complete boundary settles which side a claim lands on.** Falling inside Reality’s capacity means it is possible; falling outside means it is impossible. The answer comes from that whole boundary rather than from a local setup, and the Bilateral Frame requires the same constraint to do both jobs ([[2.1 The S5 Bottleneck#2.1.2 Two Verdicts|§2.1.2]]).
-1. **The two opposed answers supply difference (D). Each answer depends on the one complete boundary, while the boundary depends on no single answer: that one-way dependence supplies directed order (O).** The two terms are the whole boundary and one claim’s answer, so the step needs no gap between ◇P and Reality’s standing capacity for P, which are one fact ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]). This is explanatory direction, not temporal succession (*[[To be possible is to be within Reality’s capacity|Modal Constitution]]*, [[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]).
+1. **Every claim held to one definite meaning lands on one of those two sides.** Every claim is possible or not, so the two sides leave nothing out, and a fixed meaning keeps the same claim in view throughout ([[2.1 The S5 Bottleneck#2.1.1 Possible or Not|§2.1.1]]; [[2.1 The S5 Bottleneck#2.1.4 Why Real Possibility Can’t Change|§2.1.4]]).
+1. **One complete boundary settles which side a claim lands on.** Falling inside Reality’s capacity means it is possible; falling outside means it is impossible. The answer comes from that whole boundary rather than from a local setup, and [[A constraint allows some changes and rules out others|a constraint allows some changes and rules out others]], so the same boundary does both jobs ([[2.1 The S5 Bottleneck#2.1.2 Two Verdicts|§2.1.2]]).
+1. **The two opposed answers supply difference (D). The one complete boundary fixes each answer, while no single answer fixes the boundary: that one-way fixing supplies directed order (O).** The two terms are the whole boundary and one claim’s answer, so the step needs no gap between ◇P and Reality’s standing capacity for P, which are one fact ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]). This is explanatory direction, not temporal succession (*[[To be possible is to be within Reality’s capacity]]*, [[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]).
 1. **That settling holds as a real modal fact about Reality’s capacity.** It isn’t a floating label or an answer with no subject. Because any determinate fact must be borne as what obtains, Reality’s complete capacity carries the inclusion or exclusion that fixes each answer, supplying B ([[3.2 Time, Space, and Substance - All the Way Down#3.2.1 Something Is the Case|§3.2.1]]).
 1. **∴ The way Reality settles what is possible and impossible carries order, difference, and bearing (O ∧ D ∧ B) for the field as a whole.** The result concerns Reality itself: it requires no thinker, no act of denial, no grounding relation, and no local change.
 
-*Scope.* This establishes order, difference, and bearing in how Reality fixes what is possible and impossible. It does not identify O/D/B with T/S/Φ, put three local occupants in every world, or independently prove □◇C or □(T ∧ S ∧ Φ). Its O-limb is the one-way fixing in the “answers to” of *[[To be possible is to be within Reality’s capacity|Modal Constitution]]* ([[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]): the whole boundary fixes each answer, and no single answer fixes the boundary. That holds whatever explains the boundary. The brute holdout keeps it, since it keeps the “answers to” and denies only a ground (§2.1.3), and so does a view on which the answers make up the boundary, since one answer still doesn’t fix the rest.
+*Scope.* This establishes order, difference, and bearing in how Reality fixes what is possible and impossible. It does not identify O/D/B with T/S/Φ, put three local occupants in every world, or independently prove □◇C or □(T ∧ S ∧ Φ). Its O-limb is the one-way fixing in the “answers to” of *[[To be possible is to be within Reality’s capacity]]* ([[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]): the whole boundary fixes each answer, and no single answer fixes the boundary. That holds whatever explains the boundary. The brute holdout keeps it, since it keeps the “answers to” and denies only a ground (§2.1.3), and so does a view on which the answers make up the boundary, since one answer still doesn’t fix the rest.
 
-**Depends on:** [[Reality either has the capacity for something, or it doesn’t|Every claim is possible or not]]; [[A constraint allows some changes and rules out others|Bilateral Frame]]; [[Possibility and impossibility are never empty]]; *[[To be possible is to be within Reality’s capacity|Modal Constitution]]* ([[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]); the global-capacity and fixed-content account of *[[Modal Stability · Fixed Capacity|Modal Stability]]* ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]); [[Any fact requires difference and bearing · Something Is the Case|Any fact requires difference and bearing]]
+**Depends on:** [[Reality either has the capacity for something, or it doesn’t]] ([[2.1 The S5 Bottleneck#2.1.1 Possible or Not|§2.1.1]]); [[A constraint allows some changes and rules out others]] ([[2.1 The S5 Bottleneck#2.1.2 Two Verdicts|§2.1.2]]); [[Possibility and impossibility are never empty]] and *[[To be possible is to be within Reality’s capacity]]* ([[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]); that capacity belongs to Reality as a whole and a claim keeps one meaning throughout ([[2.1 The S5 Bottleneck#2.1.4 Why Real Possibility Can’t Change|§2.1.4]]); [[Any fact requires difference and bearing · Something Is the Case|Any fact requires difference and bearing]]
 
 ## Consequence carries structure
 
 *[[Consequence carries structure · A Real Constraint|A Real Constraint]] · [[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]*
 
 1. **Keep each content fixed and compare what Reality admits.** P entails Q where Q holds in every admissible way in which P holds. This is the necessary consequence expressed by □(P → Q), not a sequence of inscriptions ([[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]; [[1.2 Modal Status#1.2.2 Necessity|§1.2.2]]).
-1. **The comparison is strict where the admitted ranges differ in one direction.** Every admissible P-case is a Q-case, while at least one admissible Q-case is not a P-case: □(P → Q) ∧ ◇(Q ∧ ¬P). The second clause establishes the failure of reverse entailment rather than merely leaving it unproved.
+1. **The comparison is strict where P’s admitted range is properly contained in Q’s.** Necessary implication puts every admissible P-case among the Q-cases; proper containment adds a countercase, Q holding where P fails: □(P → Q) ∧ ◇(Q ∧ ¬P). The second clause shows that the entailment fails in reverse, rather than merely leaving that unproved.
 1. **Strict inclusion supplies directed order.** No admitted range is properly contained in itself. If P’s range is properly contained in Q’s and Q’s in U’s, P’s is properly contained in U’s: all its cases are U-cases, while a Q-case outside P is also a U-case outside P. The relation is therefore irreflexive and transitive, a strict order at the level of admissibility. Unlike difference, which holds both ways, inclusion runs one way: P’s range sits inside Q’s, and Q’s doesn’t sit inside P’s. This supplies O without making consequence temporal.
-1. **Strictness also supplies determinate difference.** The admitted Q-case lies outside P’s range and so distinguishes their ranges, supplying D. Necessarily equivalent contents are tied by this comparison; they are not declared identical in every respect.
+1. **Strictness also supplies determinate difference.** The admitted Q-case lies outside P’s range and so distinguishes their ranges, supplying D. Necessarily equivalent contents are a separate, limiting case: they admit the same range and tie, with no strict comparison between them and no claim that they are identical in every respect.
 1. **The order obtains as a fact about Reality’s capacity.** These are real admissions and exclusions, not cases made admissible by our description. Their comparison is a real modal fact, borne as what obtains under *Something Is the Case*, supplying B ([[3.2 Time, Space, and Substance - All the Way Down#3.2.1 Something Is the Case|§3.2.1]]).
 1. **The order has an established instance.** A contradiction ⊥ has no admissible case; a logical truth ⊤ holds in every admissible case. Actuality supplies an admissible evaluation, so the first range is properly contained in the second. Equivalently, □(⊥ → ⊤) holds while ◇(⊤ ∧ ¬⊥) supplies the countercase to its reverse. These two limits hold at every real evaluation, because possibility and impossibility are never empty ([[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]; [[1.2 Modal Status#1.2.4 Actuality|§1.2.4]]).
 1. **∴ Reality’s modal-consequence structure contains order, difference, and bearing (O ∧ D ∧ B) in its ordering of admissible ranges.** The instance requires neither a terminal state nor alternative complete histories. Every strict comparison exhibits the same order, difference, and bearing, and the admitted and excluded limits ensure that the order has at least one strict comparison.
 
-*Scope.* The witness has an impossible antecedent. Its conclusion concerns the nontrivial order of real admissibility, not production of an outcome by an attainable antecedent. If a strict consequence has a really possible antecedent, it additionally establishes occupied contingency; that stronger witness still needs its own warrant ([[2.9 Together#2.9.4 Necessity Precedes Contingency|§2.9.4]]). No ordering of occurrences, traversable interval, material bearer, or T/S/Φ identification is inferred here. The argument relies on the earlier account of what Reality admits and excludes, and on the result that any fact requires difference and bearing.
+*Scope.* The witness has an impossible antecedent. Its conclusion concerns the nontrivial order of real admissibility, not production of an outcome by an attainable antecedent. If a strict consequence has a really possible antecedent, it additionally establishes occupied contingency; that stronger witness still needs its own warrant ([[2.9 Necessity of Nature#2.9.4 Necessity Precedes Contingency|§2.9.4]]). No ordering of occurrences, traversable interval, material bearer, or T/S/Φ identification is inferred here. The argument relies on the account in Chapters 1 and 2 of what Reality admits and excludes, and on the result that any fact requires difference and bearing.
 
 **Depends on:** the real-modal interpretation and fixed-content account ([[1.2 Modal Status|§1.2]]); [[Actuality]] and the Actuality-Possibility principle ([[1.2 Modal Status#1.2.4 Actuality|§1.2.4]]); [[Possibility and impossibility are never empty]] ([[2.1 The S5 Bottleneck#2.1.3 The Room, Not What Fills It|§2.1.3]]); the semantic definitions of necessity and possibility ([[1.2 Modal Status|§1.2]]); [[Any fact requires difference and bearing · Something Is the Case|Any fact requires difference and bearing]] ([[3.2 Time, Space, and Substance - All the Way Down#3.2.1 Something Is the Case|§3.2.1]]); classical consequence and the strict-inclusion argument stated here.
 
@@ -677,7 +679,7 @@ If a proposed ground has time, space, and substance (T, S, and Φ) as the proof 
 1. Define ∅ as Absolute Absence: no time, no place, no thing, no domain, no bearer, no fact-profile, no evaluation structure, and no Reality there to be one way rather than another. It is not an objectless world; it is the withdrawal of worldhood.
 1. By [[Possible means there is a way]], ◇P iff there is a determinate way Reality could be such that P. A modal witness is the represented way itself, not the representation used to describe it.
 1. Suppose ◇∅. Then there is a determinate way Reality could be in which there is no Reality, no way, and nothing with which worldhood could consist.
-1. That supposition cancels its own witness. If anything remains that can be the way, bear a truth-profile, or distinguish that candidate from another, the candidate is an objectless or otherwise sparse *world*, not ∅. If nothing remains, there is no member of the modal range.
+1. That supposition cancels its own witness. If anything remains to be the way, to carry truths, or to tell it apart from another, the candidate is a *world*, sparse or even without objects, not ∅. If nothing remains, there is no member of the modal range.
 1. An ersatz description or empty formal model doesn’t restore the witness. It is a structured item in Reality whose syntax may *say* “nothing”; its existence and structure belong to the representation, while the represented no-world supplies no way for it to represent. Treating the model’s structure as the content instead changes the target back into a structured empty world.
 1. ∴ Absolute Absence falls outside Reality’s range (∅ ∉ Reality’s range) and is therefore impossible (¬◇∅).
 
@@ -695,8 +697,8 @@ Finally, the impossibility of Absolute Absence (¬◇∅) alone doesn’t establ
 1. The denial comes after a state in which it had yet to be made (O). That earlier state is the predecessor premise from [[2.2 Cartesian Certainty|§2.2]]. The act singles out the claim it denies (D), and a thinker or an utterance bears the denial (B).
 1. Any such denial instantiates order, difference, and bearing in the act of denying: ordered enactment (O), distinction (D), and bearing (B).
 1. This holds in every world where a denial is so much as formulated (no principle of sufficient reason assumed).
-1. A world with no denier is untouched by the performative argument. Its silence doesn’t imply that it lacks any condition, and a denier-free world cannot be identified with ∅ merely from the absence of a tokened denial.
-1. ∴ The line establishes O, D, and B wherever a denial or inference is performed, not time, space, and substance as the proof derives them, which Chapter 2 supplies ([[2.4 What Change Needs|§2.4]]) and whose uneven recovery is mapped in [[3.3 Time, Space, and Substance - No Structureless Way Out#3.3.7 Not Every Route Proves All Three|§3.3.7]]. Cross-world necessity isn’t the act’s to supply: it is the Chapter 2 result (*[[Possibility and impossibility never vary]]*, [[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]], with the result that change requires time, space, and substance, [[2.4 What Change Needs|§2.4]]), whose silent-world reach the reverse-lift analysis ([[3.6 What the Convergence Shows#3.6.4 No Shortcut Around S5|§3.6.4]]) records rather than re-derives.
+1. A world with no denier is untouched by the performative argument. Its silence doesn’t show that it lacks any condition, and the mere absence of a denial doesn’t make a world with no denier into ∅.
+1. ∴ The line establishes O, D, and B wherever someone performs a denial or an inference. It doesn’t establish time, space, and substance as the proof derives them: Chapter 2 supplies those ([[2.4 What Change Needs|§2.4]]), and [[3.3 Time, Space, and Substance - No Structureless Way Out#3.3.7 Not Every Route Proves All Three|§3.3.7]] maps how unevenly the routes recover them. Cross-world necessity isn’t the act’s to supply: it is the Chapter 2 result (*[[Possibility and impossibility never vary]]*, [[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]], with the result that change requires time, space, and substance, [[2.4 What Change Needs|§2.4]]). The reverse-lift analysis ([[3.6 What the Convergence Shows#3.6.4 No Shortcut Around S5|§3.6.4]]) records how far that result reaches into worlds with no denier, without re-deriving it.
 
 ## Time, space, and substance are necessary
 
@@ -705,29 +707,29 @@ Finally, the impossibility of Absolute Absence (¬◇∅) alone doesn’t establ
 1. **Whatever is possible, its possibility is necessary; whatever is impossible, its impossibility is necessary.** This holds for every fixed P, qualitative or singular. ◇P → □◇P (*[[Possibility and impossibility never vary]]*, [[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]])
 2. **Change is actual, therefore possible.** Doubting change itself enacts a transition from not entertaining that doubt to entertaining it, given that the doubting had an actual predecessor (*Predecessor*). C; therefore ◇C (*[[Change is really possible]]*, [[2.2 Cartesian Certainty|§2.2]])
 3. **Therefore, the possibility of change is necessary.** □◇C (*[[Change is necessarily possible]]*, from 1 and 2, [[2.3 Necessary Possibility of Change|§2.3]])
-4. **Without time, space, or substance, there is no possibility of change.** □(◇C → (T ∧ S ∧ Φ)) (*[[Change requires time, space, and substance]]*: [[Time is ordered succession|Ordered Succession]], Relational Distinctness with Attention crosses a real separation, [[Substance is cross-interval persistence|Cross-Interval Persistence]], and [[Capacity is the structure that allows a change|Capacity Constitution]], [[2.4 What Change Needs|§2.4]])
+4. **Without time, space, or substance, there is no possibility of change.** □(◇C → (T ∧ S ∧ Φ)) (*[[Change requires time, space, and substance]]*: [[Time is ordered succession]]; [[Space is relational distinctness]], with *[[Attention crosses a real separation]]*; [[Substance is cross-interval persistence]]; and [[Capacity is the structure that allows a change]], [[2.4 What Change Needs|§2.4]])
 5. **∴ Time, space, and substance are necessary.** □(T ∧ S ∧ Φ) (*[[Time, space, and substance are necessary]]*, from 3 and 4: what a necessary truth necessarily brings is necessary too)
 
 ## Negation supplies no structureless alternative
 
 *[[Negation supplies no structureless alternative · The Negation Trap|The Negation Trap]] · [[3.3 Time, Space, and Substance - No Structureless Way Out#3.3.2 The Negation Trap|§3.3.2]]*
 
-1. Sequential negation of T, S, Φ proceeds by successive operations. Negating their conjunction, ¬(T ∧ S ∧ Φ), denies at least one condition, not necessarily all three. Absolute structural absence is the separate target of the backstop, [[3.2 Time, Space, and Substance - All the Way Down#3.2.6 Subtract Everything|§3.2.6]].
+1. Negating T, S, and Φ one after another takes successive operations. Negating their conjunction, ¬(T ∧ S ∧ Φ), denies at least one condition, not necessarily all three. Absolute structural absence is the separate target of the backstop, [[3.2 Time, Space, and Substance - All the Way Down#3.2.6 Subtract Everything|§3.2.6]].
 1. Successive operations instantiate O (one negation follows another).
 1. Distinguishing what is negated from what remains instantiates D.
 1. Sustaining the negating act across the sequence instantiates B.
-1. The series reaches no terminus beyond structure; pressed toward total absence it targets only ∅.
+1. The series never ends at anything beyond structure; pressed toward total absence, it aims only at ∅.
 1. Absolute Absence (∅) is incoherent.
-1. ∴ No performed negation-of-structure operation supplies a beyond-structure alternative.
+1. ∴ No act of negating structure supplies an alternative beyond it.
 
-*Scope.* This closure rests on the act of representing. It shows that negating the conditions enacts order, difference, and bearing (O, D and B) where the operation occurs; it doesn’t by itself prove that every possible world instantiates them.
+*Scope.* The closure rests on the act of representing. Negating the conditions enacts order, difference, and bearing (O, D, and B) wherever the negating happens; that alone doesn’t prove every possible world has them.
 
 ## Fictionalism is no way out
 
 *[[Fictionalism is no way out · The Fictionalist Test|The Fictionalist Test]] · [[3.3 Time, Space, and Substance - No Structureless Way Out#3.3.3 Against Fictionalism|§3.3.3]]*
 
 1. Modal fictionalism treats the claim that time, space, and substance are necessary (□(T ∧ S ∧ Φ)) as internal to the possible-worlds fiction.
-1. Formulating that position is an actual change: the thinker, or the process that produces the text, passes from not having formulated it to having formulated it while retaining and distinguishing its content.
+1. Formulating that position is an actual change: the thinker, or the process that produces the text, passes from not having formulated it to having done so, while keeping hold of its content and telling it apart.
 1. Every actual change requires temporality, spatiality, and substantiality (*[[Change requires time, space, and substance]]*, [[2.4 What Change Needs|§2.4]]; *[[Concrete work incurs the conditions]]*, [[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]).
 1. Wherever modal fictionalism is formulated, the formulation instantiates T, S, and Φ. Fictionalism supplies no escape from the conditions through the act of representing.
 1. The conditions of the formulation do not by themselves become conditions of the represented object. A fiction may represent impossible or inconsistent contents.
@@ -741,10 +743,10 @@ Finally, the impossibility of Absolute Absence (¬◇∅) alone doesn’t establ
 
 1. Any attempt to conceive ∅ instantiates O (succession in the attempt), D (distinction of what is thought from the thinking of it), and B (a bearer for the act) in the act of conceiving.
 1. No act of conceiving ∅ itself exemplifies absolute structural absence: every such act instantiates order, difference, and bearing.
-1. The standard objection is that conditions of the *act* need not be conditions of the *object*: the back of the moon exists unperceived. That objection defeats any inference from structured conceiving straight to a structured object. The question about the thing itself must therefore be tested independently: could ∅ be a way Reality is? The Absolute Absence Reductio ([[3.2 Time, Space, and Substance - All the Way Down#3.2.6 Subtract Everything|§3.2.6]]) answers no, not because the sentence “∅ obtains” becomes a fact inside ∅, but because ∅ is stipulated to remove Reality, the way, and worldhood rather than to describe an empty world. An external representation remains a representation in Reality, not the represented no-world.
+1. The standard objection is that conditions of the *act* need not be conditions of the *object*: the back of the moon exists unperceived. That objection defeats any inference from structured conceiving straight to a structured object. The question about the thing itself must therefore be tested independently: could ∅ be a way Reality is? The No-World Reductio ([[3.2 Time, Space, and Substance - All the Way Down#3.2.6 Subtract Everything|§3.2.6]]) answers no, not because the sentence “∅ obtains” becomes a fact inside ∅, but because ∅ is stipulated to remove Reality, the way, and worldhood rather than to describe an empty world. An external representation remains a representation in Reality, not the represented no-world.
 1. ∴ The failure of a representation, as an act, is diagnostic only. The conclusion about the thing itself rests on the no-world criterion ([[3.2 Time, Space, and Substance - All the Way Down#3.2.1 Something Is the Case|§3.2.1]], [[3.2 Time, Space, and Substance - All the Way Down#3.2.6 Subtract Everything|§3.2.6]]), which is shared in substance with [[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]].
 
-*Scope.* The account of what *possible* means ([[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]) adds that any possibility-candidate must at least have determinate content and therefore the difference-role. Direction and bearer require their separately stated premises. The conceivability argument therefore reinforces order, difference, and bearing. In [[10.1.3 The Transcendental Argument for God|§10.1.3]], the impossibility of ∅ is used, in “[[The ground fails its own preconditions · The Transcendental Inversion|The ground fails its own preconditions]],” to test a proposed ground of intelligibility.
+*Scope.* The account of what *possible* means ([[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]) adds that any candidate possibility must at least have definite content, and so difference. Direction and a bearer need their own stated premises. The conceivability argument therefore backs up order, difference, and bearing. In [[10.1.3 The Transcendental Argument for God|§10.1.3]], the impossibility of ∅ is used, in “[[The ground fails its own preconditions · The Transcendental Inversion|The ground fails its own preconditions]],” to test a proposed ground of intelligibility.
 
 ## Substantial impossibilities remain articulated
 
@@ -753,9 +755,9 @@ Finally, the impossibility of Absolute Absence (¬◇∅) alone doesn’t establ
 1. Some substantial impossibilities are paradigm cases: the stone too heavy to be lifted, the immovable meeting the irresistible, incompatible complete bodily states at one place and time.
 1. Each requires determinate relata and relational profiles: a bearer related to a lifting power, opposed directed powers borne by distinct relata, or incompatible complete bodily states assigned one place and time.
 1. Where a case includes an attempted act, collision, or transition, it also requires ordered change; co-location by itself doesn’t.
-1. The cases therefore supply no unstructured outside. Each remains articulated through some of the roles whose realization as time, space, or substance Chapter 2 identifies.
+1. The cases therefore supply no unstructured outside. Each is still spelled out through some of the roles that Chapter 2 identifies as realized by time, space, or substance.
 1. The lift from “operative in this case” to “necessary” isn’t made here. The canonical □(T ∧ S ∧ Φ) remains the Chapter 2 result; the ∅-criterion ([[3.2 Time, Space, and Substance - All the Way Down|§3.2]]) and the conceivability diagnosis ([[3.3 Time, Space, and Substance - No Structureless Way Out#3.3.4 The Conceivability Trap|§3.3.4]]) don’t independently derive it.
-1. ∴ These substantial impossibilities supply no unstructured outside: each is specified through determinate relata and relational profiles, with ordered change wherever it involves an attempt, collision, or transition. They show this case by case, without the upstream theorem; they don’t provide a case-independent route to T ∧ S ∧ Φ or extend the theorem’s proof.
+1. ∴ These substantial impossibilities supply no unstructured outside: each is specified through determinate relata and relational profiles, with ordered change wherever it involves an attempt, collision, or transition. They show it case by case, without the Chapter 2 theorem. They give no route to T ∧ S ∧ Φ that holds apart from the cases, and they don’t extend the theorem’s proof.
 
 ## No Second Modal Domain
 
@@ -776,9 +778,9 @@ Finally, the impossibility of Absolute Absence (¬◇∅) alone doesn’t establ
 1. “Reality” functions as a definite structural description: the whole that anything is part of ([[1.1 Reality|§1.1]]).
 1. **“Nature” here names that same totality by its positive structure**, as constituted by T, S, and Φ. It doesn’t name the abstract role-list alone ([[1.4 Three Conditions|§1.4]]).
 1. **Reality keeps that structure under every modal evaluation** ([[2.5 Triconditional Necessity|§2.5]]).
-1. **Necessarily filling a role isn’t yet being identical with it.** The role-term, the role-list, and the bearer may still fail to co-refer.
+1. **Necessarily filling a role isn’t yet being identical with it.** The role-term, the role-list, and the bearer may still fail to refer to the same thing.
 1. Maximality fixes the totality that “Reality” names. Every real thing belongs to it.
-1. The argument in [[2.8 Reality–Nature Identity|§2.8]] shows why that totality is Nature. Concrete things are determinate ways the three conditions operate. Abstract things are abstractions of those operations or of what Nature makes possible, insofar as they are real. The individuation argument rules out a further concrete item with no structural difference to distinguish it ([[3.4 Reality Is Nature - Nothing Left Over#3.4.1 No Outside|§3.4.1]], [[3.4 Reality Is Nature - Nothing Left Over#3.4.3 No Residue|§3.4.3]]). With those routes closed, “Reality” and “Nature” pick out the same totality.
+1. The argument in [[2.8 Reality–Nature Identity|§2.8]] shows why that totality is Nature. Concrete things are determinate ways the three conditions operate. Abstract things are abstractions of those operations or of what Nature makes possible, insofar as they are real. The individuation argument rules out a further concrete item with no structural difference to distinguish it ([[3.4 Reality Is Nature - Nothing Left Over#3.4.1 No Outside|§3.4.1]], [[3.4 Reality Is Nature - Nothing Left Over#3.4.3 No Residue|§3.4.3]]). With those routes closed, “Reality” and “Nature” refer to the same totality.
 1. **∴ The identity of Reality and Nature (R = N) rests on the field theorem with maximality and no-surplus**, not on role semantics or Chapter 3’s order, difference, and bearing alone.
 
 **Depends on:** [[Reality is Nature]] ([[2.8 Reality–Nature Identity|§2.8]]); [[What tells things apart is structure]] ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]])
@@ -805,10 +807,10 @@ Finally, the impossibility of Absolute Absence (¬◇∅) alone doesn’t establ
 1. If g grounds Nature, alone or mutually, the grounding relation must distinguish g from what it grounds and obtain as a real dependence rather than a verbal pairing: as difference and bearing of some kind, D and B. Where the grounding is also asymmetric, as [[1.5 Being#1.5.4 Ground and Dependence|§1.5.4]] holds and the G-Order premise argues ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]), it is directed from ground to grounded: O. Whether g instantiates T, S, and Φ is a separate question about the move from those roles to the specific conditions ([[3.3 Time, Space, and Substance - No Structureless Way Out#3.3.6 What Lies Behind Experience?|§3.3.6]]).
 1. If g is grounded by Nature without grounding it in turn, g is derivative within the dependence order Nature constitutes. It may be a real configuration, but it isn’t an additional ground of Reality over and above Nature.
 1. If g stands in no grounding relation to Nature, it doesn’t ground Nature. It may remain an idle posit, but it cannot fill the role under dispute.
-1. Therefore no additional candidate occupies the ground-of-Nature position from a contentless outside. Every candidate either incurs difference and bearing in the grounding relation (and directed order, where grounding is asymmetric), is derivative within the modal structure, or performs no grounding work. The role-to-type dispute remains: whether the first horn instantiates the three conditions as the proof derives them.
+1. Therefore no additional candidate occupies the ground-of-Nature position from a contentless outside. Every candidate either takes on difference and bearing in the grounding relation (and directed order, where the grounding runs one way), is derived within the modal structure, or does no grounding work. The role-to-type dispute remains: whether the first horn instantiates the three conditions as the proof derives them.
 1. ∴ No candidate supplements Nature in the specific role of grounding Nature from a contentless outside.
 
-*Scope.* The result doesn’t need asymmetry: difference and bearing already rule out a contentless outside. The first horn leaves the role-to-type dispute to [[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]] (No unconditioned ground); the third leaves idle surplus to [[2.8 Reality–Nature Identity|§2.8]] (Nothing differs by nothing). The full R = N theorem is inherited from Chapter 2, with the residue argument summarized at [[3.4 Reality Is Nature - Nothing Left Over#3.4.3 No Residue|No Residue (§3.4.3)]].
+*Scope.* The result doesn’t need asymmetry: difference and bearing already rule out a contentless outside. The first horn leaves the role-to-type dispute to [[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]] (No unconditioned ground); the third leaves idle surplus to [[2.8 Reality–Nature Identity|§2.8]] (Nothing differs by nothing). The full R = N theorem is inherited from Chapter 2, with the residue argument summarized at [[3.4 Reality Is Nature - Nothing Left Over#3.4.3 No Residue|No Residue (§3.4.3)]].
 
 **Depends on:** [[1.5 Being#1.5.4 Ground and Dependence|Grounding (§1.5.4)]]; [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]])
 
@@ -830,7 +832,7 @@ $$
 
 *[[Modal availability cannot be tuned · Selection Presupposes Availability|Selection Presupposes Availability]] · [[3.5 What Math and Physics Confirm|§3.5]]*
 
-1. Selection is selection among alternatives only if those alternatives are already possible; an act of selection may actualize an alternative, but it cannot first make that alternative available for selection.
+1. Selection among alternatives requires that they already be possible. An act of selection may make one of them actual, but it can’t first make it available to select.
 1. If a real realization of a physical profile *M* is actual, that realization is possible: $\exists x\,\operatorname{Realizes}(x,M)\rightarrow\Diamond\exists x\,\operatorname{Realizes}(x,M)$.
 1. If a real *M*-realization is possible, that availability is fixed throughout Reality’s modal range, since possibility and impossibility never vary: $\Diamond\exists x\,\operatorname{Realizes}(x,M)\rightarrow\Box\Diamond\exists x\,\operatorname{Realizes}(x,M)$.
 1. ∴ Every actual physical profile is necessarily available: $\exists x\,\operatorname{Realizes}(x,M)\rightarrow\Box\Diamond\exists x\,\operatorname{Realizes}(x,M)$.
@@ -841,12 +843,12 @@ $$
 
 *[[No Independent Reverse Lift · The Reverse-Lift Diagnostic|The Reverse-Lift Diagnostic]] · [[3.6 What the Convergence Shows#3.6.4 No Shortcut Around S5|§3.6.4]]*
 
-1. **Chapter 3’s own routes support order, difference, and bearing, but not all to the same reach.** Stage 2 supplies overlapping support for O, D, and B, with different quantificational reach. A result about the whole range of possibilities is one thing. A result about every case in that range is another. Grant for the diagnostic that order, difference, and bearing (O ∧ D ∧ B) have all been secured.
+1. **Chapter 3’s own routes support order, difference, and bearing, but not all to the same reach.** Stage 2’s tests support O, D, and B in overlapping ways. A result about the whole range of possibilities is one thing. A result about every case in that range is another. Grant for the diagnostic that order, difference, and bearing (O ∧ D ∧ B) have all been secured.
 1. **Fully typed, the conditions entail that change is possible**: (T ∧ S ∧ Φ) → ◇C ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]], by its crossability argument), with the frozen-world case tested in [[2.4 What Change Needs#2.4.10 The Frozen-World Test|§2.4.10]].
 1. **If Chapter 3 independently delivered time, space, and substance (T, S, and Φ) in full under every evaluation, the necessary possibility of change (□◇C) would follow** by universal modus ponens. That would be the Reverse Lift.
-1. **It doesn’t. O, D, and B aren’t the conditions under different letters.** Stage 2 reaches the conjunction only for the modal structure ([[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]), not as the conditions realized in every world.
-1. **And if Chapter 2’s identification closed the gap, it would borrow the very result being re-derived.** To convert O/D/B into time, space, and substance as the proof derives them, the argument would have to import Chapter 2’s bilateral identification. With it would come the S5-dependent result that change requires time, space, and substance, which the Reverse Lift was meant to replace. The derivation would be circular.
-1. **∴ The Reverse Lift corroborates the necessary possibility of change (□◇C) only conditionally; it doesn’t independently establish it.** The inference is valid; the antecedent of its third step goes unmet. If a reader independently grants T, S, and Φ as the proof derives them under every evaluation (via the crossability argument that time, space, and substance make change possible), or the result that possible change and the three conditions are one fact, that reader gets □◇C from either. Chapter 3 supplies neither, so it isn’t a new S5-free proof of □◇C.
+1. **It doesn’t. O, D, and B aren’t the conditions under different letters.** Stage 2’s tests reach the conjunction only for the modal structure ([[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]), not as the conditions realized in every world.
+1. **And if Chapter 2’s identification closed the gap, it would borrow the very result being re-derived.** To turn O, D, and B into time, space, and substance as the proof derives them, the argument would have to import Chapter 2’s bilateral identification. With it would come the result that change requires time, space, and substance, which rests on S5 ([[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]]), and S5 is what the Reverse Lift was meant to do without. The derivation would be circular.
+1. **∴ The Reverse Lift corroborates the necessary possibility of change (□◇C) only conditionally; it doesn’t independently establish it.** The inference is valid; the condition in its third step goes unmet. If a reader independently grants T, S, and Φ as the proof derives them under every evaluation (via the crossability argument that time, space, and substance make change possible), or the result that possible change and the three conditions are one fact, that reader gets □◇C from either. Chapter 3 supplies neither, so it isn’t a new S5-free proof of □◇C.
 
 # Chapter 4 · Nature Alone
 
@@ -863,7 +865,7 @@ $$
 
 *Scope.* A result about the conditions, not a route to their necessity: □(T ∧ S ∧ Φ) is earned in Chapter 2 and doesn’t depend on it. A transition cannot start from the absence of the condition that makes it possible: succession needs time, displacement needs space, and exchange needs a bearer ([[2.4 What Change Needs#2.4.4 Nothing Starts from Nothing|§2.4.4]]; [[10.1.5 Cosmological Arguments|§10.1.5]]). The movement route starts with actual movement between positions within space; it does not require an entry into spatiality from its absence.
 
-The result closes onsets and entries. Taken alone, it doesn’t exclude a first moment. A first moment is excluded on another ground: every moment holds a change from a before, so a first moment would hold a change with nothing it changed from, or hold nothing and be no moment at all ([[4.2 Time#4.2.2 Requirements|§4.2.2]]; [[4.6 Singularity|§4.6]]). Nor does it reach a ground that never enters the conditions. Such a ground still carries order, difference, and bearing: it is prior to what depends on it, differs from it, and bears that dependence. Doing no concrete work, it is Nature’s own structure or modal standing, or it depends on what it was meant to ground ([[3.3 Time, Space, and Substance - No Structureless Way Out#3.3.6 What Lies Behind Experience?|§3.3.6]]; [[No unconditioned ground]], [[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]). Nor does it reach creation *ex nihilo* read as grounding without pre-existing material rather than as a transition ([[4.4 Substance#4.4.5 Conclusions|§4.4.5]]).
+The result closes onsets and entries. Taken alone, it doesn’t exclude a first moment. A first moment is excluded on another ground: every moment holds a change from a before, so a first moment would hold a change with nothing it changed from, or hold nothing and be no moment at all ([[4.2 Time#4.2.2 Requirements|§4.2.2]]; [[4.6 Singularity|§4.6]]). Nor does it reach a ground that never enters the conditions. Such a ground still carries order, difference, and bearing: it is prior to what depends on it, differs from it, and bears that dependence. Doing no concrete work, it is Nature’s own structure or modal standing, or it depends on what it was meant to ground ([[3.3 Time, Space, and Substance - No Structureless Way Out#3.3.6 What Lies Behind Experience?|§3.3.6]]; [[No unconditioned ground]], [[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]). Nor does it reach creation *ex nihilo* read as grounding without pre-existing material rather than as a transition ([[4.4 Substance#4.4.5 Conclusions|§4.4.5]]).
 
 ## The First-State Dilemma
 
@@ -873,11 +875,11 @@ Is a first state of physical history contingent or necessary? Under the adopted 
 
 - **Contingent with a producer:** Requires an earlier physical configuration, so the state wasn’t first. Rejecting the realization clause doesn’t rescue a producer: producing a configuration is concrete work ([[2.4 What Change Needs|§2.4]]) and itself a change ([[2.4 What Change Needs#2.4.4 Nothing Starts from Nothing|§2.4.4]]), placing the act and its product in one succession.
 - **Necessary:** One particular concrete arrangement must obtain under every evaluation. Necessarily occupying *some* configuration doesn’t make any particular arrangement necessary, and any beginning that could have been otherwise falls on the contingent horn.
-- **Contingent with no producer:** Whether held brute or weighted by a quantum-cosmological initial measure, the state sits inside Nature ([[2.8 Reality–Nature Identity|§2.8]]). A measure weights possibilities without selecting among them ([[2.9 Together#2.9.5 Possibility Precedes Probability|§2.9.5]]), a sufficient necessary ground would make the state necessary ([[2.9 Together#2.9.4 Necessity Precedes Contingency|§2.9.4]]), and no prior setup exists to bear a real chance. That leaves an unexplained contrast forbidden by Modal PSR ([[8.2 Contingency, Necessity, and Nothingness#8.2.1 The Principle of Sufficient Reason|§8.2.1]]).
+- **Contingent with no producer:** Whether held brute or weighted by a quantum-cosmological initial measure, the state sits inside Nature ([[2.8 Reality–Nature Identity|§2.8]]). A measure weights possibilities without selecting among them ([[2.9 Necessity of Nature#2.9.5 Possibility Precedes Probability|§2.9.5]]), a sufficient necessary ground would make the state necessary ([[2.9 Necessity of Nature#2.9.4 Necessity Precedes Contingency|§2.9.4]]), and no prior setup exists to bear a real chance. That leaves an unexplained contrast forbidden by Modal PSR ([[8.2 Contingency, Necessity, and Nothingness#8.2.1 The Principle of Sufficient Reason|§8.2.1]]).
 
 Under the realization premise, a first state survives only as a necessary concrete configuration, which no position engaged here supplies; rejecting that premise yields only an unproduced brute contrast, still supporting no origin from non-time or creator. Independently, because time has no first moment ([[4.2 Time#4.2.2 Requirements|§4.2.2]]) and moments differ only by what fills them ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]), earlier states precede any alleged first state. This settles whether history has a first state, not past duration or cyclicity.
 
-**Dependency routes:** no first moment ([[4.2 Time#4.2.2 Requirements|§4.2.2]]) and moments differ only by what fills them ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]); by a second route, contingent horn: [[Reality is Nature]] ([[2.8 Reality–Nature Identity|§2.8]]), [[Necessity permits contingency]] ([[2.9 Together#2.9.4 Necessity Precedes Contingency|§2.9.4]]), [[Possibility precedes probability]] ([[2.9 Together#2.9.5 Possibility Precedes Probability|§2.9.5]]), and [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]); producer case: [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); necessary horn: [[Nature is necessary]] ([[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]])
+**Dependency routes:** no first moment ([[4.2 Time#4.2.2 Requirements|§4.2.2]]) and moments differ only by what fills them ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]); by a second route, on the premise [[Every contingent fact is explained within Nature]] ([[4.6 Singularity|§4.6]]), contingent horn: [[Reality is Nature]] ([[2.8 Reality–Nature Identity|§2.8]]), [[Necessity permits contingency]] ([[2.9 Necessity of Nature#2.9.4 Necessity Precedes Contingency|§2.9.4]]), [[Possibility precedes probability]] ([[2.9 Necessity of Nature#2.9.5 Possibility Precedes Probability|§2.9.5]]), and [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]); producer case: [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); necessary horn: [[Nature is necessary]] ([[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]])
 
 ## The Last-State Dilemma
 
@@ -887,12 +889,12 @@ Is there a last state of physical history, a configuration F after which no stat
 
 This assumes the premise *[[The First-State Dilemma]]* assumes: contingent facts about Nature have explanations within Nature.
 
-- **If F’s own configuration explains it,** then F is sufficient for there being no later state ([[Metaphysically sufficient conditions bind necessarily]], [[2.9 Together#2.9.4 Necessity Precedes Contingency|§2.9.4]]). The framework supplies no such sufficiency for free: the theorem fixes the conditional, and the burden of showing a configuration sufficient falls on whoever identifies it ([[2.9 Together#2.9.4 Necessity Precedes Contingency|§2.9.4]]). No physical theory engaged here supplies a state whose own structure forbids any successor, and the heat-death regime is described as micro-differentiated, not as such a state.
+- **If F’s own configuration explains it,** then F is sufficient for there being no later state ([[Metaphysically sufficient conditions bind necessarily]], [[2.9 Necessity of Nature#2.9.4 Necessity Precedes Contingency|§2.9.4]]). The framework supplies no such sufficiency for free: the theorem fixes the conditional, and the burden of showing a configuration sufficient falls on whoever identifies it ([[2.9 Necessity of Nature#2.9.4 Necessity Precedes Contingency|§2.9.4]]). No physical theory engaged here supplies a state whose own structure forbids any successor, and the heat-death regime is described as micro-differentiated, not as such a state.
 - **If nothing explains it,** then the absence of any state after F is a contingent fact about Nature with no explanation within Nature, which the premise excludes. Nor is it a chance outcome: a setup’s outcomes are states, and *nothing follows* reports no state.
 
 Given the premise, a last moment survives only as a configuration whose own structure forbids any successor, and no position engaged here supplies one. If a reader rejects the premise, that reader keeps a last moment only by leaving that fact unexplained, which rejects the principle of sufficient reason defended in [[8.2 Contingency, Necessity, and Nothingness#8.2.1 The Principle of Sufficient Reason|§8.2.1]]. The same result is earned without the premise. Time has no last moment ([[4.2 Time#4.2.2 Requirements|§4.2.2]]), so later moments follow F; [[Moments differ only by what fills them|moments differ only by what fills them]] ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]), so a later moment holds a state that differs from F. This settles whether physical history has a last state, not how far it extends or what continues in it.
 
-**Depends on:** no last moment ([[4.2 Time#4.2.2 Requirements|§4.2.2]]) and [[Moments differ only by what fills them]] ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]); by a second route, [[Every contingent fact is explained within Nature|Modal PSR Within Nature]] ([[4.6 Singularity|§4.6]]) and [[Metaphysically sufficient conditions bind necessarily]] ([[2.9 Together#2.9.4 Necessity Precedes Contingency|§2.9.4]])
+**Depends on:** no last moment ([[4.2 Time#4.2.2 Requirements|§4.2.2]]) and [[Moments differ only by what fills them]] ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]); by a second route, [[Every contingent fact is explained within Nature]] ([[4.6 Singularity|§4.6]]) and [[Metaphysically sufficient conditions bind necessarily]] ([[2.9 Necessity of Nature#2.9.4 Necessity Precedes Contingency|§2.9.4]])
 
 ## The Gradient Exhaustion Fork
 
@@ -914,13 +916,13 @@ What can cosmic history do after any present state?
 
 - **End in a last state,** compressed or not. Excluded by actual continuation, earned from passage ([[4.2 Time#4.2.2 Requirements|§4.2.2]]) and, for a compressed terminus read as lasting, by [[No stable zero-extension|No Stable Zero-Extension]].
 - **Run on through a changeless stretch without end.** Excluded by [[No changeless duration|No Changeless Duration]], within the framework.
-- **Continue through an everlasting but nonproductive equilibrium tail.** Compatible with bare continuation; excluded by [[Productive change always comes again|Endless Productive Continuation]], which the bounce-recurrence route derives.
-- **Continue productively through an unbounded effective gradient range or infinitely fine productive novelty.** Compatible with eternality; excluded by [[Without renewal, productive change runs out|Bounded Productive Range]], and by the turnaround: the present expansion turns around as the earlier ones did ([[4.6 Singularity#4.6.5 Conclusions|§4.6.5]]).
-- **Maintain or renew usable gradients without totality-scale contraction to the common compression boundary.** Compatible with [[The same kind of phase recurs, not the same contents|Phase Recurrence Without Token Recurrence]]; excluded by [[Every squeeze packs everything to the same limit|Single-Boundary Restoration]], and by the turnaround and the return to the bound ([[4.6 Singularity#4.6.5 Conclusions|§4.6.5]]).
-- **Remain expansion-dominant without end while productive change continues.** Compatible with invariant laws and gravity’s local operation; excluded by [[Every expansion slows to a turn in finite time|Finite Expansion Dominance]], and by the turnaround: the present expansion turns around as the earlier ones did ([[4.6 Singularity#4.6.5 Conclusions|§4.6.5]]).
-- **Enter an ordered gradient-restoring phase-cycle without returning through a low-entropy bounce.** Excluded where the whole arrives at the bound: each such arrival is the same kind as the most recent one, and that one was a low-entropy bounce ([[Every squeeze ends in the same packed state|One Bound, One Type]]).
-- **Continue while low-entropy bounces recur without end, but only as fluctuation.** It faces the Boltzmann-brain problem <sup>[[Bibliography#^ref-albrechtSorbo2004|15]],[[Bibliography#^ref-carroll2017|16]]</sup>, epistemic and measure-dependent.
-- **Continue while low-entropy bounces recur without end, delivered in order by the dynamics.** No further epistemic problem in this partition; every bounce is the same kind of packed state as the most recent one ([[Every squeeze ends in the same packed state|One Bound, One Type]]), so each delivers the low-entropy start the most recent one did.
+- **Continue through an everlasting but nonproductive equilibrium tail.** Compatible with bare continuation; excluded by *[[Productive change always comes again]]*, which the bounce-recurrence route derives.
+- **Continue productively through an unbounded effective gradient range or infinitely fine productive novelty.** Compatible with eternality; excluded by *[[Without renewal, productive change runs out]]*, and by the turnaround: the present expansion turns around as the earlier ones did ([[4.6 Singularity#4.6.5 Conclusions|§4.6.5]]).
+- **Maintain or renew usable gradients without totality-scale contraction to the common compression boundary.** Compatible with *[[The same kind of phase recurs, not the same contents]]*; excluded by *[[Every squeeze packs everything to the same limit]]*, and by the turnaround and the return to the bound ([[4.6 Singularity#4.6.5 Conclusions|§4.6.5]]).
+- **Remain expansion-dominant without end while productive change continues.** Compatible with invariant laws and gravity’s local operation; excluded by *[[Every expansion slows to a turn in finite time]]*, and by the turnaround: the present expansion turns around as the earlier ones did ([[4.6 Singularity#4.6.5 Conclusions|§4.6.5]]).
+- **Enter an ordered gradient-restoring phase-cycle without returning through a low-entropy bounce.** Excluded where the whole arrives at the bound: each such arrival is the same kind as the most recent one, and that one was a low-entropy bounce ([[Every squeeze ends in the same packed state]]).
+- **Continue while low-entropy bounces recur without end, but only as fluctuation.** It faces the Boltzmann-brain problem <sup>[[Bibliography#^ref-albrechtSorbo2004|15]],[[Bibliography#^ref-carroll2017|16]]</sup>: where most observers with records like ours are fluctuations, the records the theory was built on can’t be trusted, so the theory can’t be both true and believed for good reason. That counts against believing this branch; it doesn’t exclude it.
+- **Continue while low-entropy bounces recur without end, delivered in order by the dynamics.** No further epistemic problem in this partition; every bounce is [[Every squeeze ends in the same packed state|the same kind of packed state]] as the most recent one, so each delivers the low-entropy start the most recent one did.
 
 ## The Far-Past Partition
 
@@ -928,16 +930,16 @@ What can cosmic history do after any present state?
 
 What can cosmic history have been before any present state?
 
-- **A first state:** Survives only as a necessary concrete configuration (*[[The First-State Dilemma]]*).
+- **A first state:** Excluded, since time has no first moment ([[4.2 Time#4.2.2 Requirements|§4.2.2]]) and moments differ only by what fills them ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]). *[[The First-State Dilemma]]*, the second route, leaves only a necessary concrete configuration.
 - **Past-unbounded expansion:** Excluded by *[[No past-eternal phase|No Past-Eternal Phase]]*, and past-geodesically incomplete wherever the average rate stays positive <sup>[[Bibliography#^ref-bordeGuthVilenkin2003|17]]</sup>; the earlier physical side comes from time having no first moment ([[4.2 Time#4.2.2 Requirements|§4.2.2]]) and *[[The First-State Dilemma]]*.
-- **Past-eternal productive convergence:** Excluded under symmetric *[[Without renewal, productive change runs out|Bounded Productive Range]]* by *[[The past runs through the same three phases|Past-Convergence Phase Closure]]*.
+- **Past-eternal productive convergence:** Excluded by *[[The past runs through the same three phases]]*, since without renewal productive change runs out in both temporal directions.
 - **Asymptotic static past:** The Einstein static universe is classically unstable to uniform perturbations. For a perfect fluid, small inhomogeneous vector and tensor perturbations are neutrally stable. Adiabatic scalar density perturbations are neutrally stable only where the sound speed satisfies $c_s^2>1/5$ in units with $c=1$ <sup>[[Bibliography#^ref-eddington1930|18]],[[Bibliography#^ref-barrowEllisMaartensTsagas2003|19]]</sup>. Quantum collapse is contested <sup>[[Bibliography#^ref-mithaniVilenkin2012|20]]</sup>. An exactly static geometry falls under the steady-regime case. An expansion approaching a static limit without reaching it falls under the expansion case of *[[No past-eternal phase|No Past-Eternal Phase]]*.
 - **Non-classical geometric regime:** Still incurs time, space, and substance wherever it does concrete work ([[2.4 What Change Needs|§2.4]]), with any earlier side governed by no first moment and *[[The First-State Dilemma]]*.
 - **Firstless alternation of convergence and expansion:** The cycle itself. Its entropy count and its stability across cycles are earned at the bound ([[4.6 Singularity#4.6.3 Predictions|§4.6.3]]), and cycles of one type carry no net phase growth, so the past-incompleteness of growing cycles doesn’t reach it ([[4.6 Singularity#4.6.1 The Debate|§4.6.1]], <sup>[[Bibliography#^ref-mithaniVilenkin2012|20]]</sup>).
 
-Rejecting symmetric *[[Without renewal, productive change runs out|Bounded Productive Range]]*, productive convergence, or *[[Every state of the whole is expanding, contracting, or bouncing|Total Phase Quotient]]* reopens past-eternal convergence or an autonomous fourth phase; *[[The past runs through the same three phases|Past-Convergence Phase Closure]]* fixes recurrence from the earlier expansion onward, while *[[The three phases close into a loop|Relational Phase Closure]]* extends it past-unboundedly. Traversal objections to a firstless past are met in [[10.1.5 Cosmological Arguments|§10.1.5]].
+Past-eternal convergence or an autonomous fourth phase reopens if someone denies that productive change runs out without renewal in both temporal directions, that the convergence is productive, or that [[Every state of the whole is expanding, contracting, or bouncing|every state of the whole is expanding, contracting, or bouncing]]. Recurrence holds from the earlier expansion onward (*[[The past runs through the same three phases]]*), and past-unboundedly where the phases also have their defining predecessors (*[[The three phases close into a loop]]*). Traversal objections to a firstless past are met in [[10.1.5 Cosmological Arguments|§10.1.5]].
 
-**Dependency routes:** no first moment, giving every phase an earlier side: [[4.2 Time#4.2.2 Requirements|§4.2.2]]; first state, by a second route: [[The First-State Dilemma]] ([[4.6 Singularity|§4.6]]); incompleteness of a positive-average-expansion description: Borde–Guth–Vilenkin <sup>[[Bibliography#^ref-bordeGuthVilenkin2003|17]]</sup>; end of past convergence: [[The past runs through the same three phases|Past-Convergence Phase Closure]] ([[4.6 Singularity#4.6.5 Conclusions|§4.6.5]])
+**Dependency routes:** no first moment, giving every phase an earlier side: [[4.2 Time#4.2.2 Requirements|§4.2.2]]; no first state: the same, with [[Moments differ only by what fills them]] ([[2.4 What Change Needs#2.4.9 All Three Are Enough|§2.4.9]]), and by a second route [[The First-State Dilemma]] ([[4.6 Singularity|§4.6]]); past-unbounded expansion and the static past: [[No past-eternal phase|No Past-Eternal Phase]] ([[4.6 Singularity#4.6.5 Conclusions|§4.6.5]]); non-classical regime: [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); incompleteness of a positive-average-expansion description: Borde–Guth–Vilenkin <sup>[[Bibliography#^ref-bordeGuthVilenkin2003|17]]</sup>; end of past convergence: [[The past runs through the same three phases]] ([[4.6 Singularity#4.6.5 Conclusions|§4.6.5]])
 
 # Chapter 5 · Expanding the Field
 
@@ -947,14 +949,14 @@ Rejecting symmetric *[[Without renewal, productive change runs out|Bounded Produ
 
 1. **A system registers a condition as better or worse only against a standard.** Without one there is difference but no bearing.
 1. **The standard is the system’s own, or a builder, a user, or an observer gave it.**
-1. **A given standard tells us how well the mechanism performs the task set for it.** Oil reduces wear on the bearing whether anyone cares about the machine or not. By specifying when the pump should run, the builder has supplied a criterion for judging its performance. Meeting that criterion alone leaves open whether the machine has a stake of its own.
+1. **A given standard says how well the mechanism performs the task set for it.** Oil reduces wear on the bearing whether anyone cares about the machine or not. By specifying when the pump should run, the builder has supplied a criterion for judging its performance. Meeting that criterion alone leaves open whether the machine has a stake of its own.
 1. **A standard is a system’s own only where the system exists by meeting it.** Its activity produces the organization that carries the activity on, and the organization ends when it loses the capacity to sustain or resume the activity that keeps it going.
 1. **A system of that kind is a living closure** ([[4.8 Life|§4.8]]).
 1. **∴ Only a living closure registers anything as better or worse for itself.**
 
 *Scope.* Premise 4 is defended, not derived. A functionalist may hold that a standard belongs to a system through its causal role alone, but a causal role counts as succeeding or failing only against an outcome someone specifies, so that standard is a given one (premise 3). Origin isn’t the test: selection gave the organism its standards as surely as a builder gives a machine its goals. The organism’s standards track the conditions of its own continued production, which accounts for the link between valence and fitness. A necessary condition is all that follows. Nothing follows about whether every living closure registers its condition, or whether registration is felt. If a built system came to exist by its own activity, it would meet the condition whatever its material.
 
-**Depends on:** [[Life]] ([[4.8 Life|§4.8]]) and [[Life regulates toward its own continuation|Living Directionality]] ([[5.1 Consciousness|§5.1]])
+**Depends on:** [[Life]] ([[4.8 Life|§4.8]]) and [[Life regulates toward its own continuation]] ([[5.1 Consciousness|§5.1]])
 
 ## A claim against harm recognizes that similar harm to others gives reasons
 
@@ -963,7 +965,7 @@ Rejecting symmetric *[[Without renewal, productive change runs out|Bounded Produ
 1. **A claims that B ought not to do X to A, on the ground that X would harm A in some respect F**: an aversion, a loss of possibility, a damaged stake.
 1. **The claim asks B to count F-in-A as a reason for B.** Otherwise it is not a claim on B but a report, a threat, or an appeal to a concern B already has.
 1. **A has recognized that F in one subject gives reasons to another.**
-1. **Suppose A refuses to count F-in-B, relevantly similar, as a reason for A.** A can cite only one difference between the cases, which of them is A: first-person location, which gives A access to a reason, not a different ground.
+1. **Suppose A refuses to count F-in-B, relevantly similar, as a reason for A.** A can cite only a difference in who bears F. If it is which of them is A, that is first-person location, which gives A access to a reason, not a different ground. If it is A’s rank, kind, or people, that says whose F it is, not what F does.
 1. **∴ Unless A can name a relevant difference in F, A’s own claim commits A to giving B’s F the consideration A asks for A’s.** That is the reciprocity/equal-standing bridge, recognized in the act of claiming rather than assumed.
 
 *Scope.* The argument reaches every claimant: every agent who asks others to count a harm as a reason. What about someone who claims only what was promised? A stranger standing on that person’s foot has promised nothing. To object that it hurts is to make the claim the argument turns back. The argument does not by itself reach an egoist who makes no such claim, who threatens or only appeals rather than claims. That speaker gives up any complaint when refused: if B doesn’t share the concern appealed to, B has, by the speaker’s own lights, done no wrong. Evidence, not argument, settles whether a given being bears F.
@@ -983,7 +985,7 @@ Rejecting symmetric *[[Without renewal, productive change runs out|Bounded Produ
 1. **Stakes, and the evidence about them, change, and every mapping is corrigible** ([[Knowledge]], [[5.4 Knowledge|§5.4]]). If no one affected can reopen a justification, it can’t stay answerable to the stakes it claims to count.
 1. **∴ An institution exercising justified authority must justify its rules publicly, hear the subjects its rules affect through direct or accountable channels, and keep its decisions open to their contest.** That earns public justification, affected-interest inclusion, and contestability. Equal ballot weight is earned by *[[No Weigher Above the Voters · The Weighting Regress|No Weigher Above the Voters]]* and *[[Equal Votes for All Who Are Bound · Bound Alike, Weighed Alike|Equal Votes for All Who Are Bound]]*, not by the epistemic argument here.
 
-*Scope.* The argument requires a way for affected stakes to enter and correct public justification; it does not assign ballot weight. With *[[Everyone has equal standing over the rules that bind them|Equal Political Standing]]* and [[No one’s foundation is traded for others’ gains above it|Foundation Priority]] ([[6. Maximum Possibility|Chapter 6]]) added, majority rule is earned for choices between two admissible options (*[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]). Electoral systems for more options remain underdetermined. Some of those affected can’t vote, such as future people and nonhuman subjects. Accountable channels still count their stakes, as the intergenerational recognition mechanism in [[6.6 Environment|§6.6]] does.
+*Scope.* The argument requires a way for affected stakes to enter and correct public justification; it does not assign ballot weight. Given also that [[Everyone has equal standing over the rules that bind them|everyone has equal standing over the rules that bind them]] and that [[No one’s foundation is traded for others’ gains above it|no one’s foundation is traded for others’ gains above it]] ([[6. Maximum Possibility|Chapter 6]]), majority rule is earned for choices between two admissible options (*[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]). Electoral systems for more options remain underdetermined. Some of those affected can’t vote, such as future people and nonhuman subjects. Accountable channels still count their stakes, as the intergenerational recognition mechanism in [[6.6 Environment|§6.6]] does.
 
 **Depends on:** [[Justified authority counts similar stakes alike]] ([[6. Maximum Possibility|Chapter 6]]); [[Morality]] ([[5.14 Morality|§5.14]]); [[Knowledge]] ([[5.4 Knowledge|§5.4]])
 
@@ -1005,87 +1007,87 @@ Rejecting symmetric *[[Without renewal, productive change runs out|Bounded Produ
 
 *[[Equal Votes for All Who Are Bound · Bound Alike, Weighed Alike|Bound Alike, Weighed Alike]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]*
 
-1. **A vote’s weight is a share of the authority a decision claims over those it binds** (*[[No Weigher Above the Voters · The Weighting Regress|No Weigher Above the Voters]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]), **and that authority is the claim that those it binds ought to comply** (Claim or Threaten, [[6. Maximum Possibility|Chapter 6]]).
-1. **The claim binds each person it governs completely.** Compliance is owed in full by each, whatever their stake in the outcome; no one is bound by a rule to a greater or lesser degree than another it governs.
-1. **A difference between people warrants different treatment only where it is relevant** (Justified authority counts similar stakes alike, [[6. Maximum Possibility|Chapter 6]]). A larger stake is relevant to what the decision must answer to: the decision must be justified to that stake, count it comparably, hear it (*[[Counting stakes requires hearing them · First-Person Evidence|Counting stakes requires hearing them]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]), and keep it above the foundation ([[No one’s foundation is traded for others’ gains above it|Foundation Priority]], [[6. Maximum Possibility|Chapter 6]]). It is not relevant to how far the decision binds, which step 2 fixes as equal.
+1. **A vote’s weight is a share of the authority a decision claims over those it binds** (*[[No Weigher Above the Voters · The Weighting Regress|No Weigher Above the Voters]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]), **and that authority is the claim that those it binds ought to comply** (*[[Authority answers to those it binds]]*, [[6. Maximum Possibility|Chapter 6]]).
+1. **The claim binds each person it applies to completely.** Compliance is owed in full by each, whatever their stake in the outcome; no one is bound by a rule to a greater or lesser degree than another it binds.
+1. **A difference between people warrants different treatment only where it is relevant** (Justified authority counts similar stakes alike, [[6. Maximum Possibility|Chapter 6]]). A larger stake is relevant to what the decision must answer to: the decision must be justified to that stake, count it comparably, hear it (*[[Counting stakes requires hearing them · First-Person Evidence|Counting stakes requires hearing them]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]), and never trade anyone’s foundation for it (*[[No one’s foundation is traded for others’ gains above it]]*, [[6. Maximum Possibility|Chapter 6]]). It is not relevant to how far the decision binds, which step 2 fixes as equal.
 1. **Weighting votes by stake would count one stake twice**: once in what the decision must answer to, and again in who makes it, giving the larger stake both the protection and a larger share of the power to bind those whose stakes are smaller.
 1. **∴ Among those a decision binds, every vote carries equal weight, within each decision as at the authorizing base.**
 
-*Scope.* The reach of a decision’s binding stays open: the franchise at its edges, jurisdictional boundaries, and the procedure for three or more options. Whenever a decision affects people without binding them, such as future people, nonhuman subjects, and people beyond the border, they are owed accountable representation of their stakes, not votes. If a rule binds different people in different respects, it is several decisions, each with its own bound.
+*Scope.* The reach of a decision’s binding stays open: the franchise at its edges, jurisdictional boundaries, and the procedure for three or more options. Whenever a decision affects people without binding them, such as future people, nonhuman subjects, and people in other regions, where its rules don’t apply, they are owed accountable representation of their stakes, not votes. If a rule binds different people in different respects, it is several decisions, each with its own bound.
 
-**Depends on:** [[Authority answers to those it binds|Claim or Threaten]], [[Justified authority counts similar stakes alike]], and [[No one’s foundation is traded for others’ gains above it|Foundation Priority]] ([[6. Maximum Possibility|Chapter 6]]); *[[Counting stakes requires hearing them · First-Person Evidence|Counting stakes requires hearing them]]* and *[[No Weigher Above the Voters · The Weighting Regress|No Weigher Above the Voters]]* ([[6.3 Representation#6.3.2 Requirements|§6.3.2]])
+**Depends on:** [[Authority answers to those it binds]], [[Justified authority counts similar stakes alike]], and [[No one’s foundation is traded for others’ gains above it]] ([[6. Maximum Possibility|Chapter 6]]); *[[Counting stakes requires hearing them · First-Person Evidence|Counting stakes requires hearing them]]* and *[[No Weigher Above the Voters · The Weighting Regress|No Weigher Above the Voters]]* ([[6.3 Representation#6.3.2 Requirements|§6.3.2]])
 
-## Authority answers to those it binds
+## Coercion is legitimate only with reasons, a hearing, review, and remedy
 
-*[[Authority answers to those it binds · Reasons, Hearing, Review|Reasons, Hearing, Review]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]*
+*[[Coercion is legitimate only with reasons, a hearing, review, and remedy · Reasons, Hearing, Review|Reasons, Hearing, Review]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]*
 
-1. **Coercive authority claims that those it binds ought to comply**; without that claim it is force, not authority (Claim or Threaten, [[6. Maximum Possibility|Chapter 6]]).
+1. **Coercive authority claims that those it binds ought to comply**; without that claim it is force, not authority (*[[Authority answers to those it binds]]*, [[6. Maximum Possibility|Chapter 6]]).
 1. **To be justified, it must give them its reasons**, the stakes its rules protect, counting relevantly similar stakes comparably (Justified authority counts similar stakes alike, [[6. Maximum Possibility|Chapter 6]]).
-1. **It must hear those its rules affect and keep its decisions open to their contest** (*[[Counting stakes requires hearing them · First-Person Evidence|Counting stakes requires hearing them]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]). Where people cast ballots, each vote has equal weight and full effective access must be secured (*[[Everyone has equal standing over the rules that bind them|Equal Political Standing]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]).
-1. **It may not deny anyone the participation foundation merely for others’ gain** ([[No one’s foundation is traded for others’ gains above it|Foundation Priority]], [[6. Maximum Possibility|Chapter 6]]), so its procedures are bounded by rights.
+1. **It must hear those its rules affect and keep its decisions open to their contest** (*[[Counting stakes requires hearing them · First-Person Evidence|Counting stakes requires hearing them]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]). Where people cast ballots, each vote has equal weight and full effective access must be secured (*[[Everyone has equal standing over the rules that bind them]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]).
+1. **It may not deny anyone the participation foundation merely for others’ gain** (*[[No one’s foundation is traded for others’ gains above it]]*, [[6. Maximum Possibility|Chapter 6]]), so its procedures are bounded by rights.
 1. **If review finds that a decision counted someone’s stake for less, the decision imposes a loss the institution can’t justify.** Leaving it in place continues the imposition, so it must be remedied.
 1. **∴ Coercive authority is exercised legitimately only through stated reasons, inclusion of those it affects, rights-bounded procedure, review, and remedy, under an authorizing procedure that answers to the direction of those affected.**
 
-*Scope.* Between two admissible options the authorizing procedure is simple majority (*[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]); among more, the procedure remains open, except that an option beating every rival head to head must win (*[[The option that beats each rival wins · Pairwise Majority|The option that beats each rival wins]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]). The argument doesn’t make legitimacy a theorem of the three conditions or a consequence of merely claiming authority. It applies *[[Everyone has equal standing over the rules that bind them|Equal Political Standing]]* ([[6.3 Representation#6.3.2 Requirements|§6.3.2]]), alongside justified intervention, affected-party hearing, and the chapter’s foundation priority. Non-domination is covered by the same steps: if a power over someone’s field answers to nothing they can contest, it counts their stake for less by position alone.
+*Scope.* Between two admissible options the authorizing procedure is simple majority (*[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]); among more, the procedure remains open, except that an option beating every rival head to head must win (*[[The option that beats each rival wins · Pairwise Majority|The option that beats each rival wins]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]). The argument doesn’t make legitimacy a theorem of the three conditions or a consequence of merely claiming authority. It applies the principle that [[Everyone has equal standing over the rules that bind them|everyone has equal standing over the rules that bind them]] ([[6.3 Representation#6.3.2 Requirements|§6.3.2]]), alongside justified intervention, affected-party hearing, and the chapter’s foundation priority. Non-domination is covered by the same steps: if a power over someone’s field answers to nothing they can contest, it counts their stake for less by position alone.
 
-**Depends on:** [[Authority answers to those it binds|Claim or Threaten]] and [[Justified authority counts similar stakes alike]] ([[6. Maximum Possibility|Chapter 6]]); *[[Everyone has equal standing over the rules that bind them|Equal Political Standing]]* and *[[Counting stakes requires hearing them · First-Person Evidence|Counting stakes requires hearing them]]* ([[6.3 Representation#6.3.2 Requirements|§6.3.2]]); [[No one’s foundation is traded for others’ gains above it|Foundation Priority]] ([[6. Maximum Possibility|Chapter 6]])
+**Depends on:** [[Authority answers to those it binds]] and [[Justified authority counts similar stakes alike]] ([[6. Maximum Possibility|Chapter 6]]); *[[Everyone has equal standing over the rules that bind them]]* and *[[Counting stakes requires hearing them · First-Person Evidence|Counting stakes requires hearing them]]* ([[6.3 Representation#6.3.2 Requirements|§6.3.2]]); [[No one’s foundation is traded for others’ gains above it]] ([[6. Maximum Possibility|Chapter 6]])
 
 ## Majority Among the Admissible
 
 *[[Majority Among the Admissible · Screen, Then Count|Screen, Then Count]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]*
 
-1. **Evidence screens the options first.** A proposal must show that it meets the needs it targets without denying anyone the participation foundation merely to produce above-foundation gains for others; if it can’t, it is not a candidate ([[No one’s foundation is traded for others’ gains above it|Foundation Priority]], [[6. Maximum Possibility|Chapter 6]]).
-1. **Among the admissible options, a procedure must return a publicly specified result and count each vote equally** (*[[Everyone has equal standing over the rules that bind them|Equal Political Standing]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]): it may not single out any voter, favor either option by its label alone, or ignore a change in what people want.
+1. **Evidence screens the options first.** A proposal that would deny anyone the participation foundation merely to produce above-foundation gains for others is not a candidate (*[[No one’s foundation is traded for others’ gains above it]]*, [[6. Maximum Possibility|Chapter 6]]). How well a proposal meets the needs it targets is for the voters to judge on the evidence.
+1. **Among the admissible options, a procedure must return a publicly specified result and count each vote equally** (*[[Everyone has equal standing over the rules that bind them]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]): it may not single out any voter, favor either option by its label alone, or ignore a change in what people want.
 1. **For a choice between two options, simple majority rule is the only rule that treats every voter alike, treats both options alike, and responds positively to a shift in support** <sup>[[Bibliography#^ref-may1952|21]]</sup>. It chooses the option with more support and records an exact split as a tie.
 1. **∴ Between two admissible options, unless a relevant difference is named, the option with a majority wins.** An exact split has no majority winner and requires a separately justified way forward.
 
-*Scope.* The rule does not choose a tie procedure. With three or more options no procedure meets every reasonable condition at once <sup>[[Bibliography#^ref-arrow1951|22]]</sup>, so the choice among electoral systems stays open, constrained by the grounds earned in [[6.3 Representation#6.3.2 Requirements|§6.3.2]] and by the head-to-head case argued next. A relevant difference can justify departing from a simple majority, such as a supermajority or delay for a decision that is irreversible or that affects the foundation itself; the burden is to name it.
+*Scope.* The rule does not choose a tie procedure. With three or more options no procedure meets every reasonable condition at once <sup>[[Bibliography#^ref-arrow1951|22]]</sup>, so the choice among electoral systems stays open, constrained by the grounds earned in [[6.3 Representation#6.3.2 Requirements|§6.3.2]] and by the head-to-head case argued next. A relevant difference can justify departing from a simple majority, such as a supermajority or delay for a decision that is irreversible or that puts the foundation itself at risk; the burden is to name it. Supplying the foundation takes no more than a majority, since a higher bar would let a minority keep it from people who are owed it.
 
-Whether rights are owed is not put to the vote: the screen in step 1 removes that from the ballot before it is drawn. Applying the screen is itself an exercise of authority. Officials the equal vote authorizes judge whether a proposal denies someone the foundation; they give their reasons and stay open to review and remedy (*[[Authority answers to those it binds · Reasons, Hearing, Review|Authority answers to those it binds]]*). Whether a given proposal breaches a right stays open to contest; whether the right is owed does not.
+Whether rights are owed is not put to the vote: the screen in step 1 removes that from the ballot before it is drawn. Applying the screen is itself an exercise of authority. Officials the equal vote authorizes judge whether a proposal denies someone the foundation; they give their reasons and stay open to review and remedy (*[[Coercion is legitimate only with reasons, a hearing, review, and remedy · Reasons, Hearing, Review|Coercion is legitimate only with reasons, a hearing, review, and remedy]]*). Whether a given proposal breaches a right stays open to contest; whether the right is owed does not.
 
-**Depends on:** [[No one’s foundation is traded for others’ gains above it|Foundation Priority]] ([[6. Maximum Possibility|Chapter 6]]); *[[Everyone has equal standing over the rules that bind them|Equal Political Standing]]* and *[[Counting stakes requires hearing them · First-Person Evidence|Counting stakes requires hearing them]]* ([[6.3 Representation#6.3.2 Requirements|§6.3.2]]); May’s theorem <sup>[[Bibliography#^ref-may1952|21]]</sup>
+**Depends on:** [[No one’s foundation is traded for others’ gains above it]] ([[6. Maximum Possibility|Chapter 6]]); *[[Everyone has equal standing over the rules that bind them]]* and *[[Counting stakes requires hearing them · First-Person Evidence|Counting stakes requires hearing them]]* ([[6.3 Representation#6.3.2 Requirements|§6.3.2]]); May’s theorem <sup>[[Bibliography#^ref-may1952|21]]</sup>
 
 ## The option that beats each rival wins
 
 *[[The option that beats each rival wins · Pairwise Majority|Pairwise Majority]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]*
 
 1. **Suppose that among three or more admissible options, X is preferred to each rival by a majority, comparing the two alone.** The ballots record every voter’s comparison of X with each rival.
-1. **If a procedure selects some Y instead, it gives the minority that prefers Y to X the result over the majority that prefers X to Y.** With every vote counting alike (*[[Everyone has equal standing over the rules that bind them|Equal Political Standing]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]), that requires the X–Y outcome to depend on something besides voters’ comparisons of X and Y; between two options alone, nothing else can enter (*[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]).
+1. **If a procedure selects some Y instead, it gives the minority that prefers Y to X the result over the majority that prefers X to Y.** With every vote counting alike (*[[Everyone has equal standing over the rules that bind them]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]), that requires the X–Y outcome to depend on something besides voters’ comparisons of X and Y; between two options alone, nothing else can enter (*[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]).
 1. **For a deterministic procedure that aggregates ranked ballots, the only other input is how voters rank the remaining options**: where X and Y sit relative to third options, and which options are listed.
-1. **Reading rank positions as strength gives a voter more pull on the X–Y choice the more listed options it ranks between them.** That counts some votes on the deciding comparison for more than others, which equal weight within a decision excludes when applied to the comparison that decides the result (*[[Everyone has equal standing over the rules that bind them|Equal Political Standing]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]). Because the pull depends on which options are listed, it falls under step 5 as well.
+1. **Reading rank positions as strength gives a voter more pull on the X–Y choice the more listed options it ranks between them.** That counts some votes on the deciding comparison for more than others, which equal weight within a decision excludes when applied to the comparison that decides the result (*[[Everyone has equal standing over the rules that bind them]]*, [[6.3 Representation#6.3.2 Requirements|§6.3.2]]). Because the pull depends on which options are listed, it falls under step 5 as well.
 1. **If adding or removing a third option can flip the result between X and Y while no voter’s comparison of X and Y changes, whoever sets the list can change the outcome without changing a vote.** That is power over the result exercised through the list rather than through the votes, and it names no difference in anyone’s stake. Where X beats every rival, electing X leaves no one that power: X still wins whichever rivals are struck from the list.
 1. **∴ Where one admissible option beats every rival head to head, it must win.** If a procedure defeats it, the procedure either counts some votes on the deciding comparison for more than others or lets the list decide.
 
-*Scope.* The result has the strength of *[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]*: it holds given *[[Everyone has equal standing over the rules that bind them|Equal Political Standing]]*’s equal weight within a decision, read as applying to each comparison that decides the result. It addresses deterministic procedures that aggregate ranked ballots; lotteries, and selection by a body other than the voters, are not considered here.
+*Scope.* The result has the strength of *[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]*: it holds given that [[Everyone has equal standing over the rules that bind them|equal standing over binding rules]] gives every vote equal weight within a decision, read as applying to each comparison that decides the result. It addresses deterministic procedures that aggregate ranked ballots; lotteries, and selection by a body other than the voters, are not considered here.
 
-The argument settles only the case where such an option exists. Plurality and instant-runoff counts can defeat such an option, and where they do, they fail: every electoral system has to be tested for whether it can. Where majorities cycle (X beats Y, Y beats Z, Z beats X), there is no head-to-head winner, and the choice of procedure for that case stays open, constrained by the grounds earned in [[6.3 Representation#6.3.2 Requirements|§6.3.2]]. A named relevant difference, such as an irreversible decision or one affecting the foundation itself, can still justify a supermajority or delay. The argument doesn’t choose an electoral system; it rules out any such system that defeats a head-to-head winner.
+The argument settles only the case where such an option exists. Plurality and instant-runoff counts can defeat such an option, and where they do, they fail: every electoral system has to be tested for whether it can. Where majorities cycle (X beats Y, Y beats Z, Z beats X), there is no head-to-head winner, and the choice of procedure for that case stays open, constrained by the grounds earned in [[6.3 Representation#6.3.2 Requirements|§6.3.2]]. A named relevant difference, such as an irreversible decision or one that puts the foundation itself at risk, can still justify a supermajority or delay. The argument doesn’t choose an electoral system; it rules out any such system that defeats a head-to-head winner.
 
 The requirement has a known drawback: with four or more options and enough voters, the no-show paradox affects every procedure that elects the head-to-head winner: a voter can get a better result by abstaining <sup>[[Bibliography#^ref-moulin1988|23]]</sup>. A sincere ballot can cost its own voter, usually without warning, since seeing it coming takes knowing how the others voted. That leaves the winner’s claim intact: a majority still prefers that option to each rival, and if a procedure defeated it, the procedure would let the list or unequal weights decide the result.
 
-**Depends on:** *[[Everyone has equal standing over the rules that bind them|Equal Political Standing]]* and *[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]* ([[6.3 Representation#6.3.2 Requirements|§6.3.2]])
+**Depends on:** *[[Everyone has equal standing over the rules that bind them]]* and *[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]* ([[6.3 Representation#6.3.2 Requirements|§6.3.2]])
 
 ## Force protects rights, and goes no further
 
 *[[Force protects rights, and goes no further · Protective Separation|Protective Separation]] · [[6.3 Representation#6.3.2 Requirements|§6.3.2]]*
 
 1. **Force sets a person’s will aside.** It changes what they can do without their consent, and consent is the person’s own authority over their protected domain (*[[Consent as Right Modifier]]*, [[6.1 Rights|§6.1]]).
-1. **Each person holds the foundation by right, at equal standing** ([[Right to Life]], [[6.1 Rights|§6.1]]; [[Politics owes equal standing, the foundation first, and duties by role|The Political Commitments]], [[6. Maximum Possibility|Chapter 6]]). Setting someone’s will aside counts their stake for less unless a stake of the same kind stands on the other side ([[Justified authority counts similar stakes alike]], [[6. Maximum Possibility|Chapter 6]]).
-1. **Another person’s rights are such a stake when they are under violation or shown to be threatened.** Those rights are protected by separating the person who is violating them, or has been shown to threaten them. Force beyond that separation protects nothing further and counts the separated person’s stake for less.
-1. **The separated person keeps their standing and their claim to subsistence.** The separation answers what they are doing, not what they are owed ([[Right to Life]], [[6.1 Rights|§6.1]]; [[No one’s foundation is traded for others’ gains above it|Foundation Priority]], [[6. Maximum Possibility|Chapter 6]]).
+1. **Each person holds the foundation by right, at equal standing** ([[Right to Life]], [[6.1 Rights|§6.1]]; *[[Politics owes equal standing, the foundation first, and duties by role]]*, [[6. Maximum Possibility|Chapter 6]]). Setting someone’s will aside counts their stake for less unless a stake of the same kind stands on the other side ([[Justified authority counts similar stakes alike]], [[6. Maximum Possibility|Chapter 6]]).
+1. **Another’s rights are such a stake when they are under violation or shown to be threatened, an animal’s included** ([[6.7 Agriculture|§6.7]]). Those rights are protected by separating the person who is violating them, or has been shown to threaten them. Force beyond that separation protects no one further from this person. If it is added to deter others, it makes this person bear force for threats they don’t pose, and so counts their stake for less.
+1. **The separated person keeps their standing and their claim to subsistence.** The separation answers what they are doing, not what they are owed ([[Right to Life]], [[6.1 Rights|§6.1]]; *[[No one’s foundation is traded for others’ gains above it]]*, [[6. Maximum Possibility|Chapter 6]]).
 1. **A majority’s agreement adds no stake.** Rights are screened out before any vote is drawn (*[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]*), so a vote can’t authorize force the principle forbids, and it isn’t what makes permitted force legitimate.
 1. **∴ Force is legitimate only insofar as it protects someone’s rights from violation: separating a person from those they are violating, or are shown to threaten, and no further. The separated person keeps their standing and their claim to subsistence. No majority agreement makes the force legitimate; the principle does, whether or not the majority is on its side.**
 
-*Scope.* *Shown to threaten* means a violation in progress or a demonstrated, specific threat, never a bare possibility. The result settles when force may be used. How it is used answers to those it binds through stated reasons, hearing, review, and remedy (*[[Authority answers to those it binds · Reasons, Hearing, Review|Authority answers to those it binds]]*). Most people want to live in a community that protects them, so a majority will often stand on the principle’s side; its standing there adds nothing to the principle’s warrant.
+*Scope.* *Shown to threaten* means a violation in progress or a demonstrated, specific threat, never a bare possibility. That is the test for force against a particular person. A rule for everyone, such as a speed limit or a license for a gun, has a test of its own: evidence that what it limits puts a risk on people who didn’t authorize it ([[6.8 Housing#6.8.2 Requirements|§6.8.2]]). If someone breaks the rule, they impose that risk, and force may stop them from imposing it and do no more. Force used to protect the very person it restrains has a limit of its own. If that person is able to decide, their refusal stands ([[6.1 Rights#6.1.5 Conclusions|§6.1.5]]). If no one can tell yet, as when a stranger reaches someone in crisis on a bridge, holding them back is justified until help comes and it’s clear: a mistaken delay can be made good, and a death can’t. Where someone can’t decide, as an infant or a person in delirium can’t, holding them back from harm answers to their own standpoint, in the order set out for care ([[6.10 Healthcare#6.10.2 Requirements|§6.10.2]]), and ends once they can. The result settles when force may be used. How it is used answers to those it binds through stated reasons, hearing, review, and remedy (*[[Coercion is legitimate only with reasons, a hearing, review, and remedy · Reasons, Hearing, Review|Coercion is legitimate only with reasons, a hearing, review, and remedy]]*). Most people want to live in a community that protects them, so a majority will often stand on the principle’s side; its standing there adds nothing to the principle’s warrant.
 
-Collecting what a person owes the foundation falls under the principle. Refusing an owed share while drawing on what it pays for asks for a one-way relation with everyone who pays ([[5.14 Morality#5.14.3 Predictions|§5.14.3]]), and shifts the cost onto them ([[6.5 Economy|§6.5]]). The refuser keeps their claim to subsistence, so collection is the remedy: it separates the person from the gain taken, and nothing further. Restitution works the same way, and a fine is legitimate only as far as it does the same.
+Collecting what a person owes the foundation falls under the principle. Refusing an owed share while drawing on what it pays for asks for a one-way relation with everyone who pays ([[5.14 Morality#5.14.3 Predictions|§5.14.3]]), and shifts the cost onto them ([[6.5 Economy|§6.5]]). The refuser keeps their claim to subsistence. Collection may be compelled only where withholding the share violates someone’s rights or is shown to threaten them, and it takes only as much as protecting them requires, up to the share owed ([[6.5 Economy#6.5.2 Requirements|§6.5.2]]). Restitution works the same way, and a fine is legitimate only as far as it does the same.
 
-**Depends on:** [[Consent as Right Modifier]] and [[Right to Life]] ([[6.1 Rights|§6.1]]); [[Politics owes equal standing, the foundation first, and duties by role|The Political Commitments]], [[Justified authority counts similar stakes alike]], and [[No one’s foundation is traded for others’ gains above it|Foundation Priority]] ([[6. Maximum Possibility|Chapter 6]]); *[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]* and *[[Authority answers to those it binds · Reasons, Hearing, Review|Authority answers to those it binds]]* ([[6.3 Representation#6.3.2 Requirements|§6.3.2]])
+**Depends on:** [[Consent as Right Modifier]] and [[Right to Life]] ([[6.1 Rights|§6.1]]); [[Politics owes equal standing, the foundation first, and duties by role]] ([[6. Maximum Possibility|Chapter 6]]); [[Justified authority counts similar stakes alike]] and [[No one’s foundation is traded for others’ gains above it]] ([[6. Maximum Possibility|Chapter 6]]); *[[Majority Among the Admissible · Screen, Then Count|Majority Among the Admissible]]* and *[[Coercion is legitimate only with reasons, a hearing, review, and remedy · Reasons, Hearing, Review|Coercion is legitimate only with reasons, a hearing, review, and remedy]]* ([[6.3 Representation#6.3.2 Requirements|§6.3.2]])
 
 ## Upkeep follows the stake
 
 *[[Upkeep follows the stake · Benefit Owes Upkeep|Benefit Owes Upkeep]] · [[6.5 Economy#6.5.2 Requirements|§6.5.2]]*
 
-1. **Maintaining the foundation consumes rival resources, which must come from within the society** (the First Duty, [[6. Maximum Possibility|Chapter 6]]).
+1. **Maintaining the foundation consumes rival resources, which must come from within the society** (*[[Shared institutions owe the foundation first]]*, [[6. Maximum Possibility|Chapter 6]]).
 1. **Private returns rest in part on that society**: holdings and earnings rely on law, contracts, currency, infrastructure, workforce, and stability that no holder produces alone. A large return is therefore evidence of a substantial stake in shared conditions, not a direct measure of how much of each condition its holder used.
 1. **Beneficiaries of those conditions owe a fair contribution to their upkeep: the benefits may not be kept private while their necessary costs are simply shifted onto others.** If shared institutions charge anyone for upkeep on the ground that they rely on the shared conditions, they can’t exempt another beneficiary by position (Justified authority counts similar stakes alike, [[6. Maximum Possibility|Chapter 6]]). And if anyone objects when others keep a benefit while shifting its cost onto them, the objection makes a claim that holds for every subject who bears that cost ([[A claim against harm recognizes that similar harm to others gives reasons · The Claim Turned Back|A claim against harm recognizes that similar harm to others gives reasons]], [[5.14 Morality|§5.14]]). Since upkeep must come from within the society (step 1), others carry the upkeep a non-contributing beneficiary relies on: those who pay, or those whose foundation erodes. A fair contribution is owed, not a percentage.
 1. **A rule for raising those resources must be justified to everyone it charges, counting relevantly similar claims comparably** (Justified authority counts similar stakes alike, [[6. Maximum Possibility|Chapter 6]]). Benefit, capacity, rents, harms, existing contributions, and actual incidence can differ among people with holdings of the same size.
@@ -1093,7 +1095,7 @@ Collecting what a person owes the foundation falls under the principle. Refusing
 
 *Scope.* A fair-share upkeep obligation is established against any shared institution that charges for upkeep, and against every agent who objects to bearing costs for benefits others keep, not a monotonic burden as a share of income, wealth, or protected assets. Those bases capture different things. Proportional and progressive schedules are candidates, not deductions; benefit, capacity, rents, harms, existing contributions, behavioral response, and actual incidence matter to their assessment. A beneficiary’s ability to move capital or exit can affect whether an instrument works, but bargaining leverage alone is no moral exemption from the obligation. If withholding a fair share sustains a demonstrated threat to someone’s rights, compelled collection may be justified as protection under [[6.3 Representation#6.3.2 Requirements|§6.3.2]], subject to the enforcement requirements in [[6.12 Enforcement#6.12.2 Requirements|§6.12.2]]. It may reach only the amount necessary to avert the threat, up to the share owed.
 
-**Depends on:** [[Shared institutions owe the foundation first|The First Duty]] and [[Justified authority counts similar stakes alike]] ([[6. Maximum Possibility|Chapter 6]]); [[A claim against harm recognizes that similar harm to others gives reasons · The Claim Turned Back|A claim against harm recognizes that similar harm to others gives reasons]] ([[5.14 Morality|§5.14]])
+**Depends on:** [[Shared institutions owe the foundation first]] and [[Justified authority counts similar stakes alike]] ([[6. Maximum Possibility|Chapter 6]]); [[A claim against harm recognizes that similar harm to others gives reasons · The Claim Turned Back|A claim against harm recognizes that similar harm to others gives reasons]] ([[5.14 Morality|§5.14]])
 
 ## A stake counts the same whenever it is borne
 
@@ -1115,10 +1117,10 @@ Collecting what a person owes the foundation falls under the principle. Refusing
 
 *[[The Self-Application Fork|Disjunction]] · [[7.1 Modal Semantics and Its Skeptics|§7.1]]*
 
-What is the modal status of a global deflation of modality? The theory owes a coherent account of its own.
+If a theory explains all modality away (a *global deflation*), it applies to itself. What is its own modal status? It owes a coherent answer.
 
-- **If it is contingent,** then it may still be true of the actual world. It owes an explanation of why a configuration at which it fails does not unmake it as an account of what modality is.
-- **If it is necessary,** then the object-language/meta-theory distinction must be drawn before that necessity is treated as an exception that unmakes the thesis: the theory’s own standing may be a further claim, not automatically another piece of the deflated object language.
+- **If it is contingent,** then it may still be true of the actual world. But things could have been such that it fails, and it must explain why that does not unmake it as an account of what modality is.
+- **If it is necessary,** then it looks like an exception to itself. Before that counts against it, the talk being explained (the object language) must be told apart from the theory explaining it (the meta-theory): the theory’s own standing may be a further claim, not another piece of the talk it deflates.
 
 The restricted claim survives. The global one is not thereby refuted; it still owes an account of its own standing.
 
@@ -1165,9 +1167,9 @@ If X is a source of possibility, then ◇p holds in virtue of X. For this to sup
 
 - **If X is impossible, ¬◇X,** then X has no instances and no relata. Nothing is the case in virtue of what isn’t the case. The impossible isn’t a source but the absence of one.
 - **If X is possible without being necessary, ◇X ∧ ¬□X,** then X’s own possibility is already a fact within the modal structure. A contingent X can coherently ground a restricted range of possibilities while presupposing that wider modal structure. It cannot, on that basis, explain the modal structure as a whole: the account still owes the possibility of the alleged source itself. A source of some possibilities is not yet a source of possibility *as such*.
-- **If X is necessary, □X,** then necessity doesn’t by itself bar X from explanatory priority. Grounding priority and modal status are distinct: an item may be necessary without being explanatorily inert, essence need not reduce to modal fact <sup>[[Bibliography#^ref-fine1994|1]]</sup>, and a necessitist may hold X necessary yet grounding <sup>[[Bibliography#^ref-williamson2013|24]]</sup>. Once that orthogonality is granted, modal classification alone doesn’t close the case. Describing X as necessary uses □, but it doesn’t follow from that description alone that X’s nature or grounding activity is ontologically posterior to the modal structure; a Finean essentialist may hold that □X is true because of what X is. The classification shows something narrower: the modal description □X can’t itself explain the content of ◇ without circularity. Testing that explanatory priority needs additional theory, supplied later by [[The nature of anything within Nature is a feature of Nature]], [[Reality is Nature]], and [[No non-configurational remainder|No Non-Configurational Remainder]].
+- **If X is necessary, □X,** then necessity doesn’t by itself bar X from explanatory priority. Grounding priority and modal status are distinct: an item may be necessary without being explanatorily inert, essence need not reduce to modal fact <sup>[[Bibliography#^ref-fine1994|1]]</sup>, and a necessitist may hold X necessary yet grounding <sup>[[Bibliography#^ref-williamson2013|24]]</sup>. Once that independence is granted, modal classification alone doesn’t close the case. Describing X as necessary uses □, but it doesn’t follow from that description alone that X’s nature or grounding activity comes after the modal structure; a Finean essentialist may hold that □X is true because of what X is. The classification shows something narrower: the modal description □X can’t itself explain the content of ◇ without circularity. Testing that explanatory priority needs additional theory, which three results supply: [[The nature of anything within Nature is a feature of Nature]], [[Reality is Nature]], and [[No non-configurational remainder|No Non-Configurational Remainder]].
 
-**Depends on:** [[Reality either has the capacity for something, or it doesn’t|Every claim is possible or not]] ([[2.1 The S5 Bottleneck|§2.1]]), for the exhaustive classification
+**Depends on:** [[Reality either has the capacity for something, or it doesn’t]] ([[2.1 The S5 Bottleneck|§2.1]]), for the exhaustive classification
 
 ## Bruteness isn’t variation
 
@@ -1210,18 +1212,18 @@ If something makes it possible for possibility to vary, it is itself necessary: 
 *[[Restriction adds nothing · Answering the Relative-Modality Form|Answering the Relative-Modality Form]] · [[7.3 Modal Logic and Modal Knowledge#7.3.1 Impossible Worlds and Relative Modality|§7.3.1]]*
 
 1. A modal base selects, from the worlds available to the semantics, the ones a modal claim quantifies over (Kratzer semantics). For instance, “given what we know” limits the comparison to cases compatible with what we know.
-1. The formula □(T ∧ S ∧ Φ) for the necessity of time, space, and substance states that every represented world corresponding to a real alternative is answerable to Reality’s one modal structure, not that each such world locally realizes the conditions as its own separate inventory.
+1. The formula □(T ∧ S ∧ Φ) for the necessity of time, space, and substance states that every represented world corresponding to a real alternative answers to Reality’s one modal structure, not that each such world holds the conditions as a separate inventory of its own.
 1. Where the base is drawn from real alternatives, it selects a subset of what Reality can admit, and a subset introduces no member the domain lacked.
 1. Some bases admit worlds that aren’t real alternatives. What might be so for all a speaker knows need not be possible, so on the impossible-worlds extensions an epistemic base includes worlds ruled out metaphysically. Such a base quantifies over representations, and □(T ∧ S ∧ Φ) doesn’t range over representations.
 1. ∴ No choice of modal base delivers a real alternative lacking the conditions. Context-relativity varies which necessities are asserted, not what an alternative is. Radical modal pluralism denies any one domain beneath the modal bases, and so rejects Reality’s one complete range ([[1.1 Reality|§1.1]]) rather than meeting the restriction argument.
 
-**Depends on:** [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]]), read across the whole modal structure in step 2
+**Depends on:** [[Time, space, and substance are necessary]] ([[2.5 Triconditional Necessity|§2.5]])
 
 ## Impressiveness is not potency
 
 *[[Impressiveness is not potency|Dissolution]] · [[7.3 Modal Logic and Modal Knowledge#7.3.4 Gasking’s Parody of the Ontological Argument|§7.3.4]]*
 
-The parody needs a superlative premise to invert, and none is present: the route runs from an occurring change to what change requires, ranking no candidate by how impressive it would be. The parody mirrors Anselm’s form rather than this one. The inversion still fails on its own terms. Read “greatness” as impressiveness, and creating while not existing outdoes creating while existing. Read it as what a candidate can do, and non-existence has no capacity to act, cause, or affect, so necessary non-existence names maximal causal inertness, which is what ∅ names. The inverted measure generates the absurdity, and the argument never used a measure at all.
+The parody needs a superlative premise to invert, and none is present: the route runs from an occurring change to what change requires, ranking no candidate by how impressive it would be. The parody mirrors Anselm’s form rather than this one. The inversion still fails on its own terms. Read “greatness” as impressiveness, and creating while not existing outdoes creating while existing. Read it as what a candidate can do, and non-existence has no capacity to act, cause, or affect, so a creator that necessarily doesn’t exist could never have created anything. The inverted measure generates the absurdity, and the argument never used a measure at all.
 
 **Dissolves:** the Gasking inversion
 
@@ -1231,11 +1233,11 @@ The parody needs a superlative premise to invert, and none is present: the route
 
 *[[The block is static only in a sense that costs nothing|Dissolution]] · [[8.1 Time, Change, and the Changeless#8.1.4 Block Universe|§8.1.4]]*
 
-“Static” can mean two things. If it means no super-time hosts the block and no evolution runs across it, the charge is true and affects nothing here. If it means the block’s events stand in no temporal relations at all, it would reach T, but no B-theorist asserts it: events in the manifold stand in earlier-than relations, the very ordering that makes one of its dimensions temporal. The objection trades on the first sense while requiring the second.
+“Static” can mean three things. If it means no super-time hosts the block and no evolution runs across it, the charge is true and affects nothing here. If it means nothing in the block passes, that is the dispute over passage, and the ordering stands either way. If it means the block’s events stand in no temporal relations at all, it would reach T, but no B-theorist asserts it: events in the manifold stand in earlier-than relations, the very ordering that makes one of its dimensions temporal. The objection trades on the first two senses while requiring the third.
+
+**Depends on:** [[Time is ordered succession]] ([[2.4 What Change Needs#2.4.1 One Thing After Another Needs Time|§2.4.1]]); [[Possible change and the three conditions are one fact]] ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]])
 
 **Dissolves:** the static-block objection to temporality, which reaches T only on a sense of *static* no B-theorist asserts
-
-**Depends on:** [[Possible change and the three conditions are one fact]] ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]])
 
 ## A Form takes its content from what it was meant to explain
 
@@ -1245,11 +1247,11 @@ The parody needs a superlative premise to invert, and none is present: the route
 1. **To be a Form at all is to be a determinate *this* rather than *that*.** The Form of the Triangle isn’t the Form of the Circle, and if a Form has nothing it is rather than isn’t, it fixes nothing.
 1. **That determinacy is fixed on the concrete side, the abstract side, or both.** The content comes from the configurations described, from distinctions and relations among Forms or a higher abstract ground, or from some combination of them.
 1. **If the concrete side contributes, the Form is not wholly prior to what it explains.** Its content is at least partly descriptive and downstream from the structured configurations it is invoked to prescribe.
-1. **If the abstract side fixes the content, that side is already structured rather than structureless.** Distinct Forms, a higher ground, and any ordering among them require determinate difference and bearing; a mixed account inherits the result together with the preceding one.
+1. **If the abstract side fixes the content, that side is already structured rather than structureless.** Distinct Forms, a higher ground, and any ordering among them require determinate difference and bearing; a mixed account inherits both results.
 1. **Explaining a concrete instance additionally requires a determinate instantiation relation.** That relation distinguishes Form from instance and runs from alleged ground to grounded, and every such Form and relation belongs to Reality’s one modal structure ([[2.8 Reality–Nature Identity|§2.8]]).
 1. **∴ No Form is a structureless source of concrete configuration or a source beyond Nature.** It is downstream wherever concrete configuration fixes its content, already structured wherever the abstract side fixes it, and internal to Nature wherever it bears a real explanatory relation to an instance.
 
-*Scope.* The reply isn’t that Platonism is incoherent or that native abstract determinacy is impossible. A robust Platonist may keep independently constituted abstracta, and with them withhold N = R, only by rejecting the account of existence ([[1.5 Being|§1.5]]; [[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]) for abstracta (the Abstract Object Fork, [[2.8 Reality–Nature Identity|§2.8]]), and so denying the Difference Principle that account rests on. The Platonist does not thereby gain a second modal maximum, a structureless source of concrete configuration beyond Nature, or a concrete change-realizer lacking the conditions. At issue is prescriptive priority from beyond Nature, not mathematical truth.
+*Scope.* The reply isn’t that Platonism is incoherent or that native abstract determinacy is impossible. A robust Platonist may keep independently constituted abstracta, and with them withhold N = R, only by rejecting the account of existence ([[1.5 Being|§1.5]]; [[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]) for abstracta (the Abstract Object Fork, [[2.8 Reality–Nature Identity|§2.8]]), and so denying that [[Every difference is a difference in something|every difference is a difference in something]], the principle that account rests on. The Platonist does not thereby gain a second modal maximum, a structureless source of concrete configuration beyond Nature, or a concrete change-realizer lacking the conditions. At issue is prescriptive priority from beyond Nature, not mathematical truth.
 
 ## No Abstract-Object Gain
 
@@ -1260,11 +1262,11 @@ The parody needs a superlative premise to invert, and none is present: the route
 1. **The content is neither any one token nor thereby a separate resident of Reality.** In an applied case it describes an invariant of actual or really possible configurations; in a pure case its formal consequences follow from its specification. Proof within the system and application to Nature have different conditions, neither of which requires an independent object ([[3.5 What Math and Physics Confirm|§3.5]]).
 1. **An independently constituted abstract object must either add some truth, modal constraint, ground, access relation, or explanatory difference, or add none.** If it adds one, the Platonist owes that determinate relation and the work it performs. If it adds none, removing the object leaves the representations, specified content, formal consequences, and every established application unchanged.
 1. **The sparse posit supplies no gain in explaining mathematical practice or application.** It is not established by shared representation or formal objectivity; it adds only the bare claim that the object exists.
-1. **∴ Mathematics gives no evidential route to independently constituted abstract objects merely from the objectivity of its content.** A sparse posit remains logically assertible as ontological surplus and a rejection of the *[[No independent abstract realm|No Independent Abstract Realm]]* corollary, not as a countermodel that preserves the premises already in play, or an explanation of the phenomena already accounted for.
+1. **∴ Mathematics gives no evidential route to independently constituted abstract objects merely from the objectivity of its content.** A sparse posit can still be asserted without contradiction, as a surplus and a rejection of the *[[No independent abstract realm|No Independent Abstract Realm]]* corollary, not as a countermodel that preserves the premises already in play, or an explanation of the phenomena already accounted for.
 
 *Scope.* This is a category-wide distinction among real acts of representing, their shareable structural content, and a further independently constituted object. It does not require an inventory of realizations for each pure mathematical structure. Formal specification explains how such content can be shared and investigated; whether a formal structure is really possible or instantiated is a separate question.
 
-The line does not derive a contradiction from *independent abstract objects exist*: if a posit is stipulated to make no difference, it is not refuted by tracing the differences it makes; it is placed. Set beside the structural content it shares, it differs in no place, time, bearing, relation, or content, so by the Difference Principle it is that content under another name (the Univocity of Existence, [[2.8 Reality–Nature Identity|§2.8]]). To retain it as a further existent is to deny the Difference Principle ([[2.8 Reality–Nature Identity|§2.8]]) and to reject the *[[No independent abstract realm|No Independent Abstract Realm]]* corollary by name.
+The line does not derive a contradiction from *independent abstract objects exist*: if a posit is stipulated to make no difference, it is not refuted by tracing the differences it makes; it is placed. Set beside the structural content it shares, it differs in no place, time, bearing, relation, or content, so it is that content under another name (the Univocity of Existence, [[2.8 Reality–Nature Identity|§2.8]]). To retain it as a further existent is to deny that [[Every difference is a difference in something|every difference is a difference in something]] ([[2.8 Reality–Nature Identity|§2.8]]) and to reject the *[[No independent abstract realm|No Independent Abstract Realm]]* corollary by name.
 
 ## Intuition is an act in Nature
 
@@ -1290,12 +1292,12 @@ A Platonist may also reject premise 2 itself. But the enhanced indispensability 
 
 1. **An abstraction principle fixes what an abstract is by an equivalence on its base.** The number of *F*s is the number of *G*s just when the *F*s and *G*s correspond one-to-one; nothing about the number outruns the correspondence facts on the right. Pair each cup with one saucer. If every cup and every saucer has exactly one partner, there are as many cups as saucers.
 1. **An abstract is therefore no more independent than its base.** Its identity is fixed by the base, and its existence asks nothing beyond the base’s correspondence facts; that is what makes it thin.
-1. **If the base is concepts or pluralities borne in Nature, the abstract is an abstraction of Nature.** No Independent Abstract Realm admits exactly that: an abstractum that is “an abstraction of, or structural articulation within, Nature.”
+1. **If the base is concepts or pluralities borne in Nature, the abstract is an abstraction of Nature.** No Independent Abstract Realm admits exactly that: an abstractum that is “an abstraction of Nature or a structural feature within it.”
 1. **If the base lies outside Nature, the abstraction doesn’t put it there.** Frege’s route to infinitely many numbers runs through concepts defined over numbers already introduced, starting from the empty concept, and Hale takes such concepts to be abundant and necessarily existing. The independence of the numbers is then the independence of those concepts. Abstraction presupposes it; it doesn’t earn it.
 1. **Nor does the form of a principle warrant existence.** Principles of exactly the same form can be inconsistent, as Frege’s Basic Law V is, and consistent ones can be incompatible with one another. The acceptability of a principle is settled by conditions abstraction doesn’t itself supply.
 1. **∴ Abstraction supplies no independent realm.** Its objects are abstractions of whatever their base is: Nature’s, where the base is Nature’s; borrowed, where it is not.
 
-*Scope.* No abstraction principle is rejected here, and the existence of numbers isn’t denied. The neo-Fregean is absorbed wherever the base is Nature’s. The route reaches a realm beyond Nature only through abundant, necessarily existing concepts, as Hale holds <sup>[[Bibliography#^ref-hale2013|26]]</sup>, and abstraction leaves that commitment where it found it. Concepts so understood are met by *[[A Form takes its content from what it was meant to explain · The Platonic Inversion|A Form takes its content from what it was meant to explain]]* and *[[No Abstract-Object Gain · Answering Sparse Platonism|No Abstract-Object Gain]]* above, not by anything abstraction adds. Linnebo’s account makes thin objects depend on what they are abstracted from, which may itself include abstracta <sup>[[Bibliography#^ref-linnebo2018|27]]</sup>. That is the premise 2 dependence, not a placement in Nature; where the base is Nature’s, the two coincide.
+*Scope.* No abstraction principle is rejected here, and the existence of numbers isn’t denied. The neo-Fregean is absorbed wherever the base is Nature’s. The route reaches a realm beyond Nature only through abundant, necessarily existing concepts, as Hale holds <sup>[[Bibliography#^ref-hale2013|26]]</sup>, and abstraction leaves that commitment where it found it. Concepts so understood are met by *[[A Form takes its content from what it was meant to explain · The Platonic Inversion|A Form takes its content from what it was meant to explain]]* and *[[No Abstract-Object Gain · Answering Sparse Platonism|No Abstract-Object Gain]]*, not by anything abstraction adds. Linnebo’s account makes thin objects depend on what they are abstracted from, which may itself include abstracta <sup>[[Bibliography#^ref-linnebo2018|27]]</sup>. That is the premise 2 dependence, not a placement in Nature; where the base is Nature’s, the two coincide.
 
 **Depends on:** the abstractionist account of identity <sup>[[Bibliography#^ref-hale2013|26]],[[Bibliography#^ref-linnebo2018|27]],[[Bibliography#^ref-frege1884|28]]</sup>; [[2.8 Reality–Nature Identity|No Independent Abstract Realm (§2.8)]]
 
@@ -1333,16 +1335,16 @@ A Platonist may also reject premise 2 itself. But the enhanced indispensability 
 
 1. **If the Platonist takes the realm to be non-contingent, the Platonist holds □A, where A says there are independent abstract mathematical objects.** Hale defends the necessity of such objects <sup>[[Bibliography#^ref-hale2013|26]]</sup>.
 1. **In S5, □A holds just when ◇□A does** ([[2.1 The S5 Bottleneck|§2.1]]). The claim stands or falls with the premise that the realm possibly exists necessarily.
-1. **The mirror premise that the realm could be necessarily absent (◇□¬A) is equally well formed, and the two can’t both hold.** Together they would entail that the realm must exist and must fail to exist (□A ∧ □¬A). The question is which possibility premise is warranted, and S5 can’t answer it: it transfers a warranted possibility premise and supplies none ([[The ontological argument never earns its possibility premise|Possibility-Premise Burden]], [[10.1.1 Ontological Arguments|§10.1.1]]). This is the form of the symmetry objection to the modal ontological argument <sup>[[Bibliography#^ref-oppy1995|35]],[[Bibliography#^ref-sobel2003|36]]</sup>; it is used here only to show that S5 can’t choose, not to establish ◇□¬A.
+1. **The mirror premise that the realm could be necessarily absent (◇□¬A) is equally well formed, and the two can’t both hold.** Together they would entail that the realm must exist and must fail to exist (□A ∧ □¬A). The question is which possibility premise is warranted, and S5 can’t answer it: it transfers a warranted possibility premise and supplies none ([[The ontological argument never earns its possibility premise]], [[10.1.1 Ontological Arguments|§10.1.1]]). This is the form of the symmetry objection to the modal ontological argument <sup>[[Bibliography#^ref-oppy1995|35]],[[Bibliography#^ref-sobel2003|36]]</sup>; it is used here only to show that S5 can’t choose, not to establish ◇□¬A.
 1. **Real possibility is warranted by a witness or a derivation, not by coherence.** A description can be consistent and conceivable and still name nothing Reality admits. A witness settles possibility by occurring, not by being described ([[1.3 Change|§1.3]]; real possibility, [[1.2 Modal Status#1.2.1 Possibility and Impossibility|§1.2.1]]). Possibility may also be derived from premises already warranted. Coherence and conceivability do neither.
-1. **The Platonist has no witness, and one derivation.** A witness would be access to the realm, and the four routes to such access have been met above. The derivation runs from the necessity of mathematical truth, which isn’t in dispute, together with the face-value reading on which those truths are claims that objects exist.
+1. **The Platonist has no witness, and one derivation.** A witness would be access to the realm, and the four routes to such access have been met. The derivation runs from the necessity of mathematical truth, which isn’t in dispute, together with the face-value reading on which those truths are claims that objects exist.
 1. **∴ The Platonist’s claim that the realm exists necessarily (□A) is exactly as warranted as the face-value semantics, and no more.** It rests on an input S5 doesn’t supply, as the modal ontological argument rests on ◇□MGB (possibly, a maximally great being exists necessarily).
 
 *Scope.* This doesn’t target views that decline a completed totality of abstracta, as Linnebo’s does, or a fact of the matter, as Balaguer’s does. Parity in warrant runs both ways. A negative existential can’t be exhibited, and the Reality–Nature identity argument ([[2.8 Reality–Nature Identity|§2.8]]) derives No Independent Abstract Realm from the Abstract Object Fork and the account of existence ([[1.5 Being|§1.5]]; [[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]), not from a witnessed result.
 
-The two positions aren’t symmetric in what they posit, though. Nothing is posited beyond what is exhibited in Nature, and by the Abstract Object Fork ([[2.8 Reality–Nature Identity|§2.8]]) rejecting the *[[No independent abstract realm|No Independent Abstract Realm]]* corollary, and with it N = R, would mean refusing the account of existence ([[1.5 Being|§1.5]]; [[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]) for abstracta, which rests on the Difference Principle ([[2.8 Reality–Nature Identity|§2.8]]). Refusing it leaves the Platonist a difference in nothing, which is no difference, and the same holds for a theist’s atemporal ground that differs from structure in nothing; held apart by bare thisness, such a ground gives *this* nothing to apply to ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]). If a ground is said to differ only by subsisting, it differs only as pure act, where every way of holding it ends in structure or in Nature under another name ([[10.2.2 Via Negativa|§10.2.2]]). The Platonist adds a necessary existent whose only remaining support is a semantic reading, and *[[No Abstract-Object Gain · Answering Sparse Platonism|No Abstract-Object Gain]]* shows that existent idle. This is a burden argument, not a warrant argument.
+The two positions aren’t symmetric in what they posit, though. Nothing is posited beyond what is exhibited in Nature, and by the Abstract Object Fork ([[2.8 Reality–Nature Identity|§2.8]]) rejecting the *[[No independent abstract realm|No Independent Abstract Realm]]* corollary, and with it N = R, would mean refusing the account of existence ([[1.5 Being|§1.5]]; [[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]) for abstracta, which rests on the principle that [[Every difference is a difference in something|every difference is a difference in something]] ([[2.8 Reality–Nature Identity|§2.8]]). Refusing it leaves the Platonist a difference in nothing, which is no difference, and the same holds for a theist’s atemporal ground that differs from structure in nothing; held apart by bare thisness, such a ground gives *this* nothing to apply to ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]). If a ground is said to differ only by subsisting, it differs only as pure act, where every way of holding it ends in structure or in Nature under another name ([[10.2.2 Via Negativa|§10.2.2]]). The Platonist adds a necessary existent whose only remaining support is a semantic reading, and *[[No Abstract-Object Gain · Answering Sparse Platonism|No Abstract-Object Gain]]* shows that existent idle. This is a burden argument, not a warrant argument.
 
-Benacerraf set two desiderata against each other: a homogeneous face-value semantics, and an epistemology fitting a causal account of knowledge. In the accounts he surveyed, each secured one at the other’s cost <sup>[[Bibliography#^ref-benacerraf1973|37]]</sup>. The four routes above were attempts to secure both, and they hold only as far as those boxes close them, which is conditionally.
+Benacerraf set two desiderata against each other: a homogeneous face-value semantics, and an epistemology fitting a causal account of knowledge. In the accounts he surveyed, each secured one at the other’s cost <sup>[[Bibliography#^ref-benacerraf1973|37]]</sup>. The four routes were attempts to secure both, and each is answered only within the limits its own box states.
 
 The narrower point carries over from [[10.1.1 Ontological Arguments|§10.1.1]]: S5 transfers a possibility premise and supplies none. The realm isn’t shown impossible. The Platonist’s remaining warrant sits in a choice of semantics.
 
@@ -1354,15 +1356,15 @@ The narrower point carries over from [[10.1.1 Ontological Arguments|§10.1.1]]: 
 
 The PSR route to an external necessary ground takes one of two forms.
 
-Leibniz and Clarke start from Reality’s contingency. That starting point is unavailable, since ∅ isn’t a coherent alternative: the structure is necessary, and no contingency of the whole remains for the demand to take hold of. This form is dissolved before it starts.
+Leibniz and Clarke start from Reality’s contingency. That starting point is unavailable, since Absolute Absence isn’t a coherent alternative: the structure is necessary, and no contingency of Reality remains for the demand to take hold of. This form is dissolved before it starts.
 
 Pruss starts from the contingency of all the contingent facts taken together (the Big Conjunctive Contingent Fact, or BCCF). The necessity of Nature doesn’t touch that premise, so this form isn’t dissolved. But the demand it raises is an internal one, met from within by the minimal conditions that make the whole possible, and on the cycle of [[4.6 Singularity|§4.6]] by earlier phases as well.
 
 Modal PSR doesn’t by itself identify a personal external explainer, and no explainer beyond Nature can meet it. Particular explainers belong to [[10.1 Arguments for a Divine Ground|§10.1]] and [[11.10 What Remains of God|§11.10]].
 
-**Dissolves:** the contingency-premised theistic PSR demand
+**Depends on:** [[Nothing never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]]) and [[Nature is necessary]] ([[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]); [[Concrete work incurs the conditions]] ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]), with [[Each condition brings the other two]] ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]) and [[Formal descriptions depend on operative work]] ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]); [[No unconditioned ground]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]])
 
-**Depends on:** [[Concrete work incurs the conditions]] ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]), with [[Each condition brings the other two]] ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]) and [[Formal descriptions depend on operative work]] ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]); [[No unconditioned ground]] ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]])
+**Dissolves:** the contingency-premised theistic PSR demand
 
 # Chapter 9 · Physics and Mind
 
@@ -1371,11 +1373,11 @@ Modal PSR doesn’t by itself identify a personal external explainer, and no exp
 *[[Conditions on There Being a Mind · The Idealist Inversion|The Idealist Inversion]] · [[9.5 Idealism|§9.5]]*
 
 1. **If a mind is invoked to ground or constitute an experienced world, it must have that experience as its state, encode it, or keep it in being.** Otherwise it cannot perform the explanatory role for which idealism invokes it.
-1. **Each makes the mind a ground of live experience, and such a ground instantiates temporality, spatiality, and substantiality** (the Encoding Dilemma, [[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]). If the experience is the mind’s own state, that state’s structure belongs to the mind. If the mind encodes the experience, the conditions are at work in the processing. If the mind keeps a distinct experience in being, the sustaining is concrete work, and [[Concrete work incurs the conditions|concrete work incurs the conditions]].
+1. **Each makes the mind a ground of live experience, and such a ground instantiates temporality, spatiality, and substantiality** (*[[Whatever grounds an experience has its structure, encodes it, or sustains another]]*, [[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]). If the experience is the mind’s own state, that state’s structure belongs to the mind. If the mind encodes the experience, the conditions are at work in the processing. If the mind keeps a distinct experience in being, the sustaining is concrete work, and [[Concrete work incurs the conditions|concrete work incurs the conditions]].
 1. **If a mind grounds or constitutes an experienced world, it therefore instantiates the conditions.** Without distinction, order, and bearing, no candidate remains for the stipulated role.
-1. **∴ Idealism can relocate the conditions into a fundamental mind, but it cannot remove them from Reality.** Fundamentality fixes explanatory order; it does not exempt the proposed fundamental from the structure required to play its role.
+1. **∴ Idealism can relocate the conditions into a fundamental mind, but it cannot remove them from Reality.** Being fundamental settles what explains what; it does not exempt the proposed ground from the structure its role requires.
 
-*Scope.* This is a relocation verdict rather than an incoherence one: the conditions are granted and re-housed, not removed, and the position survives wherever it disputes the Encoding Dilemma’s premises. A separate question belongs to [[5.17 Spirituality#5.17.5 Conclusions|§5.17.5]]: whether a contentless or objectless awareness hosts no world at all.
+*Scope.* This is a relocation verdict rather than an incoherence one: the conditions are granted and re-housed, not removed. If an idealist wants them gone, they have to say which premise is false, among those that put the conditions in the mind, and why ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]). A separate question belongs to [[5.17 Spirituality#5.17.5 Conclusions|§5.17.5]]: whether a contentless or objectless awareness hosts no world at all.
 
 # Chapter 10 · Rival Ultimates
 
@@ -1391,14 +1393,14 @@ Modal PSR doesn’t by itself identify a personal external explainer, and no exp
 1. **The candidate would both have to be able to exercise those powers and be unable to exercise them.** The contradiction holds wherever the candidate is supposed to exist, so nothing possible answers to MGB₀ (¬◇MGB₀).
 1. **∴ MGB₀ so described necessarily does not exist (□¬MGB₀).** Modal duality makes the two claims equivalent.
 
-*Scope.* This refutes the fully withdrawn conjunction, not the thinner maximal-greatness predicate on its own.
+*Scope.* This refutes the whole combination, personal powers with every condition withdrawn, not the thinner description, maximal greatness on its own.
 
 ## The Floor, Not the Ceiling
 
 *[[The Floor, Not the Ceiling · The Ontological Inversion|The Ontological Inversion]] · [[10.1.1 Ontological Arguments|§10.1.1]]*
 
 1. **Anselm’s criterion ranks candidates by greatness, so a candidate must first be determinate enough to enter the comparison.** *That than which no greater can be conceived* is comparative, and a comparison requires terms with content.
-1. **The strict withdrawal description removes time, place, bearing, and every determinate analogue that could perform their roles.** The subtraction is on the object side, not merely a failure of the conceiving act ([[3.3 Time, Space, and Substance - No Structureless Way Out#3.3.4 The Conceivability Trap|§3.3.4]]).
+1. **The strict withdrawal description removes time, place, bearing, and every determinate analogue that could perform their roles.** The subtraction takes from the object itself; it isn’t merely a failure of the act of conceiving ([[3.3 Time, Space, and Substance - No Structureless Way Out#3.3.4 The Conceivability Trap|§3.3.4]]).
 1. **The description supplies no determinate candidate for Anselm’s criterion to rank.** It is not the lowest member of the scale; it fails the prior condition for membership at all ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]]).
 1. **∴ Withdrawing the conditions cannot make a candidate greater.** The conditions are the minimum for admission, what any candidate must already instantiate to be rankable, not the ceiling of greatness or proof that anything is unsurpassable. The criterion still needs a determinate subject and an independent account of greatness.
 
@@ -1411,9 +1413,9 @@ Modal PSR doesn’t by itself identify a personal external explainer, and no exp
 Can a divine mind ground creaturely possibility without a capacity for anything distinct from itself?
 
 - **If it has no such capacity,** then it cannot ground creaturely possibility, since no creature is really possible for it.
-- **If it has that capacity,** then it already admits a determinate this and that, ground and creature as really distinct relata, and bare numerical difference will not do, since the theory needs a real grounding relation rather than two unrelated labels.
+- **If it has that capacity,** then it already admits a determinate this and that, ground and creature, really distinct from each other. Bare numerical difference will not do, since the theory needs a real grounding relation rather than two unrelated labels.
 
-If it supplies any grounding, that grounding needs relationally articulated otherness: the distinction role, needed prior to any act of creating, which is spatiality if creator and creature stand in concrete separation ([[1.4 Three Conditions#1.4.2 Space|§1.4.2]]).
+If it supplies any grounding, that grounding needs ground and creature to be really apart. That is the distinction role, needed prior to any act of creating, and it is spatiality if creator and creature stand in concrete separation ([[1.4 Three Conditions#1.4.2 Space|§1.4.2]]).
 
 **Depends on:** [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]])
 
@@ -1431,7 +1433,7 @@ The partition is exhaustive: nondependence, necessary dependence, or contingent 
 
 The trilemma shows what the dependence relation between God and necessary truth requires; it doesn’t claim that theism is incoherent or that every theory within a branch is equivalent. Divine simplicity belongs to [[10.2.1 Divine Simplicity|§10.2.1]]: the identity of God with the divine attributes, which speaks directly to the necessary-dependence horn. Two questions belong to [[11.3 Aseity and Modal Standing#11.3.1 Necessity|§11.3.1]]: what divine necessity amounts to as an attribute, and what indexing omnipotence to logical possibility gives up.
 
-**Dependency routes:** necessary- and contingent-dependence horns: [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]); closing step: [[Nature is necessary]] ([[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]]) and [[No unconditioned ground]] ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]); concrete-thinking horn: [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]])
+**Dependency routes:** necessary- and contingent-dependence horns: [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]); closing step: [[Nature is necessary]] ([[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]) and [[No unconditioned ground]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]); concrete-thinking horn: [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]])
 
 ## The ground fails its own preconditions
 
@@ -1442,7 +1444,7 @@ The trilemma shows what the dependence relation between God and necessary truth 
 1. **No determinate thing remains to perform the grounding role.** The description fixes neither one subject rather than another nor a subject rather than ∅, the withdrawal of every structured state ([[2.7 Nothing to Consider#2.7.1 Absolute Absence (∅)|§2.7.1]]).
 1. **∴ The strict withdrawal description fixes no possible ground of intelligibility.** ∅ is not a possible state, so removing every condition of determinacy cannot identify a subject that grounds anything ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]]).
 
-*Scope.* The line applies to a description withdrawing all three conditions while refusing every replacement articulation, and on nothing weaker. Three things aren’t declared empty: a determinate atemporal ground, an analogical account that states what its proportion preserves, and a proposal on which modal truths follow from what the ground is. Any such referent is already placed as Nature’s structure or modal standing, as dependent on what it grounds, or as a configuration of Nature where it does concrete work ([[No unconditioned ground]], [[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]; [[No unconditioned essence|No Unconditioned Essence]], [[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]). That placement is applied to particular descriptions in [[10.2.1 Divine Simplicity|§10.2.1]], [[10.4 What the Rivals Carried|§10.4]], and [[11.10 What Remains of God|§11.10]]. The conclusion converges with *[[The contentless God has no referent]]* without depending on it: the strict-withdrawal premise and the conclusion run on [[2.7 Nothing to Consider|§2.7]] directly, so nothing here is borrowed from Chapter 11.
+*Scope.* The line applies to a description withdrawing all three conditions while refusing anything that could stand in for them, and to nothing weaker. Three things aren’t declared empty: a determinate atemporal ground, an analogical account that states what its proportion preserves, and a proposal on which modal truths follow from what the ground is. Any such referent is already placed as Nature’s structure or modal standing, as dependent on what it grounds, or as a configuration of Nature where it does concrete work ([[No unconditioned ground]], [[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]; [[No unconditioned essence|No Unconditioned Essence]], [[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]). That placement is applied to particular descriptions in [[10.2.1 Divine Simplicity|§10.2.1]], [[10.4 What the Rivals Carried|§10.4]], and [[11.10 What Remains of God|§11.10]]. The conclusion converges with *[[The contentless God has no referent]]* without depending on it: the strict-withdrawal premise and the conclusion run on [[2.7 Nothing to Consider|§2.7]] directly, so nothing here is borrowed from Chapter 11.
 
 ## The Nothing-to-Know Problem
 
@@ -1450,12 +1452,12 @@ The trilemma shows what the dependence relation between God and necessary truth 
 
 With nothing other than itself, is there anything for the ground to know?
 
-- **If it knows something other than itself,** then it stands in a real relation to something it isn’t. Its rationality is then conditioned by what that other thing supplies. The same holds for relating and for acting. Whatever the direction of dependence in existence, the ground doesn’t hold these predicates independently: it holds them by there being something else to hold them toward.
+- **If it knows something other than itself,** then knower and known are two. If the other thing supplies the content, the knowledge depends on it. If the ground knows other things by knowing itself, as Aquinas says of God (*ST* I.14.5), then what it knows in itself already tells one thing from another, and the content is articulated there. Relating and acting likewise take something besides the ground to relate to or act on.
 - **If it knows only itself,** then knower, known, and knowing are roles within the one proposed actuality. Those roles must have determinate content; merely naming them does not establish self-knowledge. The requirement is articulation, not an inference to separable parts or a second subject. If a defense retains one simple act, it must explain how that act is really self-knowing.
 
 Rationality doesn’t become free by being placed in a necessary being. It requires determinate known content either way, and the argument must say how that content is supplied. The dilemma concerns the ground’s possession of rational and relational predicates, not whether a first cause exists or whether logic requires grounding. Partlessness alone neither supplies the account nor rules it out.
 
-**Depends on:** [[Space is relational distinctness|Relational Distinctness]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]])
+**Depends on:** [[Any plurality has real difference]] ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]])
 
 ## Determination is not a limit
 
@@ -1482,7 +1484,7 @@ On Rasmussen’s own reading, which removes only arbitrary limits and keeps ever
 
 *Scope.* The line establishes that Nature has no categorial beginning. Craig and Sinclair define *begins to exist* without any prior state: e exists at a first time t, the actual world contains no timeless existence of e, and e’s existing at t is a tensed fact <sup>[[Bibliography#^ref-craigSinclair2009|39]]</sup>. The tensed clause adds absolute becoming at t but no passage from an earlier condition, so it defines a first coordinate that becomes present, and the line closes the categorial onset: whether that becoming is itself an entry into time from its absence. It concedes no first moment: time has none, since every moment comes after an earlier one ([[4.2 Time#4.2.2 Requirements|§4.2.2]]). A contingent first state is also ruled out by a second route, the adopted realization premise (the separate result [[The First-State Dilemma]], [[4.6 Singularity|§4.6]]), which an atemporal personal cause may reject without gaining a first state.
 
-The present line doesn’t by itself establish that Nature is necessary, which the modal proof argues separately ([[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]]), and it doesn’t touch the simultaneous-dependence burden, which asks for moment-by-moment sustaining rather than for an origin ([[10.1.6 The Divine Conservation Argument|§10.1.6]]). The condition-by-condition form, that no condition can be entered from its own absence, is argued in [[4.5 Binding of the Conditions#4.5.5 Conclusions|§4.5.5]] (*[[No Entry from Absence · The Three Changes|No Entry from Absence]]*). If a defender grants the conclusion, that defender may still press that Nature is held in being without having begun.
+The present line doesn’t by itself establish that Nature is necessary, which the modal proof argues separately ([[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]), and it doesn’t touch the simultaneous-dependence burden, which asks for moment-by-moment sustaining rather than for an origin ([[10.1.6 The Divine Conservation Argument|§10.1.6]]). The condition-by-condition form, that no condition can be entered from its own absence, is argued in [[4.5 Binding of the Conditions#4.5.5 Conclusions|§4.5.5]] (*[[No Entry from Absence · The Three Changes|No Entry from Absence]]*). If a defender grants the conclusion, that defender may still press that Nature is held in being without having begun.
 
 ## The Reaper-Cause Dilemma
 
@@ -1508,7 +1510,7 @@ How can a timeless, immutable choice produce a contingent beginning?
 - **If something changed between not creating and creating,** then time was already there at the point of beginning. The agent persists across a distinguishable difference, and creating stands after not-creating in the order of the effect: persistence, differentiation, and succession appear at the point of initiation.
 - **If nothing changed,** then no beginning occurs in the agent’s act. To keep the effect contingent, the immutable willing must nevertheless have been able to differ, leaving an ungrounded modal contrast in the timeless picture. If it could not differ, the effect is necessary.
 
-A transition presupposes succession; no transition either leaves the contingency unexplained or loses it. The dilemma concerns a timeless, immutable agent’s choosing to produce a contingent beginning, not whether a first cause would be personal or whether every relation of eternal dependence is incoherent.
+A transition presupposes succession; no transition either leaves the contingency unexplained or loses it. Why the whole of Nature is this one goes unexplained too ([[8.2 Contingency, Necessity, and Nothingness#8.2.1 The Principle of Sufficient Reason|§8.2.1]]), but the choice was brought in to explain a contrast of that kind. The dilemma concerns a timeless, immutable agent’s choosing to produce a contingent beginning, not whether a first cause would be personal or whether every relation of eternal dependence is incoherent.
 
 **Depends on:** [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]])
 
@@ -1516,11 +1518,11 @@ A transition presupposes succession; no transition either leaves the contingency
 
 *[[Nothing is exempted from the PSR at its terminus|Dissolution]] · [[10.1.5 Cosmological Arguments|§10.1.5]]*
 
-The Taxicab objection charges that the PSR is dismissed the instant it reaches its own terminus, exempting the destination from the demand that powered the trip. The charge lands against any account that stops by fiat. It doesn’t land here, because nothing is exempted: the demand was never well-formed against the order in the first place, since causation relates elements within an order and the order isn’t one of its own elements. Locating necessity in T, S, and Φ answers Oppy’s symmetry the same way: not by out-explaining a rival terminus, but by being what any terminus, divine or physical, would have to instantiate.
+The Taxicab objection charges that the PSR is dismissed the instant it reaches its own terminus, exempting the destination from the demand that powered the trip. The charge lands against any account that stops by fiat. It doesn’t land here, because nothing is exempted. Why the order is necessary has an answer: change is necessarily possible, and it requires all three conditions. What caused the order is a different demand, and it was never well-formed, since causation relates elements within an order and the order isn’t one of its own elements. Locating necessity in T, S, and Φ answers Oppy’s symmetry the same way: not by out-explaining a rival terminus, but by being what any terminus, divine or physical, would have to instantiate.
+
+**Depends on:** [[Nature is necessary]] ([[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]])
 
 **Dissolves:** the Taxicab objection, as pressed against an order whose necessity is constitutive rather than stipulated
-
-**Depends on:** [[Nature is necessary]] ([[2.9 Together#2.9.1 Necessity of Nature|§2.9.1]])
 
 ## The Sustenance Fork
 
@@ -1533,7 +1535,7 @@ Given God’s necessary existence, is the sufficient sustaining relation to this
 
 Necessarily sustaining some order supplies no third status for this particular relation: it is still necessary or contingent. Structural necessity likewise does not by itself necessitate a particular configuration. In question is the sufficient relation to this effect, not necessary existence or creator-status taken alone.
 
-**Depends on:** [[Possible change and its conditions are one fact|Constitutive Grounding Non-Propagation]] ([[8.2 Contingency, Necessity, and Nothingness#8.2.5 The Modal Collapse Objection|§8.2.5]]); [[The Timeless Choice Problem]] ([[10.1.5 Cosmological Arguments|§10.1.5]])
+**Depends on:** [[Possible change and its conditions are one fact]] ([[8.2 Contingency, Necessity, and Nothingness#8.2.5 The Modal Collapse Objection|§8.2.5]]); [[The Timeless Choice Problem]] ([[10.1.5 Cosmological Arguments|§10.1.5]])
 
 ## The Divine Causation Trilemma
 
@@ -1554,11 +1556,11 @@ The partition is exhaustive within the divine-causation question: the creature i
 What does the tuning optimize?
 
 - **If it optimizes one particular sign,** then that sign counts for less the more signs there were to pick from. The fit itself is real, and local. But its evidential weight has to include every parameter, signal, method, and tradeoff the fit was selected out of.
-- **If it makes the universe easier to discover,** then the standard of easier has to be settled before the measurement, not after it. The argument gains a datum beyond life-permission. But it owes three things: that independent measure, the range of worlds this one is compared against, and how likely the result is on naturalistic, axiarchic, and theistic hypotheses alike.
+- **If it makes the universe easier to discover,** then the standard of easier has to be settled before the measurement, not after it. The argument then gains evidence beyond life-permission. But it owes three things: that independent measure, the range of worlds this one is compared against, and how likely the result is on naturalistic, axiarchic, and theistic hypotheses alike.
 
 Neither branch yields design from discoverability alone: the local fit is discounted by the field it was picked from, and the global claim waits on a measure fixed in advance. The dilemma doesn’t deny the reported physical sensitivity or reduce inquiry to observer selection. It separates local signal enhancement from the wider claim that the universe is tuned for scientific discovery.
 
-**Dependency routes:** both routes: [[Possibility precedes probability]] ([[2.9 Together#2.9.5 Possibility Precedes Probability|§2.9.5]]); global-discoverability route: [[A coordinated network can have an epistemic capacity no member has alone]] ([[5.4 Knowledge|§5.4]])
+**Dependency routes:** both routes: [[Possibility precedes probability]] ([[2.9 Necessity of Nature#2.9.5 Possibility Precedes Probability|§2.9.5]]); global-discoverability route: [[A coordinated network can have an epistemic capacity no member has alone]] ([[5.4 Knowledge|§5.4]])
 
 ## The Law-Free Condition Fork
 
@@ -1567,11 +1569,11 @@ Neither branch yields design from discoverability alone: the local fit is discou
 Strip the laws away. Is the same starting condition still there to compare against?
 
 - **If it is,** then the laws are a further fact needing explanation, but explaining them isn’t yet naming an agent. If laws are additional governing facts, their presence is something further to explain. The contrast may support a law-supplying principle, but identifying that principle as a personal God requires a separate bridge from governance to agency and intention.
-- **If it isn’t,** then there was never a lawless rival to compare ours against. If the powers and modal profile belong to the complete condition, or if laws describe the history rather than govern it from outside, removing the law changes or incompletely specifies the condition. The purported lawless alternative hasn’t been held fixed.
+- **If it isn’t,** then there was never a lawless rival to compare ours against. If what a thing can do belongs to the complete condition, or if laws describe the history rather than govern it from outside, then removing the law changes the condition or leaves it incompletely described. The purported lawless alternative hasn’t been held fixed.
 
 Either way lawfulness alone doesn’t reach a personal God: the first branch needs a further bridge from governance to agency, and the second has no lawless rival to compare against. The dilemma doesn’t decide among Humean, powers, and governing accounts of law. It fixes what each account leaves for the lawfulness argument to explain.
 
-**Dependency routes:** constitutive-law branch: [[Nature’s basic laws are built in, not imposed]] ([[2.9 Together#2.9.3 Laws as Constitutive|§2.9.3]]); governing-law branch: [[Possibility precedes probability]] ([[2.9 Together#2.9.5 Possibility Precedes Probability|§2.9.5]])
+**Dependency routes:** constitutive-law branch: [[Nature’s basic laws are built in, not imposed]] ([[2.9 Necessity of Nature#2.9.3 Laws as Constitutive|§2.9.3]]); governing-law branch: [[Possibility precedes probability]] ([[2.9 Necessity of Nature#2.9.5 Possibility Precedes Probability|§2.9.5]])
 
 ## The Any-Tuning Problem
 
@@ -1579,8 +1581,8 @@ Either way lawfulness alone doesn’t reach a personal God: the first branch nee
 
 Is an omnipotent designer bound by the tuning that conscious life needs?
 
-- **If the designer is bound by that tuning,** then it wasn’t chosen, so no chooser is explained. The configuration is required rather than selected at divine discretion, so the designer doesn’t explain why it obtains instead of another.
-- **If the designer isn’t bound by it,** then this configuration wasn’t the only way, and its narrowness proves nothing. God could produce the same result under other coherent configurations, so this configuration’s narrowness doesn’t favor a designer without an independently specified account of divine intention.
+- **If the designer is bound by that tuning,** then once the aim and the laws are set, the tuning was not chosen, and it points to no chooser. If the designer chose the laws, the third case applies.
+- **If the designer isn’t bound by it,** then another way was open, and the narrowness of this one does not favor a designer without an independently specified account of divine intention.
 - **If the designer is bound to a range of life-permitting configurations but keeps discretion within it,** then the boundary of that range is the life-permitting constraint itself (which is exactly what the narrowness names). The designer is then bound by it, as in the first horn. Discretion may survive over which admissible profile is actual, but a selection claim about that is evidence only on the independently specified account of divine intention the second horn already found missing. The same holds if the binding is conditional on laws the designer chose: given those laws, life needs the narrow band, and the choice of these laws over others is explained only by that same intention model. Either way the narrowness isn’t what the choice explains.
 
 Narrowness can mark a constraint or a discretionary selection. It cannot explain the chooser in both roles at once. Narrowness alone doesn’t establish a discretionary omnipotent tuner. The dilemma doesn’t exclude a Bayesian fine-tuning argument with an independently licensed comparison class.
@@ -1594,7 +1596,7 @@ On a teleological reading that calls an environment tuned for its occupants: is 
 - **If sustaining awareness is sufficient,** an endless-conscious-punishment environment qualifies too. The criterion classifies both environments without establishing that either serves its occupants’ good or that longer sustenance is better tuning.
 - **If sustaining awareness is not sufficient,** the further condition must be stated and defended. To certify this world while excluding hell, the account must show how that condition distinguishes them. Shared suffering alone neither supplies nor excludes every distinction of degree, distribution, purpose, or final outcome.
 
-Bare sustenance does not distinguish benevolent provision from sustained torment. That is a limit of the specified criterion, not a ranking of environments or a refutation of fine-tuning arguments generally. In Collins’s life-permitting sense, an environment’s permitting life supplies no promise of welfare by itself. If welfare is added as the intended end, its comparison and distribution rule must be assessed under [[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]] ([[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]) and the distribution test ([[12.5 Theodicies#12.5.5 Skeptical Theism|§12.5.5]]). For the sets that keep endless conscious punishment, each of those rules fails ([[12.3 Divine Authority#12.3.12 Divine Punishment|§12.3.12]]). If a branch denies endless conscious punishment, it does not supply that particular hell comparator.
+Bare sustenance does not distinguish benevolent provision from sustained torment. That is a limit of the specified criterion, not a ranking of environments or a refutation of fine-tuning arguments generally. In Collins’s life-permitting sense, an environment’s permitting life supplies no promise of welfare by itself. If welfare is added as the intended end, its comparison and distribution rule must be named, as with [[A greater good must be named before it justifies suffering|any greater good offered to justify suffering]] ([[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]), and then pass the distribution test ([[12.5 Theodicies#12.5.5 Skeptical Theism|§12.5.5]]). For the sets that keep endless conscious punishment, each of those rules fails ([[12.3 Divine Authority#12.3.12 Divine Punishment|§12.3.12]]). If a branch denies endless conscious punishment, it does not supply that particular comparison with hell.
 
 **Depends on:** [[The Any-Tuning Problem]] ([[10.1.9 The Fine-Tuning Argument|§10.1.9]])
 
@@ -1604,7 +1606,7 @@ Bare sustenance does not distinguish benevolent provision from sustained torment
 
 Is the condition the doctrine promises a way things could be?
 
-- **If it is,** a setting was available in which conscious beings persist without the hostility, and this one obtains instead. Tuning then evidences that a target was hit, not that the target was good, and the step from *finely tuned* to *benevolent tuner* is left unsupported.
+- **If it is,** a setting was available in which conscious beings persist without the hostility, and this one obtains instead. Tuning is then evidence that a target was hit, not that the target was good, and the step from *finely tuned* to *benevolent tuner* is left unsupported.
 - **If it is not,** the doctrine names no real possibility, and the compensation that answers suffering elsewhere in the tradition is unavailable with it.
 
 A third reply holds that what is promised is no setting at all but a relation, and so not an alternative to these constants. A relation obtains between terms that stand apart, across a shared order, with something borne between them. Withdraw those and the remainder describes a relation without being one, which is the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] applied to the promise rather than to its maker. The fork tests the inference from tuning to a good tuner. It doesn’t touch the reported physical sensitivity, and it leaves the bare design inference where the earlier forks leave it. If on a tradition the promised condition is this same order continued, rather than a distinct setting, that tradition answers the first horn by denying that there are two settings to compare; it then owes what distinguishes them.
@@ -1639,7 +1641,7 @@ Take pain and the living body’s response to what hurts. Is the experience that
 
 Either way the harmony supplies no selector beyond Nature: on the first branch there is nothing to pair, and on the second the pairing stays inside Nature. The dilemma targets the inference from psychophysical harmony to a selector beyond Nature. It doesn’t prove the identity ([[5.1 Consciousness|§5.1]]) or exclude a Bayesian case built on an independently licensed comparison class.
 
-**Dependency routes:** interior-of-the-outside branch: [[If feeling is the operation itself, the hard problem counts one operation twice]], [[No complete duplicate without feeling|No Complete Duplicate Without Feeling]] and [[Selection cannot have shaped a feeling that does nothing]] ([[5.1 Consciousness|§5.1]]); further-thing branch: [[Nature is time, space, and substance]] ([[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]]); Bayesian scope: [[Possibility precedes probability]] ([[2.9 Together#2.9.5 Possibility Precedes Probability|§2.9.5]])
+**Dependency routes:** interior-of-the-outside branch: [[If feeling is the operation itself, the hard problem counts one operation twice]], [[No complete duplicate without feeling|No Complete Duplicate Without Feeling]] and [[Selection cannot have shaped a feeling that does nothing]] ([[5.1 Consciousness|§5.1]]); further-thing branch: [[Nature is time, space, and substance]] ([[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]]); Bayesian scope: [[Possibility precedes probability]] ([[2.9 Necessity of Nature#2.9.5 Possibility Precedes Probability|§2.9.5]])
 
 ## The Divine Harmony Trilemma
 
@@ -1653,7 +1655,7 @@ How does God’s own mind hold together?
 
 Necessity explains harmony without a tuner and without luck. If it can do that for God, it cannot be refused to the naturalist. The trilemma targets the inference from harmony to a selector beyond Nature, not the coherence of divine simplicity or aseity. It neither calls God’s mental life disharmonious nor proves the identity ([[5.1 Consciousness|§5.1]]).
 
-**Dependency routes:** comparison-class constraint: [[Possibility precedes probability]] ([[2.9 Together#2.9.5 Possibility Precedes Probability|§2.9.5]]); identity parallel: [[Consciousness]] ([[5.1 Consciousness|§5.1]]); distinct-attributes consequence: [[Nature is time, space, and substance]] ([[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]])
+**Dependency routes:** comparison-class constraint: [[Possibility precedes probability]] ([[2.9 Necessity of Nature#2.9.5 Possibility Precedes Probability|§2.9.5]]); identity parallel: [[Consciousness]] ([[5.1 Consciousness|§5.1]]); distinct-attributes consequence: [[Nature is time, space, and substance]] ([[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]])
 
 ## Entropy is not the Fall
 
@@ -1661,7 +1663,7 @@ Necessity explains harmony without a tuner and without luck. If it can do that f
 
 The argument from decay takes the imperfections we see now as signs that things were once perfect. It does so by conflating two unrelated things. Entropy increase is a physical arrow within the order, resting on laws and boundary conditions; moral or teleological decline is a normative direction attributed to history. The conflation is what lets every vestige, inefficiency and cruelty in the biological record be reabsorbed as evidence of a prior perfect state. Nothing in a thermodynamic arrow carries a normative direction, and if a theology links one to corruption, it owes that account separately.
 
-The reading also lacks a historical anchor: on leading estimates of when sentience arose, roughly half a billion years of metazoan suffering predate any organism that could have been the first moral agent <sup>[[Bibliography#^ref-erwinValentine2013|41]],[[Bibliography#^ref-feinbergMallatt2016|42]],[[Bibliography#^ref-ginsburgJablonka2019|43]]</sup>. Without the entropy-as-fall reading and without a historical fall to anchor it, the dysteleology cases revert to what they were before the theodicy absorbed them: evidence against the design inference rather than for it.
+The reading also lacks a historical anchor: on leading estimates of when sentience arose, roughly half a billion years of metazoan suffering predate any organism that could have been the first moral agent <sup>[[Bibliography#^ref-erwinValentine2013|41]],[[Bibliography#^ref-feinbergMallatt2016|42]],[[Bibliography#^ref-ginsburgJablonka2019|43]]</sup>. Without the entropy-as-fall reading and without a historical fall to anchor it, the dysteleology cases revert to what they were before the theodicy absorbed them. They give the design inference no support, and they are evidence against any designer said to intend something better.
 
 **Dependency routes:** structural/non-normative T: [[Possible change and the three conditions are one fact]] ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]]); historical-anchor limb: the thermodynamic, paleontological, and population-genetic record established here
 
@@ -1673,7 +1675,7 @@ A divine command binds in virtue of something it tracks: a sanction, the good of
 
 - **If it tracks a sanction,** reward or punishment, then the obligation runs on aversion. It differs from a society’s fines and penalties in who enforces it, not in what kind of thing it is: hell binds because no one wants to burn. It falls under the account of moral motivation ([[5.14 Morality#5.14.3 Predictions|§5.14.3]]): consequence is one of the kinds of motivation through which a reason reaches a person.
 - **If it tracks the good of those it protects,** then the command reports a claim that is there before it is spoken. The subject’s standing does the binding, and the command adds knowledge or emphasis, not ground (*[[A claim against harm recognizes that similar harm to others gives reasons · The Claim Turned Back|A claim against harm recognizes that similar harm to others gives reasons]]*; *[[No arbitrary self-exemption|No Arbitrary Self-Exemption]]*; [[5.14 Morality#5.14.3 Predictions|§5.14.3]]).
-- **If it tracks the relation to the one who commands,** not wanting to grieve or lose God, then the obligation runs on the aversion to loss that every attachment carries. It is not a sanction, but it works the same way, through aversion ([[Drive]], [[5.2 Drive|§5.2]]; [[Feeling]], [[5.3 Feeling|§5.3]]). If the relation is instead the commander’s standing to bind, a good God’s authority within a relation the addressee has reason to honor, then modified divine command theory owes the specification of what confers that jurisdiction ([[A command account must separate goodness from obligation|The Command-Authority Specification]], [[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]).
+- **If it tracks the relation to the one who commands,** not wanting to grieve or lose God, then the obligation runs on the aversion to loss that every attachment carries. It is not a sanction, but it works the same way, through aversion ([[Drive]], [[5.2 Drive|§5.2]]; [[Feeling]], [[5.3 Feeling|§5.3]]). If the relation is instead the commander’s standing to bind, a good God’s authority within a relation the addressee has reason to honor, then modified divine command theory owes the specification of what confers that jurisdiction ([[A command account must separate goodness from obligation]], [[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]).
 - **If it tracks nothing beyond itself,** then nothing can say why this command binds and not its opposite. That is the first horn of Euthyphro’s question, and it is the obligation “out in the ether” that the structural account denies exists. If a morality is grounded only in the fact of command, it has no internal check against the subjects it governs ([[5.14 Morality#5.14.3 Predictions|§5.14.3]]).
 
 On the sanction, protection, attachment, and bare-command branches the commanding will adds nothing that aversion and standing do not already supply, or it supplies an obligation that tracks nothing. Against anyone who makes harm-based claims, obligation on those branches is fully accounted for without a commanding will. The authority branch is the one modified divine command theory still owes: it must say what gives the commander standing to bind, and whom and what that standing governs ([[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]). The disjunction doesn’t show that no God exists or that no command was ever given; it shows that, on those branches, a command doesn’t supply the binding force of obligation.
@@ -1684,11 +1686,11 @@ On the sanction, protection, attachment, and bare-command branches the commandin
 
 Is obligation grounded in the divine will, the divine nature, or neither?
 
-- **If obligation is grounded in the divine will,** then morality is held to a stance. It is constituted by a directed relation among commander, content, and addressee, with one asymmetrically powerful party, rather than a standard independent of every stance ([[A command account must separate goodness from obligation|The Command-Authority Specification]], [[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]).
-- **If obligation is grounded in the unchosen divine nature,** then the personal features do no grounding work. A standard obtains independently of command, and the claim that moral authority requires a personal will is surrendered.
+- **If obligation is grounded in the divine will,** then morality is held to a stance. It is constituted by a directed relation among commander, content, and addressee, with one asymmetrically powerful party, rather than a standard independent of every stance ([[A command account must separate goodness from obligation]], [[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]).
+- **If obligation is grounded in the unchosen divine nature,** then no choice or command does the work, even if the nature is a person’s. A standard obtains independently of command, and the claim that moral authority requires a personal will is surrendered. If goodness goes in the nature and obligation in commands, as Adams has it, the first horn returns.
 - **If neither grounds obligation,** then the premise that objective morality depends for its existence on God is false.
 
-No branch supplies a ground that is both stance-independent and personal. The trilemma targets the inference from moral objectivity to a personal ground. It doesn’t deny that God could command, that commands could specify obligations grounded elsewhere, or that a theistic metaethics could be stated.
+No branch supplies a ground that is both stance-independent and a commanding will. The trilemma targets the inference from moral objectivity to a personal ground. It doesn’t deny that God could command, that commands could specify obligations grounded elsewhere, or that a theistic metaethics could be stated.
 
 ## The Wrong Problem
 
@@ -1697,7 +1699,7 @@ No branch supplies a ground that is both stance-independent and personal. The tr
 Is an act wrong for the harm it does, the command it breaks, or the standard it violates?
 
 - **If an act is wrong because of the harm it does,** then the wrong consists in what is done to a subject with stakes of its own. Welfare, agency, relationship, and exposure are the materials, and they yield claims on other agents once comparable stakes are granted comparable standing. No commander appears in the ground. The one premise that needs defending, that comparable stakes have comparable standing, is defended in *[[A claim against harm recognizes that similar harm to others gives reasons · The Claim Turned Back|A claim against harm recognizes that similar harm to others gives reasons]]* ([[5.14 Morality#5.14.3 Predictions|§5.14.3]]).
-- **If an act is wrong because a command forbids it,** then the wrong consists in the command being broken, whatever happens to the subject. The position must then accept that the same act, done to the same subject with the same effects, differs in moral status with the directive alone ([[A command account must separate goodness from obligation|The Command-Authority Specification]], [[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]; [[12.4 Problems of Evil#12.4.3 Divinely Commanded Evil|§12.4.3]]).
+- **If an act is wrong because a command forbids it,** then the wrong consists in the command being broken, whatever happens to the subject. The position must then accept that the same act, done to the same subject with the same effects, differs in moral status with the directive alone ([[A command account must separate goodness from obligation]], [[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]; [[12.4 Problems of Evil#12.4.3 Divinely Commanded Evil|§12.4.3]]).
 - **If an act is wrong by an independent standard,** then the wrong consists in violating a norm that holds independently of anyone. The norm’s authority is then not derived from any agent, including a divine one, and this reading owes a reason why a standard binds agents rather than merely describing them ([[11.2 Constitution#11.2.4 Perfection|§11.2.4]]).
 
 A fourth proposal doesn’t add a fourth ground. Say an act is wrong because it expresses a defective character. That postpones the question rather than answering it: asked in virtue of what a trait counts as a virtue, the reply names what the trait does to those affected, a standard it conforms to, or a command it obeys. Moral intuition is likewise not a candidate here, being an account of how wrongness is recognized rather than of what it consists in. The trilemma fixes where a ground can be located and shows that the familiar fourth options reduce. It doesn’t rank the horns: the cost of the command and standard branches is assessed in [[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]].
@@ -1710,12 +1712,12 @@ A fourth proposal doesn’t add a fourth ground. Say an act is wrong because it 
 
 Does warrant come from a person’s own connection to the world, or from a head count of everyone in it?
 
-- **If a local connection is enough,** then the fate of causally isolated duplicates elsewhere is irrelevant. A belief is warranted through an appropriately reliable connection to its object. The global preponderance isn’t a condition of ordinary knowledge, so the epistemic-bodyguard argument loses its premise.
+- **If a local connection is enough,** then the fate of causally isolated duplicates elsewhere is irrelevant. A belief is warranted through an appropriately reliable connection to its object. Which way the global count falls isn’t a condition of ordinary knowledge, so the epistemic-bodyguard argument loses its premise.
 - **If the global count is required,** then warrant depends on a census no one can take. The distribution is one the local subject cannot survey or causally track. Axiarchism or theism may explain why the distribution is favorable, but that explanation can certify the subject only after the ordering principle, its reach, and its truth-directedness are warranted without relying on the anti-skepticism they were introduced to secure.
 
 Either way the argument doesn’t reach an ultimate protector: the local branch drops its premise, and the global branch can certify no one until the warrant it was meant to supply is secured some other way. The dilemma doesn’t settle the dispute between internalist and externalist theories of warrant, assign a measure to observers, or establish radical skepticism. It identifies the further premise required to move from possible deception to an ultimate epistemic protector.
 
-**Dependency routes:** local-warrant branch: [[Knowledge]] ([[5.4 Knowledge|§5.4]]); global-distribution branch: [[Possibility precedes probability]] ([[2.9 Together#2.9.5 Possibility Precedes Probability|§2.9.5]])
+**Dependency routes:** local-warrant branch: [[Knowledge]] ([[5.4 Knowledge|§5.4]]); global-distribution branch: [[Possibility precedes probability]] ([[2.9 Necessity of Nature#2.9.5 Possibility Precedes Probability|§2.9.5]])
 
 ## The Debunking Counterfactual Fork
 
@@ -1739,9 +1741,9 @@ What is mathematical reasoning tracking?
 - **If mathematical reasoning tracks invariant structure,** then no access to a separate realm is required. Proof supplies an inferential connection to the consequences of specified axioms and operations, and application requires evidence that a concrete system realizes the relevant structure.
 - **If mathematical reasoning tracks independent abstract objects,** then the access problem remains for any knower. A divine calibration proposal must specify both divine access to the objects and the contact by which a material reasoner is made reliable about them.
 
-Structural mathematics needs no divine calibration. Only the independent-realm reading leaves an access problem, and a divine calibrator inherits that problem rather than solving it. The dilemma doesn’t establish nominalism, validate every axiom or intuition, or reduce pure mathematics to current physical application. It separates the structural mathematics for which the argument supplies an access relation from robust Platonism, where the access problem remains open.
+Structural mathematics needs no divine calibration. Only the independent-realm reading leaves an access problem, and a divine calibrator inherits that problem rather than solving it. The dilemma doesn’t establish nominalism, validate every axiom or intuition, or reduce pure mathematics to current physical application. It separates the structural mathematics for which the argument supplies an access relation from robust Platonism, which keeps an access problem no added knower solves and has to deny that every difference is a difference in something ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]).
 
-**Dependency routes:** structural route: the Abstract Object Fork ([[2.8 Reality–Nature Identity|§2.8]]), [[The nature of anything within Nature is a feature of Nature]] ([[2.6 Three Conditions, One Change#2.6.12 The Nature of X|§2.6.12]]), and [[Whatever realizes a structure carries its theorems]] ([[3.5 What Math and Physics Confirm|§3.5]]); separate-realm route: the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]])
+**Dependency routes:** structural route: the Abstract Object Fork ([[2.8 Reality–Nature Identity|§2.8]]), [[The nature of anything within Nature is a feature of Nature]] ([[2.6 Three Conditions, One Change#2.6.12 The Nature of X|§2.6.12]]), and [[Whatever realizes a structure carries its theorems]] ([[3.5 What Math and Physics Confirm|§3.5]]); separate-realm route: the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]) and [[Every difference is a difference in something]] ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]])
 
 ## The Bodyguard Problem
 
@@ -1750,7 +1752,7 @@ Structural mathematics needs no divine calibration. Only the independent-realm r
 Does the ground itself have the conditions it says our knowing requires?
 
 - **If it has them,** then the connection is specified, but the ground sits inside the structure it was meant to explain. That is a revised theism, not a ground classically outside the structure.
-- **If it doesn’t have them,** then the connection remains unspecified in the very way the explanationist principle counts as defeating; and where its contact with cognition is concrete operation, the conditions fall there regardless, by the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]).
+- **If it doesn’t have them,** then it does no concrete work, by the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]). It shaped no one’s beliefs, and that is the absence of connection the explanationist principle counts as defeating. If it connects only as abstract structure does, the naturalist can claim the same connection.
 
 The principle cannot be applied to the naturalist while its proponent’s own ground is exempted from it. The dilemma tests the theistic account’s standing to use the principle, not the principle itself. A revised theism can take the first horn without contradiction.
 
@@ -1762,11 +1764,11 @@ The principle cannot be applied to the naturalist while its proponent’s own gr
 
 What happens when the faculty God supposedly calibrated recoils at what God supposedly commanded?
 
-- **If the recoil is unreliable here,** then the faculty loses the standing on which the argument’s own counterfactual examples depend.
+- **If the recoil is unreliable here,** then the defender owes a mark that separates this case from the counterfactual examples the argument trusts, and disagreement with the source can’t be that mark.
 - **If the recoil is reliable and the texts have defensible readings,** then those readings have to be defended, not assumed.
 - **If the recoil is reliable and the attribution is human,** then the position remains theistic but surrenders inerrancy.
 
-The calibration claim cannot license the faculty only when it confirms the source credited with calibrating it. It must accept the recoil, defend the attribution, or narrow the doctrine. The trilemma states what the calibration claim commits its user to. It decides neither the explanationist principle nor any exegetical question.
+The calibration claim cannot license the faculty only when it confirms the source credited with calibrating it. It must supply that mark, defend the readings, or give up inerrancy. The trilemma states what the calibration claim commits its user to. It decides neither the explanationist principle nor any exegetical question.
 
 ## The Self-Reported Repair Problem
 
@@ -1777,7 +1779,7 @@ If sin impairs everyone’s moral judgment, what tells an impaired judgment from
 - **If the difference is one of degree,** then some mark of the less impaired faculty is owed. Agreement with the tradition’s own conclusions cannot be that mark. The tradition selects its clear-sighted witnesses by their having reached the position in question, so their convergence establishes reliability only if reliability was fixed independently.
 - **If the difference comes from repair through grace,** then the question passes to who receives that repair, and if some sought it without receiving it, they aren’t thereby shown to have resisted.
 
-On either branch, the only evidence of repair is a report by the repaired faculty, made by someone the tradition still counts as a sinner, in the direction the framework predicted in advance. A changed output isn’t yet evidence that the instrument improved.
+On either branch, a report of repair is made by the faculty said to be repaired, by someone the tradition still counts as a sinner, and in the direction the framework predicted in advance. A changed output isn’t yet evidence that the instrument improved.
 
 The intensity of the new conviction cannot supply what the report doesn’t. If an argument discounts the objector’s contrary intuition on the ground that strength of seeming tracks distortion poorly, it has given up citing strength of seeming on its own side. The dilemma doesn’t deny that moral formation is real, that conscience can be dulled by what one repeatedly does, or that conversion changes what a person sees. It doesn’t impugn anyone’s sincerity or their account of their own history. It fixes what the impairment claim can be used to establish about the standing of an objector’s judgment relative to a believer’s.
 
@@ -1800,7 +1802,7 @@ The spandrel argument inherits the same fork: on the general account, the by-pro
 
 What does composing require of the composer?
 
-- **If the act is spread across the structure it orders,** then composing requires time, difference, and persistence. When a composer orders parts before others and weighs position against a whole, that act instantiates ordered succession, crossable separation, and cross-interval bearing; the composer isn’t the classical timeless ground.
+- **If the act is spread across the structure it orders,** then composing requires time, difference, and persistence. When a composer orders parts before others and weighs position against a whole, the act has a before and an after, parts that stand apart, and something that lasts from one to the next; the composer isn’t the classical timeless ground.
 - **If it isn’t spread across it,** the order is in the work, not in the act, and the act’s contact with the work meets the grounding-contact trilemma ([[10.4 What the Rivals Carried|§10.4]]).
 
 Neither branch returns the holistic reply to aesthetic evil intact. The choice fixes whether the composing role is concrete or has ceased to be composition ([[Concrete work incurs the conditions]], [[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]; the [[Grounding-Contact Trilemma]], [[10.4 What the Rivals Carried|§10.4]]). The dilemma targets that reply, not the positive argument from beauty. A revised, temporally embedded theism can take the first horn.
@@ -1819,12 +1821,12 @@ The aesthetic argument infers from the world’s beauty to the character of what
 
 Could this kind of event have happened naturally?
 
-- **If it could,** then the kind of event cannot pick out its cause. The outcome-type alone cannot identify a divine cause, although the particular occurrence may still have been divinely caused ([[The outcome alone does not identify its cause]]).
+- **If it could,** then the kind of event cannot fix its cause. The outcome-type alone cannot identify a divine cause, although the particular occurrence may still have been divinely caused ([[The outcome alone does not identify its cause]]).
 - **If it couldn’t,** then that impossibility has to be proved, and proving it still only reaches *not natural*. That natural impossibility must be established rather than inferred from the absence of a present explanation. Even when established, it crosses only the natural-reach threshold; agency, source, and message remain further conclusions requiring further evidence.
 
 Epistemic unexplainedness occupies neither horn. Both branches continue to the question of agency; neither identifies a source or message ([[The Sign–Source Dilemma]], [[12.3 Divine Authority#12.3.3 Miracles|§12.3.3]]). Natural possibility doesn’t establish natural causation in this case, and rarity doesn’t establish natural impossibility.
 
-**Dependency routes:** horn 1 (a shared outcome-type does not identify its token cause): [[The outcome alone does not identify its cause]]; horn 2 (impossibility must be established, not inferred from an absence of a present explanation): [[Possibility precedes probability]] ([[2.9 Together#2.9.5 Possibility Precedes Probability|§2.9.5]])
+**Dependency routes:** horn 1 (a shared outcome-type does not identify its token cause): [[The outcome alone does not identify its cause]]; horn 2 (impossibility must be established, not inferred from an absence of a present explanation): [[Possibility precedes probability]] ([[2.9 Necessity of Nature#2.9.5 Possibility Precedes Probability|§2.9.5]])
 
 ## The Concreteness Ceiling
 
@@ -1833,11 +1835,11 @@ Epistemic unexplainedness occupies neither horn. Both branches continue to the q
 If the case succeeds, what has it shown about the cause?
 
 - **If the case succeeds on its own terms,** it adds an agent or act to Nature rather than establishing a ground outside it. Such a case gets its evidential force from concrete features: a recovery in a body, a wound under examination, an announced event at a place and hour, a specimen under custody, a response coordinated with a petition. If a cause is credited with producing them, it is credited with concrete work. The result is an agent within the conditions, which is a substantive conclusion and not a deflationary one ([[Concrete work incurs the conditions]], [[2.4 What Change Needs|§2.4]]).
-- **If the case is asked to reach a ground outside Nature,** it loses the concreteness that carried it. Evidence about an encounter reaches no further than the encounter, and if a ground does no concrete work, it is structure: the structure of what it grounds (so it depends on it), Nature’s own structure, or Nature’s modal standing ([[No unconditioned ground]], [[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]). No ground beyond Nature is left for the encounter to reach, given the account of existence the Univocity of Existence defends ([[2.8 Reality–Nature Identity|§2.8]]; [[Grounding-Contact Trilemma]], [[10.4 What the Rivals Carried|§10.4]]).
+- **If the case is asked to reach a ground outside Nature,** it loses the concreteness that carried it. Evidence about an encounter reaches no further than the encounter, and if a ground does no concrete work, it is structure: the structure of what it grounds (so it depends on it), Nature’s own structure, or Nature’s modal standing ([[No unconditioned ground]], [[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]). No ground beyond Nature is left for the encounter to reach, given the account of existence the Univocity of Existence defends ([[2.8 Reality–Nature Identity|§2.8]]; [[Grounding-Contact Trilemma]], [[10.4 What the Rivals Carried|§10.4]]).
 
 Strengthening the evidence doesn’t move the case between horns. Better records, tighter custody, and earlier specification make the first horn firmer, because each of them is a further concrete feature. The dilemma grants occurrence and may grant divine causation. It assigns no probability to any tradition, decides no question of historicity, and doesn’t claim that empirical evidence is generally powerless against a structural result. It fixes only what this kind of evidence, when it succeeds, is evidence for. A separate question, what an extraordinary event authenticates, is engaged in [[12.3 Divine Authority#12.3.3 Miracles|§12.3.3]].
 
-**Depends on:** [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); [[No unconditioned ground]] ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]])
+**Depends on:** [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); [[No unconditioned ground]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]); *[[Existence has one sense · The Univocity of Existence|Existence has one sense]]* ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]])
 
 ## Three concessions for active power
 
@@ -1857,12 +1859,12 @@ None is a contradiction; each gives up something the doctrine needed to keep.
 
 The eminent-containment retreat holds that God’s perfections are present not as ways of being but as positive plenitude, containing without structure what creatures have in structured form. If content is really positive, it is determinate, thus and not otherwise, which is contrastive: it excludes its own privation. Does the eminent content exclude anything?
 
-- **If it is determinate and contrastive,** then it reinstates order, difference, and bearing under the name *eminence*.
+- **If it is determinate and contrastive,** then it reinstates difference and bearing under the name *eminence*, and order too wherever it is called higher than creatures or their source.
 - **If it excludes nothing,** then it is ∅.
 
-By the Difference Principle, and on the doctrine’s own commitments because a positive existential has a *fundamentum in re* ([[10.2.1 Divine Simplicity|§10.2.1]]), there is no positive content that is neither.
+There is no positive content that is neither, because [[Every difference is a difference in something|every difference is a difference in something]] ([[2.8 Reality–Nature Identity|§2.8]]) and, on the doctrine’s own commitments, because a positive existential has a *fundamentum in re*, something in God that makes it true ([[10.2.1 Divine Simplicity|§10.2.1]]).
 
-**Depends on:** [[Nothing never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]]); the [[Difference Principle]] ([[2.8 Reality–Nature Identity|§2.8]]); the truthmaker premise ([[10.2.1 Divine Simplicity|§10.2.1]])
+**Depends on:** [[Nothing never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]]); [[Every difference is a difference in something]] ([[2.8 Reality–Nature Identity|§2.8]]); the truthmaker premise ([[10.2.1 Divine Simplicity|§10.2.1]])
 
 ## Silence or Speech, Not Both
 
@@ -1870,8 +1872,8 @@ By the Difference Principle, and on the doctrine’s own commitments because a p
 
 Strict apophasis preserves the One’s transcendence by withdrawing every predicate, including the predicate of being a ground. Is a determinate grounding relation asserted?
 
-- **If no determinate grounding relation is asserted,** then there is no object-level claim here to refute, but nothing has been said either.
-- **If emanation, sourcehood, or dependence are retained as determinate claims,** then they incur the grounding-role burden.
+- **If no determinate grounding relation is asserted,** then there is no claim about the One here to refute, but nothing has been said either.
+- **If emanation, sourcehood, or dependence are retained as determinate claims,** then they incur the burdens of a ground: a direction of dependence between terms that differ, and a relation that really obtains.
 
 The One cannot both stand as a structured ground and decline every predicate that would make it one.
 
@@ -1883,11 +1885,11 @@ What work does goodness do in making one configuration real rather than another?
 
 - **If value describes the configuration,** then calling a configuration good records its value once subjects, stakes, or stance-independent value facts are already in place. The description doesn’t select or actualize what it describes.
 - **If value disposes Nature toward the configuration,** then impersonal axiarchism remains a live rival to personal selection. It must specify whether the value–actuality relation necessitates, weights, or constrains outcomes; because that relation is real, it is a feature of Nature rather than a source prior to it.
-- **If value supplies a reason for a chooser,** then the chooser is a further posit that brings its own burdens. The chooser must be established independently, and its recognition, selection, and actualization of the good incur the cognitive, agential, and grounding relations the personal hypothesis adds.
+- **If value supplies a reason for a chooser,** then the chooser is a further posit that brings its own burdens. The chooser must be established independently, and its recognition, selection, and actualization of the good incur the relations of knowing, acting, and grounding that the personal hypothesis adds.
 
 No branch places goodness before Reality. The trilemma doesn’t decide whether stance-independent value facts exist, whether a value–actuality relation can explain, whether this configuration is favored, or whether axiarchism outranks theism. It identifies the work assigned to goodness and distinguishes an internal impersonal principle from a personal extension.
 
-**Dependency routes:** descriptive route: none; dispositional route: [[Reality, Nature, and the universe are one|The Identity of the Totality]] ([[4.9 Synthesis|§4.9]]) and [[Possibility precedes probability]] ([[2.9 Together#2.9.5 Possibility Precedes Probability|§2.9.5]]); chooser route: [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]) and the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]])
+**Dependency routes:** descriptive route: none; dispositional route: *[[Reality, Nature, and the universe are one]]* ([[4.9 Synthesis|§4.9]]) and [[Possibility precedes probability]] ([[2.9 Necessity of Nature#2.9.5 Possibility Precedes Probability|§2.9.5]]); chooser route: [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]) and the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]])
 
 ## Grounding-Contact Trilemma
 
@@ -1895,13 +1897,13 @@ No branch places goodness before Reality. The trilemma doesn’t decide whether 
 
 What does an ultimate ground supply that Nature doesn’t already?
 
-- **If it supplies only abstract or atemporal grounding content,** then it is an abstract structure within Nature, not a ground beyond it. If it is invoked to explain concrete actuality, it either depends on the configurations it was meant to ground or is Nature’s own structure or modal standing ([[No unconditioned ground]], [[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]).
+- **If it supplies only abstract or atemporal grounding content,** then it is an abstract structure within Nature, not a ground beyond it. If it is invoked to explain concrete actuality, it either depends on the configurations it was meant to ground or is Nature’s own structure or modal standing ([[No unconditioned ground]], [[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]).
 - **If it is concrete, or does concrete work,** then it is time, space, and substance (T, S, and Φ) in determinate operation. Neither route adds an independently constituted item to Nature.
 - **If it supplies neither determinate content nor a determinate grounding relation,** then it supplies no ground at all.
 
-The direct Thomist identification of classical *ipsum esse subsistens* with □(T ∧ S ∧ Φ) cannot be sustained while the classical type-level denials remain intact. Retaining determinate analogical content yields an internal abstract-grounding proposal, not a second source behind Nature. Dropping the denials yields a revised aspect of Nature.
+The direct Thomist identification of classical *ipsum esse subsistens* with □(T ∧ S ∧ Φ) cannot be sustained while the classical type-level denials remain intact. Retaining determinate analogical content yields a proposal about abstract grounding within Nature, not a second source behind it. Dropping the denials yields a revised aspect of Nature.
 
-**Dependency routes:** exhaustiveness of the three horns: by construction (the role attributed to the proposed ground is concrete in bearer or operation, atemporal with only order, difference, and bearing, or unspecified); the [[A ground has each condition, stands in for it, or lacks it|Ground-Candidate Partition]] ([[3.6 What the Convergence Shows#3.6.5 Sorting Rival Grounds|§3.6.5]]) sorts the same candidates condition by condition and is diagnostic; abstract or atemporal grounding: [[No unconditioned ground]] ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]), [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]) and [[No unconditioned essence|No Unconditioned Essence]] ([[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]); concrete ground: [[To exist is to occupy time, space, and substance]] ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]) and [[Reality is Nature]] ([[2.8 Reality–Nature Identity|§2.8]]); concrete operation: the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); no determinate ground: [[Nothing never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]])
+**Dependency routes:** exhaustiveness of the three horns: by construction (the role attributed to the proposed ground is concrete in bearer or operation, atemporal with only order, difference, and bearing, or unspecified); *[[A ground has each condition, stands in for it, or lacks it]]* ([[3.6 What the Convergence Shows#3.6.5 Sorting Rival Grounds|§3.6.5]]) sorts the same candidates condition by condition and is diagnostic; abstract or atemporal grounding: [[No unconditioned ground]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]), [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]) and [[No unconditioned essence|No Unconditioned Essence]] ([[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]); concrete ground: [[To exist is to occupy time, space, and substance]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]) and [[Reality is Nature]] ([[2.8 Reality–Nature Identity|§2.8]]); concrete operation: the theorem that [[Concrete work incurs the conditions|concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); no determinate ground: [[Nothing never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]])
 
 ## The Unselected Disjunct
 
@@ -1934,7 +1936,7 @@ Dissolution follows only where every such content is denied and no alternative t
 
 *[[Cardinality presupposes distinguishability|Diagnostic]] · [[11.2 Constitution#11.2.2 Unity|§11.2.2]]*
 
-*One* is a cardinality claim, and a cardinality claim presupposes distinguishability: if there were a second, it would be determinately nonidentical to the first. That much holds for any plurality, and it leaves open what grounds the nonidentity ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]). Location, temporal trajectory, and material constitution are ordinary positive grounds, and a thisness is a proposed nonqualitative one; since structure tells things apart, any positive individuator belongs to the complete differentiating structure. Simplicity secures *exactly one* by removing what *exactly two* would ordinarily have needed, which buys uniqueness by converting the count into a transcendental consistent with no determinate count of the kind. Numerical unicity of the frame follows deductively from the theorem that what tells things apart is structure. A second with nothing to tell it apart gives *this* nothing to apply to, and there is no second ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]).
+*One* is a cardinality claim, and a cardinality claim presupposes distinguishability: if there were a second, it would be determinately nonidentical to the first. That much holds for any plurality, and it leaves open what grounds the nonidentity ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]). Location, temporal trajectory, and material constitution are ordinary positive grounds, and a thisness is a proposed nonqualitative one; since structure tells things apart, any positive individuator belongs to the complete differentiating structure. Simplicity secures *exactly one* by removing what *exactly two* would ordinarily have needed, which buys uniqueness by converting the count into a transcendental consistent with no determinate count of the kind. The numerical uniqueness of the frame follows deductively from the theorem that what tells things apart is structure. A second with nothing to tell it apart gives *this* nothing to apply to, and there is no second ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]).
 
 **Depends on:** [[Any plurality has real difference]] and [[What tells things apart is structure]] ([[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]])
 
@@ -1944,10 +1946,10 @@ Dissolution follows only where every such content is denied and no alternative t
 
 Infinity is unboundedness along a dimension, so the predicate carries content only where there is something for it to range over. The classical God is specified as having no magnitude, no number, no parts, and no degrees, which withdraws every dimension at once. Where can the doctrine relocate infinity?
 
-- **If it reads infinity negatively, as unreceived *esse*,** the reading has determinate contrastive content, which reinstates differentiation, or no determinate content at all.
+- **If it reads infinity negatively, as unreceived *esse*,** it says that God’s being isn’t received from anything. That is content, but it names no dimension, so nothing in it is unbounded.
 - **If it reads infinity positively, as an intrinsic mode,** it secures the content by seating infinity within an ordering of degree, and holds it compatible with simplicity only through a distinction that concedes structure.
 
-Both relocations restore what was withdrawn or lose the content. In the respect the structural account secures, only one thing is bounded by nothing outside: the conditions within which bound and measure are defined.
+The first keeps a meaning and loses the infinity. The second keeps the infinity and restores a dimension. In the respect the structural account secures, only one thing is bounded by nothing outside: the conditions within which bound and measure are defined.
 
 **Depends on:** [[The Discriminating-Content Burden]] ([[11.2 Constitution#11.2.1 Simplicity|§11.2.1]]) and [[Nothing never was and never could be]] ([[2.7 Nothing to Consider#2.7.2 Nothing Isn’t an Option|§2.7.2]])
 
@@ -1957,12 +1959,12 @@ Both relocations restore what was withdrawn or lose the content. In the respect 
 
 Perfect-being theology fixes each attribute by maximizing a great-making property, and two demands fall on that method without being met together. First, where is the standard of greatness located?
 
-- **If by reference to the bearer,** nothing else is perfect in the same sense, and the perfect maker’s perfection doesn’t propagate into the making.
+- **If by reference to the bearer,** *great* means whatever the bearer is like, and nothing more is known of the bearer until something else fixes which features count ([[11.9 Moral Act#11.9.1 Benevolence|§11.9.1]], Q7).
 - **If by reference to a standard,** the standard is a structural fact about what greatness is, and the bearer is an instance of it rather than its source.
 
 Second, the maxima must compose. The surveyed reconciliations compose them only by relaxation or contested clarification, carrying the bearer further from what the method was built to deliver. Maximal degrees are specifiable only for some great-making properties, so the method selects the maximizable rather than the great-making, and run to completion it yields an attribute set whose structural conditions the bearer is defined as lacking.
 
-The consequence for the modal ontological argument is strictly conditional: if the bundle isn’t possibly co-instantiated, the possibility premise is blocked and the S5 inference doesn’t run. Objections to the broad classical bundle don’t by themselves reach the narrower maximal greatness Plantinga defines.
+The consequence for the modal ontological argument is strictly conditional: if no being could have the whole bundle at once, the possibility premise is blocked and the S5 inference doesn’t run. Objections to the broad classical bundle don’t by themselves reach the narrower maximal greatness Plantinga defines.
 
 **Depends on:** [[Greatness]] ([[11.1 Greatness|§11.1]]) and [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]])
 
@@ -1974,7 +1976,7 @@ To ask whether a being exists *necessarily*, we ask whether it exists in every p
 
 Two results then follow negatively and hold on their own: read as the bare negation of dependence, aseity doesn’t perform the grounding the doctrine assigns it, and agent-authored modality faces a presupposition problem. The claim isn’t that nothing else is invariant, but that any invariant entity is an occupant of the conditions, an abstraction of Nature, Nature’s own structure or modal standing, or dependent on what it is said to ground. If someone holds that a ground differs from that structure only by subsisting, that person gives up what [[10.2.2 Via Negativa|§10.2.2]] sets out. There is no invariant ground beside or behind the field to choose between.
 
-**Depends on:** [[Possible change and the three conditions are one fact]] ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]]); [[Reality is Nature]] ([[2.8 Reality–Nature Identity|§2.8]]); [[To exist is to occupy time, space, and substance]] and [[No unconditioned ground]] ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]])
+**Depends on:** [[Possible change and the three conditions are one fact]] ([[2.6 Three Conditions, One Change#2.6.6 Read as Possibility|§2.6.6]]); [[Reality is Nature]] ([[2.8 Reality–Nature Identity|§2.8]]); [[To exist is to occupy time, space, and substance]] and [[No unconditioned ground]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]])
 
 ## Timeless or Everlasting
 
@@ -1982,10 +1984,11 @@ Two results then follow negatively and hold on their own: read as the bare negat
 
 Is God beyond time or through all of it?
 
-- **If timeless,** God stays beyond the temporal manifold, and the doctrine’s relational predicates (knowing creatures, acting in history, answering prayer) owe an ordering between not-yet and now that a timeless life doesn’t supply.
+- **If timeless,** God stays beyond the temporal manifold, and the doctrine’s relational predicates (knowing creatures, acting in history, answering prayer) name concrete work wherever they are more than words, and such work has a when ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]).
 - **If everlasting,** God is affected by and responsive to what occurs at each moment, and so stands within the temporal manifold as a configuration within Nature, without classical exterior aseity ([[11.1 Greatness|§11.1]]).
+- **If timeless without creation and in time from creation on** (Craig), God ends up where the second branch puts him, within the temporal manifold. The timeless state has nothing happening in it, so it does no work, and creation can’t come from it ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]).
 
-The doctrine splits along a structural incompatibility, each branch keeping one half of what the unified doctrine had wanted.
+The doctrine splits along a structural incompatibility, each branch giving up part of what the unified doctrine had wanted.
 
 ## A timeless life must say what living all at once means
 
@@ -1996,11 +1999,11 @@ The Boethian formula keeps *life* inside it. Read as modifying an extent, it has
 Nor does the classical pairing survive loosening: strict atemporality entails intrinsic immutability, not conversely, so admitting intrinsic change refutes atemporality while relaxing either doctrine leaves the other without its main support. Does a timeless model’s contact with the temporal order do concrete work?
 
 - **If it does,** it incurs the conditions there.
-- **If it does none,** it is structure: the structure of what it is said to ground, and so dependent on it, Nature’s own structure, or Nature’s modal standing ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]).
+- **If it does none,** it is structure: the structure of what it is said to ground, and so dependent on it, Nature’s own structure, or Nature’s modal standing ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]).
 
 It does not yet follow that eternity is to be identified with T’s modal status.
 
-**Depends on:** [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]]); [[No unconditioned ground]] ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]])
+**Depends on:** [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]]); [[No unconditioned ground]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]])
 
 ## Acting Without Changing
 
@@ -2009,25 +2012,25 @@ It does not yet follow that eternity is to be identified with T’s modal status
 Suppose a strictly immutable God brings about a changing world. Is creation a change?
 
 - **If it is,** something must undergo it. God cannot change, and before creation nothing else exists to be changed.
-- **If it is not** (*creatio non est mutatio*, pure dependence on an invariant will), free creation still allows a God-alone world, which either excludes change (contradicting the necessary possibility of change, [[2.3 Necessary Possibility of Change|§2.3]]; [[3.1 Change Is Necessarily Possible - From Every Angle#3.1.3 Whatever the Ground, It Has to Be Possible|§3.1.3]]) or presupposes it ([[2.4 What Change Needs|§2.4]]) while leaving one invariant cause to yield creation in one case and none in the other ([[10.2.1 Divine Simplicity|§10.2.1]]). Once creatures exist, a relation-invariant God holds at most one fixed eternal act rather than any shift from withholding to intervening.
+- **If it is not** (*creatio non est mutatio*, pure dependence on an invariant will), free creation still allows a God-alone world, where nothing changes at all. Necessarily, something changes ([[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]), so Reality could not be that way. Set that result aside, and such a world either makes change impossible (contradicting the necessary possibility of change, [[2.3 Necessary Possibility of Change|§2.3]]; [[3.1 Change Is Necessarily Possible - From Every Angle#3.1.3 Whatever the Ground, It Has to Be Possible|§3.1.3]]) or keeps it possible, with the time, space, and substance it requires ([[2.4 What Change Needs|§2.4]]), while leaving one invariant cause to yield creation in one case and none in the other ([[10.2.1 Divine Simplicity|§10.2.1]]). If God had to create, there is no God-alone world, and no choice whether to create ([[11.7 Agency#11.7.1 Omnipotence|§11.7.1]]). Once creatures exist, a relation-invariant God holds at most one fixed eternal act rather than any shift from withholding to intervening.
 
 Neither branch explains how change begins from a strictly immutable source or how a relation-invariant agent changes anything inside history.
 
-**Depends on:** [[Change is necessarily possible]] ([[2.3 Necessary Possibility of Change|§2.3]]); [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]]); [[Three concessions for active power]] ([[10.2.1 Divine Simplicity|§10.2.1]])
+**Depends on:** [[Change is necessarily possible]] ([[2.3 Necessary Possibility of Change|§2.3]]); [[Necessarily, something changes]] ([[2.9 Necessity of Nature#2.9.1 The S5 Pipeline|§2.9.1]]); [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]]); [[Three concessions for active power]] ([[10.2.1 Divine Simplicity|§10.2.1]])
 
 ## “Unchanging” names three claims with three burdens
 
 *[[“Unchanging” names three claims with three burdens|Diagnostic]] · [[11.3 Aseity and Modal Standing#11.3.3 Immutability|§11.3.3]]*
 
-Invariance of character or essence, strict absence of intrinsic change, and invariance of the structural conditions are three different claims, carrying three different burdens. The doctrine’s force has depended on their traveling under one word. Each of the five pressures on the doctrine is answerable, and each answer moves the burden rather than removing it, so together they establish a distinction rather than a verdict.
+Invariance of character or essence, strict absence of intrinsic change, and invariance of the structural conditions are three different claims, carrying three different burdens. The doctrine’s force has depended on their traveling under one word. Each claim has its own outcome. A character can stay constant in someone who changes. A God with no intrinsic change either does concrete work, and incurs the conditions at it, or does none, and is Nature’s own structure. Only the invariance of the conditions themselves belongs to Nature as a whole.
 
-**Depends on:** [[Change requires time, space, and substance]] and [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); [[No unconditioned ground]] ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]])
+**Depends on:** [[Change requires time, space, and substance]] and [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); [[No unconditioned ground]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]])
 
 ## Being heard needs a hearer
 
 *[[Being heard needs a hearer|Diagnostic]] · [[11.3 Aseity and Modal Standing#11.3.4 Impassibility|§11.3.4]]*
 
-Love without intrinsic affective change is the classical proposal, and a real dispute remains over whether willing another’s good suffices for perfect love or whether receptivity is essential. What the relocations give up can be stated. Petitionary prayer needs a recipient whose receiving is part of the prayer’s structure; if the receiving moves into an eternal-figuring account, that account must supply *being heard* or lose it. Dependence of the answer on the petition isn’t hearing, as a thermostat’s output depends on the room without hearing it, and on the classical account the dependence runs from God’s knowledge to the prayer. The Cross needs a suffering of the person, which classical impassibilism places in the human nature, a live proposal rather than a second sufferer; its burden is how the one person suffers with the divine nature unaltered.
+Love without intrinsic affective change is the classical proposal, and a real dispute remains over whether willing another’s good suffices for perfect love or whether receptivity is essential. What the relocations give up can be stated. Petitionary prayer needs a recipient whose receiving is part of the prayer’s structure; if the receiving moves into an eternal plan, *being heard* must be supplied there or lost. Dependence of the answer on the petition isn’t hearing, as a thermostat’s output depends on the room without hearing it, and on the classical account the dependence runs from God’s knowledge to the prayer. The Cross needs a suffering of the person, which classical impassibilism places in the human nature, a live proposal rather than a second sufferer; its burden is how the one person suffers with the divine nature unaltered.
 
 **Depends on:** [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]])
 
@@ -2035,11 +2038,11 @@ Love without intrinsic affective change is the classical proposal, and a real di
 
 *[[Awareness needs a by and an of|Diagnostic]] · [[11.4 Cognition#11.4.1 Awareness|§11.4.1]]*
 
-One burden is earned universally and survives every refinement: awareness has to be awareness *by* something and *of* something, with determinate subject–content articulation and a bearer, and this holds even where knower and known are numerically one and every content is simultaneous. That much doesn’t yet establish a temporal interval or a spatial manifold in the awareness’s operations; its operating already gives it a when and a what ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]), and, as operative succession inside one bearer, a where ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]], with the premise that formal descriptions depend on operative work, [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]).
+One burden is earned universally and survives every refinement: awareness has to be awareness *by* something and *of* something, with a determinate distinction between subject and content and with a bearer, and this holds even where knower and known are numerically one and every content is simultaneous. That much doesn’t yet establish a temporal interval or a spatial manifold in the awareness’s operations; its operating already gives it a when and a what ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]), and, as operative succession inside one bearer, a where ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]], with the premise that formal descriptions depend on operative work, [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]).
 
 The heavier roles enter conditionally instead, each with its own trigger. Attention incurs temporal ordering if it modulates as its object varies. Second-personal awareness incurs distinct relational poles and a standpoint. Awareness incurs persistence in its bearer if it is realized as an ongoing cognitive process.
 
-The classical account can decline the readings of T and S as the proof derives them, but only by holding divine awareness as non-modulating self-cognition, and it then owes an account of how absolute simplicity supports determinate content rather than bare identity. The analogical defense doesn’t relieve that debt, since analogy obtains only where structure is shared with the creaturely paradigm, and the shared structure is what the paradigm consists in.
+The classical account can decline a metric interval and a spatial manifold, but only by holding divine awareness as non-modulating self-cognition. The conditions still hold at that awareness, and the reply owes an account of how absolute simplicity supports determinate content rather than bare identity. The analogical defense doesn’t relieve that debt, since analogy obtains only where structure is shared with the creaturely paradigm, and the shared structure is what the paradigm consists in.
 
 **Depends on:** [[Concrete work incurs the conditions]] ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]), with [[Each condition brings the other two]] ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]) and [[Formal descriptions depend on operative work]] ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]); [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]])
 
@@ -2051,10 +2054,10 @@ If God’s past belief about a creature’s act is infallible and fixed, which c
 
 - **If Molinism adds middle knowledge,** it incurs two burdens: the counterfactuals of freedom owe a ground antecedent to the acts, and God’s choice of circumstances settles every free act in advance ([[11.7 Agency#11.7.4 Sovereignty|§11.7.4]]).
 - **If Ockhamism makes the past belief soft,** the belief depends on the creature’s act, where the classical bundle holds that God’s knowledge causes things and isn’t caused by them (*ST* I.14.8).
-- **If atemporalism removes the *fore*,** it leaves a timeless knower, whose contact with each moment Q1 questions.
+- **If atemporalism removes the *fore*,** nothing in the bundle is given up, and the problem returns without the word. A timeless belief that can’t be wrong is no easier for the creature to make otherwise than a past one. Q1 also questions how a timeless knower meets each moment.
 - **If open theism leaves the future open,** exhaustive foreknowledge goes.
 
-The dilemma is a real tension in the doctrine, and these are the four ways to relieve it given the classical bundle. None of the four preserves the bundle intact.
+The dilemma is a real tension in the doctrine, and these are the four standard ways to relieve it given the classical bundle. None of the four both keeps the bundle and answers the problem.
 
 ## Nothing Left for Nature
 
@@ -2065,7 +2068,9 @@ If God determines all facts, what fact does nature determine?
 - **If every fact is already determined,** nature is only a label for what is settled.
 - **If some fact is left for nature to determine,** the claim to determine all facts gives way.
 
-Either half can be kept. The other half does not survive.
+- **If God and nature each determine the whole of it,** as first cause and second cause (Aquinas, *ST* I.105.5), the question is what the first cause does. If God’s part is concrete work, the fact is settled by it, and nature carries it out. If God’s part is only that the creature depends on him, nothing on his side settles this fact rather than another ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]).
+
+The third branch comes back to one of the first two. Either half can be kept. The other half does not survive.
 
 ## Omniscience is reflexive
 
@@ -2100,12 +2105,12 @@ The pressure runs from the knowing to the knower, not from the content. On eithe
 
 The doctrine holds two strands together, and they come due differently. Which strand does *holy* carry?
 
-- **If set-apartness,** *holy* is contrastive and positional. It marks the holy off from the common within a manifold that holds them apart (S), and keeps the same holy thing across what would erase the distinction (T and Φ). That is why the tradition’s own sacred inventory is built of positions, intervals, and bearers (sacred ground, sacred season, consecrated object). Withdraw every condition of position and persistence, and what remains isn’t maximum distinction but indistinction with the word laid over it.
+- **If set-apartness,** *holy* is contrastive: it marks the holy off from the common in some particular way. If what is set apart does concrete work, it stands in time, space, and substance at that work; if it does none, the difference is structure, not a holy being. The tradition’s own sacred inventory is built of positions, intervals, and bearers (sacred ground, sacred season, consecrated object). Withdraw every way in which the holy differs, and what remains isn’t maximum distinction but indistinction with the word laid over it.
 - **If intrinsic purity,** the relational demand lapses and a specification demand takes its place: what the purity consists in, and what ties it to value. That demand is answerable, and the answers available supply a paradigm determinate enough to be resembled in stated respects.
 
 Either strand can be held. The four pressures don’t turn up a way of holding either one that doesn’t draw on the conditions it was introduced to do without.
 
-**Depends on:** [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]])
+**Depends on:** [[Concrete work incurs the conditions]] ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]); *[[Existence has one sense · The Univocity of Existence|Existence has one sense]]* ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]])
 
 ## The Blessedness Trilemma
 
@@ -2117,7 +2122,7 @@ If God desires creaturely goods, and some are finally unattained, which of unive
 - **If universal love and invariance are kept,** then love is no longer desire. Some loved goods go unattained without diminishing blessedness, which requires a non-desire account of love.
 - **If complete blessedness and invariance are kept,** then creature-directed love narrows. Creaturely attainment contributes nothing to divine well-being.
 
-Under the desire-satisfaction model, no branch keeps universal love, complete blessedness, and invariance together without revising at least one operative sense. The trilemma is conditional on that model, universal love, and some willed goods going finally unattained; if a doctrine rejects any of the three, the trilemma doesn’t reach it, but the doctrine owes the alternative account invoked (immutability, [[11.3 Aseity and Modal Standing#11.3.3 Immutability|§11.3.3]]; impassibility, [[11.3 Aseity and Modal Standing#11.3.4 Impassibility|§11.3.4]]).
+Under the desire-satisfaction model, no branch keeps universal love, complete blessedness, and invariance together without revising what at least one of them means. The trilemma is conditional on that model, universal love, and some willed goods going finally unattained; if a doctrine rejects any of the three, the trilemma doesn’t reach it, but the doctrine owes the alternative account invoked (immutability, [[11.3 Aseity and Modal Standing#11.3.3 Immutability|§11.3.3]]; impassibility, [[11.3 Aseity and Modal Standing#11.3.4 Impassibility|§11.3.4]]).
 
 ## Operation must be tellable from standing
 
@@ -2125,12 +2130,12 @@ Under the desire-satisfaction model, no branch keeps universal love, complete bl
 
 Classical theology defines life as immanent operation, activity proceeding from and remaining within the agent. On the minimal reading, *living* adds to *existing* only where that operation has its own content and a bearer, distinguishable from the bare standing of the essence. Is divine operation distinguishable in real content from the subject’s simply being what it is?
 
-- **If it is distinguishable,** it is an exercise the subject performs—supplying the specifying content identities of necessaries owe and incurring the structural conditions as concrete work ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]; for work inside one bearer, [[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]], with [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]). On the richer reading, responsive, attentive, or creature-directed life differentiates states, runs in order, and is sustained through them—the structural conditions themselves.
+- **If it is distinguishable,** it is an exercise the subject performs. It supplies the specifying content that an identity between necessary things owes, and it incurs the structural conditions as concrete work ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]; for work inside one bearer, [[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]], with [[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]). On the richer reading, responsive, attentive, or creature-directed life differentiates states, runs in order, and is sustained through them, and those are the structural conditions themselves.
 - **If it isn’t distinguishable,** *the living God* means no more than *the existing God*.
 
 No single reply answers both readings: securing aseity takes the second branch, while securing responsive life takes the conditions on.
 
-**Depends on:** [[No Third Option Between Contrastive and Empty]] ([[10.2.1 Divine Simplicity|§10.2.1]])
+**Depends on:** [[No Third Option Between Contrastive and Empty]] ([[10.2.1 Divine Simplicity|§10.2.1]]); [[Concrete work incurs the conditions]] ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]), with [[Each condition brings the other two]] ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]) and [[Formal descriptions depend on operative work]] ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]])
 
 ## The Creation Trilemma
 
@@ -2139,7 +2144,7 @@ No single reply answers both readings: securing aseity takes the second branch, 
 If one simple, unchanged act produces contingent rather than necessitated effects, what explains why this effect comes about rather than another? Call each possible outcome a *terminus* of the act.
 
 - **If different termini answer to different content in the divine intention or act,** strict simplicity has admitted differentiation.
-- **If nothing on the divine side grounds which terminus obtains,** the selection is brute and gives up contrastive explanation. As a selecting act that issues in a created order, it does concrete work and incurs the conditions at the act ([[2.4 What Change Needs|§2.4]]); atemporal and doing none, it is structure ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]).
+- **If nothing on the divine side grounds which terminus obtains,** the selection is brute and gives up contrastive explanation. As a selecting act that issues in a created order, it does concrete work and incurs the conditions at the act ([[2.4 What Change Needs|§2.4]]); atemporal and doing none, it is structure ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]).
 - **If there are no real alternatives,** the necessary act fixes its terminus and modal collapse follows.
 
 The earned result isn’t that Pure Act is verbally incapable of action. Active power with contingent effects forces strict Pure Act into differentiation, modal collapse, or a brute selection that stands within the conditions.
@@ -2152,8 +2157,9 @@ Is logical necessity a condition on divine power, or does divine power extend to
 
 - **If logical necessity conditions divine power,** the deepest modal facts aren’t products of divine activity. The doctrine keeps coherence by surrendering scope.
 - **If divine power extends to the modal structure,** any exercise of power presupposes conditions that are themselves the products of an exercise. The doctrine keeps scope only by relying on a self-grounding it hasn’t made structurally tractable.
+- **If logical necessity rests on what God is, not on anything God does,** power doesn’t reach it here either. If that ground does no work, it is Reality’s own modal standing (Q5; [[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]).
 
-Neither branch keeps both coherence and full scope.
+No branch keeps both coherence and full scope.
 
 ## Using power makes this happen, not that
 
@@ -2172,7 +2178,7 @@ Which causal role does the theology claim when it says God creates, intervenes, 
 - **If God is only a final cause,** God explains why an ordered process tends toward its end, but final causation doesn’t by itself supply the productive act by which a world begins, a contingent effect obtains, or a petition is answered.
 - **If God is also an efficient and responsive cause,** God differs between not-yet-responding and responding, and acting through changing states is concrete work: all three conditions are in place at the operation ([[2.4 What Change Needs|§2.4]]).
 
-An unchanged final cause can’t carry the efficient-causal and personal functions the theology also assigns; a cause that carries them through changing states does concrete work; an unchanged one owes what makes this effect obtain because of it rather than merely co-obtain (Q4, Q6).
+An unchanged final cause can’t carry the efficient-causal and personal functions the theology also assigns; a cause that carries them through changing states does concrete work; an unchanged one owes what makes this effect obtain because of it rather than merely obtain alongside it (Q4, Q6).
 
 ## The Creator-Relation Trilemma
 
@@ -2182,9 +2188,11 @@ If a simple, atemporal God brings about a reality really other than itself, how 
 
 - **If created reality is external to God,** creatorhood is a real outward relation: the directed relation the preceding questions analyze.
 - **If created reality is within God,** creaturehood becomes a differentiation or modification in divine reality, pressing against simplicity and the Creator–creature distinction.
-- **If the relation is real only on the creature’s side,** the remaining question is what makes *God creates* a determinate explanatory claim rather than a formula for creaturely dependence.
+- **If the relation is real only on the creature’s side,** *God creates* means one of two things. If God keeps the creature in being, that is concrete work and incurs the conditions. If God does no such work, nothing on God’s side creates, and only the creature’s dependence is left ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]).
 
 A really other creation can’t be related to a simple, atemporal God without either restoring a structural relation or withdrawing the positive content of creation. That isn’t because creatures make an infinite God quantitatively larger; infinity isn’t a quantity.
+
+**Depends on:** [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); [[No unconditioned ground]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]])
 
 ## Pure act owes an agency-making difference
 
@@ -2192,15 +2200,15 @@ A really other creation can’t be related to a simple, atemporal God without ei
 
 Concrete actualization differentiates a realized condition from what preceded it; strict Pure Act contains no such transition. That fact doesn’t by itself disprove atemporal agency. It divides the familiar routes: alternative-possibilities accounts require live modal contrast, while compatibilist and actual-sequence accounts ground agency in a reasons-responsive process issuing in action. Strict Pure Act supplies neither. A proposed atemporal agency therefore owes a distinct account of what makes the one eternal fact an act or choice rather than the static entailment of effects from essence.
 
-**Dependency routes:** concrete actualization: [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); concrete bearer: [[To exist is to occupy time, space, and substance]] ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]])
+**Dependency routes:** concrete actualization: [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); concrete bearer: [[To exist is to occupy time, space, and substance]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]])
 
 ## To respond is to be affected by the other
 
 *[[To respond is to be affected by the other|Diagnostic]] · [[11.7 Agency#11.7.3 Interaction|§11.7.3]]*
 
-Not every relation is reciprocal, and an asymmetric grounding relation isn’t incoherent merely for lacking mutual alteration. The stronger burden attaches to responsive interaction: answering, grieving, relenting, and second-personal encounter require the creature’s condition to matter at the divine pole. A mixed relation can preserve dependence without that responsiveness, but it then revises what the devotional predicate appeared to promise.
+Not every relation is reciprocal, and an asymmetric grounding relation isn’t incoherent merely for lacking mutual alteration. The stronger burden attaches to responsive interaction: answering, grieving, relenting, and second-personal encounter require the creature’s condition to matter to God. A mixed relation (real only on the creature’s side) can preserve dependence without that responsiveness, but it then revises what the devotional predicate appeared to promise.
 
-**Depends on:** [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]])
+**Depends on:** [[Change requires time, space, and substance]] and [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]])
 
 ## The Decree Trilemma
 
@@ -2212,15 +2220,17 @@ If God’s eternal decree determines every event, how does a creature freely do 
 - **If libertarianism keeps alternative possibilities,** it gives up the comprehensive decree.
 - **If Molinism keeps both through middle knowledge** (God’s knowledge of what each free creature would do in any circumstance), it incurs two debts. First, it owes what makes a *would* true of an unmade choice—the grounding problem <sup>[[Bibliography#^ref-hasker1989|45]]</sup>. Second, choosing which circumstances to create, knowing every outcome in advance, settles evil as surely as a decree does.
 
+- **If God causes the whole act and nothing in God settles which act it is,** the creature is free, and the decree decides nothing. It records what the creature does.
+
 Each position keeps one commitment by giving up another. None preserves the full classical bundle.
 
 ## Governing requires a domain
 
 *[[Governing requires a domain|Diagnostic]] · [[11.7 Agency#11.7.4 Sovereignty|§11.7.4]]*
 
-Governance is a relation to a domain, and each element of it has to be determinate. Exercised through knowing and causing, sovereignty inherits the burdens of both ([[11.4 Cognition|§11.4]], [[11.7 Agency#11.7.2 Causality|§11.7.2]]), and a relation isn’t a more comprehensive form of governing merely because it is left primitive. Decree and execution have to make a determinate pair: eternal-decree-with-temporal-execution wants both terms at full content, and the *one act* formula holds them together verbally rather than structurally. Election has to discriminate from-among, and the attempt to constitute sovereignty without a position sets aside the choosing-among that election asserts, while the believer’s sense of having been chosen depends on a prior class to have been chosen from.
+Governance is a relation to a domain, and each element of it has to be determinate. Exercised through knowing and causing, sovereignty inherits the burdens of both ([[11.4 Cognition|§11.4]], [[11.7 Agency#11.7.2 Causality|§11.7.2]]), and a relation isn’t a more comprehensive form of governing merely because it is left primitive. Decree and execution have to make a determinate pair: an eternal decree with a temporal execution needs full content in both terms, and the *one act* formula joins them in words rather than in structure. Election has to discriminate from-among, and the attempt to constitute sovereignty without a position sets aside the choosing-among that election asserts, while the believer’s sense of having been chosen depends on a prior class to have been chosen from.
 
-The modal frame operates as a condition on governance rather than as its product, since the deepest structural facts are subject to no one’s decree. And decree and creaturely freedom have to hold together without flattening either. Compatibilism, libertarianism, and Molinism each keep one commitment of the bundle by surrendering another; through-not-around concurrence keeps the verb by relocating the through-relation to a primitive whose work is left unspecified. Examined, *governs* picks out the condition under which jurisdiction obtains at all.
+The modal frame operates as a condition on governance rather than as its product, since the deepest structural facts are subject to no one’s decree. And decree and creaturely freedom have to hold together without flattening either. Compatibilism, libertarianism, and Molinism each keep one commitment of the bundle by surrendering another; concurrence, on which God acts through creatures rather than around them, keeps the verb by leaving *through* unexplained.
 
 **Depends on:** [[Pure act owes an agency-making difference]] ([[11.7 Agency#11.7.2 Causality|§11.7.2]]) and [[To respond is to be affected by the other]] ([[11.7 Agency#11.7.3 Interaction|§11.7.3]])
 
@@ -2234,19 +2244,19 @@ Is God here, right now?
 - **If everywhere,** then here, at this spot; and this spot is one position among those *every* ranges over. Ubiquitous entension may keep God undivided, but it doesn’t remove the positions.
 - **If nowhere,** then *presence* is no longer naming presence. It has become knowledge, power, grounding, or availability, and it owes the burden of whichever relation it has become instead ([[Devotional relation runs both ways]], [[11.8 Reach and Contact#11.8.2 Relatability|§11.8.2]]).
 
-No branch yields a God who is everywhere and also outside space: presence that makes any difference to what it is present to is concrete work, and concrete work has a where ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]), while presence that makes none is structure, not a God who is present ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]).
+No branch yields a God who is everywhere and also outside space: presence that does anything to what it is present to is concrete work, and concrete work has a where ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]), while presence that does nothing is structure, not a God who is present ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]]).
 
-**Depends on:** [[Space is relational distinctness|Relational Distinctness]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]])
+**Depends on:** [[Space is relational distinctness]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]); [[Concrete work incurs the conditions]] ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]); *[[Existence has one sense · The Univocity of Existence|Existence has one sense]]* ([[2.8 Reality–Nature Identity#2.8.2 Existence Has One Sense|§2.8.2]])
 
 ## Presence at a place is a matter of position
 
 *[[Presence at a place is a matter of position|Diagnostic]] · [[11.8 Reach and Contact#11.8.1 Presence|§11.8.1]]*
 
-The *at* of presence carries positional content, and if occupation, grounding, or knowledge-and-power is substituted for location, the substitution clarifies what the doctrine commits to while trading away what the *at* was holding. The contrast between *wholly at* and *partly at* is positional in the only sense that lets *totus in qualibet parte* mean presence part-by-part rather than presence at no part, and that contrast obtains only across an extended spatial manifold. Read positionally, directed action presupposes spatial asymmetry. A being identically at every point lacks the standing-at-A-and-not-at-B that distinguishes acting on A from acting on B. If the directedness is relocated to a primitive of will, the will owes the differentiated content that asymmetry supplied.
+The *at* of presence carries positional content, and if grounding or knowledge-and-power is substituted for location, the substitution clarifies what the doctrine commits to while trading away what the *at* was holding. The contrast between *wholly at* and *partly at* is positional in the only sense that lets *totus in qualibet parte* mean presence part-by-part rather than presence at no part, and that contrast obtains only across an extended spatial manifold. Read positionally, directed action presupposes spatial asymmetry. A being identically at every point lacks the standing at A and not at B that distinguishes acting on A from acting on B. If the directedness is relocated to something primitive in the will, the will owes the differentiated content that asymmetry supplied.
 
-Nearness is a contrast in the same way. Special presence at the burning bush is *not at* every other shrub on Sinai, in the sense that made Moses remove his sandals. The analogical reading registers what removing the contrast loses rather than absorbing it. The believer’s *here* is positional throughout, which makes presence-everywhere the universal of position rather than its negation.
+Nearness is a contrast in the same way. Special presence at the burning bush is *not at* every other shrub on Sinai, in the sense that made Moses remove his sandals. The analogical reading shows what is lost when the contrast is removed; it doesn’t make up the loss. The believer’s *here* is positional throughout, which makes presence everywhere a matter of every position, not of none.
 
-**Depends on:** [[Space is relational distinctness|Relational Distinctness]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]])
+**Depends on:** [[Space is relational distinctness]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]])
 
 ## The Immanence Dilemma
 
@@ -2254,18 +2264,21 @@ Nearness is a contrast in the same way. Special presence at the burning bush is 
 
 Can God be related to creatures with the depth the believer’s reports require while keeping the transcendence the classical doctrine specifies?
 
-- **If the classical mixed relation is kept,** real on the creature’s side only, transcendence stays, and the relation preserves dependence without preserving mutuality.
+- **If the classical mixed relation is kept,** real on the creature’s side only, the relation preserves dependence without preserving mutuality. It doesn’t secure transcendence either: if God sustains the creature, that is concrete work within the conditions, and if God does no such work, God sustains nothing ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]).
 - **If creation is placed within God,** or God and creation are made mutually constitutive, mutual constitution is secured by surrendering the transcendence emanation keeps. If a being’s relations to creation share creation’s structural conditions, that being instantiates those conditions.
+- **If God is in time and really affected by creatures, and they are no part of him** (open theism), the relation runs both ways. Each hearing and each answer is then concrete work, and the God who hears and answers stands within Nature, without the transcendence the classical doctrine specifies.
 
-The classical mixed relation and the immanence of process theology and panentheism are best read as the doctrine splitting along a structural incompatibility. One preserves the predicate by relocating its referent; the other preserves the structure by surrendering the referent.
+The classical mixed relation, the open theist’s God in time, and the immanence of process theology and panentheism are best read as the doctrine splitting along a structural incompatibility. The first preserves the predicate by relocating its referent; the others preserve the structure by surrendering the referent.
+
+**Depends on:** [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); [[No unconditioned ground]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]])
 
 ## Devotional relation runs both ways
 
 *[[Devotional relation runs both ways|Diagnostic]] · [[11.8 Reach and Contact#11.8.2 Relatability|§11.8.2]]*
 
-Relation simpliciter doesn’t require reciprocal alteration. Causation, representation, exemplification, dependence, comparison, and creature-side relations of reason may all be asymmetric. Devotional relation makes stronger claims: that a subject is heard, answered, loved, forgiven, resisted, or met, and that the subject’s concrete condition figures in what occurs at the other pole. A mixed relation can preserve dependence without preserving mutuality; it cannot be treated as though it had preserved both merely because the word *relation* remains.
+Relation as such doesn’t require reciprocal alteration. Causation, representation, exemplification, dependence, comparison, and creature-side relations of reason may all be asymmetric. Devotional relation makes stronger claims: that a subject is heard, answered, loved, forgiven, resisted, or met, and that the subject’s concrete condition figures in what occurs at the other end. A mixed relation can preserve dependence without preserving mutuality; it cannot be treated as though it had preserved both merely because the word *relation* remains.
 
-**Depends on:** [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]])
+**Depends on:** [[Change requires time, space, and substance]] and [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]])
 
 ## The Sense of the Word
 
@@ -2283,19 +2296,19 @@ No branch keeps *Word* as what God is while withdrawing the structure a word has
 
 *[[Analogy enlists the structure it was built to avoid|Diagnostic]] · [[11.8 Reach and Contact#11.8.3 Describability|§11.8.3]]*
 
-Analogical predication needs a constitutive relation between an attribute and its bearer on the divine side, or the proportion isn’t a proportion *of* anything, and strong simplicity has factored exactly that relation out at the divine pole. Analogy rests on causal grounding, and that grounding is itself structurally constituted: asymmetric production, distinct cause and effect, a productive act carried across the distinction. Those are demands of order, difference, and bearing, not yet clock-time, metric space, or physical transmission. But where that production terminates in creatures, it is concrete work and incurs the full conditions there. If a grounding does no such work, it is structure: the structure of what it is said to ground, and so dependent on it; Nature’s own structure; or Nature’s modal standing ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]).
+Analogical predication needs a constitutive relation between an attribute and its bearer on the divine side, or the proportion isn’t a proportion *of* anything, and strong simplicity has removed exactly that relation from God. Analogy rests on causal grounding, and that grounding itself runs on structure: production that goes one way, a cause distinct from its effect, a productive act carried across the distinction. Those are demands of order, difference, and bearing, not yet clock-time, metric space, or physical transmission. But where that production terminates in creatures, it is concrete work and incurs the full conditions there. If a grounding does no such work, it is structure: the structure of what it is said to ground, and so dependent on it; Nature’s own structure; or Nature’s modal standing ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]).
 
 The device preserves the predicates by recruiting, in its own grounding, the structure it was introduced to let the subject do without. It doesn’t fail by saying too little. It succeeds only by quietly requiring what it denies.
 
-**Depends on:** [[Change requires time, space, and substance]] and [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); [[No unconditioned ground]] ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]])
+**Depends on:** [[Change requires time, space, and substance]] and [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]); [[No unconditioned ground]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]])
 
 ## Historical revelation provides uneven public evidence
 
 *[[Historical revelation provides uneven public evidence|Diagnostic]] · [[11.8 Reach and Contact#11.8.4 Revelation|§11.8.4]]*
 
-Which account best explains the pattern? The evidence can favor an explanation without proving it, and each question tests only the version of the claim it addresses. Taken singly each is answerable; taken together the culturally mediated pattern weighs against the strong claim that the historical deliveries supply universally distributed, unambiguous, decisive public evidence of an extra-natural source. **The pattern doesn’t establish that no revelation occurred, that no community was addressed, or that no account of salvific or moral sufficiency can survive**. The pattern indicates the same relocation found in [[11.9 Moral Act#11.9.2 Righteousness|§11.9.2]] and [[11.7 Agency#11.7.3 Interaction|§11.7.3]]: the need isn’t for a more universal delivery or a better-distributed set of them, but for the standing ground for orientation that a delivery was supposed to carry.
+Which account best explains the pattern? The evidence can favor an explanation without proving it, and each question tests only the version of the claim it addresses. Taken singly each is answerable; taken together the culturally mediated pattern weighs against the strong claim that the historical deliveries supply universally distributed, unambiguous, decisive public evidence of an extra-natural source. **The pattern doesn’t establish that no revelation occurred, that no community was addressed, or that no account of salvific or moral sufficiency can survive**. The pattern points to a replacement, not a relocation: the need isn’t for a more universal delivery or a better-distributed set of them, but for the standing ground for orientation that a delivery was supposed to carry.
 
-**Depends on:** [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]])
+**Depends on:** the pattern of time, place, culture, and access set out in Q1–Q12
 
 ## One Act, Two Stances
 
@@ -2312,9 +2325,9 @@ The doctrine wants pure-act unity *and* moral differentiation *and* impeccabilit
 
 *[[A God who acts morally incurs the conditions of acting|Diagnostic]] · [[11.9 Moral Act#11.9.1 Benevolence|§11.9.1]]*
 
-Moral predicates don’t all have one grammar. They may describe character, disposition, standard, agent, institution, state of affairs, or manner of acting. When a concrete claim says that God commands, judges, forgives, protects, permits, or responds, the claim is actional and relational and incurs the conditions of those exercises. Claims about perfect character or an unchanging disposition need not describe a transition, but they owe a value standard, counterfactual profile, and relation to actual conduct. Bearer, standard, disposition, and exercise are distinct, and no adverb supplies all four.
+Moral predicates don’t all have one grammar. They may describe character, disposition, standard, agent, institution, state of affairs, or manner of acting. When a concrete claim says that God commands, judges, forgives, protects, permits, or responds, the claim is about acting and relating, and it incurs the conditions of those exercises. Claims about perfect character or an unchanging disposition need not describe a transition, but they owe a standard of value, an account of what the character would do in other circumstances, and a relation to actual conduct. Bearer, standard, disposition, and exercise are distinct, and no adverb supplies all four.
 
-**Depends on:** [[Change requires time, space, and substance]] ([[2.4 What Change Needs|§2.4]])
+**Depends on:** [[Change requires time, space, and substance]] and [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]])
 
 ## The Missing Party Problem
 
@@ -2324,12 +2337,12 @@ If God is necessarily just, who is owed?
 
 - **If the recipients are outside God and had to exist,** then they are as necessary as God is.
 - **If they are outside God but might never have existed,** then being just by nature has to be told apart from ever actually doing justice.
-- **If they are inside God,** then one divine person is owed something by another, and that has to be made out.
+- **If the one owed is inside God,** then either one divine person is owed something by another, and that has to be made out, or God owes himself, and something still has to carry that debt to anyone else.
 - **If no one is owed, because *justice* names a character or a standard,** then something still has to carry that standard to an actual verdict.
 
 Those four exhaust whether anyone is owed, who they are, and whether they had to exist. None of them is incoherent, and each owes what its branch names.
 
-**Depends on:** [[Space is relational distinctness|Relational Distinctness]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]) and [[Necessity permits contingency]] ([[2.9 Together#2.9.4 Necessity Precedes Contingency|§2.9.4]])
+**Depends on:** [[Space is relational distinctness]] ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]]) and [[Necessity permits contingency]] ([[2.9 Necessity of Nature#2.9.4 Necessity Precedes Contingency|§2.9.4]])
 
 ## Culpability Without Action
 
@@ -2339,7 +2352,7 @@ If humans are culpable from conception for an act they didn’t perform, what li
 
 - **If federal headship,** Adam acts as legal representative, but representation binds the represented to consequences without making them culpable for the representative’s act, and calling them culpable for it is conscription into a verdict, the moral structure the relocation was meant to avoid.
 - **If seminal realism,** every descendant is complicit in every ancestor’s act, and culpability is redefined away from the action it ordinarily tracks.
-- **If inherited corruption,** humans inherit a condition but not guilt. The doctrine then shifts substantially from its Augustinian-Reformed form, and the condition is unjust to the one who bears it, since no act of theirs brought it about.
+- **If inherited corruption,** humans inherit a condition but not guilt. The doctrine then shifts substantially from its Augustinian-Reformed form, and the condition still has to be justified to the one who bears it, since no act of theirs brought it about.
 
 Children test all three when they die before any act of their own. Strong original sin makes their death deserved; weaker original sin makes it undeserved suffering of a condition they didn’t author. Either way the children are wronged on the standard moral view, and choosing a version of the doctrine chooses the branch without removing the problem.
 
@@ -2354,7 +2367,7 @@ If the same God, with the same justice, is at work across both Testaments, does 
 - **If accommodation rhetoric,** the most acute cases dissolve, but the reading concedes that some texts are not divine commands though they were long held to be. Readers can’t settle which texts count as rhetoric by which ones they find tolerable without making themselves the authority over the text.
 - **If divine prerogative,** *just* tracks compatibility with God’s authority over creaturely life, and the predicate reports something trivially true by definition (Q7).
 
-The four moves together cover the available options, and each gives up a needed commitment elsewhere.
+Each of the four moves gives up a needed commitment elsewhere. A fifth reply appeals to desert, and it must show that every class harmed deserved the judgment, the children included ([[12.4 Problems of Evil#12.4.3 Divinely Commanded Evil|§12.4.3]]).
 
 ## The Accident of Birth
 
@@ -2366,7 +2379,7 @@ If salvation turns on belief in specific propositions, and that belief’s distr
 - **If inclusivist,** anyone is saved who responds to the light they have, which revises the New Testament’s apparent insistence on explicit faith.
 - **If postmortem opportunity,** the biblical support is thin, the stress on this-life response is qualified, and the asymmetry of this-life conditions goes unexplained.
 - **If universalist,** the asymmetry dissolves by removing the eternal verdict, and the universalist has to drop the historical mainstream and the doctrine of judgment.
-- **If hard exclusivist,** all deserve condemnation, and under uniform deserving *just* tracks nothing differential.
+- **If hard exclusivist,** all deserve condemnation, and equal desert leaves unexplained why some hear the message and others never do.
 
 Each response keeps the predicate only by revising a commitment the standard set holds. The set can’t retain explicit-faith exclusivism (salvation only through explicit faith), this-life urgency, universally available opportunity, libertarian freedom, and non-arbitrary eternal judgment without revising at least one commitment. That is a forced revision, not a finding that any response is internally incoherent, and the remaining dispute is which commitment to revise.
 
@@ -2376,7 +2389,7 @@ Each response keeps the predicate only by revising a commitment the standard set
 
 *Just*, *merciful*, *equitable*, *fair*, and *righteous* can describe standards, characters, institutions, verdicts, or acts. The divine application must identify which is meant, what makes the standard right rather than merely commanded, how particular judgments answer to it, and what mercy contributes when no possible response alters the divine subject. Moving between these senses may be legitimate, but it is a revision that must be marked. No grammatical argument alone establishes that every moral predicate requires a new divine transition.
 
-**Depends on:** [[A God who acts morally incurs the conditions of acting|Character, Standard, and Exercise]] ([[11.9 Moral Act#11.9.1 Benevolence|§11.9.1]])
+**Depends on:** [[A God who acts morally incurs the conditions of acting]] ([[11.9 Moral Act#11.9.1 Benevolence|§11.9.1]])
 
 ## No Way Possible
 
@@ -2398,24 +2411,22 @@ Each response keeps the predicate only by revising a commitment the standard set
 1. **Any possible creator of Nature has a determinate way to be within Nature’s one modal structure, so it is Nature, Nature in a determinate operation, or an abstraction of such an articulation** (*[[Possible means there is a way]]*, [[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]; *[[Reality is Nature]]*, [[2.8 Reality–Nature Identity|§2.8]]; *[[No divine addition|No Divine Addition]]*, [[11.10 What Remains of God#11.10.2 The Closing Theorems|§11.10.2]]).
 1. **No creator begins Nature.** A transition from Nature’s absence would already instantiate Nature, whoever is said to perform it (*[[A beginning needs what it would begin · The Cosmological Inversion|A beginning needs what it would begin]]*, [[10.1.5 Cosmological Arguments|§10.1.5]]).
 1. **Nature doesn’t hold itself in being.** That would be Nature strictly grounding Nature, and strict ground is irreflexive ([[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]). Weak self-grounding only restates that Nature has no strict ground.
-1. **Nothing within Nature holds Nature in being.** A concrete operation of Nature incurs the conditions at the operation (*[[A god who acts within Nature depends on it|Aseity Forfeiture]]*, [[11.1 Greatness|§11.1]]; [[To exist is to occupy time, space, and substance]]). An abstraction is an articulation of them with only order, difference, and bearing (the Abstract Object Fork, [[2.8 Reality–Nature Identity|§2.8]]; [[Grounding requires differentiated terms]]; [[No unconditioned essence|No Unconditioned Essence]], [[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]). Either way, the conditions’ obtaining is part of what makes the candidate exist at all, so the candidate is posterior to that fact. As its creator it would also be prior to it. That holds whether the relation is called grounding <sup>[[Bibliography#^ref-fine2012|9]],[[Bibliography#^ref-schaffer2009|10]]</sup> or the efficient causation of being. A concrete conserving act is moreover itself a change, so at the operation it already instantiates the conditions it would supply (*[[Concrete work incurs the conditions]]*, [[2.4 What Change Needs|§2.4]]).
+1. **Nothing within Nature holds Nature in being.** A concrete operation of Nature incurs the conditions at the operation (*[[A god who acts within Nature depends on it]]*, [[11.1 Greatness|§11.1]]; [[To exist is to occupy time, space, and substance]]). An abstraction is an articulation of them with only order, difference, and bearing (the Abstract Object Fork, [[2.8 Reality–Nature Identity|§2.8]]; [[Grounding requires differentiated terms]]; [[No unconditioned essence|No Unconditioned Essence]], [[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]). Either way, the conditions’ obtaining is part of what makes the candidate exist at all, so the candidate is posterior to that fact. As its creator it would also be prior to it. That holds whether the relation is called grounding <sup>[[Bibliography#^ref-fine2012|9]],[[Bibliography#^ref-schaffer2009|10]]</sup> or the efficient causation of being. A concrete conserving act is moreover itself a change, so at the operation it already instantiates the conditions it would supply (*[[Concrete work incurs the conditions]]*, [[2.4 What Change Needs|§2.4]]).
 1. **∴ Nature is uncreatable.**
-
-Step 5 can be put in the Thomist’s own terms. On that account, a creature’s continued being depends on the conserving cause (*ST* I.104.1), and the candidate’s being in turn depends on the conditions’ obtaining, since that obtaining is part of what makes it exist. Aquinas allows causes to be causes of each other in different genera, as form and matter are. But the conditions’ obtaining isn’t a form the candidate has. It is part of the candidate’s existing, so a candidate that gave it being would be the efficient cause of its own existence. Aquinas rules that out: nothing can be the sufficient cause of its own existence (*ST* I.3.4).
 
 *Scope.* *Create* covers both an origin and continuous conservation ([[10.1.6 The Divine Conservation Argument|§10.1.6]]); the result doesn’t depend on whether Nature has a first moment. It applies to every conception on which God makes the conditions obtain, including the classical doctrine that God creates all things other than himself. On every horn but identity, the conditions are other than God, an embedded or abstract God presupposes them, and where God *is* Nature there is nothing left to create.
 
-Making within Nature, the arranging of what already exists, is untouched, within the upper bound and confinement set in [[10.4 What the Rivals Carried|§10.4]]. Nothing inside Nature creates time, space, or substance, and a maker inside it does concrete work there ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]), a natural hypothesis tested as one (Chapter 10). The same holds for theologies that call Nature itself *God* ([[10.3.1 Spinozist Pantheism|§10.3.1]]) or posit a personal being within Nature; those face the content and realization burdens already stated, not this one.
+Making within Nature, the arranging of what already exists, is untouched: a maker can explain why one thing within Nature turned out this way rather than another, but not why the whole is actual ([[10.4 What the Rivals Carried|§10.4]]). Nothing inside Nature creates time, space, or substance, and a maker inside it does concrete work there ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]), a natural hypothesis tested as one (Chapter 10). The same holds for theologies that call Nature itself *God* ([[10.3.1 Spinozist Pantheism|§10.3.1]]) or posit a personal being within Nature; those face the content and realization burdens already stated, not this one.
 
 Bare thisness supplies no creator outside Nature: a positive individuator is structure, while a bare count without one gives *this* nothing to apply to ([[What tells things apart is structure]], [[2.4 What Change Needs#2.4.8 What Tells Things Apart|§2.4.8]]). Subsistence by itself supplies no different location; its specified marks are assessed in [[Subsistence is Nature’s too]] ([[10.2.2 Via Negativa|§10.2.2]]). The pure-act prices there concern an explanatory claim within the modal structure, not an exemption from the conditions whose obtaining this creator would supply.
 
-**Depends on:** [[No divine addition|No Divine Addition]], [[Possible means there is a way]] ([[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]), [[Reality is Nature]] and the Abstract Object Fork ([[2.8 Reality–Nature Identity|§2.8]]), [[Nature is time, space, and substance]] ([[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]]), [[A beginning needs what it would begin · The Cosmological Inversion|A beginning needs what it would begin]] ([[10.1.5 Cosmological Arguments|§10.1.5]]), [[A god who acts within Nature depends on it|Aseity Forfeiture]] ([[11.1 Greatness|§11.1]]), [[To exist is to occupy time, space, and substance]] ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]), [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]), [[No unconditioned essence|No Unconditioned Essence]] ([[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]), [[Change requires time, space, and substance]] and [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]), and strict-ground irreflexivity and asymmetry ([[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]])
+**Depends on:** [[No divine addition|No Divine Addition]], [[Possible means there is a way]] ([[3.2 Time, Space, and Substance - All the Way Down#3.2.5 What “Possible” Already Needs|§3.2.5]]), [[Reality is Nature]] and the Abstract Object Fork ([[2.8 Reality–Nature Identity|§2.8]]), [[Nature is time, space, and substance]] ([[2.6 Three Conditions, One Change#2.6.10 Not Three Facts but One|§2.6.10]]), [[A beginning needs what it would begin · The Cosmological Inversion|A beginning needs what it would begin]] ([[10.1.5 Cosmological Arguments|§10.1.5]]), [[A god who acts within Nature depends on it]] ([[11.1 Greatness|§11.1]]), [[To exist is to occupy time, space, and substance]] ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]), [[Grounding requires differentiated terms]] ([[3.1 Change Is Necessarily Possible - From Every Angle|§3.1]]), [[No unconditioned essence|No Unconditioned Essence]] ([[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]]), [[Change requires time, space, and substance]] and [[Concrete work incurs the conditions]] ([[2.4 What Change Needs|§2.4]]), and strict-ground irreflexivity and asymmetry ([[7.2 The Grounds of Modality#7.2.1 The Source of Possibility|§7.2.1]])
 
 ## The Predicate-Content Dilemma
 
 *[[The Predicate-Content Dilemma|Disjunction]] · [[11.10 What Remains of God#11.10.4 Two Projects|§11.10.4]]*
 
-Ask the divine predicates to pick out their subject. What makes *wise* true rather than false, or *good* apply rather than not apply?
+Ask the divine predicates to name their subject. What makes *wise* true rather than false, or *good* apply rather than not apply?
 
 - **If something answers,** then it has retained determinate content: something borne by a concrete subject, specified through an atemporal grounding relation, or articulated some other way. That answer can be assessed, and anything with a determinate way to be is already located inside the one field ([[No divine addition|No Divine Addition]]).
 - **If nothing answers,** then the predicates cannot identify the subject they are said to describe, or distinguish their affirmation from their denial.
@@ -2433,7 +2444,7 @@ Mystery can leave part of the answer dark. It cannot do the work of an answer af
 On any account where the created order begins from, depends on, or takes its meaning from a source, what does the doctrine of creation hand down to the doctrines built on it?
 
 - **If it claims a chosen temporal beginning,** it owes a coherent first act and a relation between creator and created order, which is [[The Timeless Choice Problem]] ([[10.1.5 Cosmological Arguments|§10.1.5]]). A transition description faces the first-moment problem; an earliest created state without a prior condition is not excluded by that objection alone.
-- **If it claims eternal ontological dependence,** it avoids a first temporal transition, but the dependence doesn’t by itself supply the historical origin later Fall doctrines require, which is [[The Fall-Event Fork]] ([[12.1 Creation to Salvation#12.1.4 The Fall|§12.1.4]]). The account must distinguish non-successive efficient causation from noncausal grounding and state what personal choice or conservation it retains.
+- **If it claims eternal ontological dependence,** it avoids a first temporal transition, but the dependence doesn’t by itself supply the historical origin later Fall doctrines require, which is [[The Fall-Event Fork]] ([[12.1 Creation to Salvation#12.1.4 The Fall|§12.1.4]]). The account must say whether God timelessly causes the world or grounds it without causing it, and state what personal choice or conservation it retains.
 - **If it claims a theological or symbolic Genesis,** dependence, vocation, and meaning may remain, but the text no longer supplies a straightforward chronology of cosmic and human beginnings, which is [[The Age-Old Problem]] ([[12.1 Creation to Salvation#12.1.2 Genesis as Primeval History|§12.1.2]]).
 - **If it claims only a generic source,** later doctrines may not silently recover personal agency, a freely selected plan or biblical history from it.
 
@@ -2449,11 +2460,11 @@ No branch supplies a first moment, a freely choosing personal agent, and an inhe
 
 For doctrines that need a datable first pair, a first transgression, a genealogy running back to it, a historical Flood or a historical Babel: is Genesis a literal chronicle, a history told theologically, or a literary one?
 
-- **If it is read as a straightforward chronicle,** the reading gives up the evidence of a beginning that the empirical prong of the cosmological argument runs on ([[10.1.5 Cosmological Arguments|§10.1.5]]).
+- **If it is read as a straightforward chronicle,** the reading gives up the evidence of a beginning that the empirical prong of the cosmological argument runs on ([[10.1.5 Cosmological Arguments|§10.1.5]]). Some readers never wanted that evidence. The reading still has to say why creation misleads everyone who studies its age, when the same scriptures call creation a witness to its maker (Ps 19:1–4; Rom 1:20).
 - **If it keeps a historical core under theological narration,** the empirical history may remain. But the reading must identify which events and persons are historical, which features belong to the narration’s enlargement, and why later doctrines may inherit one rather than the other.
 - **If it is read as literary or theological without a required historical core,** the empirical history is kept, but the days, the genealogical frame and the first-human setting are no longer a report of how the world and humanity began, which is [[The Fall-Event Fork]] ([[12.1 Creation to Salvation#12.1.4 The Fall|§12.1.4]]).
 
-Each reading preserves something, and none may hand later doctrine more history than it kept here. An unspecified historical core transmits no historical premise: a middle reading may keep only the persons and events it independently identifies, and every doctrine built on it inherits only that named remainder.
+Each reading preserves something, and none may hand later doctrine more history than it kept here. A historical core left unspecified hands on no history: a middle reading may keep only the persons and events it independently identifies, and every doctrine built on it inherits only those.
 
 ## The Global Flood Problem
 
@@ -2474,11 +2485,11 @@ The same traditions can’t be both independent confirmation of Noah and diverge
 On salvation accounts that join a historical Babel judgment to a message-dependent condition for the creature: why scatter the languages, then require a message that must cross them?
 
 - **If the barrier is answered by direct or miraculous understanding,** a single power gives the understanding to some and withholds it from others while losing nothing itself, and an unevenly distributed remedy needs a reason the remedy can’t supply, which is [[The Uniform Requirement Problem]] ([[12.3 Divine Authority#12.3.6 Divine Hiddenness|§12.3.6]]).
-- **If it is answered by ordinary translation,** the message inherits delay, unequal reach and fallible human mediation from a barrier God knowingly introduced, which are [[The Delivery Tradeoff]] ([[12.3 Divine Authority#12.3.4 Scripture|§12.3.4]]) and [[A saving message must pass four tests|The Four Insufficiencies]] ([[12.3 Divine Authority#12.3.8 The Four Insufficiencies|§12.3.8]]).
-- **If it is answered by natural revelation, conscience, inclusivism or access-relative grace,** the unreached may be protected. But explicit receipt of the proclamation isn’t universally necessary, and the account still owes what grades access to God relative to each mind’s differing capacity to register it: the same problem in its softer form, which is [[The Uniform Requirement Problem]] ([[12.3 Divine Authority#12.3.6 Divine Hiddenness|§12.3.6]]).
+- **If it is answered by ordinary translation,** the message inherits delay, unequal reach and fallible human mediation from a barrier God knowingly introduced, which is [[The Delivery Tradeoff]] ([[12.3 Divine Authority#12.3.4 Scripture|§12.3.4]]), and it still [[A saving message must pass four tests|has four tests to pass]] ([[12.3 Divine Authority#12.3.8 The Four Insufficiencies|§12.3.8]]).
+- **If it is answered by natural revelation, conscience, inclusivism or access-relative grace,** the unreached may be protected. But explicit receipt of the proclamation isn’t universally necessary, and the account still owes what measures access to God against each mind’s differing capacity to take it in: the same problem in its softer form, which is [[The Uniform Requirement Problem]] ([[12.3 Divine Authority#12.3.6 Divine Hiddenness|§12.3.6]]).
 - **If Babel is nonhistorical,** the access charge against a divine act falls away, but so does Babel as the literal origin of linguistic difference, which is [[The Age-Old Problem]] ([[12.1 Creation to Salvation#12.1.2 Genesis as Primeval History|§12.1.2]]).
 
-No branch keeps all three members of the original conjunction without a further remedy: a historical divine barrier, universally necessary proclamation, and equal access. The choice of branch fixes which member is surrendered and which access burden remains.
+No branch keeps all three of the original claims without a further remedy: a historical divine barrier, universally necessary proclamation, and equal access. The choice of branch fixes which claim is given up and which access burden remains.
 
 ## The Image-Bearing Problem
 
@@ -2489,10 +2500,10 @@ On any account where human beings uniquely bear the divine image, or an analogou
 - **If the image is a capacity,** the account must say why the image doesn’t extend to creatures that share that capacity, and account for the capacity’s gradual arrival and for the humans who don’t have it.
 - **If it is a functional or royal role,** capacity objections recede, but the account owes the role’s source, scope, recipients, and conferral.
 - **If it is a relation to God,** the account must say what makes the relation real and how its bearers are identified ([[11.8 Reach and Contact#11.8.2 Relatability|§11.8.2]]).
-- **If it is kind-membership, a soul or a conferred status,** infants and cognitively marginal cases are preserved, but a principled boundary and a contribution beyond an honorific are still owed.
+- **If it is kind-membership, a soul or a conferred status,** infants and people with severe cognitive disabilities are included, but a principled boundary and a contribution beyond an honorific are still owed.
 - **If it is bodily resemblance,** the account must say which features resemble, how precisely, and what to do about the variation among bodies.
 
-Every branch leaves a specification owed, and the later Fall inherits only the model chosen here.
+Every branch still owes a specification, and the later Fall inherits only the model chosen here.
 
 ## The Adversary’s Wage
 
@@ -2517,7 +2528,7 @@ On literal-first-transgression accounts where the tree gives knowledge of good a
 
 - **If they already knew,** the tree didn’t confer that knowledge, and a different reading is needed for their becoming “like one of us, knowing good and evil.”
 - **If they didn’t know,** they lacked the moral competence to understand the prohibition as a test of good and evil, or to bear the culpability later assigned to failing it, which is [[The Inheritance Problem]] ([[12.1 Creation to Salvation#12.1.5 Original Sin|§12.1.5]]).
-- **If they knew good and evil in concept but not by experience,** the fruit conferred experience of evil, and “like one of us, knowing good and evil” credits God with experiential knowledge of evil. Reading “like one of us” as likeness in content only avoids that, but it returns the fruit to conferring nothing.
+- **If they knew good and evil in concept but not by experience,** the fruit conferred experience of evil, and “like one of us, knowing good and evil” credits God with experiential knowledge of evil. Reading “like one of us” as likeness in content only avoids that, but they already had that much, so the fruit isn’t what made them like God.
 
 The account needs them to know enough to be guilty and not enough for the fruit to matter. It can’t have both, and splitting the knowing into concept and experience moves the difficulty onto “like one of us.” On the wisdom or autonomy reading, where knowing good and evil is deciding them for oneself, the same competence question asks whether the pair could understand the self-rule they were warned against.
 
@@ -2525,7 +2536,7 @@ The account needs them to know enough to be guilty and not enough for the fruit 
 
 *[[A necessary fall leaves only the designer to answer|Dissolution]] · [[12.1 Creation to Salvation#12.1.4 The Fall|§12.1.4]]*
 
-The fall narrative exists to absolve the designer by interposing a free creaturely choice between him and the ruin. A *necessary* choice interposes nothing. Either the fall was avoidable, in which case the appeal to its necessity is idle and the soul-making reading forfeits the passage it needed. Or it was unavoidable, in which case the story was built to indict a will that was only running the design, and the origin of evil lodges in whatever required the transgression and built the agents fit to perform it. The doctrine cannot have the fall be both freely authored and structurally required, and it needs both.
+The fall narrative exists to absolve the designer by interposing a free creaturely choice between him and the ruin. A *necessary* choice interposes nothing. Either the fall was avoidable, in which case the appeal to its necessity is idle and the soul-making reading forfeits the passage it needed. Or it was unavoidable, in which case the story was built to indict a will that was only running the design, and the origin of evil lodges in whatever required the transgression and built the agents fit to perform it. If a reading uses the fall both to clear the designer and to begin soul-making, it needs a fall at once structurally required and free in a way that clears the designer. A compatibilist can say that the required act was still the pair’s own and that they are to blame for it. That keeps their guilt. It doesn’t clear the designer, who required the act and built the agents fit to perform it.
 
 **Dissolves:** the free-creaturely-choice interposition
 
@@ -2533,9 +2544,9 @@ The fall narrative exists to absolve the designer by interposing a free creature
 
 *[[A fall needs a mechanism- transformation, trigger, or secondary cause|Diagnostic]] · [[12.1 Creation to Salvation#12.1.4 The Fall|§12.1.4]]*
 
-Grant a first pair in an uncorrupted state and a transgression after which a fallen condition obtains. A direct divine transformation, a pre-installed disposition or trigger, and a creaturely secondary or emergent cause are distinct mechanism-families. The first locates the change in divine response; the second in the original design; the third in created powers exercised by the creature. The third places the change in neither God nor the design, and owes twice over: the propagation bridge from one act to a pervasive inherited condition and an allocation of responsibility among designer, causal law, acting creature, and later bearer.
+Grant a first pair in an uncorrupted state and a transgression after which a fallen condition obtains. A direct divine transformation, a pre-installed disposition or trigger, and a creaturely secondary or emergent cause are three distinct kinds of mechanism. The first locates the change in divine response; the second in the original design; the third in created powers exercised by the creature. The third places the change in neither God nor the design, and owes twice over: how one act spreads into a pervasive inherited condition, and how responsibility divides among the designer, the laws, the creature who acted, and those who later bear the condition.
 
-Without an act-to-nature mechanism, no inherited condition has been derived from the transgression. Once one is supplied, calling it secondary or emergent doesn’t settle who is responsible for what it does.
+Without a mechanism running from the act to nature, no inherited condition has been derived from the transgression. Once one is supplied, calling it secondary or emergent doesn’t settle who is responsible for what it does.
 
 ## The Fall-Event Fork
 
@@ -2546,13 +2557,13 @@ What event does the Fall describe, and what would it transmit?
 - **If the Fall was a literal first transgression,** then there is an originating act. That reading still needs three things: agents competent to weigh the choice, a choice they could have avoided, and a mechanism carrying that act to later conditions ([[The Inheritance Problem]], [[12.1 Creation to Salvation#12.1.5 Original Sin|§12.1.5]]).
 - **If it was a federal or corporate event,** then a community may be bound. But representation has to be explained, and so does the difference between shared consequence and shared culpability ([[Guilt does not travel]], [[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]]).
 - **If it was a developmental transition,** then the rupture may be placed within evolutionary and social history. But a pristine first pair is surrendered and the transition must be identified.
-- **If it arose through creaturely secondary or emergent causation,** a pristine first pair may be retained. The account must identify how the localized act produces the pervasive inherited condition and allocate responsibility among designer, causal law, acting creature, and later bearer.
+- **If it arose through creaturely secondary or emergent causation,** a pristine first pair may be retained. The account must say how one act produces the pervasive inherited condition, and how responsibility divides among the designer, the laws, the creature who acted, and those who later bear it.
 - **If it was a nonliteral or existential condition,** then a universal human condition may be described without a datable event. But inherited liability cannot later be recovered from one ancestral act ([[The Age-Old Problem]], [[12.1 Creation to Salvation#12.1.2 Genesis as Primeval History|§12.1.2]]).
 - **If it was a necessary passage or soul-making trigger,** then its place in the intended history may be explained. But authorship returns to the design that required it ([[The Soul-Making Problem]], [[12.5 Theodicies#12.5.3 Soul-Making Theodicy|§12.5.3]]).
 
-**Applies to:** any account on which an original good order is ruptured, lost, or represented by a standing human condition.
-
 Descendants inherit according to which account of the Fall is retained. An ancestral act needs an explanation of how its effects reach later people; a universal human condition supplies no ancestral act by itself. And sharing the consequences of an act does not yet make someone guilty of it ([[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]]).
+
+**Applies to:** any account on which an original good order is ruptured, lost, or represented by a standing human condition.
 
 ## The Inheritance Problem
 
@@ -2560,14 +2571,14 @@ Descendants inherit according to which account of the Fall is retained. An ances
 
 What do descendants inherit from the Fall?
 
-- **If descendants inherit culpability or imputed guilt,** then the account must reconcile blame for Adam’s act with its agent-indexing criterion. Consequence and representation do not by themselves supply the descendant’s performance ([[Guilt does not travel]], [[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]]).
+- **If descendants inherit culpability or imputed guilt,** then the account must reconcile blame for Adam’s act with its own rule that guilt stays with the one who acted. Consequence and representation do not by themselves make the act the descendant’s ([[Guilt does not travel]], [[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]]).
 - **If descendants inherit juridical liability without culpability,** then the account has not transferred blame merely by imposing a consequence. It must state the authority, purpose, and justice of that liability without later calling it the descendant’s personal desert.
 - **If they inherit corruption, mortality, disorder, or proneness without guilt,** then [[Guilt does not travel|the guilt-transfer test]] in [[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]] doesn’t apply. The justice and authorship of the imposed condition enter the problem-of-evil sequence instead.
 - **If they bear a universal condition not transmitted from one act,** then ancestral inheritance is surrendered, and Adamic liability cannot later be recovered.
 
-**Applies to:** any account on which the Fall leaves descendants with guilt, liability, corruption, mortality, disorder, or alienation
-
 A shared consequence is not yet shared guilt. To make descendants guilty of Adam’s act, the account must show that it was also their act, rather than merely one whose effects reached them ([[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]]).
+
+**Applies to:** any account on which the Fall leaves descendants with guilt, liability, corruption, mortality, disorder, or alienation
 
 ## No branch keeps all three
 
@@ -2576,17 +2587,17 @@ A shared consequence is not yet shared guilt. To make descendants guilty of Adam
 Can one account keep an originating act, guilt passed on to descendants, and a design innocent of the rupture? What could make Adam’s act the descendants’ own, so that guilt, and not only its consequences, passes to them?
 
 - **If Adam is their appointed representative,** then the scheme can bind them to a consequence or a liability. Appointment doesn’t supply their performance of the act ([[The Inheritance Problem]], [[12.1 Creation to Salvation#12.1.5 Original Sin|§12.1.5]]).
-- **If they were present in Adam,** then either every descendant shares every ancestor’s act, which the retained text forbids (Ezek 18:20), or culpability is redefined away from the act it tracks. [[12.1 Creation to Salvation#12.1.5 Original Sin|The seminal-realist reply]] is set out in [[12.1 Creation to Salvation#12.1.5 Original Sin|§12.1.5]].
+- **If they were present in Adam,** then either every descendant shares every ancestor’s act, which the retained text forbids (Ezek 18:20), or only the first sin is shared, because human nature was then undivided. Sharing a nature is not making a choice, so culpability is still redefined away from the act it tracks. The seminal-realist reply is set out in [[12.1 Creation to Salvation#12.1.5 Original Sin|§12.1.5]].
 - **If God imputes the guilt to them,** then the verdict is declared without the act it would judge.
 - **If they share in Adam’s act by union,** then either the union really carries the guilt, which makes a person culpable for an act they did not perform, the same redefinition, or the union is figurative and carries nothing.
 - **If they consent to Adam’s act,** then consent lets a person take on a burden; it doesn’t make them deserve it.
 - **If each of them would have sinned as Adam did,** then each is culpable at most for what they would have done, not for what was done.
 
-**Applies to:** any account of the Fall that keeps agent-indexed culpability (Ezek 18:20; Qur’an 17:15) and holds that Adam’s guilt passes to his descendants.
-
-Each route carries consequences, liability, or a verdict; none makes the descendant the one who acted, which any transfer of guilt requires ([[Guilt does not travel]]). No account keeps an originating act, transmitted guilt, and a design innocent of the rupture together: the second fails whatever is said of the first and the third, and an account can keep it only by giving up the agent-indexing it retains.
+Each route carries consequences, liability, or a verdict; none makes the descendant the one who acted, which any transfer of guilt requires ([[Guilt does not travel]]). If an account did show that each descendant knowingly and freely took part, each would answer for their own act, and no guilt would have been passed on. No account keeps an originating act, transmitted guilt, and a design innocent of the rupture together: the second fails whatever is said of the first and the third, and an account can keep it only by giving up the agent-indexing it retains.
 
 If an account passes on a condition without guilt, as the ancestral-sin branch of [[12.1 Creation to Salvation#12.1.5 Original Sin|§12.1.5]] does, the disjunction doesn’t reach it; that account owes the justice of imposing that condition, which belongs to [[12.4 Problems of Evil#12.4.1 Teleological Evil|§12.4.1]] and [[12.5 Theodicies#12.5.3 Soul-Making Theodicy|§12.5.3]].
+
+**Applies to:** any account of the Fall that keeps agent-indexed culpability (Ezek 18:20; Qur’an 17:15) and holds that Adam’s guilt passes to his descendants.
 
 ## The Atonement Diagnosis Problem
 
@@ -2594,7 +2605,7 @@ If an account passes on a condition without guilt, as the ancestral-sin branch o
 
 On any account where Christ’s life, death or resurrection repairs guilt, debt, captivity, corruption, alienation, mortality or relation to God: what does atonement repair, and how?
 
-- **If the defect is guilt, repaired by transferring culpability to a substitute,** the transfer must preserve agent-indexed deserving without making the innocent substitute guilty merely by assertion ([[Guilt does not travel]], [[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]]).
+- **If the defect is guilt, repaired by transferring culpability to a substitute,** the transfer must leave deserving with the one who acted, and may not make the innocent substitute guilty merely by assertion ([[Guilt does not travel]], [[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]]).
 - **If the substitute bears liability without personal culpability,** the account owes the authority and justice of imposing that penalty, not a transfer of blame. Where it also claims full collection and remission, it faces the separate transaction test.
 - **If the defect is dishonor or debt, repaired by satisfaction,** satisfaction must explain why repayment is required rather than remission, and whether punishment has really been left behind.
 - **If the defect is captivity or death, repaired by victory or recapitulation,** guilt transfer is unnecessary, but the necessity and efficacy of this particular victory remain owed.
@@ -2613,11 +2624,11 @@ A doctrine of salvation isn’t yet specified by saying that salvation comes “
 
 1. the condition from which a creature is saved
 2. the agent and mechanism of repair
-3. every creature-side condition and whether it is necessary, sufficient, evidential, instrumental, or the fruit of something prior
+3. every condition on the creature’s side, and whether it is necessary, sufficient, evidence, a means, or the fruit of something prior
 4. the channel through which that condition becomes available
 5. who the condition reaches
 6. whether loss is final
-7. when the rule becomes operative, including what governs those who lived before it and those who die before its message reaches them
+7. when the rule takes effect, including what governs those who lived before it and those who die before its message reaches them
 
 A later objection applies only to the branch whose specification contains the premise it tests.
 
@@ -2630,7 +2641,7 @@ A later objection applies only to the branch whose specification contains the pr
 On salvation accounts that combine a route available before exposure with greater culpability for rejecting a later proclamation: at what point does hearing the gospel raise the stakes?
 
 - **If the stricter condition begins at mere exposure,** an unclear or unconvincing presentation can create eternal liability without creating an adequate route to belief, which makes proclamation a possible harm.
-- **If it begins only at adequate and intelligible exposure,** the condition must define adequacy, and may not blame the hearer where the messenger or the evidence fails that standard ([[A doctrine of salvation must say what saves, how, and whom|The Salvation Specification Test]], [[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]]).
+- **If it begins only at adequate and intelligible exposure,** the condition must define adequacy, and may not blame the hearer where the messenger or the evidence fails that standard (*[[A doctrine of salvation must say what saves, how, and whom]]*, [[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]]).
 - **If it never begins,** the earlier route remains available, so explicit assent isn’t required for the hearer’s salvation.
 - **If there was no safer route,** the fork is escaped, but this reading inherits the separate burden of unequal access to the sole remedy, which is [[The Uniform Requirement Problem]] ([[12.3 Divine Authority#12.3.6 Divine Hiddenness|§12.3.6]]).
 
@@ -2655,7 +2666,7 @@ Were the messianic qualifications foretold, or told for him?
 
 - **If the fulfillment rests on signs the candidate controls,** acts such as arranging an entry into Jerusalem have little discriminating force by themselves.
 - **If it rests on public outcomes,** then ended war, gathered exiles, an enduring Davidic reign, universal knowledge of God and the defeat of death did not obtain in the first century.
-- **If the fulfillment is deferred,** the Christian identification is preserved, but its decisive evidence is moved out of reach ([[A reply that fits every outcome explains none|The Explanatory Burden]]).
+- **If the fulfillment is deferred,** the Christian identification is preserved, but its decisive evidence is moved out of reach ([[A reply that fits every outcome explains none]]).
 - **If it is typology, fuller sense or progressive revelation,** theological continuity may remain, but the identification is no longer a direct inference from the role’s public completion, which is [[The Fulfillment Timing Problem]] ([[12.3 Divine Authority#12.3.5 Prophecy|§12.3.5]]).
 
 The straightforward identification from the public role to Jesus is not established. A surviving branch must deny it, as the Jewish branch does; keep it through deferred or redescribed fulfillment, as the Christian branch may; or keep the title without Nicene incarnation, as the Islamic branch may. Each route fixes what may count as fulfillment and when, which is [[The Fulfillment Timing Problem]] ([[12.3 Divine Authority#12.3.5 Prophecy|§12.3.5]]), and none may count unmet criteria as already fulfilled while using those same criteria to identify the office.
@@ -2666,11 +2677,11 @@ The straightforward identification from the public role to Jesus is not establis
 
 For Nicene Christianity, and any account that affirms three persons in one God while keeping divine simplicity: what makes the three persons three?
 
-- **If the distinction is located in the essence,** so that the three are three beings rather than three persons of one being, the distinction is secured and the resource securing it must be named. Location, temporal trajectory, material constitution and qualitative difference are each withdrawn by the classical conception, and any replacement makes the divine essence countable ([[Cardinality presupposes distinguishability]], [[11.2 Constitution#11.2.2 Unity|§11.2.2]]). That is *tritheism*, and the tradition rejects it.
+- **If the distinction is located in the essence,** so that the three are three beings rather than three persons of one being, the distinction is secured and the resource securing it must be named. Location, a path through time, material and difference in quality are each withdrawn by the classical conception, and any replacement makes the divine essence countable ([[Cardinality presupposes distinguishability]], [[11.2 Constitution#11.2.2 Unity|§11.2.2]]). That is *tritheism*, and the tradition rejects it. Social accounts, on which three distinct minds are one God, owe what makes them one God and not three ([[11.2 Constitution#11.2.1 Simplicity|§11.2.1]]).
 - **If it is located in a gradation of divinity,** so that one person is God in a fuller sense than another, the distinction is real and rests on inequality of nature. That is *subordinationism*, and the tradition rejects it.
 - **If it is located in the mode of appearance,** so that the three name ways the one God is presented rather than anything obtaining in God, the distinction holds in the describing, and the persons aren’t three in the sense the formula asserts. That is *modalism*, and the tradition rejects it.
-- **If it is located in the relations of origin** (paternity, filiation, spiration), the distinction requires relative opposition to supply asymmetric, transitionless specifying content rather than necessary co-extension. If each person is identical with the one essence, sameness in reality carries from person to person while conceptual difference collapses into modalism. Opposition holds only between two. Timeless origin is either dependence, which makes the persons unequal in aseity, or names nothing ([[The Discriminating-Content Burden]], [[11.2 Constitution#11.2.1 Simplicity|§11.2.1]]; [[“Unchanging” names three claims with three burdens|Three Invariances, One Word]], [[11.3 Aseity and Modal Standing#11.3.3 Immutability|§11.3.3]]).
-- **If it is located in constitution,** relational forms sharing one divine essence supply differentiating content and count gods by numerical sameness without strict personal identity. Yet an undivided essence doesn’t make an essence-and-form person uncompounded, which classical simplicity excludes (*ST* I.3.2, I.3.7). The coinciding pair differ only by change or representation, and neither is available in God. The one God counted is a constituent that doesn’t itself know or love ([[The Discriminating-Content Burden]], [[11.2 Constitution#11.2.1 Simplicity|§11.2.1]]).
+- **If it is located in the relations of origin** (paternity, filiation, spiration), relative opposition has to supply content that runs one way, without any transition, and tells the persons apart; necessarily going together isn’t enough. If each person is identical with the one essence, sameness in reality carries from person to person while conceptual difference collapses into modalism. Opposition holds only between two. Timeless origin is either dependence, which makes the persons unequal in aseity, or names nothing ([[The Discriminating-Content Burden]], [[11.2 Constitution#11.2.1 Simplicity|§11.2.1]]; [[“Unchanging” names three claims with three burdens]], [[11.3 Aseity and Modal Standing#11.3.3 Immutability|§11.3.3]]).
+- **If it is located in constitution,** relational forms sharing one divine essence tell the persons apart, and gods are counted by numerical sameness without strict identity between the persons. Yet an undivided essence doesn’t make a person of essence and form uncompounded, which classical simplicity excludes (*ST* I.3.2, I.3.7). Two things that coincide, like a statue and its clay, differ in what a change would leave, in what they represent, or in a form that one of them has essentially. The first two aren’t available in God. The third is, on this model, a relation of origin, which returns to the branch before this one. The one God counted is a constituent that doesn’t itself know or love ([[The Discriminating-Content Burden]], [[11.2 Constitution#11.2.1 Simplicity|§11.2.1]]).
 
 The first three exits are already closed by the tradition itself. Relations of origin and constitution offer genuine accounts rather than appeals to mystery—distinct persons aren’t automatically three gods, and specifying content isn’t automatically composition—so neither fails merely for being asked to state content it supplies. Because “mystery” supplies no account of numerical and personal distinction, a surviving proposal must specify its relations or constitution, defend its divine count and compatibility with simplicity, or name the commitment it revises.
 
@@ -2680,7 +2691,7 @@ The first three exits are already closed by the tradition itself. Relations of o
 
 For Christian, non-Nicene and restorationist branches that keep some form of divine–human identification in Jesus: what relation between God and Jesus does the doctrine keep?
 
-- **If it keeps strict two-natures identity,** *became* must be reconciled with timelessness, immutability and simplicity. One divine subject bears a complete human life, and that relation is real ([[A timeless life must say what living all at once means]], [[11.3 Aseity and Modal Standing#11.3.2 Eternity|§11.3.2]]; [[“Unchanging” names three claims with three burdens|Three Invariances, One Word]], [[11.3 Aseity and Modal Standing#11.3.3 Immutability|§11.3.3]]; [[The Discriminating-Content Burden]], [[11.2 Constitution#11.2.1 Simplicity|§11.2.1]]).
+- **If it keeps strict two-natures identity,** *became* must be reconciled with timelessness, immutability and simplicity. One divine subject bears a complete human life, and that relation is real ([[A timeless life must say what living all at once means]], [[11.3 Aseity and Modal Standing#11.3.2 Eternity|§11.3.2]]; [[“Unchanging” names three claims with three burdens]], [[11.3 Aseity and Modal Standing#11.3.3 Immutability|§11.3.3]]; [[The Discriminating-Content Burden]], [[11.2 Constitution#11.2.1 Simplicity|§11.2.1]]).
 - **If it keeps kenotic identity,** human history is accommodated through self-limitation or change, which revises part of the classical divine set.
 - **If it keeps indwelling, agency, adoption or function,** the account describes divine action through a human being rather than incarnation. A uniquely divine vocation may remain, but without numerical identity.
 - **If it keeps only symbolic identification,** theological meaning remains without a metaphysical union.
@@ -2691,11 +2702,11 @@ No unspecified union establishes that Jesus is numerically identical with the cl
 
 *[[A resurrection claim must name who raises, how, and who returns|Diagnostic]] · [[12.2 Messiah and Judgment#12.2.4 The Resurrection|§12.2.4]]*
 
-Three things have to be identified before a bodily resurrection can be compared with historical alternatives. The first is the determinate agent who performs the raising; the second, the causal relation by which that act reaches the dead; the third, the continuity relation that makes the raised bearer numerically the person who died rather than a replica. If a simple, timeless God acting from beyond the world raises a life whose constituting activity has ceased, the model supplies none of the three. A different model may pass the screen only by stating the agent, causal route, and identity bearer it adds or revises. Its identity bearer then meets the duplication test, applied with divine power counted in [[12.2 Messiah and Judgment#12.2.5 Eternal Life|§12.2.5]].
+Three things have to be identified before a bodily resurrection can be compared with historical alternatives. The first is the determinate agent who performs the raising; the second, the causal relation by which that act reaches the dead; the third, the continuity relation that makes the raised bearer numerically the person who died rather than a replica. If a simple, timeless God acting from beyond the world raises a life whose constituting activity has ceased, the model supplies none of the three. A different model has to state the agent, the causal route, and what keeps the person the same, wherever it adds or revises them. What keeps the person the same then meets the duplication test, applied with divine power counted in [[12.2 Messiah and Judgment#12.2.5 Eternal Life|§12.2.5]].
+
+**Depends on:** [[The Causal-Role Dilemma]] ([[11.7 Agency#11.7.2 Causality|§11.7.2]])
 
 **Applies to:** bodily and transformed-body resurrection claims; visionary and spiritual-vindication branches carry different evidential claims
-
-**Depends on:** [[To respond is to be affected by the other]] ([[11.7 Agency#11.7.3 Interaction|§11.7.3]])
 
 ## The Living After Living Problem
 
@@ -2720,9 +2731,10 @@ For Christian branches that use the Synoptic sayings as evidence for a future fi
 
 - **If “this generation” named the people listening to him,** “this generation” and “some standing here” point at a real coming event. But that generation is gone.
 - **If he meant the fall of Jerusalem in AD 70,** the timetable holds. But the fall of a city isn’t the general resurrection and final judgment whose timing was at issue.
-- **If “this generation” meant a people or a kind rather than a date,** the coming event survives. But the deadline is gone, and if a saying fits any date, it predicts no date ([[A reply that fits every outcome explains none|The Explanatory Burden]]).
+- **If “this generation” meant a people or a kind rather than a date,** the coming event survives. But the deadline is gone, and if a saying [[A reply that fits every outcome explains none|fits any date, it predicts no date]].
+- **If the promise depended on how people responded,** the date and the event were both announced. But the sayings name no condition, and if any missed deadline can be put down to one, no prophet can fail the test of the prediction that doesn’t come true (Deut 18:21–22).
 
-A branch may keep the timetable, the final event, or a saying that never expires, but no reading supplies the original deadline, the future general judgment, and a prediction with a determinate date at once ([[The Fulfillment Timing Problem]], [[12.3 Divine Authority#12.3.5 Prophecy|§12.3.5]]). The chosen reading fixes which member is surrendered, and the final disposition must then pass the continuity, jurisdiction, responsibility, and proportionality tests on its own.
+A branch may keep the timetable, the final event, or a saying that never expires, or it may make the promise conditional, but no reading keeps an assured deadline and the future general judgment together ([[The Fulfillment Timing Problem]], [[12.3 Divine Authority#12.3.5 Prophecy|§12.3.5]]). The chosen reading fixes what is given up, and the final disposition must then pass the continuity, jurisdiction, responsibility, and proportionality tests on its own.
 
 ## The Chosen History Problem
 
@@ -2730,8 +2742,8 @@ A branch may keep the timetable, the final event, or a saying that never expires
 
 For providential accounts that combine divine knowledge, creative selection, creaturely freedom and circumstances that affect salvation: if God knows what creatures will do, what role does that knowledge play in selecting history?
 
-- **If the creator selects history by determination,** the outcomes remain within the decree even if compatibilism preserves creaturely agency, which is the burden of [[Divine punishment must be specified before it is called just|The Divine-Judgment Specification]] ([[12.3 Divine Authority#12.3.12 Divine Punishment|§12.3.12]]).
-- **If the creator selects it by middle knowledge,** God need not author creaturely responses, but selects the persons, families, languages, evidence, and circumstances known to go with salvation or loss. Feasibility and competing goods must justify that selection, which is the burden of [[Divine punishment must be specified before it is called just|The Divine-Judgment Specification]] ([[12.3 Divine Authority#12.3.12 Divine Punishment|§12.3.12]]).
+- **If the creator selects history by determination,** the outcomes remain within the decree even if compatibilism preserves creaturely agency, so God’s part in them [[Divine punishment must be specified before it is called just|must be specified before any punishment is called just]] ([[12.3 Divine Authority#12.3.12 Divine Punishment|§12.3.12]]).
+- **If the creator selects it by middle knowledge,** God need not author creaturely responses, but selects the persons, families, languages, evidence, and circumstances known to go with salvation or loss. Feasibility and competing goods must justify that selection, and God’s part in it [[Divine punishment must be specified before it is called just|must be specified before any punishment is called just]] ([[12.3 Divine Authority#12.3.12 Divine Punishment|§12.3.12]]).
 - **If the creator has only simple foreknowledge,** that knowledge can’t explain the creative or circumstance-setting decision it depends on. It may inform other decisions where the explanatory dependence doesn’t circle back, but it supplies no Molinist survey for selecting the complete history, and doesn’t remove responsibility for the initial risks or the governance that follows.
 - **If the future is open,** exhaustive definite foreknowledge is surrendered, and providence becomes the administration of known risks rather than the selection of a completed history.
 
@@ -2741,26 +2753,27 @@ Every branch gives something up and fixes a place where responsibility lies. Ate
 
 *[[The reflexive petition does not discriminate|Dissolution]] · [[12.3 Divine Authority#12.3.2 Prayer|§12.3.2]]*
 
-As described here, when petition asks the addressee to disclose themselves, the practice supplies no discriminating test of the addressee’s existence or responsiveness. What counts as success? A change in the person praying. Both accounts predict that change, whether someone answers the prayer or the act of praying itself brings it about. Neither account here tells us how the frequency or form of the change would differ. Its failures are unregistered, since people characteristically leave the practice when the failures befall them. And the explanations for those failures are available whatever the outcome. The practice may be recommended on other grounds and may be undertaken sincerely. As practiced, it cannot supply the discrimination its conditional framing appears to offer. A controlled test could, if it specified distinct outcomes; the practice isn’t one. Held to the promise at full strength, that every sincere seeker finds, the practice does discriminate, and the result goes against the promise.
-
-**Dissolves:** the use of conditional or exploratory petition as evidence for or against the existence or responsiveness of the one petitioned
+As described here, when petition asks the addressee to disclose themselves, the practice supplies no test of whether the addressee exists or responds. What counts as success? A change in the person praying. Both accounts predict that change, whether someone answers the prayer or the act of praying itself brings it about. Neither account here tells us how the frequency or form of the change would differ. Its failures go uncounted, since people characteristically leave the practice when the failures befall them. And the explanations for those failures are available whatever the outcome. The practice may be recommended on other grounds and may be undertaken sincerely. As practiced, it cannot settle the question its conditional framing appears to put. A controlled test could, if it specified distinct outcomes; the practice isn’t one. Held to the promise at full strength, that every sincere seeker finds, the practice does discriminate, and the result goes against the promise.
 
 *Scope.* The dissolution concerns the evidential use of the practice, not its permissibility, its value to the petitioner, or whether any petition is answered. It doesn’t claim that people are insincere, or mistaken about their own histories, when they report arriving by the route.
 
-**Depends on:** [[A reply that fits every outcome explains none|The Explanatory Burden]] ([[12. Exodus|Chapter 12]])
+**Depends on:** [[A reply that fits every outcome explains none]] ([[12. Exodus|Chapter 12]])
+
+**Dissolves:** the use of conditional or exploratory petition as evidence for or against the existence or responsiveness of the one petitioned
 
 ## The Asking Problem
 
 *[[The Asking Problem|Disjunction]] · [[12.3 Divine Authority#12.3.2 Prayer|§12.3.2]]*
 
-If petition affects something beyond the petitioner, what role does it play?
+When someone prays for something, what does the asking change? More than one of these answers can hold at once.
 
-- **If petition contributes to the outcome,** then a good withheld until asked for wasn’t being given on need: the asking did work the need alone did not. Among people, asking makes a need known ([[6.3 Representation|§6.3]]); to an addressee who already knows every need, it can’t do that work. The reason on offer is the relational good of asking itself (Stump), and it must be shown to outweigh what the need suffers while the good waits ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
-- **If it operates within a fixed providential order,** it must still say what the petition contributes and why that contribution belongs in the order ([[A reply that fits every outcome explains none|The Explanatory Burden]]).
+- **If petition contributes to the outcome,** then a good withheld until asked for wasn’t being given on need: the asking did work the need alone did not. Among people, asking makes a need known ([[6.3 Representation|§6.3]]); to an addressee who already knows every need, it can’t do that work. The reason on offer is the relational good of asking itself (Stump), and it must be shown to outweigh what the need suffers while the good waits ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If it operates within a fixed providential order,** it must still say what the petition contributes and why that contribution belongs in the order ([[A reply that fits every outcome explains none]]).
 - **If it influences without determining,** agency is preserved. But the influence can’t by itself guarantee another person’s choice, and it still bears questions of permission and proportionality.
 - **If it determines the relevant choice,** the result can be secured, but the choice can’t go otherwise under that determination. A separate question is whether compatibilist agency remains; the account must keep the same standard when it assigns responsibility ([[The Chosen History Problem]], [[12.3 Divine Authority#12.3.1 Providence|§12.3.1]]).
 - **If it secures an external outcome without determining the relevant choice,** the agency objection doesn’t follow from the guarantee alone. The account must identify the outcome prayer changes and the conditions under which it changes it.
 - **If it changes only the petitioner,** alignment, consolation or transformation may be genuine goods, but the claim is no longer one of external transaction.
+- **If it changes nothing,** what followed would have come without the asking, so the asking can’t explain it.
 
 External petition must make a specified difference, accept that the requested result may fail, or buy the result with control. Without one of those, *answered* names the outcome after the fact rather than explaining it. This doesn’t assume that divine action must compete with creaturely causation, or that every answer must be publicly detectable; it requires only that a claimed external answer have some intelligible explanatory role. The contemplative and encounter dimensions of prayer are outside its target.
 
@@ -2770,7 +2783,7 @@ External petition must make a specified difference, accept that the requested re
 
 If a miracle is offered as proof, what identifies its source? Grant that the event occurred, and even that God caused it; the question is only whether it is evidence for a uniquely identified messenger, revelation or doctrine.
 
-- **If the extraordinary deed itself identifies the source,** the deed can’t discriminate among rival agents and traditions that report the same kinds of signs ([[A reply that fits every outcome explains none|The Explanatory Burden]]; [[The Natural-Reach Fork]], [[10.1.16 Religious Experience and Miracles|§10.1.16]]).
+- **If the extraordinary deed itself identifies the source,** the deed can’t discriminate among rival agents and traditions that report the same kinds of signs ([[A reply that fits every outcome explains none]]; [[The Natural-Reach Fork]], [[10.1.16 Religious Experience and Miracles|§10.1.16]]).
 - **If independent features identify it,** those features identify the source, not the event’s being extraordinary. Prior teaching, context, what was predicted, the character of the claimant or independent witnesses may tell one source from another, and the case has whatever weight they carry, which is the burden of [[The outcome alone does not identify its cause]] ([[10.1.16 Religious Experience and Miracles|§10.1.16]]).
 
 A miracle may contribute to a cumulative case. It can’t authenticate a unique source merely by being called miraculous.
@@ -2782,13 +2795,13 @@ A miracle may contribute to a cumulative case. It can’t authenticate a unique 
 Why was revelation delivered this way?
 
 - **If the governing end is immediate reach,** a first-century manuscript culture wasn’t the available maximum.
-- **If it is historical embodiment or communal participation,** access arrives at the speed of history and tracks birthplace and era—already what human testimony predicts. Covenant, incarnation, community, or noncoercive transmission may justify a slower human channel, but no account shows need or receptivity tracking birthplace and era, and none makes the resulting distribution answer to anything about the people it reaches ([[A reply that fits every outcome explains none|The Explanatory Burden]]; [[The Uniform Requirement Problem]], [[12.3 Divine Authority#12.3.6 Divine Hiddenness|§12.3.6]]).
+- **If it is historical embodiment or communal participation,** access arrives at the speed of history and tracks birthplace and era—already what human testimony predicts. Covenant, incarnation, community, or noncoercive transmission may justify a slower human channel, but no account shows need or receptivity tracking birthplace and era, and if God placed each person knowing how they would respond, the distribution is God’s choice and carries the selection burden of [[12.3 Divine Authority#12.3.1 Providence|§12.3.1]] ([[A reply that fits every outcome explains none]]; [[The Uniform Requirement Problem]], [[12.3 Divine Authority#12.3.6 Divine Hiddenness|§12.3.6]]).
 - **If it is an alternative route for the unreached,** the access problem recedes, but explicit reception isn’t a universal condition on the creature.
-- **If explicit reception is necessary,** the distribution mechanism bears the resulting exclusion, which is the burden of [[A saving message must pass four tests|The Four Insufficiencies]] ([[12.3 Divine Authority#12.3.8 The Four Insufficiencies|§12.3.8]]).
+- **If explicit reception is necessary,** the way the message was spread must answer for those it excludes, since an account of salvation must name the channel its condition comes through and whom it reaches ([[A doctrine of salvation must say what saves, how, and whom|§12.1.8]]; tested in [[12.3 Divine Authority#12.3.8 The Four Insufficiencies|§12.3.8]]).
 
 Revelation isn’t shown impossible. One thing does follow: no delivery advantage can be kept without the corresponding loss.
 
-**Depends on:** [[A doctrine of salvation must say what saves, how, and whom|The Salvation Specification Test]] ([[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]])
+**Depends on:** [[A doctrine of salvation must say what saves, how, and whom]] ([[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]])
 
 ## The Fulfillment Timing Problem
 
@@ -2796,8 +2809,8 @@ Revelation isn’t shown impossible. One thing does follow: no delivery advantag
 
 As public evidence: was the meaning of a prophecy there beforehand, or fixed by the event?
 
-- **If the meaning was available beforehand,** four further conditions must be met: the text predates the event, the fit discriminates this event from competitors, the actors aren’t following the text to manufacture the correspondence, and misses are counted. The prediction’s strength as evidence tracks the support for those four.
-- **If it was fixed through the event afterward,** the fulfillment is retrospective fit. Typology and *sensus plenior* may remain coherent theological readings, but if a meaning is disclosed only through the alleged fulfillment, it can’t also serve as its independent advance prediction ([[A reply that fits every outcome explains none|The Explanatory Burden]]).
+- **If the meaning was available beforehand,** four further conditions must be met: the text predates the event, the text fits this event better than its competitors, the actors aren’t following the text to manufacture the correspondence, and misses are counted. The prediction’s strength as evidence tracks the support for those four.
+- **If it was fixed through the event afterward,** the fulfillment is retrospective fit. Whether it is called typology or *sensus plenior*, a meaning disclosed only through the alleged fulfillment can’t also serve as its independent advance prediction ([[A reply that fits every outcome explains none]]).
 
 Only the first reading offers evidence, and only as far as its four conditions are supported. This doesn’t deny the moral, political, liturgical, typological or theological value of prophetic literature, and it doesn’t assume in advance that every cited case fails.
 
@@ -2808,12 +2821,12 @@ Only the first reading offers evidence, and only as far as its four conditions a
 If minds differ in what they can register, how can awareness of God be required of everyone?
 
 - **If the requirement is adjusted for access or capacity,** people can’t be blamed for failing to believe what they had no adequate opportunity to understand. Explicit belief is then no longer required of everyone.
-- **If it is met by a different route of revelation,** access may be restored, but the route’s availability and clarity must be shown rather than inferred from the disputed faculty, which [[A saving message must pass four tests|The Four Insufficiencies]] ([[12.3 Divine Authority#12.3.8 The Four Insufficiencies|§12.3.8]]) takes up.
+- **If it is met by a different route of revelation,** access may be restored, but the route’s availability and clarity must be shown rather than inferred from the disputed faculty, since an account of salvation must name the channel it relies on and whom that channel reaches ([[A doctrine of salvation must say what saves, how, and whom|§12.1.8]]; tested in [[12.3 Divine Authority#12.3.8 The Four Insufficiencies|§12.3.8]]).
 - **If it stays a uniform requirement,** it must explain why unchosen differences in access don’t determine who can satisfy it.
 
 Either the condition varies with access, access is independently supplied, or unequal access remains part of the judgment. Calling the missing capacity universal doesn’t make a uniform demand fair.
 
-**Depends on:** [[A doctrine of salvation must say what saves, how, and whom|The Salvation Specification Test]] ([[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]])
+**Depends on:** [[A doctrine of salvation must say what saves, how, and whom]] ([[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]])
 
 ## The Witness Protection Problem
 
@@ -2821,10 +2834,10 @@ Either the condition varies with access, access is independently supplied, or un
 
 What freedom or good does divine hiddenness protect?
 
-- **If hiddenness protects freedom to decide whether God exists,** it withholds the option’s evidential availability, and a person can’t responsibly choose between alternatives they have no fair opportunity to recognize. Ignorance doesn’t widen that freedom; it removes a condition of exercising it.
+- **If hiddenness protects freedom to decide whether God exists,** it withholds the evidence that would make the option available, and a person can’t responsibly choose between alternatives they have no fair opportunity to recognize. Ignorance doesn’t widen that freedom; it removes a condition of exercising it.
 - **If hiddenness protects freedom to trust or give allegiance,** evidence can settle God’s existence without determining that further response.
-- **If it protects individual discovery, formation, or noncoercive relationship,** those are goods for each person, so the spread of hiddenness should track them rather than birthplace and era. No account shows how the actual distribution of access beats plain address to everyone or why divided populations differ in ways relevant to those goods. The pattern is already what human testimony predicts, and an appeal that fits every distribution supplies no evidence for itself ([[A reply that fits every outcome explains none|The Explanatory Burden]]).
-- **If it protects a shared good of humans carrying the message to one another,** the defense must explain why eternal stakes ride on whether others discharged that responsibility (the transfer burden of [[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]]). It must also specify who receives that good, how it compares with what the unreached lose, and why a less costly route wasn’t available ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If it protects individual discovery, formation, or noncoercive relationship,** those are goods for each person, so the spread of hiddenness should track them rather than birthplace and era. No account shows how the actual distribution of access beats plain address to everyone or why divided populations differ in ways relevant to those goods. The pattern is already what human testimony predicts, and [[A reply that fits every outcome explains none|an appeal that fits every distribution supplies no evidence for itself]].
+- **If it protects a shared good of humans carrying the message to one another,** the defense must explain why eternal stakes ride on whether others discharged that responsibility (the transfer burden of [[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]]). It must also specify who receives that good, how it compares with what the unreached lose, and why a less costly route wasn’t available ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
 
 Only the freedom to trust survives settled evidence, and it needs no hiddenness to protect it. The first freedom is removed by hiddenness, and the third and fourth remain unsupported by the observed distribution until such an account is given.
 
@@ -2832,13 +2845,13 @@ Only the freedom to trust survives settled evidence, and it needs no hiddenness 
 
 *[[Calibration cannot be used twice|Dissolution]] · [[12.3 Divine Authority#12.3.6 Divine Hiddenness|§12.3.6]]*
 
-An appeal to deliberately calibrated evidence may block an inference from apparent disconfirmation, and it may correlate difficulties so that they no longer compound. It cannot also count the resulting evidential situation as confirmation unless it shows that the observed mixture is likelier on calibration than on its rivals, including the rival on which no one is calibrating anything. If the evidence had leaned just as far the other way, would the same explanation have worked just as well? Held evenly, the model predicts an evidential situation in which neither side’s reading is surprising, and it therefore discriminates between them less than either party wants.
+An appeal to deliberately calibrated evidence may block an inference from apparent disconfirmation, and it may connect difficulties so that they no longer compound. It cannot also count the resulting evidential situation as confirmation unless it shows that the observed mixture is likelier on calibration than on its rivals, including the rival on which no one is calibrating anything. If the evidence had leaned just as far the other way, would the same explanation have worked just as well? Held evenly, the model predicts an evidential situation in which neither side’s reading is surprising, and it therefore discriminates between them less than either party wants.
+
+*Scope.* The dissolution grants that a calibration model may be true, that a tradition may hold it for independent reasons, and that connected difficulties don’t compound. It doesn’t make the model meaningless or settle whether any particular text is inspired. It fixes only that blocking disconfirmation and claiming confirmation cannot be combined without showing that the observed mixture is likelier on calibration than on its rivals.
+
+**Depends on:** [[A reply that fits every outcome explains none]] ([[12. Exodus|Chapter 12]])
 
 **Dissolves:** the use of a calibrated-disclosure model both to neutralize disconfirming evidence and to treat the resulting ambiguity as evidence for the position it protects
-
-*Scope.* The dissolution grants that a calibration model may be true, that a tradition may hold it for independent reasons, and that correlated difficulties don’t compound. It doesn’t make the model meaningless or settle whether any particular text is inspired. It fixes only that blocking disconfirmation and claiming confirmation cannot be combined without showing that the observed mixture is likelier on calibration than on its rivals.
-
-**Depends on:** [[A reply that fits every outcome explains none|The Explanatory Burden]] ([[12. Exodus|Chapter 12]])
 
 ## The trust analogy equivocates
 
@@ -2855,22 +2868,22 @@ Where required faith is defended by analogy to ordinary interpersonal trust, ord
 What authenticates the human chain the faith had to travel?
 
 - **If the chain is authenticated by independent historical or philosophical standards,** those standards do the authenticating, not the chain, and confidence must track their strength.
-- **If it is authenticated by its own transmission of divine revelation,** the divine source still needs an authentication that doesn’t presuppose the chain ([[A reply that fits every outcome explains none|The Explanatory Burden]]), which is the burden of [[The Sign–Source Dilemma]] ([[12.3 Divine Authority#12.3.3 Miracles|§12.3.3]]).
+- **If it is authenticated by its own transmission of divine revelation,** the divine source still needs an authentication that doesn’t presuppose the chain ([[A reply that fits every outcome explains none]]), which is the burden of [[The Sign–Source Dilemma]] ([[12.3 Divine Authority#12.3.3 Miracles|§12.3.3]]).
 - **If it is authenticated by internal testimony, communal authority or direct encounter,** that route must explain its own reach and how it discriminates among incompatible claimants, which is the burden of [[The Sign–Source Dilemma]] ([[12.3 Divine Authority#12.3.3 Miracles|§12.3.3]]).
 
 Human mediation is compatible with warranted faith. It isn’t self-authenticating merely because its reported object is divine.
 
-**Depends on:** [[The Delivery Tradeoff]] ([[12.3 Divine Authority#12.3.4 Scripture|§12.3.4]])
+**Depends on:** [[A reply that fits every outcome explains none]] ([[12. Exodus|Chapter 12]]); [[The Sign–Source Dilemma]] ([[12.3 Divine Authority#12.3.3 Miracles|§12.3.3]])
 
 ## Faith discriminates nothing
 
 *[[Faith discriminates nothing|Dissolution]] · [[12.3 Divine Authority#12.3.7 Faith and Belief|§12.3.7]]*
 
-Where faith is offered in a dispute as an independent ground for what the evidence doesn’t warrant on its own, it must discriminate among candidates the disputants can tell apart. Adherents of mutually exclusive traditions reach their own conclusions by a method described in the same terms and with the same sincerity, so the method alone doesn’t select among them. Either faith independently warrants a particular conclusion, in which case a discriminating account is still owed. Or it is commitment downstream of grounds already had, in which case the grounds do the discriminating and faith cannot carry a belief the grounds are admitted not to support.
+Where faith is offered in a dispute as an independent ground for what the evidence doesn’t warrant on its own, it must discriminate among candidates the disputants can tell apart. Adherents of mutually exclusive traditions reach their own conclusions by a method described in the same terms and with the same sincerity, so the method alone doesn’t select among them. Either faith independently warrants a particular conclusion, in which case it still owes an account of what tells that conclusion from its rivals. Or it is commitment downstream of grounds already had, in which case the grounds do the discriminating and faith cannot carry a belief the grounds are admitted not to support.
+
+**Depends on:** [[A reply that fits every outcome explains none]] ([[12. Exodus|Chapter 12]])
 
 **Dissolves:** faith as an independent public ground for belief; an externalist warrant is left standing, but it settles nothing between the disputants, since none of them can check it
-
-**Depends on:** [[A reply that fits every outcome explains none|The Explanatory Burden]] ([[12. Exodus|Chapter 12]])
 
 ## The Faith-Condition Problem
 
@@ -2893,24 +2906,24 @@ Four independent tests apply to any message made a requirement for salvation or 
 
 - **delivery** asks whether an adequate presentation reaches the person;
 - **clarity** asks whether the required content is intelligible through the set’s authorized interpretive channel;
-- **compellingness** asks whether the available grounds make assent responsibly available rather than merely commanded;
+- **compellingness** asks whether the grounds a person has let them assent responsibly, rather than merely on command;
 - **historicity** asks whether the event asserted as indispensable occurred.
 
-A set fails only the tests whose loads it retains. An auxiliary channel may discharge a load, but then the sufficiency belongs to the combined channel. Passing one test supplies no result on the other three.
+A set fails only the tests whose loads it retains. A second channel may carry a load, but then only the combined channel is sufficient. Passing one test supplies no result on the other three.
 
 *Scope.* The diagnostic doesn’t assume that salvation always requires explicit belief, that scripture must operate without community or grace, or that disagreement by itself proves obscurity. It fixes what each selected set requires before testing whether the requirement is met.
 
-**Depends on:** [[A doctrine of salvation must say what saves, how, and whom|The Salvation Specification Test]] ([[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]]); [[The Delivery Tradeoff]] ([[12.3 Divine Authority#12.3.4 Scripture|§12.3.4]])
+**Depends on:** [[A doctrine of salvation must say what saves, how, and whom]] ([[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]]); [[The Delivery Tradeoff]] ([[12.3 Divine Authority#12.3.4 Scripture|§12.3.4]])
 
 ## A real event doesn’t bring its own report to everyone
 
 *[[A real event doesn’t bring its own report to everyone|Dissolution]] · [[12.3 Divine Authority#12.3.8 The Four Insufficiencies|§12.3.8]]*
 
-Grant that the indispensable event occurred. Who heard about it, what did they understand, and what reason did they have to believe the report? Its occurrence doesn’t establish that an adequate report reached each person, that the required content is intelligible through the authorized channel, or that the available grounds make assent responsibly available. Those are claims about distribution, interpretation, and reception rather than the past. The account of salvation must therefore supply its own bridge and evidence for each load it retains.
+Grant that the indispensable event occurred. Who heard about it, what did they understand, and what reason did they have to believe the report? Its occurrence doesn’t establish that an adequate report reached each person, that the required content is intelligible through the authorized channel, or that the grounds they have let them assent responsibly. Those are claims about distribution, interpretation, and reception rather than the past. The account of salvation must therefore supply its own bridge and evidence for each load it retains.
 
-**Dissolves:** the assumption that establishing historicity secures any distinct message-load the retained set assigns
+**Depends on:** [[A saving message must pass four tests]] ([[12.3 Divine Authority#12.3.8 The Four Insufficiencies|§12.3.8]])
 
-**Depends on:** [[A saving message must pass four tests|The Four Insufficiencies]] ([[12.3 Divine Authority#12.3.8 The Four Insufficiencies|§12.3.8]])
+**Dissolves:** the assumption that showing the event occurred also shows that the message was delivered, clear, or compelling
 
 ## A moral gap needs a specified bridge before it points to God
 
@@ -2922,13 +2935,13 @@ Before a moral gap can identify divine assistance, an account must specify:
 - whether the incapacity is natural, acquired, culpable, or universal
 - what change would make compliance possible
 - how the proposed assistance produces that change
-- what discriminates divine assistance from social formation, habituation, institutional support, revised understanding, or grace working through those same means
+- what tells divine assistance from social formation, habituation, institutional support, revised understanding, or grace working through those same means
 
 If the demand is revised, the original Kantian gap hasn’t been bridged but declined. If assistance is retained, the existence of the gap establishes a need for a bridge only conditionally; it doesn’t identify the bridge by itself.
 
 *Scope.* The diagnostic doesn’t deny grace, reduce moral transformation to one natural mechanism, or establish the relational account of morality. It prevents the distance between demand and present performance from serving as evidence for a uniquely divine remedy without the missing comparative argument.
 
-**Depends on:** [[A reply that fits every outcome explains none|The Explanatory Burden]] ([[12. Exodus|Chapter 12]])
+**Depends on:** [[A reply that fits every outcome explains none]] ([[12. Exodus|Chapter 12]])
 
 ## The Moral Credit Problem
 
@@ -2937,7 +2950,7 @@ If the demand is revised, the original Kantian gap hasn’t been bridged but dec
 Does a tradition’s moral influence show that it is true, or only that it came first?
 
 - **If it establishes historical genealogy,** the tradition selected, transformed or transmitted particular commitments. That history is compatible with both true and false supernatural claims.
-- **If it establishes religious authentication,** the argument owes a bridge from valuable effects to this tradition’s truth: an independent case that the valuable effects are more likely given this tradition’s divine truth than given human cultural development or rival sacred genealogies. Calling the effects *valuable* also needs a moral criterion that doesn’t presuppose the authority being authenticated ([[A reply that fits every outcome explains none|The Explanatory Burden]]).
+- **If it establishes religious authentication,** the argument owes a bridge from valuable effects to this tradition’s truth: an independent case that the valuable effects are more likely given this tradition’s divine truth than given human cultural development or rival sacred genealogies. Calling the effects *valuable* also needs a moral criterion that doesn’t presuppose the authority being authenticated ([[A reply that fits every outcome explains none]]).
 
 Antecedents don’t erase genuine transformation, and genuine transformation doesn’t by itself authenticate revelation: genealogy remains history, and only the independently defended bridge can add evidential force. The magnitude and shape of Christian influence remain questions for comparative history; at issue here is only the evidential use of whatever influence that history establishes.
 
@@ -2959,8 +2972,6 @@ A command may specify an obligation. It cannot establish its own jurisdiction me
 
 Issuance and unlimited power do not establish jurisdiction. Until the authority-conferring relation, its scope, the command’s contribution, and the source’s authentication are independently supplied, no obligation follows from the bare fact of command; a supplied account survives only at the scope it earns.
 
-**Depends on:** [[A reply that fits every outcome explains none|The Explanatory Burden]] ([[12. Exodus|Chapter 12]])
-
 ## Divine punishment must be specified before it is called just
 
 *[[Divine punishment must be specified before it is called just|Diagnostic]] · [[12.3 Divine Authority#12.3.12 Divine Punishment|§12.3.12]]*
@@ -2969,19 +2980,19 @@ Before a divine consequence can be defended as just punishment, an account must 
 
 - the wrong and whose standing it violated
 - the agent’s capacity, knowledge, control, and contribution to that wrong
-- God’s role as creator, circumstance-selector, outcome-determiner, injured party, lawgiver, public judge, protector, or healer
+- God’s role as creator, selector of circumstances, determiner of outcomes, injured party, lawgiver, public judge, protector, or healer
 - the relation that gives God jurisdiction in that role
 - whether the consequence is retributive, protective, deterrent, remedial, annihilative, restorative, or the result of self-exclusion
 - how its severity, duration, distribution, and exit conditions answer to that purpose
 - whether the governing rule and stakes were adequately available to the person judged
 
-Creation alone establishes neither outcome-specific manipulation nor unlimited punitive standing, and lack of personal injury establishes neither lack of public jurisdiction nor proportionality.
+Creation alone establishes neither that each outcome was arranged nor that God has unlimited standing to punish, and lack of personal injury establishes neither lack of public jurisdiction nor proportionality.
 
-*Scope.* The diagnostic doesn’t deny divine judgment, assume libertarian sourcehood, or treat every consequence as retribution. It prevents causal authorship, public authority, desert, protection, and restoration from performing one another’s work without the required bridge.
+*Scope.* The diagnostic doesn’t deny divine judgment, assume that agents are the undetermined source of their acts, or treat every consequence as retribution. It prevents causal authorship, public authority, desert, protection, and restoration from performing one another’s work without the required bridge.
 
 “God judges” supplies none of the required specifications. A punitive branch earns desert only after fixing providential authorship, jurisdiction, purpose, responsibility, proportionality, and access; changing any one of them changes the judgment being defended and may not be reversed when another objection arrives.
 
-**Depends on:** [[A command account must separate goodness from obligation|The Command-Authority Specification]] ([[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]); [[The Chosen History Problem]] ([[12.3 Divine Authority#12.3.1 Providence|§12.3.1]]); [[A doctrine of salvation must say what saves, how, and whom|The Salvation Specification Test]] ([[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]])
+**Depends on:** [[A command account must separate goodness from obligation]] ([[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]); [[The Chosen History Problem]] ([[12.3 Divine Authority#12.3.1 Providence|§12.3.1]]); [[A doctrine of salvation must say what saves, how, and whom]] ([[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]])
 
 ## The Ark-or-Exit Problem
 
@@ -3000,12 +3011,12 @@ Locality removes the need for a global flood. It also removes the clearest need 
 
 On accounts that remit eternal liability: is completed restitution to the injured person a necessary condition of that remission?
 
-- **If completed restitution is required,** the account must state its timing, the scope of the requirement, and what governs cases where the injured person is dead, unreachable, or unaware. It must distinguish completed repair from the willingness to repair and identify any exceptions rather than borrow a different remission condition when no one can repair the harm ([[A doctrine of salvation must say what saves, how, and whom|The Salvation Specification Test]], [[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]], clauses (3), (5) and (7)).
-- **If completed restitution is not required,** the same remitted status may coexist with different original assessments and continuing duties toward the injured person. The account must state whether willingness to repair is part of repentance, whether subsequent repair evidences that repentance, and what happens when an agent refuses repair that remains possible. Calling repair a fruit does not make it optional; calling pardon a gift does not show that the original judgment ignored harm ([[A doctrine of salvation must say what saves, how, and whom|The Salvation Specification Test]], [[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]], clause (3)).
+- **If completed restitution is required,** the account must state its timing, the scope of the requirement, and what governs cases where the injured person is dead, unreachable, or unaware. It must distinguish completed repair from the willingness to repair and identify any exceptions rather than borrow a different remission condition when no one can repair the harm (*[[A doctrine of salvation must say what saves, how, and whom]]*, [[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]], clauses (3), (5) and (7)).
+- **If completed restitution is not required,** the same remitted status may coexist with different original assessments and continuing duties toward the injured person. The account must state whether willingness to repair is part of repentance, whether subsequent repair evidences that repentance, and what happens when an agent refuses repair that remains possible. Calling repair a fruit does not make it optional; calling pardon a gift does not show that the original judgment ignored harm (*[[A doctrine of salvation must say what saves, how, and whom]]*, [[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]], clause (3)).
 
 The condition must stay the same across the comparison. Remission settles the liability the account says it settles; it does not by itself perform restitution or establish how the original desert was assessed.
 
-Separate reparative duties do not alone show that punishment answers only an offense to God: public judgment of creaturely injuries remains a distinct rationale under [[Divine punishment must be specified before it is called just|The Divine-Judgment Specification]]. A further objection must reach the actual mercy, repentance, or justification account rather than infer original harm-insensitivity from equal pardon. On the doctrine’s own account of destiny, degree and duration, the sentence doesn’t measure the harm.
+Separate reparative duties do not alone show that punishment answers only an offense to God: public judgment of creaturely injuries remains a distinct rationale that [[Divine punishment must be specified before it is called just|an account of divine punishment can specify]]. A further objection must reach the actual mercy, repentance, or justification account rather than infer from equal pardon that the original judgment ignored harm. On the doctrine’s own account of destiny, degree and duration, the sentence doesn’t measure the harm.
 
 ## The Tuned-for-Hell Problem
 
@@ -3029,7 +3040,7 @@ The laws build suffering into nature. Why are they the way they are?
 
 - **If God could have chosen different laws,** selecting this law-set includes selecting the suffering it entails.
 - **If the laws follow necessarily from God’s nature,** the suffering is rooted in that nature rather than moved away from God, and the necessity removes contrary selection.
-- **If the laws are external constraints God couldn’t alter,** two cases differ. In the demiurge case, God didn’t make the contingent material, which limits power over the order being explained and surrenders creator theism’s power claim. A necessary compossibility constraint doesn’t limit omnipotence, which never ranged over contradictions, but then the laws come with the ends God chose, selecting the suffering as in the first branch ([[Using power makes this happen, not that]], [[11.7 Agency#11.7.1 Omnipotence|§11.7.1]]).
+- **If the laws are external constraints God couldn’t alter,** two cases differ. In the demiurge case, God didn’t make the contingent material, which limits divine power over the order being explained and gives up the omnipotence creator theism claims. A necessary bar on what can exist together doesn’t limit omnipotence, which never ranged over contradictions, but then the laws come with the ends God chose, selecting the suffering as in the first branch ([[Using power makes this happen, not that]], [[11.7 Agency#11.7.1 Omnipotence|§11.7.1]]).
 - **If created agents corrupted the laws,** particular harms may be theirs. But the design confers or permits their power over the natural order. The capacity to suffer, the laws that govern it, and the permission itself still answer to the design, and that is the first branch’s selection again: the question returns to the permission their power was granted.
 
 No branch leaves the law-set both attributable to God and outside the responsibility question.
@@ -3040,12 +3051,12 @@ No branch leaves the law-set both attributable to God and outside the responsibi
 
 Whose law is it, and what authority does it keep?
 
-- **If the law is God’s ideal will,** the permitted harm is attributed directly to the divine legislator and can’t be assigned solely to creaturely misuse ([[A command account must separate goodness from obligation|The Command-Authority Specification]], [[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]).
-- **If it is an accommodation of an entrenched practice,** the defender must identify the restrained evil and name the best feasible rule available within the claimed constraints. The defender must also state the moral standard by which the temporary permission counts as an improvement, and what the victims of the rule were left to bear. That is the burden of [[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]] ([[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If the law is God’s ideal will,** the permitted harm is attributed directly to the divine legislator and can’t be assigned solely to creaturely misuse ([[A command account must separate goodness from obligation]], [[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]).
+- **If it is an accommodation of an entrenched practice,** the defender must identify the restrained evil and name the best feasible rule available within the claimed constraints. The defender must also state the moral standard by which the temporary permission counts as an improvement, and what the victims of the rule were left to bear, because [[A greater good must be named before it justifies suffering|a greater good must be named before it justifies suffering]] ([[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
 - **If it is a rule later corrected by progressive revelation,** the earlier statute wasn’t the final moral norm and may not be cited as one elsewhere.
 - **If it is culturally conditioned human legislation attributed to God,** divine legislative authorship recedes, but the text surrenders the direct-revelation claim used to authenticate it.
 
-Ideal divine authorship carries the moral content of the statute; accommodation and progressive correction surrender its status as the final norm, and owe the retained victims and the corrective standard; human attribution removes divine authorship by surrendering the revelation claim. No branch preserves all four advantages.
+Ideal divine authorship carries the moral content of the statute; accommodation and progressive correction surrender its status as the final norm, and owe an account of the victims who remain and of the standard that does the correcting; human attribution removes divine authorship by surrendering the revelation claim. No branch preserves all four advantages.
 
 ## The Conquest Texts Problem
 
@@ -3053,7 +3064,7 @@ Ideal divine authorship carries the moral content of the statute; accommodation 
 
 What do the conquest and captivity texts attribute to God?
 
-- **If the texts attribute literal divine directives to God,** the defense must justify the means or establish desert for every class harmed, which is the burden of [[Guilt does not travel]] ([[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]]). A preventive defense must show why the named end required the commanded means; a retributive defense must establish the desert of every class subjected to killing or captivity, which is the burden of [[Justice owes its standard]] ([[11.9 Moral Act#11.9.2 Righteousness|§11.9.2]]).
+- **If the texts attribute literal divine directives to God,** the defense must justify the means or establish desert for every class harmed, which is the burden of [[Guilt does not travel]] ([[12.1 Creation to Salvation#12.1.6 Inherited Guilt|§12.1.6]]). A preventive defense must show why the named end required the commanded means; a retributive defense must establish the desert of every class subjected to killing or captivity, which is the burden of [[Justice owes its standard]] ([[11.9 Moral Act#11.9.2 Righteousness|§11.9.2]]). If the defense is that God may end any life he gave, it must show why he can’t wrong the one whose life he takes.
 - **If they record conventional war hyperbole,** the literal scope is reduced. But two things still need an answer: the narratives that treat incomplete destruction as disobedience, and the harms the non-total reading keeps, which is the burden of [[The Age-Old Problem]] ([[12.1 Creation to Salvation#12.1.2 Genesis as Primeval History|§12.1.2]]).
 - **If they record human wartime judgments later attributed to God,** direct divine authorship recedes, and with it the revealed-authority claim that the same texts are cited to support. Once material is identified as human, it can’t be quoted back as divine law. That is the burden of [[The Whose-Law Problem]] ([[12.4 Problems of Evil#12.4.2 Divinely Legislated Evil|§12.4.2]]).
 - **If they record commands later corrected by progressive revelation,** the later standard must be named, and the earlier command must stay provisional rather than being restored whenever convenient.
@@ -3070,7 +3081,7 @@ Before any theodicy can justify suffering by a greater good, whether the good is
 - who receives it
 - whether and how it may be compared with the suffering
 - whether gains to one person may justify losses imposed on another
-- the less harmful counterfactual alternatives being excluded
+- the less harmful alternatives being ruled out
 - any rights or side constraints that outcome improvement may not override
 - whether the suffering causes, enables, risks, accompanies, or is merely followed by the nominated good
 
@@ -3084,10 +3095,10 @@ An unspecified greater good explains no suffering. Once the comparison rule, dis
 
 For an account claiming to justify a lower salvation count among the same people, what supports the choice?
 
-- **If the count is not its sole standard of value,** the account must name the independent goods and defend their ranking against the additional restoration. It cannot use a salvation-only measure to establish its end and abandon that measure to justify the loss ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If the count is not its sole standard of value,** the account must name the independent goods and defend their ranking against the additional restoration. It cannot use a salvation-only measure to establish its end and abandon that measure to justify the loss ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
 - **If the count is its sole standard and a higher-count history is both feasible and permissible,** the lower count is not best by that standard. An independent good cannot reverse that ranking while the count remains the sole standard of value.
-- **If the sole-count standard is retained but no higher-count history is feasible,** the account must establish the relevant constraint. That would explain a limit on what can be achieved, not make fewer restored better by the accepted measure ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
-- **If the sole-count standard is retained and higher-count histories are feasible but none is permissible,** the account must specify the right or side constraint that excludes them and defend its authority. The claim is then about the best permitted outcome, not a reversal of the unrestricted value ranking ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If the sole-count standard is retained but no higher-count history is feasible,** the account must establish the relevant constraint. That would explain a limit on what can be achieved, not make fewer restored better by the accepted measure ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If the sole-count standard is retained and higher-count histories are feasible but none is permissible,** the account must specify the right or side constraint that excludes them and defend its authority. The claim is then about the best permitted outcome, not a reversal of the unrestricted value ranking ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
 
 The account must defend a different value measure, establish a limit on feasible or permissible histories, or accept that its outcome is worse by its own standard. This fork doesn’t establish that a higher-count history is feasible, nor that a person may be sacrificed to improve the total.
 
@@ -3104,7 +3115,7 @@ Where completion, evangelization or further repentance is offered as the reason 
 
 Delay can be mercy only if the account specifies what it waits for and the waiting serves that end; a trigger with no stopping condition can’t explain why the interval stays open. This predicts no date, assumes no population estimate, and doesn’t deny that a theology may refuse an aggregative measure or leave the timing undisclosed. A non-aggregative account owes its own reason for the interval rather than the calculation tested here.
 
-**Depends on:** [[The Bridge Premises]]; [[The No Apparent Future Problem]] ([[12.2 Messiah and Judgment#12.2.6 Final Judgment|§12.2.6]]); [[A doctrine of salvation must say what saves, how, and whom|The Salvation Specification Test]] ([[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]])
+**Depends on:** [[The Bridge Premises]]; [[The No Apparent Future Problem]] ([[12.2 Messiah and Judgment#12.2.6 Final Judgment|§12.2.6]]); [[A doctrine of salvation must say what saves, how, and whom]] ([[12.1 Creation to Salvation#12.1.8 Salvation|§12.1.8]])
 
 ## The Victimless-Agency Dilemma
 
@@ -3113,13 +3124,13 @@ Delay can be mercy only if the account specifies what it waits for and the waiti
 Does a choice only matter if someone actually gets hurt?
 
 - **If morally significant choice doesn’t require successful victimization,** the harm isn’t what the freedom required. If culpability can consist in disobedience directed at God, inward intention or a prevented attempt, responsible agency is possible without another subject’s suffering.
-- **If it does require it,** the reading owes a reason why the cost had to fall on victims. It must explain why the required consequences include severe involuntary harm rather than changed relationships, lost opportunities, bounded corrective costs, or prevention after the agent’s intention and attempt are fixed ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If it does require it,** the reading owes a reason why the cost had to fall on victims. It must explain why the required consequences include severe involuntary harm rather than changed relationships, lost opportunities, bounded corrective costs, or prevention after the agent’s intention and attempt are fixed ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
 
 On a literal suffering-free Eden, the tradition itself supplies a responsible obedience test before suffering, so treating the Fall’s harms as punishment or propagation needs a further justification beyond freedom. If completed harm is needed for some consequence, that consequence, not freedom, must justify the victim’s cost, so the free-will label can’t do both jobs.
 
 This doesn’t show that every interpersonal good is available without risk, that prevented attempts have every consequence completed acts have, or that a nonliteral Eden supplies a historical counterexample; it blocks the inference from the value of responsible agency to the necessity of victims.
 
-**Depends on:** [[A command account must separate goodness from obligation|The Command-Authority Specification]] ([[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]])
+**Depends on:** [[A command account must separate goodness from obligation]] ([[12.3 Divine Authority#12.3.11 Divine Command Theory|§12.3.11]]); [[A greater good must be named before it justifies suffering]] ([[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]])
 
 ## The Free-Will Defense Fork
 
@@ -3128,9 +3139,9 @@ This doesn’t show that every interpersonal good is available without risk, tha
 What work does a free-will response claim to do?
 
 - **If the response is only a logical defense,** it can’t also serve as God’s actual reason for any particular suffering. A coherent possible model need only show that significant freedom and unavoidable risk are compatible with God.
-- **If it is a theodicy,** it must identify the freedom actually protected, then show why the range, magnitude, and distribution of suffering are necessary or proportionate to it ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If it is a theodicy,** it must identify the freedom actually protected, then show why the range, magnitude, and distribution of suffering are necessary or proportionate to it ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
 
-A secondary-cause account may occupy either branch: under a defense it explains how harm remains possible, while under a theodicy it must also justify the actual risk, safeguards, preventable cases and alternatives. A compatibilist account may also attempt either job, but it gives up Plantinga’s transworld-depravity premise and owes a different reason for keeping these risks. An explanatory branch must choose its account of agency, say whether risk or each harm is instrumental, and compare available safeguards and less harmful alternatives; changing branches changes what the defense has established.
+A secondary-cause account may occupy either branch: under a defense it explains how harm remains possible, while under a theodicy it must also justify the actual risk, safeguards, preventable cases and alternatives. A compatibilist account may also attempt either job, but it gives up Plantinga’s transworld-depravity premise and owes a different reason for keeping these risks. An explanatory branch must choose its account of agency, say whether the risk or each particular harm is the means, and compare available safeguards and less harmful alternatives; changing branches changes what the defense has established.
 
 ## The Earned-Virtue Problem
 
@@ -3138,9 +3149,9 @@ A secondary-cause account may occupy either branch: under a defense it explains 
 
 What does developing virtue contribute that justifies its cost?
 
-- **If development is required for perfect goodness as such,** the doctrine of a necessarily good divine character contradicts that universal requirement. This doesn’t refute a claim restricted to creaturely excellence ([[A God who acts morally incurs the conditions of acting|Character, Standard, and Exercise]], [[11.9 Moral Act#11.9.1 Benevolence|§11.9.1]]).
+- **If development is required for perfect goodness as such,** the doctrine of a necessarily good divine character contradicts that universal requirement. This doesn’t refute a claim restricted to creaturely excellence ([[A God who acts morally incurs the conditions of acting]], [[11.9 Moral Act#11.9.1 Benevolence|§11.9.1]]).
 - **If development or free appropriation is a distinct creaturely good,** its absence from divine character doesn’t by itself establish divine inferiority. The account must identify that good and explain why acquiring it requires the suffering at issue.
-- **If development adds no relevant good, and the same complete virtue is available without the ordeal,** the ordeal can’t be justified by the value of development: the equivalent less harmful route defeats that necessity claim ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If development adds no relevant good, and the same complete virtue is available without the ordeal,** the ordeal can’t be justified by the value of development: the equivalent less harmful route defeats that necessity claim ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
 
 Divine and angelic goodness test the proposed requirement; they don’t alone settle what can be conferred on a finite creature without its own appropriation. Merely naming a gentler route doesn’t demonstrate its feasibility. Does any such good justify the cost actually imposed? That belongs to the distribution test ([[12.5 Theodicies#12.5.5 Skeptical Theism|§12.5.5]]).
 
@@ -3164,15 +3175,15 @@ Without the relevant stake there is no courage in that same sense. The name *vir
 
 What good justifies the suffering, and who receives it?
 
-- **If each suffering token is claimed as its bearer’s formative means,** cases can contradict the proposed function by killing, incapacitating, traumatizing or deforming that bearer. If damage destroys a capacity, it doesn’t thereby develop that capacity.
-- **If the good is a world with real stakes, where stable laws make real harm possible,** the account concerns a risk structure, not a formative purpose for every injury. It must justify the actual severity, distribution, safeguards, and alternatives, not only the possibility of harm ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
-- **If another person’s virtue is the good,** the sufferer bears a cost whose benefit may never become their own. By the golden rule the tradition itself teaches (Matt 7:12), no one may impose on another, for others’ gain, a cost they would refuse in that person’s place ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
-- **If the more harmful route is said to be necessary,** the account must exclude feasible gentler routes to the same good. Bounded challenge, voluntary cost, uncertainty, harmless temptation and prevented wrongdoing are comparisons to assess, not proof by themselves of a complete feasible alternative. Two features of the doctrine show that real stakes don’t require harm that destroys agency: its own caps on harm within real trials, and the choice among goods that heaven gives even to those with no earthly choices ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
-- **If formation is completed after death,** completion alone shows neither that earthly harm was indispensable nor that the history did no formative work. The account must connect that history to the completed person and justify its costs; later repair alone doesn’t show the injury was needed ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If each instance of suffering is claimed as the means of forming the one who bears it,** cases can contradict the proposed function by killing, incapacitating, traumatizing or deforming that bearer. If damage destroys a capacity, it doesn’t thereby develop that capacity.
+- **If the good is a world with real stakes, where stable laws make real harm possible,** the account concerns a risk structure, not a formative purpose for every injury. It must justify the actual severity, distribution, safeguards, and alternatives, not only the possibility of harm ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If another person’s virtue is the good,** the sufferer bears a cost whose benefit may never become their own. By the golden rule the tradition itself teaches (Matt 7:12), no one may impose on another, for others’ gain, a cost they would refuse in that person’s place ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If the more harmful route is said to be necessary,** the account must exclude feasible gentler routes to the same good. Bounded challenge, voluntary cost, uncertainty, harmless temptation and prevented wrongdoing are comparisons to assess, not proof by themselves of a complete feasible alternative. Two features of the doctrine show that real stakes don’t require harm that destroys agency: its own caps on harm within real trials, and the choice among goods that heaven gives even to those with no earthly choices ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If formation is completed after death,** completion alone shows neither that earthly harm was indispensable nor that the history did no formative work. The account must connect that history to the completed person and justify its costs; later repair alone doesn’t show the injury was needed ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
 
-A risk-based explanation must justify the structure that permits harms, including those that form no one. Anti-developmental harm defeats its description as developing the capacity it destroys, not every possible permission of the risk. Type-level risk, benefits to others, and completion after death carry their own obligations of necessity, allocation, proportionality, and continuity, and switching between them doesn’t discharge those obligations.
+A risk-based explanation must justify the structure that permits harms, including those that form no one. If a harm destroys a capacity, it can’t be described as developing it, though that doesn’t rule out every possible permission of the risk. Type-level risk, benefits to others, and completion after death carry their own obligations of necessity, allocation, proportionality, and continuity, and switching between them doesn’t discharge those obligations.
 
-**Depends on:** [[The Victimless-Agency Dilemma]] ([[12.5 Theodicies#12.5.2 Free-Will Theodicy|§12.5.2]]); [[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]] ([[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]])
+**Depends on:** [[The Victimless-Agency Dilemma]] ([[12.5 Theodicies#12.5.2 Free-Will Theodicy|§12.5.2]]); [[A greater good must be named before it justifies suffering]] ([[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]])
 
 ## The Redemption Authorization Problem
 
@@ -3180,12 +3191,12 @@ A risk-based explanation must justify the structure that permits harms, includin
 
 Does eventual redemption license permitting the suffering in the first place?
 
-- **If the suffering is gathered into eventual union with God,** redemption after the harm is explained, but authorization to permit it isn’t ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
-- **If the suffering heals or loosens the will,** the account becomes medicinal. Where the token instead destroys the relevant capacity, that destruction can’t be credited with developing the capacity merely because a later act restores it ([[The Soul-Making Problem]], [[12.5 Theodicies#12.5.3 Soul-Making Theodicy|§12.5.3]]).
-- **If horror is required for a uniquely greater union,** the account becomes a *felix culpa* greater-good defense, and must show why that good was unavailable without horror ([[A greater good must be named before it justifies suffering|The Greater-Good Specification Test]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If the suffering is gathered into eventual union with God,** redemption after the harm is explained, but authorization to permit it isn’t ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
+- **If the suffering heals or loosens the will,** the account becomes medicinal. Where the suffering instead destroys the relevant capacity, that destruction can’t be credited with developing the capacity merely because a later act restores it ([[The Soul-Making Problem]], [[12.5 Theodicies#12.5.3 Soul-Making Theodicy|§12.5.3]]).
+- **If horror is required for a uniquely greater union,** the account becomes a *felix culpa* greater-good defense, and must show why that good was unavailable without horror ([[A greater good must be named before it justifies suffering]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]).
 - **If permission rests on an independent reason,** that reason, not redemption, justifies the permission and must be assessed separately.
 
-Redemption can answer what becomes of suffering without authorizing its permission, and in every branch defeat must accrue to the numerically continuous person who bore the harm.
+Redemption can answer what becomes of suffering without authorizing its permission, and in every branch defeat must belong to the very person who bore the harm.
 
 ## The One-Way Darkness Trilemma
 
@@ -3194,7 +3205,7 @@ Redemption can answer what becomes of suffering without authorizing its permissi
 How far does skepticism about God’s reasons reach?
 
 - **If the skepticism is modest,** a confident inference to gratuitousness may be blocked, but no positive explanation of the suffering is supplied.
-- **If it is strong,** the same move disables the theist’s own inferences to divine purposes. Apparently pointless suffering may become evidentially inert, but so do inferences from apparent order, providence, answered prayer or historical pattern to divine purposes.
+- **If it is strong,** the same move disables the theist’s own inferences to divine purposes. Apparently pointless suffering may stop counting as evidence, but so do inferences from apparent order, providence, answered prayer or historical pattern to divine purposes.
 - **If revelation supplies the asymmetry,** revelation must be authenticated without relying on the purpose-reading declared unreliable ([[The Sign–Source Dilemma]], [[12.3 Divine Authority#12.3.3 Miracles|§12.3.3]]).
 
 Skepticism can limit an inference or supply an independently warranted asymmetry, but it can’t be drawn on in one direction only. Local duties to prevent suffering remain intact: this concerns global evidence, not moral paralysis.
@@ -3205,7 +3216,7 @@ Skepticism can limit an inference or supply an independently warranted asymmetry
 
 With guaranteed beatitude and a salvation-only outcome ranking granted: does that ranking also supply a complete rule for creaturely action?
 
-- **If creatures must maximize that outcome without an overriding constraint,** the reading must own the action implication of its full premise set. The reading assumes separately that secure beatitude outranks the earthly goods forgone. Comparability, aggregation, and monotonicity leave that ranking open ([[The Bridge Premises]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]). The reading also supplies the authority and action principle that the ranking alone does not establish. A further stipulated branch of that construction belongs to [[The Irrevocable Loss Problem]] ([[12.6 The Passover of Christ#12.6.2 The Greatest Sacrifice|§12.6.2]]).
+- **If creatures must maximize that outcome without an overriding constraint,** the reading must accept what its full set of premises implies about action. The reading assumes separately that secure beatitude outranks the earthly goods forgone. Comparability, aggregation, and monotonicity leave that ranking open ([[The Bridge Premises]], [[12.5 Theodicies#12.5.1 Greatest Good|§12.5.1]]). The reading also supplies the authority and action principle that the ranking alone does not establish. A further stipulated branch of that construction belongs to [[The Irrevocable Loss Problem]] ([[12.6 The Passover of Christ#12.6.2 The Greatest Sacrifice|§12.6.2]]).
 - **If the outcome ranking does not supply that complete rule,** a right, duty, reservation of authority, or other action principle blocks the inference from the ranked outcome to a creature’s permission or obligation to produce it. The account may retain a salvation-only outcome ranking while denying that the ranking exhausts right action; it must apply the additional constraint consistently.
 
 These horns assume the beatitude guarantee. Denying or withholding that guarantee blocks a premise of the outcome comparison; it does not by itself show that salvation is an incomplete measure of value. Revising the outcome ranking and rejecting the action bridge are different replies, and each must be carried consistently through the doctrines that use it. Guaranteed beatitude alone supplies neither creaturely authority nor a license to act.
@@ -3214,10 +3225,10 @@ These horns assume the beatitude guarantee. Denying or withholding that guarante
 
 *[[The Irrevocable Loss Problem|Disjunction]] · [[12.6 The Passover of Christ#12.6.2 The Greatest Sacrifice|§12.6.2]]*
 
-Does the cross rank highest because Christ gave up any future life or beatitude? Resurrection restores him to life. It cannot undo his death or give him back the time he lost.
+Does the cross rank highest because Christ gave up beatitude forever? Resurrection restores him to life. It cannot undo his death or give him back the time he lost.
 
-- **If greatness is measured by the permanent forfeiture of future life or beatitude,** the hypothetical figure gives up more on that measure. Christ returns to life.
-- **If it is measured on another dimension,** then intensity, innocence, divine condescension or the value of what was temporarily relinquished has to be named and defended in its own right, and the comparison on irreversibility is conceded, which belongs to [[The Beatitude Loophole Problem]] ([[12.6 The Passover of Christ#12.6.1 The Greatest Loophole|§12.6.1]]).
+- **If greatness is measured by the permanent forfeiture of beatitude,** the hypothetical figure gives up more on that measure. Christ rises to glory.
+- **If it is measured on another dimension,** then intensity, innocence, divine condescension or the value of what was temporarily relinquished has to be named and defended in its own right, and the comparison on irreversibility is conceded.
 
 The passion remains a real sacrifice. An overall ranking requires an account of which costs count and how they are weighed.
 
@@ -3230,6 +3241,6 @@ Grant the arguments a mind. What does it want?
 - **If the arguments are given the classical extension,** every burden already pressed follows with it. Perfect goodness, concern for creaturely welfare, desire for worship or salvation, exhaustive foreknowledge, and providential control are added, and the theodicy, hiddenness, revelation, and selected-history burdens follow ([[Every reply must be carried through]], [[12.8 No Exit|§12.8]]).
 - **If they are given the novelty extension,** temporality, an open future, desire for unforeseen creaturely difference, and enough restraint not to script the field are added. Suffering and nonintervention no longer contradict attributes not claimed, but curiosity alone doesn’t predict their magnitude, hiddenness, religious diversity or frequency, and the extension must answer comparisons with safer worlds that still produce novelty ([[Every reply must be carried through]], [[12.8 No Exit|§12.8]]).
 
-The comparison shows that the cosmological, design, and fine-tuning arguments underdetermine motive, and that the two extensions differ in internal burden; it is not a posterior ranking of creators. Each extension is an additional hypothesis with its own realization, likelihood, and moral burdens, and without an independently defended bridge from source to character, none may be read back into the existence argument as though already established.
+The comparison shows that the cosmological, design, and fine-tuning arguments leave the motive open, and that the two extensions differ in internal burden; it does not rank the creators by how probable the evidence makes them. They aren’t the only two. An open theist keeps perfect goodness with an open future, and so keeps the burdens of suffering and hiddenness from the first and the risk of an unsettled history from the second. Each extension is an additional hypothesis that must show how it could be true, how likely it is, and what it answers for morally, and without an independently defended bridge from source to character ([[10.1.4 The Necessary Foundation Argument|§10.1.4]]), none may be read back into the existence argument as though already established.
 
 Against the cores granted, the novelty extension fits: a kalam creator is temporal from creation, and design and fine-tuning leave learning open; pure-actuality arguments are the exception ([[10.1.5 Cosmological Arguments|§10.1.5]]). The classical extension also owes an account of why desire for divine attention is a perfection while curiosity, a trait admired in finite minds, is a defect.

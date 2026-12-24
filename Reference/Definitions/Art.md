@@ -5,7 +5,7 @@
 >
 > A work can express a proposition or perform an act. It can also let someone grasp a perspective or understand a feeling in a way no paraphrase can reproduce.
 >
-> People can arrive at different, well-supported readings of the same work without reproducing the maker’s experience. The work’s form, history, and context give us grounds for judging how well each reading fits. Beauty is one possible kind of resonance. A work needn’t be beautiful to be art.
+> People can arrive at different, well-supported readings of the same work without reproducing the maker’s experience. The work’s form, history, and context give grounds for judging how well each reading fits. Beauty is one possible kind of resonance. A work needn’t be beautiful to be art.
 >
 > *Status: Drive, imagination, feeling, language, and technology supply capacities art recruits; none strictly derives art or an exhaustive definition of it. Deliberate transmission is one important case, not a necessary condition: improvisation, collective practice, found objects, ritual inheritance, and works whose effects outrun their makers remain possible. The account is a functional proposal defended by range and fit.*
 >

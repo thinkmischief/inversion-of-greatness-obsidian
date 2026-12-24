@@ -3,7 +3,7 @@
 >
 > Could this kind of event have happened naturally?
 >
-> - **If it could,** then the kind of event cannot pick out its cause. The outcome-type alone cannot identify a divine cause, although the particular occurrence may still have been divinely caused ([[The outcome alone does not identify its cause]]).
+> - **If it could,** then the kind of event cannot fix its cause. The outcome-type alone cannot identify a divine cause, although the particular occurrence may still have been divinely caused ([[The outcome alone does not identify its cause]]).
 > - **If it couldn’t,** then that impossibility has to be proved, and proving it still only reaches *not natural*. That natural impossibility must be established rather than inferred from the absence of a present explanation. Even when established, it crosses only the natural-reach threshold; agency, source, and message remain further conclusions requiring further evidence.
 >
 > Epistemic unexplainedness occupies neither horn. Both branches continue to the question of agency; neither identifies a source or message ([[The Sign–Source Dilemma]], [[12.3 Divine Authority#12.3.3 Miracles|§12.3.3]]). Natural possibility doesn’t establish natural causation in this case, and rarity doesn’t establish natural impossibility.

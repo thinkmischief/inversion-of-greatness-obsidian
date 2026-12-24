@@ -5,11 +5,11 @@
 >
 > 1. the condition from which a creature is saved
 > 2. the agent and mechanism of repair
-> 3. every creature-side condition and whether it is necessary, sufficient, evidential, instrumental, or the fruit of something prior
+> 3. every condition on the creature’s side, and whether it is necessary, sufficient, evidence, a means, or the fruit of something prior
 > 4. the channel through which that condition becomes available
 > 5. who the condition reaches
 > 6. whether loss is final
-> 7. when the rule becomes operative, including what governs those who lived before it and those who die before its message reaches them
+> 7. when the rule takes effect, including what governs those who lived before it and those who die before its message reaches them
 >
 > A later objection applies only to the branch whose specification contains the premise it tests.
 >

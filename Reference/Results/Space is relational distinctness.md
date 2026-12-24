@@ -1,10 +1,10 @@
 > [!premise]
 > **Space is relational distinctness** · **S** · *Constitutive Premise*
 >
-> For two items to be distinct *as positions* is for them to stand in a relation of extension to one another, not merely to differ in intrinsic properties. The criterion has three parts, and each excludes a different substitute: an interval that could be crossed, an occupiable place to cross from, and an occupiable place to cross to. Bare qualitative non-identity is real but is not the relation at issue: red is not blue, with nothing traversed.
+> For two things to be distinct *as positions* is for them to stand some distance apart, not merely to differ in what they are like. The test has three parts, and each rules out a different stand-in: a gap that could be crossed, a spot something could start from, and a place it could arrive at. Differing in quality is real, but it isn’t this relation: red isn’t blue, and nothing lies between them.
 >
-> A crossing arrives nowhere if nothing could occupy its terminus, and never departs if nothing could occupy its origin. If something satisfies that criterion, it satisfies S as the proof derives it.
+> A crossing with no possible occupant at its end arrives nowhere; with none at its start, it never leaves. Whatever passes the three-part test satisfies S.
 >
-> All three parts draw on Chapter 1’s fixing of spatiality rather than re-arguing it. The account of spatiality (§1.4.2) fixes the interval as crossable under *traversability* and the ends as occupiable under *exclusivity*, each position holding one complete local configuration at a time. That is the line drawn in [[1.4 Three Conditions#1.4.2 Space|§1.4.2]] between differing and standing apart: two numbers differ, but two bricks in a wall stand apart, and change needs the second. Satisfying the criterion is not a further inference from the word *different*.
+> All three parts come from Chapter 1 instead of being argued again. There (§1.4.2) the gap is crossable by *traversability*, and each end can be occupied by *exclusivity*: a position holds one complete configuration at a time. That is the line [[1.4 Three Conditions#1.4.2 Space|§1.4.2]] draws between differing and standing apart. Two numbers differ, but two bricks in a wall stand apart, and change needs the second. Meeting the test isn’t something inferred from the word *different*.
 
 Stated at [§2.4.2 — Here and There Need Space](../../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.2%20Here%20and%20There%20Need%20Space).

@@ -1,7 +1,7 @@
 > [!proposition]
 > **The chain fills the range it was meant to split** · *Proposition*
 >
-> On the global-capacity reading of possibility, every link concedes a possibility the transfer makes necessary, and no step removes anything, since unreachability from a given anchor is not eviction from the range. The chain therefore deposits members and withdraws none, populating the range of configurations R can admit that it was supposed to fragment. If a theorist relativizes possibility for singular propositions, that theorist rejects the identification of ◇ with that complete range; the chain does not supply a countermodel in which the identification holds and modal invariance fails.
+> On the global-capacity reading of possibility, every link concedes a possibility the transfer makes necessary, and no step removes anything, since unreachability from a given anchor is not eviction from the range. The chain therefore supplies members and removes none, filling the range of configurations Reality can admit that it was meant to split. If a theorist relativizes possibility for singular propositions, that theorist rejects the identification of ◇ with that complete range; the chain does not supply a countermodel in which the identification holds and modal invariance fails.
 >
 > **Depends on:** [[Reference/Results/Possibility and impossibility never vary|THM 2]]
 

@@ -1,7 +1,7 @@
 > [!lemma]
 > **Extension at work brings succession and bearing** · *Lemma*
 >
-> Under the premise that formal descriptions depend on operative work, relational extension is biconditional with ordered succession and persistent bearing when it functions as a concrete change-medium: S ↔ (T ∧ Φ). Static extension, however real, is not the operative antecedent.
+> Under the premise that formal descriptions depend on operative work, relational extension holds exactly when ordered succession and lasting bearing hold, wherever it serves as a concrete medium of change: S ↔ (T ∧ Φ). Static extension, however real, isn’t the antecedent.
 >
 > **Depends on:** [[Reference/Results/Space is relational distinctness|PRE 3]]; [[Reference/Results/Formal descriptions depend on operative work|COR 6]]
 > **Feeds into:** [[Reference/Results/The three conditions cannot come apart|THM 10]]

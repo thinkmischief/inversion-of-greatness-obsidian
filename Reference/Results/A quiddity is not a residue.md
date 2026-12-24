@@ -1,7 +1,7 @@
 > [!theorem]
 > **A quiddity is not a residue** · *Theorem*
 >
-> Offered as a positive ground for what fills a concrete role, a quiddity faces a fork. If it tells one realizer apart from another, that difference belongs inside their complete differentiating structure, and any profile that left it out was incomplete. If it supplies no positive difference, the proposal is just brute numerical nonidentity, not a further categorical ground.
+> Offered as a positive ground for what fills a concrete role, a quiddity faces a fork. If it tells one realizer from another, that difference belongs inside their complete structure, and any profile that left it out was incomplete. If it adds no positive difference, the proposal is bare numerical distinctness, not a further categorical ground.
 >
 > Real difference in every plurality keeps that nonidentity as a determinate difference ([[Any plurality has real difference]]); the stronger theorem rules it out as a complete account of what tells concrete things apart: [[What tells things apart is structure]].
 >

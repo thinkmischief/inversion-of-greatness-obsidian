@@ -4,7 +4,7 @@
 > 1. Define ∅ as Absolute Absence: no time, no place, no thing, no domain, no bearer, no fact-profile, no evaluation structure, and no Reality there to be one way rather than another. It is not an objectless world; it is the withdrawal of worldhood.
 > 1. By [[Possible means there is a way]], ◇P iff there is a determinate way Reality could be such that P. A modal witness is the represented way itself, not the representation used to describe it.
 > 1. Suppose ◇∅. Then there is a determinate way Reality could be in which there is no Reality, no way, and nothing with which worldhood could consist.
-> 1. That supposition cancels its own witness. If anything remains that can be the way, bear a truth-profile, or distinguish that candidate from another, the candidate is an objectless or otherwise sparse *world*, not ∅. If nothing remains, there is no member of the modal range.
+> 1. That supposition cancels its own witness. If anything remains to be the way, to carry truths, or to tell it apart from another, the candidate is a *world*, sparse or even without objects, not ∅. If nothing remains, there is no member of the modal range.
 > 1. An ersatz description or empty formal model doesn’t restore the witness. It is a structured item in Reality whose syntax may *say* “nothing”; its existence and structure belong to the representation, while the represented no-world supplies no way for it to represent. Treating the model’s structure as the content instead changes the target back into a structured empty world.
 > 1. ∴ Absolute Absence falls outside Reality’s range (∅ ∉ Reality’s range) and is therefore impossible (¬◇∅).
 >

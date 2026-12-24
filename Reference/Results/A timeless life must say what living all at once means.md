@@ -6,7 +6,7 @@
 > Nor does the classical pairing survive loosening: strict atemporality entails intrinsic immutability, not conversely, so admitting intrinsic change refutes atemporality while relaxing either doctrine leaves the other without its main support. Does a timeless model’s contact with the temporal order do concrete work?
 >
 > - **If it does,** it incurs the conditions there.
-> - **If it does none,** it is structure: the structure of what it is said to ground, and so dependent on it, Nature’s own structure, or Nature’s modal standing ([[2.9 Together#2.9.2 Exclusivity of Nature|§2.9.2]]).
+> - **If it does none,** it is structure: the structure of what it is said to ground, and so dependent on it, Nature’s own structure, or Nature’s modal standing ([[2.9 Necessity of Nature#2.9.2 Exclusivity of Nature|§2.9.2]]).
 >
 > It does not yet follow that eternity is to be identified with T’s modal status.
 >

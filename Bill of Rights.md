@@ -6,7 +6,7 @@
 
 3. **Fair shares.** No one may be denied what they need to live and take part so that others can gain more. Everyone who benefits from shared conditions (law, currency, roads, a trained workforce, stability) owes a fair share of their upkeep, and no position exempts anyone. A burden is judged by who finally bears it; no one may keep a benefit while shifting its costs onto others. Everyone is owed protection from extraction by those with more power: fair labor terms, honest markets, and courts that don’t favor whoever can pay more. An inheritance may carry wealth forward, never unanswerable control over the living.
 
-4. **Care and rest.** Everyone is owed accessible physical and mental healthcare and time to recover and care for others. That includes time off and parental leave.
+4. **Care and rest.** Everyone is owed accessible physical and mental healthcare and time to recover and care for others. That includes time off and parental leave. Where care is truly scarce, need and likely benefit decide who goes first, never money, status, or fault.
 
 5. **Education.** Everyone is owed an education that helps them understand the world they live in, judge what they are told, and find their way through a society they will help shape. Parents may choose how and where above that foundation, never below it.
 
@@ -16,7 +16,7 @@
 
 8. **Information and privacy.** Everyone is owed access to reliable information about the conditions they share. Inquiry, reporting, and dissent must be free to test and correct the public account. Those who exercise power must be open to scrutiny. Each person’s private life and personal information remain protected.
 
-9. **Protection, fair trial, and repair.** Everyone is owed protection from violence and coercion. Searches, detention, and public force require lawful grounds, necessity, and proportionality. Force is legitimate only to separate a person from those whose rights they are violating or are shown to threaten, and it ends at a real surrender. The person separated keeps their standing and their claim to subsistence. Anyone accused is presumed innocent and owed meaningful notice, help answering the case, an impartial hearing, and appropriate review. Anyone wronged is owed an effective remedy and repair for the harm.
+9. **Protection, fair trial, and repair.** Everyone is owed protection from violence and coercion. Searches, detention, and public force require lawful grounds, necessity, and proportionality. Force is legitimate only to separate a person from those whose rights they are violating or are shown to threaten, and it ends at a real surrender. The person separated keeps their standing and their claim to subsistence, and no one may profit from holding them. Anyone accused is presumed innocent and owed meaningful notice, help answering the case, an impartial hearing, and appropriate review. Anyone wronged is owed an effective remedy and repair for the harm.
 
 10. **A livable future.** Those who come after are owed a world they can live in and take part in. Present use of land, air, and water may not draw down what they will need.
 

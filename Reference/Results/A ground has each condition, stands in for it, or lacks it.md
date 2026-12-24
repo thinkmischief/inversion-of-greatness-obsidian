@@ -7,7 +7,7 @@
 >
 > - **(i)** formal instantiation of T ∧ S ∧ Φ, if all three answers are (a)
 > - **(ii)** functional realization without full formal instantiation, if no answer is (c) and at least one is (b)
-> - **(iii)** alleged structure-free grounding, if at least one answer is (c)
+> - **(iii)** grounding claimed without the structure of at least one condition, if at least one answer is (c)
 >
 > Each of the twenty-seven profiles (three answers for each of three conditions) lands in exactly one horn, so there is no fourth. The classification keeps one criterion throughout: how g is alleged to realize the grounding role, condition by condition. It is diagnostic rather than an independent proof of the theorem that only time, space, and substance can ground change. Horn (ii) is the substantive role-to-type dispute; it closes only if the prior realizer and no-surplus premises succeed. A mixed profile carries an additional burden. Where g formally instantiates any condition in concrete work, detaching the other two at that realizer is forbidden by the theorem that each condition brings the other two ([[2.6 Three Conditions, One Change#2.6.7 Read as Law|§2.6.7]]), under the premise that formal descriptions depend on operative work. Its (b) or (c) answers must therefore also be defended against that theorem.
 >

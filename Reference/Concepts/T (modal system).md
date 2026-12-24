@@ -1,1 +1,1 @@
-**T (modal system)** · *Notation.* The modal logic that adds to K the rule that what is necessary is true (□P → P); one step on the ladder K → T → S4 → S5. Not the condition T, temporality, below. Named in [[1.2 Modal Status|§1.2]]; set out in [[Appendix A - Modal Logic Primer|Appendix A]].
+**T (modal system)** · *Notation.* The modal logic that adds to K the rule that what is necessary is true (□P → P); one step on the ladder K → T → S4 → S5. Not the condition T, temporality. Set out in [[Appendix A - Modal Logic Primer|Appendix A]].

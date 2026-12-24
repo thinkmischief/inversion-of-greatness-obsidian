@@ -10,7 +10,7 @@ Where the book takes up each rival view or objection. Chapter 3 stress-tests the
 - **3.4 Reality Is Nature - Nothing Left Over** (`3. Convergence/3.4 Reality Is Nature - Nothing Left Over.md`): Could anything real lie outside Nature?
 - **3.5 What Math and Physics Confirm** (`3. Convergence/3.5 What Math and Physics Confirm.md`): What can mathematics and physics confirm?
 - **3.6 What the Convergence Shows** (`3. Convergence/3.6 What the Convergence Shows.md`): Some parts of the argument have more than one route behind them.
-- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): For centuries, necessity hung from the top of the Great Chain of Being: God first, then angels, then people, then animals, plants, and stones, each link held up by the one above <sup>45</sup>.
+- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): For centuries, necessity hung from the top of the Great Chain of Being: God first, then angels, then people, then animals, plants, and stones, each link held up by the one above <sup>42</sup>.
 
 ## 7. Modality
 
@@ -29,15 +29,15 @@ Where the book takes up each rival view or objection. Chapter 3 stress-tests the
 ## 9. Physics and Mind
 
 - **9.1 The Hard Problem** (`9. Physics and Mind/9.1 The Hard Problem.md`): Suppose we could explain every process involved in seeing red.
-- **9.2 Eliminativism and Illusionism** (`9. Physics and Mind/9.2 Eliminativism and Illusionism.md`): Eliminativism holds that a vocabulary refers to nothing, and nothing in that claim says where to stop.
+- **9.2 Eliminativism and Illusionism** (`9. Physics and Mind/9.2 Eliminativism and Illusionism.md`): Eliminativism holds that a vocabulary refers to nothing: a word goes when a better theory does its work without it.
 - **9.3 Russellian Monism** (`9. Physics and Mind/9.3 Russellian Monism.md`): Physics describes an electron’s charge, spin, mass, and interactions.
 - **9.4 Cosmopsychism** (`9. Physics and Mind/9.4 Cosmopsychism.md`): Are minds built up from tiny scraps of experience, or carved out of one experience the size of the cosmos?
 - **9.5 Idealism** (`9. Physics and Mind/9.5 Idealism.md`): In 1710 Berkeley argued that to be is to be perceived.
-- **9.6 Whiteheadian Process Metaphysics** (`9. Physics and Mind/9.6 Whiteheadian Process Metaphysics.md`): Heraclitus held that nothing ever is, that everything becomes.
-- **9.7 Non-Locality, Branching, and the Particle Concept** (`9. Physics and Mind/9.7 Non-Locality, Branching, and the Particle Concept.md`): In 1964, John Bell wrote down an inequality any local hidden-variables theory of quantum mechanics (one on which unobserved local properties settle the measurement outcomes) must satisfy.
-- **9.8 The Unreasonable Effectiveness of Mathematics** (`9. Physics and Mind/9.8 The Unreasonable Effectiveness of Mathematics.md`): Riemann’s 1854 habilitation lecture generalized geometry beyond Euclidean space and introduced the concepts later developed into Riemannian curvature.
-- **9.9 Mathematical Universe Hypothesis** (`9. Physics and Mind/9.9 Mathematical Universe Hypothesis.md`): Tegmark <sup>98,99</sup> proposes that physical reality is a mathematical structure.
-- **9.10 Structural Realism** (`9. Physics and Mind/9.10 Structural Realism.md`): Worrall proposed that the structural relations encoded in science’s mathematics, not the entities science postulates, survive across theory change in physics.
+- **9.6 Whiteheadian Process Metaphysics** (`9. Physics and Mind/9.6 Whiteheadian Process Metaphysics.md`): Everything passes and nothing stays: that, Plato tells us, is what Heraclitus taught.
+- **9.7 Non-Locality, Branching, and the Particle Concept** (`9. Physics and Mind/9.7 Non-Locality, Branching, and the Particle Concept.md`): In 1964, John Bell wrote down an inequality that any local hidden-variables theory of quantum mechanics must satisfy.
+- **9.8 The Unreasonable Effectiveness of Mathematics** (`9. Physics and Mind/9.8 The Unreasonable Effectiveness of Mathematics.md`): Riemann’s 1854 habilitation lecture generalized geometry beyond Euclidean space.
+- **9.9 Mathematical Universe Hypothesis** (`9. Physics and Mind/9.9 Mathematical Universe Hypothesis.md`): Tegmark <sup>105,106</sup> proposes that physical reality is a mathematical structure.
+- **9.10 Structural Realism** (`9. Physics and Mind/9.10 Structural Realism.md`): Worrall proposed that some of physics survives theory change: the structural relations encoded in its mathematics, not the entities it postulates.
 - **9.11 What the Rivals Carried** (`9. Physics and Mind/9.11 What the Rivals Carried.md`): The rivals don’t fall under a single verdict.
 
 ## 10. Rival Ultimates
@@ -56,7 +56,7 @@ Where the book takes up each rival view or objection. Chapter 3 stress-tests the
 - **10.1.11 The Design Argument** (`10. Rival Ultimates/10.1.11 The Design Argument.md`): Living systems contain parts that work together.
 - **10.1.12 The Moral Argument** (`10. Rival Ultimates/10.1.12 The Moral Argument.md`): Hurting a child for fun is wrong, and it would stay wrong if everyone voted otherwise.
 - **10.1.13 Non-Skepticism and Moral Knowledge** (`10. Rival Ultimates/10.1.13 Non-Skepticism and Moral Knowledge.md`): Two epistemic arguments meet here.
-- **10.1.14 Pascal’s Wager** (`10. Rival Ultimates/10.1.14 Pascal’s Wager.md`): Pascal’s Pensées <sup>177</sup> advances a prudential (self-interested) argument for theistic belief that has shaped the apologetic literature for three and a half centuries.
+- **10.1.14 Pascal’s Wager** (`10. Rival Ultimates/10.1.14 Pascal’s Wager.md`): Pascal’s Pensées <sup>179</sup> advances a prudential (self-interested) argument for theistic belief that has shaped the apologetic literature for three and a half centuries.
 - **10.1.15 The Argument from Beauty** (`10. Rival Ultimates/10.1.15 The Argument from Beauty.md`): Why should the world be beautiful, and beautiful nearly everywhere rather than in isolated places?
 - **10.1.16 Religious Experience and Miracles** (`10. Rival Ultimates/10.1.16 Religious Experience and Miracles.md`): What if God is met, not inferred?
 - **10.2 Doctrines of the Divine Nature** (`10. Rival Ultimates/10.2 Doctrines of the Divine Nature.md`): Ask what God is made of, and the classical answer is that God isn’t made of anything.
@@ -65,7 +65,7 @@ Where the book takes up each rival view or objection. Chapter 3 stress-tests the
 - **10.2.3 The Changeless Ground** (`10. Rival Ultimates/10.2.3 The Changeless Ground.md`): Could a changeless being ground the conditions that make change possible?
 - **10.3 Non-Classical Ultimates** (`10. Rival Ultimates/10.3 Non-Classical Ultimates.md`): Spinoza identifies God with immanent Nature, the one infinite substance that exists in distinct ways as finite things (§10.3.1).
 - **10.3.1 Spinozist Pantheism** (`10. Rival Ultimates/10.3.1 Spinozist Pantheism.md`): Spinoza’s Ethics (Part I) identifies God with substance: the single, infinite, necessarily existing reality of which all finite things are modes (particular ways that substance is).
-- **10.3.2 Neoplatonism** (`10. Rival Ultimates/10.3.2 Neoplatonism.md`): Plotinus <sup>241</sup> and the Neoplatonic tradition place the ultimate ground beyond being itself.
+- **10.3.2 Neoplatonism** (`10. Rival Ultimates/10.3.2 Neoplatonism.md`): Plotinus <sup>245</sup> and the Neoplatonic tradition place the ultimate ground beyond being itself.
 - **10.3.3 Process Theology** (`10. Rival Ultimates/10.3.3 Process Theology.md`): Process theology holds that God can be affected by what happens in the world and can change as the world changes.
 - **10.3.4 Madhyamaka Emptiness** (`10. Rival Ultimates/10.3.4 Madhyamaka Emptiness.md`): Nāgārjuna’s Mūlamadhyamakakārikā (MMK, c.
 - **10.3.5 Axiarchism** (`10. Rival Ultimates/10.3.5 Axiarchism.md`): Could the world exist because it’s good?

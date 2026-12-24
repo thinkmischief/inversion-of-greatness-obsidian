@@ -1709,6 +1709,17 @@ body.inversion-book-reader tr.inversion-code-row:hover > td { background: var(--
 .inversion-report textarea { width: 100%; resize: vertical; }
 .inversion-report-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; color: var(--text-faint); font-size: var(--font-ui-small); }
 .inversion-report-name { width: 100%; margin-top: 8px; }
+/* Send report (author, 2026-12-24): the credit choice in one card, the main action alone on the right. */
+.inversion-send > p { margin: 0; line-height: 1.5; color: var(--text-muted); }
+.inversion-send-credit { margin: 16px 0; padding: 10px 12px; border-radius: 6px; background: var(--background-modifier-hover); }
+.inversion-send-credit > label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.inversion-send-credit > label > input[type="checkbox"] { flex: none; margin: 0; }
+.inversion-send-credit > input.inversion-report-name { display: block; margin-top: 10px; }
+.inversion-send-credit > input.inversion-report-name[hidden] { display: none; }
+.inversion-send-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.inversion-send-row > button { margin: 0; }
+.inversion-send-row > button.inversion-send-copy { margin-right: auto; }
+.inversion-send > p.inversion-send-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--background-modifier-border); font-size: var(--font-ui-small); }
 /* My Reports (author, 2026-12-15): Send at the top of the page, in words. */
 /* Send is the page's main action: a full-size filled button (author, 2026-12-18). */
 body.inversion-book-reader .view-actions > .view-action.inversion-send-report {
@@ -2456,12 +2467,6 @@ body.inversion-book-reader .inversion-result-action svg { display: block; width:
   background: color-mix(in srgb, var(--float-tone) 22%, var(--book-workspace)); color: var(--bar-ink);
   border-bottom: 1px solid color-mix(in srgb, var(--float-tone) 40%, var(--book-border));
 }
-body.inversion-book-reader .inversion-float-bar button.is-go {
-  display: inline-flex; align-items: center; gap: .22em; width: auto; padding: 0 6px;
-  font: 600 var(--iog-card-label)/1 var(--font-interface);
-}
-.inversion-float-bar button.is-go span { display: inline-flex; }
-.inversion-float-bar button.is-go svg { width: 1em; height: 1em; }
 .inversion-float-title { gap: .6em; align-items: baseline; }
 .inversion-float-title .inversion-float-code { flex: none; }
 .inversion-float-handle {
@@ -2640,6 +2645,12 @@ body.inversion-book-reader { --book-box-rule-strength: 28%; }
 .inversion-float .inversion-deps:has(.inversion-deps-row) {
   padding-top: .6em; margin-top: .95em;
 }
+/* One footer under the rule (author, 2026-12-21): when the card's text closes with its own lines
+   (Depends on, Dissolves), Supports and Everything it rests on follow them in the same block, at the
+   same spacing, with no second rule. */
+.inversion-float:has(.inversion-float-content .inversion-card-footer) .inversion-deps:has(.inversion-deps-row) {
+  border-top: 0; padding-top: 0; margin-top: .35em;
+}
 .inversion-book-reader .callout:is(.inversion-book-result, .inversion-floating-result) > .callout-content > p:first-child > .inversion-preprint-tag,
 .inversion-float .inversion-float-title .inversion-float-code {
   font-weight: 600; letter-spacing: .02em; white-space: nowrap;
@@ -2811,18 +2822,12 @@ body.inversion-book-reader .inversion-toc-list.is-hidden { display: none; }
 body.inversion-book-reader .inversion-toc-pane.is-book .inversion-toc-part { font-size: var(--iog-part); }
 
 /* ---------- The left band (author, 2026-12-20) ----------
-   No title: the three tabs that switch the list on the left (Home, Book, Notes), the reader's tools on the
-   right (Text, Theme, How to Read), each group in the soft tray the side panel's switches use. */
+   No title: the three tabs that switch the list (Home, Book, Notes), in the soft tray the side panel's
+   switches use. */
 .inversion-book-reader .inversion-book-band.inversion-toc-controls { justify-content: space-between; gap: 8px; padding: 0 10px; }
-body.inversion-book-reader.inversion-book-reader .inversion-toc-tools {
-  display: inline-flex; align-items: center; flex: none; box-sizing: border-box; height: 34px; padding: 0; gap: 0; border-radius: 0; background: none;
-}
-body.inversion-book-reader.inversion-book-reader .inversion-toc-tools > button.inversion-toc-tool {
-  width: 28px; min-width: 28px; height: 30px; padding: 0; border: 0; border-radius: 6px; background: none; box-shadow: none; color: var(--book-muted);
-}
-body.inversion-book-reader.inversion-book-reader .inversion-toc-tools > button.inversion-toc-tool:hover { color: var(--book-heading); background: none; }
-body.inversion-book-reader.inversion-book-reader .inversion-toc-tools > button.inversion-toc-tool[aria-expanded="true"] { background: var(--book-workspace); color: var(--book-accent); box-shadow: 0 0 0 1px var(--book-border); }
-body.inversion-book-reader.inversion-book-reader .inversion-toc-tools svg { width: 17px; height: 17px; }
+/* Text and Theme under Appearance (author, 2026-12-23): the open one's row is lit. */
+body.inversion-book-reader.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-list a.inversion-toc-link[aria-expanded="true"],
+body.inversion-book-reader.inversion-book-reader .inversion-toc-pane.is-home .inversion-toc-list a.inversion-toc-link[aria-expanded="true"] .inversion-home-ico { color: var(--book-accent); }
 /* A new edition: a gold dot on the house (author, 2026-12-15; on the tab since 2026-12-20). */
 body.inversion-book-reader button.inversion-toc-tab { position: relative; }
 body.inversion-book-reader button.inversion-toc-tab.has-update::after { content: ""; position: absolute; top: 3px; right: 3px; width: 7px; height: 7px; border-radius: 50%; background: var(--book-accent); }
@@ -2898,11 +2903,38 @@ body.inversion-book-reader button.inversion-corner:hover { background: color-mix
 body.inversion-book-reader button.inversion-corner svg { width: 20px; height: 20px; }
 body:not(.inversion-book-reader) button.inversion-corner, body.is-mobile button.inversion-corner { display: none !important; }
 
-/* The expand arrows inside the book's box (author, 2026-12-20): with the book open, the lit square
-   grows into a rectangle holding the book and its arrows, so the two read as one control. */
+/* The notebook and its plus (author, 2026-12-20): with the notes open, the lit square grows into a
+   rectangle holding both, so the two read as one control. */
 body.inversion-book-reader .inversion-toc-bookpair { display: inline-flex; align-items: center; height: 30px; border-radius: 6px; }
 body.inversion-book-reader.inversion-book-reader .inversion-toc-bookpair.is-active { background: var(--book-workspace); box-shadow: 0 0 0 1px var(--book-border); }
 body.inversion-book-reader.inversion-book-reader .inversion-toc-bookpair.is-active > button.inversion-panel-kind.inversion-panel-kind { background: none; box-shadow: none; }
 body.inversion-book-reader.inversion-book-reader .inversion-toc-bookpair > button.inversion-panel-kind.inversion-toc-foldall { width: 26px; min-width: 26px; margin-right: 2px; color: var(--book-muted); }
 body.inversion-book-reader.inversion-book-reader .inversion-toc-bookpair > button.inversion-panel-kind.inversion-toc-foldall:hover { color: var(--book-heading); }
 body.inversion-book-reader.inversion-book-reader .inversion-toc-bookpair > button.inversion-toc-foldall svg { width: 15px; height: 15px; }
+
+/* The left band (author, 2026-12-22): the house, the book, the notebook with its plus close beside it.
+   Text, Theme and How to Read follow right after the tabs rather than at the band's far end. */
+body.inversion-book-reader .inversion-book-band.inversion-toc-controls { justify-content: flex-start; gap: 6px; }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-bookpair > button.inversion-panel-kind.inversion-toc-foldall { margin-left: -6px; }
+
+/* The fold arrows sit in the list they fold, at the end of its first heading, as on the website (author,
+   2026-12-23). The button is taller than the line and takes no room from it. */
+body.inversion-book-reader .inversion-toc-part.has-foldall { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+body.inversion-book-reader.inversion-book-reader .inversion-toc-pane button.inversion-toc-foldall {
+  display: inline-flex; align-items: center; justify-content: center; flex: none; width: 28px; min-width: 28px; height: 26px; margin: -6px -4px -6px 0; padding: 0;
+  border: 0; border-radius: 6px; background: none; box-shadow: none; color: var(--book-muted); cursor: pointer;
+}
+body.inversion-book-reader.inversion-book-reader .inversion-toc-pane button.inversion-toc-foldall:is(:hover, :focus-visible) { color: var(--book-heading); background: var(--book-hover); }
+body.inversion-book-reader .inversion-toc-pane button.inversion-toc-foldall svg { width: 15px; height: 15px; }
+
+/* The numbered questions (author, 2026-12-22): the line down the left that arguments have, no box; the
+   answer follows as plain text. A reference to one ("Q6") reads like a section number. */
+.inversion-book-reader .markdown-reading-view p.has-question { text-indent: 0; margin-top: 1.3em; }
+.inversion-question {
+  display: block; margin: 0 0 .7em; padding: .1em 0 .1em 1em; text-align: left; text-indent: 0; hyphens: manual;
+  border-left: var(--book-box-bar, 4px) solid var(--box-neutral);
+}
+.inversion-question > strong { display: block; color: var(--book-muted); font-weight: 500; font-size: var(--iog-relativeSmall); }
+.inversion-question > em { color: var(--book-heading); font-style: normal; font-weight: 600; }
+a.inversion-question-ref { color: var(--book-muted); text-decoration: none; cursor: pointer; }
+a.inversion-question-ref:is(:hover, :focus-visible) { color: var(--book-accent); text-decoration: underline; text-underline-offset: 2px; }

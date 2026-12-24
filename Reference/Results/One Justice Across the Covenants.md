@@ -8,6 +8,6 @@
 > - **If accommodation rhetoric,** the most acute cases dissolve, but the reading concedes that some texts are not divine commands though they were long held to be. Readers can’t settle which texts count as rhetoric by which ones they find tolerable without making themselves the authority over the text.
 > - **If divine prerogative,** *just* tracks compatibility with God’s authority over creaturely life, and the predicate reports something trivially true by definition (Q7).
 >
-> The four moves together cover the available options, and each gives up a needed commitment elsewhere.
+> Each of the four moves gives up a needed commitment elsewhere. A fifth reply appeals to desert, and it must show that every class harmed deserved the judgment, the children included ([[12.4 Problems of Evil#12.4.3 Divinely Commanded Evil|§12.4.3]]).
 
 Stated at [§11.9.2 — 11.9.2 Righteousness](../../11.%20Reclaiming%20Greatness/11.9%20Moral%20Act.md#11.9.2%20Righteousness).

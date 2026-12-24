@@ -38,12 +38,12 @@ A standing domino is balanced. Nothing in its balance tips it over, so it falls 
 >
 > **Feeds into:** An untouched row stays standing
 
-Line the dominoes up so each stands within reach of the next. If nothing knocks the first one, it stays up, so it can’t knock the second, which stays up too, and so on down the row. A **theorem** is one of the main results. It’s proved all the way, and everything after it can rely on it.
+Line the dominoes up so each stands within reach of the next. If nothing outside the row knocks any of them, the first stays up, so it can’t knock the second, which stays up too, and so on down the row. A **theorem** is one of the main results. It’s proved all the way, and everything after it can rely on it.
 
 > [!theorem]
 > **An untouched row stays standing** · *Theorem*
 >
-> On a still table, if nothing knocks the first domino, no domino in the row falls. Each one could only be knocked by its neighbor, and its neighbor never fell.
+> On a still table, if nothing outside the row knocks any domino, none of them falls. Each could then be knocked only by a neighbor, and no neighbor falls first.
 >
 > **Depends on:** A domino falls only if something knocks it
 >
@@ -63,9 +63,9 @@ Those three are linked the way every result is. *Depends on* names what a result
 Some results hold only for a stated case. A **proposition** is proved too, but only for that case: one view, one kind of thing, one setting.
 
 > [!proposition]
-> **A row with a gap stops at the gap** · *Proposition*
+> **A fall stops at a gap in the line** · *Proposition*
 >
-> Where two neighbors stand too far apart to touch, a fall stops at the first of them. This holds for a row with a gap, not for every row.
+> Where two neighbors stand too far apart to touch, a fall stops at the first of them. This holds where there’s a gap, not for every line of dominoes.
 
 Every result about rows leans on one fact about falling. A **principle** is a general result set out in one place and used again and again.
 
@@ -147,4 +147,4 @@ A **question** marks something left open on purpose, for more work.
 
 ## Where to find them
 
-Boxes sit where their work is done. Theorems are most common in Chapter 2, which sets out the main argument the rest of the book builds on. Propositions and disjunctions gather in the chapters on other views, most of all Chapter 10, and disjunctions again in Chapter 12. Every move is written out in [Arguments](/downloads/arguments.pdf), in book order. Each named result also has its own page in the reference library, showing what it depends on and everywhere it’s used.
+Boxes sit where their work is done. Theorems are most common in Chapter 2, which sets out the main argument the rest of the book builds on. Propositions and disjunctions gather in the chapters on other views, most of all Chapter 10, and disjunctions again in Chapter 12. Every move is written out in [Arguments](Arguments.md), in book order. Each named result also has its own page in the reference library, showing what it depends on and everywhere it’s used.

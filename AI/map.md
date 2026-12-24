@@ -29,9 +29,9 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **2.5 Triconditional Necessity** (`2. The Argument/2.5 Triconditional Necessity.md`): Time, space, and substance are necessary for change.
 - **2.6 Three Conditions, One Change** (`2. The Argument/2.6 Three Conditions, One Change.md`): Time, space, and substance are each necessary.
 - **2.7 Nothing to Consider** (`2. The Argument/2.7 Nothing to Consider.md`): Could there have been nothing at all?
-- **2.8 Reality–Nature Identity** (`2. The Argument/2.8 Reality–Nature Identity.md`): Time, space, and substance together constitute Reality’s modal structure of necessity.
-- **2.9 Together** (`2. The Argument/2.9 Together.md`): Reality and Nature are one (§2.8).
-- **2.10 Neighbors** (`2. The Argument/2.10 Neighbors.md`): Several thinkers have come near the conclusion that Nature is necessary.
+- **2.8 Reality–Nature Identity** (`2. The Argument/2.8 Reality–Nature Identity.md`): Time, space, and substance together make up Reality’s modal structure of necessity.
+- **2.9 Necessity of Nature** (`2. The Argument/2.9 Necessity of Nature.md`): Reality and Nature are one (§2.8), and Nature’s temporal, spatial, and substantial structure is necessary.
+- **2.10 Affinities** (`2. The Argument/2.10 Affinities.md`): Several thinkers have come near the conclusion that Nature is necessary.
 - **2.11 Three Logical Strata** (`2. The Argument/2.11 Three Logical Strata.md`): What happened first?
 
 ## 3. Convergence
@@ -43,7 +43,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **3.4 Reality Is Nature - Nothing Left Over** (`3. Convergence/3.4 Reality Is Nature - Nothing Left Over.md`): Could anything real lie outside Nature?
 - **3.5 What Math and Physics Confirm** (`3. Convergence/3.5 What Math and Physics Confirm.md`): What can mathematics and physics confirm?
 - **3.6 What the Convergence Shows** (`3. Convergence/3.6 What the Convergence Shows.md`): Some parts of the argument have more than one route behind them.
-- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): For centuries, necessity hung from the top of the Great Chain of Being: God first, then angels, then people, then animals, plants, and stones, each link held up by the one above <sup>45</sup>.
+- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): For centuries, necessity hung from the top of the Great Chain of Being: God first, then angels, then people, then animals, plants, and stones, each link held up by the one above <sup>42</sup>.
 
 ## 4. Nature Alone
 
@@ -67,7 +67,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **5.4 Knowledge** (`5. Expanding the Field/5.4 Knowledge.md`): After years of walking a neighborhood, someone can find the way home in the dark, and can say which streets flood when it rains.
 - **5.5 Imagination** (`5. Expanding the Field/5.5 Imagination.md`): Put a few people in a dark room with an elephant.
 - **5.6 Reasoning** (`5. Expanding the Field/5.6 Reasoning.md`): Every math teacher says it: “Show your work.” A right answer with no work might be a lucky guess.
-- **5.7 Identity** (`5. Expanding the Field/5.7 Identity.md`): A child tells her father about the frog she saw at the park the day before.
+- **5.7 Identity** (`5. Expanding the Field/5.7 Identity.md`): A child sees a frog at the park and tells a parent about it the next day.
 - **5.8 Sexuality** (`5. Expanding the Field/5.8 Sexuality.md`): Across a crowded room, one person catches someone’s eye and the rest don’t.
 - **5.9 Mortality** (`5. Expanding the Field/5.9 Mortality.md`): Children learn early that everyone dies.
 - **5.10 Meaning** (`5. Expanding the Field/5.10 Meaning.md`): Meaning is the sense that what a person is doing matters and points somewhere: that some things are worth pursuing, some worth protecting, and some worth avoiding.
@@ -119,15 +119,15 @@ Every chapter and section in reading order, with each section’s opening line. 
 
 - **9. Physics and Mind** (`9. Physics and Mind/9. Physics and Mind.md`): Grant time, space, and substance.
 - **9.1 The Hard Problem** (`9. Physics and Mind/9.1 The Hard Problem.md`): Suppose we could explain every process involved in seeing red.
-- **9.2 Eliminativism and Illusionism** (`9. Physics and Mind/9.2 Eliminativism and Illusionism.md`): Eliminativism holds that a vocabulary refers to nothing, and nothing in that claim says where to stop.
+- **9.2 Eliminativism and Illusionism** (`9. Physics and Mind/9.2 Eliminativism and Illusionism.md`): Eliminativism holds that a vocabulary refers to nothing: a word goes when a better theory does its work without it.
 - **9.3 Russellian Monism** (`9. Physics and Mind/9.3 Russellian Monism.md`): Physics describes an electron’s charge, spin, mass, and interactions.
 - **9.4 Cosmopsychism** (`9. Physics and Mind/9.4 Cosmopsychism.md`): Are minds built up from tiny scraps of experience, or carved out of one experience the size of the cosmos?
 - **9.5 Idealism** (`9. Physics and Mind/9.5 Idealism.md`): In 1710 Berkeley argued that to be is to be perceived.
-- **9.6 Whiteheadian Process Metaphysics** (`9. Physics and Mind/9.6 Whiteheadian Process Metaphysics.md`): Heraclitus held that nothing ever is, that everything becomes.
-- **9.7 Non-Locality, Branching, and the Particle Concept** (`9. Physics and Mind/9.7 Non-Locality, Branching, and the Particle Concept.md`): In 1964, John Bell wrote down an inequality any local hidden-variables theory of quantum mechanics (one on which unobserved local properties settle the measurement outcomes) must satisfy.
-- **9.8 The Unreasonable Effectiveness of Mathematics** (`9. Physics and Mind/9.8 The Unreasonable Effectiveness of Mathematics.md`): Riemann’s 1854 habilitation lecture generalized geometry beyond Euclidean space and introduced the concepts later developed into Riemannian curvature.
-- **9.9 Mathematical Universe Hypothesis** (`9. Physics and Mind/9.9 Mathematical Universe Hypothesis.md`): Tegmark <sup>98,99</sup> proposes that physical reality is a mathematical structure.
-- **9.10 Structural Realism** (`9. Physics and Mind/9.10 Structural Realism.md`): Worrall proposed that the structural relations encoded in science’s mathematics, not the entities science postulates, survive across theory change in physics.
+- **9.6 Whiteheadian Process Metaphysics** (`9. Physics and Mind/9.6 Whiteheadian Process Metaphysics.md`): Everything passes and nothing stays: that, Plato tells us, is what Heraclitus taught.
+- **9.7 Non-Locality, Branching, and the Particle Concept** (`9. Physics and Mind/9.7 Non-Locality, Branching, and the Particle Concept.md`): In 1964, John Bell wrote down an inequality that any local hidden-variables theory of quantum mechanics must satisfy.
+- **9.8 The Unreasonable Effectiveness of Mathematics** (`9. Physics and Mind/9.8 The Unreasonable Effectiveness of Mathematics.md`): Riemann’s 1854 habilitation lecture generalized geometry beyond Euclidean space.
+- **9.9 Mathematical Universe Hypothesis** (`9. Physics and Mind/9.9 Mathematical Universe Hypothesis.md`): Tegmark <sup>105,106</sup> proposes that physical reality is a mathematical structure.
+- **9.10 Structural Realism** (`9. Physics and Mind/9.10 Structural Realism.md`): Worrall proposed that some of physics survives theory change: the structural relations encoded in its mathematics, not the entities it postulates.
 - **9.11 What the Rivals Carried** (`9. Physics and Mind/9.11 What the Rivals Carried.md`): The rivals don’t fall under a single verdict.
 
 ## 10. Rival Ultimates
@@ -147,7 +147,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **10.1.11 The Design Argument** (`10. Rival Ultimates/10.1.11 The Design Argument.md`): Living systems contain parts that work together.
 - **10.1.12 The Moral Argument** (`10. Rival Ultimates/10.1.12 The Moral Argument.md`): Hurting a child for fun is wrong, and it would stay wrong if everyone voted otherwise.
 - **10.1.13 Non-Skepticism and Moral Knowledge** (`10. Rival Ultimates/10.1.13 Non-Skepticism and Moral Knowledge.md`): Two epistemic arguments meet here.
-- **10.1.14 Pascal’s Wager** (`10. Rival Ultimates/10.1.14 Pascal’s Wager.md`): Pascal’s Pensées <sup>177</sup> advances a prudential (self-interested) argument for theistic belief that has shaped the apologetic literature for three and a half centuries.
+- **10.1.14 Pascal’s Wager** (`10. Rival Ultimates/10.1.14 Pascal’s Wager.md`): Pascal’s Pensées <sup>179</sup> advances a prudential (self-interested) argument for theistic belief that has shaped the apologetic literature for three and a half centuries.
 - **10.1.15 The Argument from Beauty** (`10. Rival Ultimates/10.1.15 The Argument from Beauty.md`): Why should the world be beautiful, and beautiful nearly everywhere rather than in isolated places?
 - **10.1.16 Religious Experience and Miracles** (`10. Rival Ultimates/10.1.16 Religious Experience and Miracles.md`): What if God is met, not inferred?
 - **10.2 Doctrines of the Divine Nature** (`10. Rival Ultimates/10.2 Doctrines of the Divine Nature.md`): Ask what God is made of, and the classical answer is that God isn’t made of anything.
@@ -156,7 +156,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **10.2.3 The Changeless Ground** (`10. Rival Ultimates/10.2.3 The Changeless Ground.md`): Could a changeless being ground the conditions that make change possible?
 - **10.3 Non-Classical Ultimates** (`10. Rival Ultimates/10.3 Non-Classical Ultimates.md`): Spinoza identifies God with immanent Nature, the one infinite substance that exists in distinct ways as finite things (§10.3.1).
 - **10.3.1 Spinozist Pantheism** (`10. Rival Ultimates/10.3.1 Spinozist Pantheism.md`): Spinoza’s Ethics (Part I) identifies God with substance: the single, infinite, necessarily existing reality of which all finite things are modes (particular ways that substance is).
-- **10.3.2 Neoplatonism** (`10. Rival Ultimates/10.3.2 Neoplatonism.md`): Plotinus <sup>241</sup> and the Neoplatonic tradition place the ultimate ground beyond being itself.
+- **10.3.2 Neoplatonism** (`10. Rival Ultimates/10.3.2 Neoplatonism.md`): Plotinus <sup>245</sup> and the Neoplatonic tradition place the ultimate ground beyond being itself.
 - **10.3.3 Process Theology** (`10. Rival Ultimates/10.3.3 Process Theology.md`): Process theology holds that God can be affected by what happens in the world and can change as the world changes.
 - **10.3.4 Madhyamaka Emptiness** (`10. Rival Ultimates/10.3.4 Madhyamaka Emptiness.md`): Nāgārjuna’s Mūlamadhyamakakārikā (MMK, c.
 - **10.3.5 Axiarchism** (`10. Rival Ultimates/10.3.5 Axiarchism.md`): Could the world exist because it’s good?
@@ -193,7 +193,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **Appendix A - Modal Logic Primer** (`14. Appendices/Appendix A - Modal Logic Primer.md`): Is there a treasure chest buried in Central Park?
 - **Appendix B - The Formal Proof** (`14. Appendices/Appendix B - The Formal Proof.md`): The argument’s logical skeleton, compressed for reference.
 - **Appendix C - Derivation Map** (`14. Appendices/Appendix C - Derivation Map.md`): This appendix traces the argument’s dependency structure.
-- **Appendix D - Empirical Predictions** (`14. Appendices/Appendix D - Empirical Predictions.md`): This appendix consolidates claims that connect the structural framework with empirical inquiry.
+- **Appendix D - Empirical Predictions** (`14. Appendices/Appendix D - Empirical Predictions.md`): This appendix gathers the claims that connect the structural framework with empirical inquiry.
 - **Appendix E - Mathematical Research Program** (`14. Appendices/Appendix E - Mathematical Research Program.md`): Mathematics describes what can be quantified in Nature.
 - **Appendix F - What the Program Has Proved** (`14. Appendices/Appendix F - What the Program Has Proved.md`): Appendix E states a research program.
 
@@ -202,7 +202,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **Arguments** (`15. Back Matter/Arguments.md`): The book’s 79 arguments and 118 disjunctions, in book order.
 - **Bibliography** (`15. Back Matter/Bibliography.md`): Aalberg, Toril, Peter van Aelst, and James Curran.
 - **Glossary** (`15. Back Matter/Glossary.md`): Absolute Absence · Definition.
-- **Index** (`15. Back Matter/Index.md`): A-theory of time, §4.2.1, §4.2.2, §11.3.2; see also B-theory of time; Presentism
+- **Index** (`15. Back Matter/Index.md`): A possibility doesn’t lapse when its occasion passes, §2.1.7, Results; see also Modal Invariance, Principle of
 - **Notes** (`15. Back Matter/Notes.md`): 5.
 - **Results** (`15. Back Matter/Results.md`): Reality either has the capacity for something, or it doesn’t · C1p · Corollary · §2.1.1
 - **Symbols** (`15. Back Matter/Symbols.md`): The notation used throughout the argument, collected for reference.

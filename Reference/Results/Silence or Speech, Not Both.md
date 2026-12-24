@@ -3,8 +3,8 @@
 >
 > Strict apophasis preserves the One’s transcendence by withdrawing every predicate, including the predicate of being a ground. Is a determinate grounding relation asserted?
 >
-> - **If no determinate grounding relation is asserted,** then there is no object-level claim here to refute, but nothing has been said either.
-> - **If emanation, sourcehood, or dependence are retained as determinate claims,** then they incur the grounding-role burden.
+> - **If no determinate grounding relation is asserted,** then there is no claim about the One here to refute, but nothing has been said either.
+> - **If emanation, sourcehood, or dependence are retained as determinate claims,** then they incur the burdens of a ground: a direction of dependence between terms that differ, and a relation that really obtains.
 >
 > The One cannot both stand as a structured ground and decline every predicate that would make it one.
 
