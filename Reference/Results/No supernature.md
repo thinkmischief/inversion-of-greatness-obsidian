@@ -1,7 +1,7 @@
 > [!theorem]
 > **No supernature** · *Theorem*
 >
-> No concrete act, change, experience, intervention, causal production, or selection occurs outside temporality, spatiality, and substantiality, since change requires all three ([[2.4 What Change Needs|§2.4]]). If a proposed deity performs such work, it is T, S, and Φ in determinate operation and cannot be the concrete exception to Nature the classical exterior picture requires.
+> There is no supernature, no second domain beyond Nature. No concrete act, change, experience, intervention, causal production, or selection occurs outside temporality, spatiality, and substantiality, since concrete work brings all three with it ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]). If a proposed deity performs such work, it is T, S, and Φ in determinate operation and cannot be the concrete exception to Nature the classical exterior picture requires.
 >
 > A determinate atemporal or analogical ground is an abstract structure of Nature, not a source beyond it. If it is invoked to explain concrete actuality without doing concrete work, it is Nature’s own structure or modal standing, or depends on what it was meant to ground. If a strict set withdraws every determinate feature, truth condition, and relation, it supplies no specified subject or ground.
 >

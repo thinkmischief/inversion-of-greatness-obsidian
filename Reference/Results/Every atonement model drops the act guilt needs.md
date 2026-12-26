@@ -1,7 +1,7 @@
 > [!proposition]
 > **Every atonement model drops the act guilt needs** · *Proposition*
 >
-> Guilt, as moral experience has it, is a property of substantive agents whose acts it tracks; it attaches to the one who acted, and moving it from one bearer to another is what the predicate marks as injustice in every other application. Five atonement constructions try to preserve transfer by relocating or dropping the guilt-tracking relation:
+> Guilt, as moral experience has it, is a property of substantive agents whose acts it tracks; it attaches to the one who acted, and moving it from one bearer to another is what the predicate marks as injustice in every other application. Five atonement constructions either license the transfer or put something else in its place, and each relocates or drops the guilt-tracking relation:
 >
 > - imputation, to a reckoned property whose ground is absent
 > - participation, to a union that forks between a guilty Christ and forgiveness that tracks no desert

@@ -3,7 +3,7 @@
 >
 > 1. A non-trivial transformation profile $M_{\Delta}$ contains directed indices and at least two non-identical states: $i_0<i_1$ and $\gamma(i_0)\neq\gamma(i_1)$. Read the two positions in order. The state at the second differs from the state at the first.
 > 1. Every admissible realization of $M_{\Delta}$ therefore preserves directed order and determinate difference: O and D as order and difference of some kind.
-> 1. No really possible realization of $M_{\Delta}$ lacks that order and difference, since [[Whatever realizes a structure carries its theorems|whatever realizes a structure carries its theorems]].
+> 1. No really possible realization of $M_{\Delta}$ lacks that order and difference, since anything without them wouldn’t realize it.
 > 1. A *real* realization is something in which the indexed difference obtains. In a real realization it therefore supplies bearing, B; the abstract profile alone does not.
 > 1. ∴ Every really possible real realization of a non-trivial transformation profile instantiates order, difference, and bearing (O ∧ D ∧ B):
 >

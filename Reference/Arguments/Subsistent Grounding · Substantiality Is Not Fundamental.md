@@ -9,6 +9,6 @@
 >
 > *Scope.* This doesn’t by itself refute every thesis called *physicalism*. It rejects the specific thesis that one condition is fundamental and the others derive from it, for things that really change, by the theorem that each condition brings the other two.
 >
-> Refusing the premise would leave bearing at work across distinct stages with no ordered interval and no positions to work across, yet concrete work brings both ([[2.4 What Change Needs#2.4.7 Doing Anything Brings All Three|§2.4.7]]). The premise is earned from the account of existence ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]), so the result rests on it, not on the predicate Φ alone.
+> The premise is earned from the account of existence ([[2.6 Three Conditions, One Change#2.6.1 Three Conditions, One Nature|§2.6.1]]), so the result rests on it, not on the predicate Φ alone.
 
 Stated at [§2.9.6 — No Privileged Floor](../../2.%20The%20Argument/2.9%20Necessity%20of%20Nature.md#2.9.6%20No%20Privileged%20Floor).

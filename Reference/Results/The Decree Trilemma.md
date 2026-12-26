@@ -9,6 +9,6 @@
 >
 > - **If God causes the whole act and nothing in God settles which act it is,** the creature is free, and the decree decides nothing. It records what the creature does.
 >
-> Each position keeps one commitment by giving up another. None preserves the full classical bundle.
+> None of the four both keeps the full classical bundle and answers the question.
 
 Stated at [§11.7.4 — 11.7.4 Sovereignty](../../11.%20Reclaiming%20Greatness/11.7%20Agency.md#11.7.4%20Sovereignty).

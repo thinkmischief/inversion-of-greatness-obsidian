@@ -10,7 +10,7 @@
 >
 > No branch supplies a first moment, a freely choosing personal agent, and an inherited history merely by being called creation. If an account combines them, it owes each connection; this fork does not establish that every such combination is impossible.
 >
-> **Dependency routes:** free creative agency: [[Reference/Results/The Timeless Choice Problem|DSJ 17]] and [[Reference/Results/The Sustenance Fork|DSJ 18]]. No physical-realization premise is used in this internal fork.
+> **Dependency routes:** none outside Chapter 12. What a free act of creation owes is argued at length in [[Reference/Results/The Timeless Choice Problem|DSJ 17]] and [[Reference/Results/The Sustenance Fork|DSJ 18]], which the fork doesn’t rely on. No physical-realization premise is used in this internal fork.
 >
 > **Feeds into:** [[Reference/Results/The Age-Old Problem|DSJ 74]]; [[Reference/Results/The Fall-Event Fork|DSJ 80]]
 

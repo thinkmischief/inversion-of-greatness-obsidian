@@ -436,6 +436,9 @@ Barcan (Marcus), Ruth C. 1946. “A Functional Calculus of First Order Based on 
 Barkley, Russell A. 2015. *Attention-Deficit Hyperactivity Disorder: A Handbook for Diagnosis and Treatment (4th ed.)*. Guilford Press.
 ^ref-barkley2015
 
+Barlow, Fiona Kate, Stefania Paolini, Anne Pedersen, Matthew J. Hornsey, Helena R. M. Radke, Jake Harwood, Mark Rubin, and Chris G. Sibley. 2012. “The Contact Caveat: Negative Contact Predicts Increased Prejudice More Than Positive Contact Predicts Reduced Prejudice.” *Personality and Social Psychology Bulletin* 38 (12): 1629–1643.
+^ref-barlowEtAl2012
+
 Barnes, Luke A. 2012. “The Fine-Tuning of the Universe for Intelligent Life.” *Publications of the Astronomical Society of Australia* 29 (4): 529–564.
 ^ref-barnes2012
 
@@ -3913,6 +3916,9 @@ Koons, Jeremy. 2012. “Can God’s Goodness Save the Divine Command Theory from
 Koons, Robert C. 2014. “A New Kalam Argument: Revenge of the Grim Reaper.” *Noûs* 48 (2): 256–267.
 ^ref-koons2014
 
+Koppens, F. H. L., C. Buizert, K. J. Tielrooij, I. T. Vink, K. C. Nowack, T. Meunier, L. P. Kouwenhoven, and L. M. K. Vandersypen. 2006. “Driven Coherent Oscillations of a Single Electron Spin in a Quantum Dot.” *Nature* 442 (7104): 766–771.
+^ref-koppensEtAl2006
+
 Korman, Daniel Z., and Dustin Locke. 2020. “Against Minimalist Responses to Moral Debunking Arguments.” Oxford Studies in Metaethics 15: 309-332.
 ^ref-kormanLocke2020
 
@@ -4624,7 +4630,7 @@ McGinn, Bernard. 1991. *The Presence of God: A History of Western Christian Myst
 McGinnis, Jon. 2010. *Avicenna*. Oxford University Press (Oxford & New York).
 ^ref-mcginnis2010
 
-McGrew, Timothy, Lydia McGrew, and Eric Vestrup. 2001. “Probabilities and the Fine-Tuning Argument: A Sceptical View.” *Mind* 110 (440): 1027–1037.
+McGrew, Timothy, Lydia McGrew, and Eric Vestrup. 2001. “Probabilities and the Fine-Tuning Argument: A Sceptical View.” *Mind* 110 (440): 1027–1038.
 ^ref-mcgrewMcgrewVestrup2001
 
 McInerny, Ralph M. 1996. *Aquinas and Analogy*. Washington, DC: Catholic University of America Press.
@@ -5454,6 +5460,9 @@ Pizzari, Tommaso; Birkhead, Tim R. 2000. “Female Feral Fowl Eject Sperm of Sub
 
 Pizzi, David. 2025. “The Impossibility of Nothingness: A Foundational Argument for Necessary Existence.” PhilArchive (preprint).
 ^ref-pizzi2025
+
+Planck Collaboration and Ade, P. A. R. and others. 2016. “Planck 2015 Results. XVIII. Background Geometry and Topology of the Universe.” *Astronomy & Astrophysics* 594: A18.
+^ref-planck2015
 
 Planck Collaboration and Aghanim, N. and others. 2020. “Planck 2018 Results. VI. Cosmological Parameters.” *Astronomy & Astrophysics* 641: A6.
 ^ref-planck2018
@@ -6688,9 +6697,6 @@ Stump, Eleonore. 2003. *Aquinas*. London: Routledge.
 Stump, Eleonore. 2010. *Wandering in Darkness: Narrative and the Problem of Suffering*. Oxford University Press.
 ^ref-stump2010
 
-Stump, Eleonore. 2013. “Omnipresence, Indwelling, and the Second-Personal.” *European Journal for Philosophy of Religion* 5, no. 4: 29–53.
-^ref-stump2013
-
 Stump, Eleonore. 2016. *The God of the Bible and the God of the Philosophers*. Milwaukee: Marquette University Press.
 ^ref-stump2016
 
@@ -7321,7 +7327,7 @@ Wheeler, J. A. 1990. “Information, Physics, Quantum: The Search for Links.” 
 White, Thomas Joseph. 2016. “Divine Simplicity and the Holy Trinity.” *International Journal of Systematic Theology* 18, no. 1: 66–93.
 ^ref-white2016
 
-White, Randall, and Gerhard et al. Bosinski. 2020. “Still No Archaeological Evidence That Neanderthals Created Iberian Cave Art.” Journal of Human Evolution 144: 102640.
+White, Randall et al. 2020. “Still No Archaeological Evidence That Neanderthals Created Iberian Cave Art.” Journal of Human Evolution 144: 102640.
 ^ref-white2020
 
 White Bird Clinic. 2020. “CAHOOTS: How Social Workers and Police Share Responsibility for Public Safety.” Eugene, OR: White Bird Clinic.
@@ -7582,6 +7588,9 @@ Zehr, Howard. 1990. *Changing Lenses: A New Focus for Crime and Justice*. Herald
 Zeman, Adam, Michaela Dewar, and Sergio Della Sala. 2015. “Lives without imagery—Congenital aphantasia.” *Cortex* 73: 378–380.
 ^ref-zeman2015
 
+Zeman, Adam. 2024. “Aphantasia and Hyperphantasia: Exploring Imagery Vividness Extremes.” *Trends in Cognitive Sciences* 28 (5): 467–480.
+^ref-zeman2024
+
 Zendo Project. n.d.. “Zendo Project: Psychedelic Peer Support.” zendoproject.org.
 ^ref-zendoProject
 
@@ -7590,6 +7599,9 @@ Zhang, Jiajie, and Donald A. Norman. 1994. “Representations in Distributed Cog
 
 Zhou, J.-N., M. A. Hofman, L. J. G. Gooren, and D. F. Swaab. 1995. “A Sex Difference in the Human Brain and Its Relation to Transsexuality.” *Nature* 378: 68–70.
 ^ref-zhou1995
+
+Zidar, Owen. 2019. “Tax Cuts for Whom? Heterogeneous Effects of Income Tax Changes on Growth and Employment.” *Journal of Political Economy* 127 (3): 1437–1472.
+^ref-zidar2019
 
 Zimmerman, Dean W. 1999. “The Compatibility of Materialism and Survival: The ‘Falling Elevator’ Model.” *Faith and Philosophy* 16 (2): 194–212.
 ^ref-zimmerman1999

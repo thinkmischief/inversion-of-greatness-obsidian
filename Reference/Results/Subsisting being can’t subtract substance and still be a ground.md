@@ -7,6 +7,6 @@
 >
 > If a defender holds that subsistence is a further difference, a mode of being rather than a place, time, bearing, relation, or content, that defender owes what such existing in itself consists in without a when, a where, or a what. Until that is said, the reply names no difference at all, and [[Every difference is a difference in something|a difference in nothing is no difference]] ([[2.8 Reality–Nature Identity|§2.8]]).
 >
-> **Depends on:** [[Reference/Results/Concrete work incurs the conditions|THM 5]]; [[Reference/Results/No unconditioned ground|THM 20]]; [[Reference/Results/Each condition brings the other two|THM 12]] for the operative branch only; [[Reference/Results/Every difference is a difference in something|PRI 5]]
+> **Depends on:** [[Reference/Results/Concrete work incurs the conditions|THM 5]]; [[Reference/Results/No unconditioned ground|THM 20]]; [[Reference/Results/Every difference is a difference in something|PRI 5]]
 
 Stated at [§10.2.2 — 10.2.2 Via Negativa](../../10.%20Rival%20Ultimates/10.2.2%20Via%20Negativa.md).
