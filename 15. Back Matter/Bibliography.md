@@ -1897,6 +1897,9 @@ Diamond, Jared. 1997. *Guns, Germs, and Steel: The Fates of Human Societies*. W.
 Diamond, Peter, and Emmanuel Saez. 2011. “The Case for a Progressive Tax: From Basic Research to Policy Recommendations.” *Journal of Economic Perspectives* 25 (4): 165–190.
 ^ref-diamondSaez2011
 
+Diamond, David M. 2019. “When a Child Dies of Heatstroke after a Parent or Caretaker Unknowingly Leaves the Child in a Car: How Does It Happen and Is It a Crime?” *Medicine, Science and the Law* 59 (2): 115–126.
+^ref-diamond2019heatstroke
+
 Dicastery for the Causes of Saints. 2007. “Sanctorum Mater: Instruction for Conducting Diocesan or Eparchial Inquiries in the Causes of Saints.” Vatican.
 ^ref-sanctorumMater2007
 
@@ -7068,9 +7071,6 @@ Vallentyne, Peter, and Hillel (eds.) Steiner. 2000. *Left-Libertarianism and Its
 
 Van Cleve, James. 1985. “Three Versions of the Bundle Theory.” *Philosophical Studies* 47(1):95–107.
 ^ref-vanCleve1985
-
-van Hamme, Carlos. 2025b. “The Necessity Dilemma: A Modal Defeater for Classical Theism.” PhilArchive (preprint).
-^ref-vanHamme2025b
 
 van Hamme, Carlos. 2026. “Why Modal Logic Cannot Ground a Necessary Personal God: Structural Limits of Modal Necessity and the Failure of Necessary Existence.” PhilArchive (preprint).
 ^ref-vanHamme2026

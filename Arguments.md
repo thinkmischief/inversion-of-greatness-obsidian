@@ -1155,7 +1155,7 @@ A primary intension can diverge where a concept keeps an individuating feature f
 
 *[[A claim with no contrast to absence is constitutive, not confused|Dissolution]] · [[7.1 Modal Semantics and Its Skeptics#7.1.7 Wittgensteinian Quietism|§7.1.7]]*
 
-What would count against the claim that every act requires time, space, and substance? The only proposed countercase is Absolute Absence (∅). If ∅ were a case that fails to obtain, a claim that drew no contrast against it would be confused. But ∅ is the absence of any case, so the boundary falls between there being cases and there being none. The claim tells us what it takes for there to be an act at all. That’s why it doesn’t sort one act from another. The diagnostic meant to dissolve the claim instead locates it. For the acts themselves, this fixes what kind of claim it is, not its cross-world scope.
+What would count against the claim that every act requires time, space, and substance? Only an act that lacked one of them, and there can’t be one ([[2.4 What Change Needs|§2.4]]). That leaves Absolute Absence (∅) as the only contrast. If ∅ were a case that fails to obtain, a claim that drew no contrast against it would be confused. But ∅ is the absence of any case, so the boundary falls between there being cases and there being none. The claim tells us what it takes for there to be an act at all. That’s why it doesn’t sort one act from another. The diagnostic meant to dissolve the claim instead locates it. For the acts themselves, this fixes what kind of claim it is, not its cross-world scope.
 
 **Dissolves:** the confusion-charge
 
@@ -1811,7 +1811,7 @@ Neither branch returns the holistic reply to aesthetic evil intact. The choice f
 
 *[[The tradition warns against the inference|Diagnostic]] · [[10.1.15 The Argument from Beauty|§10.1.15]]*
 
-The aesthetic argument infers from the world’s beauty to the character of what made it. It is generally advanced on behalf of a scriptural tradition that contains a developed teaching against inference of that form. Beauty is called deceitful and fleeting (Prov 31:30) and identified as the cause of a primordial fall (Ezek 28:17). When God stops Samuel from choosing a king by his looks, appearance is contrasted with what God attends to: “they look on the outward appearance, but the LORD looks on the heart” (1 Sam 16:7). The same corpus also carries a positive theology of divine beauty, so the tradition speaks on both sides rather than forbidding the argument, and the argument draws on one strand while the other is aimed at precisely its inferential move. Independent grounds must settle which strand governs, and until they do, scriptural support for the premise cannot be assumed.
+The aesthetic argument infers from the world’s beauty to the character of what made it. It is generally advanced on behalf of a scriptural tradition that contains a developed warning against reading character from appearance. Proverbs calls charm deceitful and beauty fleeting (Prov 31:30). Ezekiel’s lament, long read as describing a primordial fall, lays the ruin to pride in beauty (Ezek 28:17). When God stops Samuel from choosing a king by his looks, appearance is contrasted with what God attends to: “they look on the outward appearance, but the LORD looks on the heart” (1 Sam 16:7). The same corpus also carries a positive theology of divine beauty, so the tradition speaks on both sides rather than forbidding the argument, and the argument draws on one strand while the other warns about people, not about the maker of a work. Independent grounds must settle how far that warning reaches, and until they do, scriptural support for the premise cannot be assumed.
 
 *Status: this concerns whether the tradition supplies the argument’s premise, not whether the premise is true, which the other arguments of [[10.1 Arguments for a Divine Ground|§10.1]] address on other grounds. It addresses the indicative version and isn’t offered as reaching the capacity version. It takes no position on the disputed exegesis of any passage cited, and the doctrines built on these texts belong to [[12.4 Problems of Evil#12.4.2 Divinely Legislated Evil|§12.4.2]] and [[12.4 Problems of Evil#12.4.3 Divinely Commanded Evil|§12.4.3]].*
 
@@ -2351,7 +2351,7 @@ Those four exhaust whether anyone is owed, who they are, and whether they had to
 If humans are culpable from conception for an act they didn’t perform, what licenses moving culpability past the agent’s own action?
 
 - **If federal headship,** Adam acts as legal representative, but representation binds the represented to consequences without making them culpable for the representative’s act, and calling them culpable for it is conscription into a verdict, the moral structure the relocation was meant to avoid.
-- **If seminal realism,** every descendant is complicit in every ancestor’s act, and culpability is redefined away from the action it ordinarily tracks.
+- **If seminal realism,** either every descendant is complicit in every ancestor’s act, or only the first sin is shared, because human nature was then undivided. Sharing a nature is not making a choice, so culpability is still redefined away from the action it ordinarily tracks.
 - **If inherited corruption,** humans inherit a condition but not guilt. The doctrine then shifts substantially from its Augustinian-Reformed form, and the condition still has to be justified to the one who bears it, since no act of theirs brought it about.
 
 Children test all three when they die before any act of their own. Strong original sin makes their death deserved; weaker original sin makes it undeserved suffering of a condition they didn’t author. Either way the children are wronged on the standard moral view, and choosing a version of the doctrine chooses the branch without removing the problem.
@@ -3030,7 +3030,7 @@ For accounts that combine a sustaining criterion for divine tuning with a doctri
 
 The doctrine and the criterion can be held separately; the problem arises for whoever holds both. If someone keeps the bare criterion alongside endless conscious punishment, the criterion admits both sustained life and sustained torment. The pair is not thereby inconsistent; the criterion alone fails to distinguish benevolent provision from torment.
 
-A comparative ranking requires a further rule about duration, welfare, and whose good is being assessed. Each of the three rules fails: a rule for each occupant fails every damned person, an aggregate rule trades persons for a sum, and a rule for the completed history returns to one of those two.
+Calling the created order tuned for its occupants requires a further rule about duration, welfare, and whose good is being assessed. Each of the three rules fails: a rule for each occupant fails every damned person, an aggregate rule trades persons for a sum, and a rule for the completed history returns to one of those two.
 
 ## The Law Fork
 

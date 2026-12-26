@@ -43,7 +43,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 - **3.4 Reality Is Nature - Nothing Left Over** (`3. Convergence/3.4 Reality Is Nature - Nothing Left Over.md`): Could anything real lie outside Nature?
 - **3.5 What Math and Physics Confirm** (`3. Convergence/3.5 What Math and Physics Confirm.md`): What can mathematics and physics confirm?
 - **3.6 What the Convergence Shows** (`3. Convergence/3.6 What the Convergence Shows.md`): Some parts of the argument have more than one route behind them.
-- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): For centuries, necessity hung from the top of the Great Chain of Being: God first, then angels, then people, then animals, plants, and stones, each link held up by the one above <sup>42</sup>.
+- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): For centuries, necessity hung from the top of the Great Chain of Being: God first, then angels, then people, then animals, plants, and stones, each link held up by the one above <sup>41</sup>.
 
 ## 4. Nature Alone
 
@@ -132,7 +132,7 @@ Every chapter and section in reading order, with each section’s opening line. 
 
 ## 10. Rival Ultimates
 
-- **10. Rival Ultimates** (`10. Rival Ultimates/10. Rival Ultimates.md`): Could anything more fundamental than structure occupy the place the tradition reserved for God?
+- **10. Rival Ultimates** (`10. Rival Ultimates/10. Rival Ultimates.md`): The search for God got something right from the start.
 - **10.1 Arguments for a Divine Ground** (`10. Rival Ultimates/10.1 Arguments for a Divine Ground.md`): A case for God can start from what is possible or necessary, from a feature of the world that calls for explanation, or from an apparent encounter.
 - **10.1.1 Ontological Arguments** (`10. Rival Ultimates/10.1.1 Ontological Arguments.md`): We can all conceive of great things.
 - **10.1.2 The Modal-Grounding Argument** (`10. Rival Ultimates/10.1.2 The Modal-Grounding Argument.md`): A rulebook doesn’t write itself.

@@ -10,7 +10,7 @@ Where the book takes up each rival view or objection. Chapter 3 stress-tests the
 - **3.4 Reality Is Nature - Nothing Left Over** (`3. Convergence/3.4 Reality Is Nature - Nothing Left Over.md`): Could anything real lie outside Nature?
 - **3.5 What Math and Physics Confirm** (`3. Convergence/3.5 What Math and Physics Confirm.md`): What can mathematics and physics confirm?
 - **3.6 What the Convergence Shows** (`3. Convergence/3.6 What the Convergence Shows.md`): Some parts of the argument have more than one route behind them.
-- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): For centuries, necessity hung from the top of the Great Chain of Being: God first, then angels, then people, then animals, plants, and stones, each link held up by the one above <sup>42</sup>.
+- **3.7 The Inversion of Necessity** (`3. Convergence/3.7 The Inversion of Necessity.md`): For centuries, necessity hung from the top of the Great Chain of Being: God first, then angels, then people, then animals, plants, and stones, each link held up by the one above <sup>41</sup>.
 
 ## 7. Modality
 
