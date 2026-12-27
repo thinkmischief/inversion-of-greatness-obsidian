@@ -13,7 +13,7 @@ It is not a companion, summary, or handout.
 The Conclusion is still to come. The author will write it when the rest of
 the book is ready for it.
 
-This file is Pre-release v0.3.5. Archived and citable at
+This file is Pre-release v0.3.6. Archived and citable at
 https://doi.org/10.5281/zenodo.22242970, the concept DOI, which always
 resolves to the newest version. Readable edition, with search and
 cross-references: https://inversionofgreatness.org
@@ -89,7 +89,7 @@ as the book's stated limit.
 
 ## You hold a fragment
 
-This file totals about 1,128,044 words, more than any current context
+This file totals about 1,128,080 words, more than any current context
 window. Unless told otherwise, assume you hold part of it, and say which
 passages you can actually inspect; retrieve more as needed. You can assess a
 single inference without reading the whole book, provided you examine the
@@ -191,7 +191,7 @@ either. If they are in immediate danger, local emergency services first.
 
 # The Inversion of Greatness: Complete Text
 
-**Version:** Pre-release v0.3.5. The concept DOI 10.5281/zenodo.22242970 always
+**Version:** Pre-release v0.3.6. The concept DOI 10.5281/zenodo.22242970 always
 resolves to the newest archived version.
 
 A single-file edition of the entire book, built for AI tools that read one
@@ -259,23 +259,23 @@ meaningfully higher than shown, especially for Chapter 2 and the two maps.
   3. Convergence                                24,477      33k
   4. Nature Alone                               40,703      54k
   5. Expanding the Field                       141,445     188k
-  6. Maximum Possibility                       154,003     205k
+  6. Maximum Possibility                       154,092     205k
   7. Modality                                   51,312      68k
   8. Metaphysics                                44,651      59k
-  9. Physics and Mind                           29,807      40k
-  10. Rival Ultimates                          115,170     153k
-  11. Reclaiming Greatness                      96,650     129k
+  9. Physics and Mind                           29,821      40k
+  10. Rival Ultimates                          115,108     153k
+  11. Reclaiming Greatness                      96,695     129k
   12. Exodus                                   128,378     171k
   Appendix A: Modal Logic Primer                 6,608       9k
-  Appendix B: The Formal Proof                   7,155      10k
+  Appendix B: The Formal Proof                   7,150      10k
   Appendix C: Derivation Map                    27,222      36k
   Appendix D: Empirical Predictions              9,999      13k
   Appendix E: Mathematical Research Program      2,091       3k
   Appendix F: What the Program Has Proved        2,082       3k
   Symbols                                        4,110       5k
-  Glossary                                      10,613      14k
-  Dependency map (part 7)                      131,782     175k
-  Reference map (part 8)                        20,777      28k
+  Glossary                                      10,623      14k
+  Dependency map (part 7)                      131,716     175k
+  Reference map (part 8)                        20,788      28k
 ```
 
 The practical consequence: **Chapter 2 is the derivation**, and it plus this
@@ -10507,6 +10507,8 @@ The following are **design requirements under the political commitments**, not a
 
 Equal standing takes no new assumption here. Every stake-grounded moral claim already accepts that relevantly similar stakes count alike, whoever bears them (§5.14.3), and a common institution’s coercive rules must meet the same standard (Chapter 6). The judgment of which stakes are relevantly similar stays open.
 
+To argue against rights is to undercut one’s own. If nobody has rights, neither does the person arguing, and silencing them instead of answering breaks no right of theirs. If they object that being silenced harms them, they ask others to count that harm as a reason, and similar harm to anyone else then gives reasons too (*A claim against harm recognizes that similar harm to others gives reasons*, §5.14). They can’t keep rights for themselves and deny them to others without naming a relevant difference in the stake.
+
 *What a Right box states.* Each of the chapter’s twelve Right boxes (Right to Life above and the eleven that follow) is typed **Right**, and the type marks a derivation rather than a declaration. A Right is an entitlement that follows from the three premises above together with the Chapter 5 domains named in its own Depends on line. None of the three premises is derived from the three conditions, and none is an assumption added here. Equal standing, effective exercise, and bounded priority are earned from claims that agents and institutions already make, and bind whoever makes them, with the reach stated in each argument’s Scope. A Right binds those claimants and institutions too, given the Chapter 5 account of the subject it protects and the evidence that a being bears the stake. Duty-allocation joins that priority to checkable facts about role and capacity.
 
 **[Proposition]**
@@ -17361,7 +17363,7 @@ Mereological nihilism denies that anything has parts (§8.3.4). If it holds and 
 
 On the unity claim: a single fundamental ground isn’t denied. The denial is that the ground is a subject. On the account defended in §4.8 and in Chapter 5, a subject (whether finite or cosmic) is integrated, self-producing life under structural constraints. The structural conditions are what such a life requires. They aren’t what such a life is. Cosmopsychism’s unity is preserved at the level of structure; that account removes the further claim that Nature is itself a subject.
 
-The decombination problem, on the present account, is no longer a problem the cosmopsychist must solve in its original form. Decombination is the question how one consciousness gives rise to many. If consciousness isn’t the fundamental ground, the question takes a different shape: the structural conditions support multiple configurations of integrated, self-producing life, and finite subjects are among them. Cosmic-subjecthood is *one* such configuration Nature can support, not the source of the others.
+The decombination problem, on the present account, is no longer a problem the cosmopsychist must solve in its original form. Decombination is the question how one consciousness gives rise to many. If consciousness isn’t the fundamental ground, the question takes a different shape: the structural conditions support multiple configurations of integrated, self-producing life, and finite subjects are among them. The cosmos isn’t one of them. A subject has something at stake (§5.1). Nature is necessary (§2.9.1), so nothing is at stake for the whole.
 
 This also answers the parsimony argument Goff presses in the cosmopsychist’s favor. Cosmopsychism advertises itself as simpler than its rivals: leaner than dualism, since it posits no second fundamental kind, and more honest than functionalism, since it needs no strong emergence to produce experience. Both counts are granted, but the advantage is won against dualism and brute physicalism, and it doesn’t transfer here. The structural account posits a single fundamental category and no strong emergence. On the identity defended in §5.1, experience is the inside-aspect of structure, not a second kind bridged to the first nor a product conjured from a non-experiential base. The structural account therefore matches cosmopsychism on both counts.
 
@@ -17375,7 +17377,7 @@ Cosmopsychism advertises parsimony for its subject at the ground: leaner than du
 
 **Depends on:** Nature is necessary (§2.9.1), Life (§4.8), and Consciousness (§5.1)
 
-*Together.* Cosmopsychism and the present account agree on much: there is a single fundamental ground, and finite minds are configurations within it. The disagreement concerns whether the ground is a subject or the triconditional structure. On the account defended in §4.8 and in Chapter 5, subjects are integrated, self-producing life under structural constraints. Subjects then presuppose the structural conditions, and the structural conditions don’t presuppose subjects. Cosmopsychism’s cosmic subject is then, if there is one, a configuration within Nature rather than Nature’s ground.
+*Together.* Cosmopsychism and the present account agree on much: there is a single fundamental ground, and finite minds are configurations within it. The disagreement concerns whether the ground is a subject or the triconditional structure. On the account defended in §4.8 and in Chapter 5, subjects are integrated, self-producing life under structural constraints. Subjects then presuppose the structural conditions, and the structural conditions don’t presuppose subjects. A cosmic subject would then be a configuration within Nature, not Nature’s ground, and the cosmos isn’t one.
 
 Independently of that positive account, the defensive result remains. As a concrete occupant that hosts our experiences, the cosmic subject instantiates time, space, and substance (§2.9.2; §2.6.7). Its grounding relation still involves order, difference, and bearing even when considered by itself as non-causal. The relation falls within Nature (§2.9.2).
 
@@ -17870,7 +17872,7 @@ Non-individuating categorical character is the character of what occupies the ca
 
 **Cosmopsychism.** If a cosmic subject grounds differentiated finite minds, it must stand in directed dependence relations to them and bear the differentiation it grounds. Calling the ground a subject therefore doesn’t place it prior to all structure.
 
-The stronger claim is that subjecthood is itself integrated, self-producing life and so can’t be fundamental. That claim depends on the account defended in Chapters 4–5. The decombination problem and the possibility of a cosmic subject remain questions for cosmopsychism. **Full conditions for the cosmic subject (§2.9.2; §2.6.7); order, difference, and bearing alone for the grounding relation; the subject-type conclusion conditional on the positive consciousness account** (§9.4).
+The stronger claim is that subjecthood is itself integrated, self-producing life and so can’t be fundamental. That claim depends on the account defended in Chapters 4–5. The cosmos isn’t a subject at all, since nothing is at stake for the whole (§9.4). **Full conditions for the cosmic subject (§2.9.2; §2.6.7); order, difference, and bearing alone for the grounding relation; the subject-type conclusion conditional on the positive consciousness account** (§9.4).
 
 **Idealism.** Berkeleyan and phenomenological idealisms relocate the roles to perception or constitution. Kant posits no mental fundamental; the reply meets a characterless noumenon with the Absolute Absence fork (§2.7.2). Wherever the noumenon grounds actual experience, it has time, space, and substance (§2.6.7). Humility then survives only as an epistemic limit on an item in no such relation to experience. Analytic idealism is the principal target. Its cosmic field must differentiate and maintain its alters, and do so temporally if dissociation is a happening. Since the alters’ experiences are live states the field hosts, the field itself has temporality, spatiality, and substantiality. The only question left open is whether the constituting relation alone is temporal, and neither answer takes it outside Nature (§2.9.2). If a mind hosts a differentiated world, it realizes the conditions, so the relocation doesn’t remove them.
 
@@ -18051,7 +18053,7 @@ Rubio defends the second premise with Koons’s principle for joining regions of
 
 Even if both stretches are really possible, their joint possibility depends on what their combination preserves (§7.2.5). Half of one bridge and half of another can each be sound and still not meet in the middle. A duplicate can preserve how a being is within the second stretch while giving it a different history as a whole. The defender still needs a reason to count that duplicate as the same perfect being or a counterpart that preserves its perfection. Rubio also recognizes a parallel argument. If a perfect being actually exists and its absence is possible, the same principle would again imply that a perfect being could begin to exist (2026, §4.3). Whether the two applications can be treated differently depends on the account of how possible histories can be combined.
 
-Plantinga’s argument can prove the existence of the classical God only with a premise about that being’s real possibility. S5 takes that premise to necessary existence. Positive-property axioms and the recombination of histories give different ways to argue toward existence, each with premises of its own. The reductio applies where the defender attributes concrete personal powers to a candidate while denying every condition under which those powers could be exercised. A defender can still propose a being whose concrete powers are exercised within Nature. Its real possibility remains open, and its concrete existence depends on Nature.[note 3][note 4]
+Plantinga’s argument can prove the existence of the classical God only with a premise about that being’s real possibility. S5 takes that premise to necessary existence. Positive-property axioms and the recombination of histories give different ways to argue toward existence, each with premises of its own. The reductio applies where the defender attributes concrete personal powers to a candidate while denying every condition under which those powers could be exercised. A defender can still propose a being whose concrete powers are exercised within Nature. Its concrete existence would depend on Nature, so it wouldn’t be a God (§11.10.4).[note 3][note 4]
 
 **Notes to §10.1.1**
 
@@ -21367,19 +21369,21 @@ Hartshorne’s central technical move is dipolar theism. He developed it from Wh
 
 *Shared commitments.* The position matters here because of what the two views share. Both reject the classical attributes of timelessness, immutability, simplicity, and impassibility (the inability to be affected or undergo suffering). Both insist on the reality of time, change, and relation as features any adequate metaphysics must accommodate.
 
-They part over personhood and grounding. The process theist holds that the supreme exemplification of process is itself a person (the divine consequent nature is conscious, loving, and responsive). The process theist also holds that this person is the necessary ground of the world’s becoming. The first claim is left untouched here. The second is closed: Nature has no ground beyond it (§2.9.2), and a person within Nature is time, space, and substance at work, not their ground.
+They part over personhood and grounding. The process theist holds that the supreme exemplification of process is itself a person (the divine consequent nature is conscious, loving, and responsive). The process theist also holds that this person is the necessary ground of the world’s becoming. Both claims are closed. Neither the whole of Nature nor any part of it is that person, and Nature has no ground beyond it (§2.9.2): a person within Nature is time, space, and substance at work, not their ground.
 
 *Two questions.* Each needs its own reply.
 
-The first question is whether, within Nature, there exists a maximally inclusive person who experiences every event and to whom every event matters. The argument here establishes Nature’s necessary features; it doesn’t settle which configurations within Nature actually obtain.
+The first question is whether, within Nature, there exists a maximally inclusive person who experiences every event and to whom every event matters.
 
-The choice between a process-theistic Nature (with a maximally inclusive divine person) and a non-process-theistic Nature (without) lies beyond what the argument settles. It turns on substantive empirical, phenomenological, and theological considerations rather than structural ones.
+Nothing within Nature is its ground, so calling such a person *God* puts the name on something that isn’t one (§11.10.4). Could there be such a person at all? It would be either the whole of Nature or a part of it.
 
-These considerations speak to the first question: the phenomenology of religious experience, the problem of evil and theodicy (attempts to justify why God permits evil), whether a conscious consequent nature is coherent, and whether anything in nature shows the structure of universal prehension that Whitehead’s metaphysics requires (prehension is his term for the non-cognitive grasping by which each occasion of experience takes up its predecessors). None of them is settled here.
+Nothing matters to the whole. A condition is better or worse for a system itself only where the system exists by meeting that standard (*Only a self-producing system has a stake*, §5.1). Nature is necessary (§2.9.1), so no event keeps it going and none could end it. Things matter within Nature, to the living.
 
-Hartshorne’s argument from divine relativity, Cobb and Griffin’s case for the religious adequacy of process theism, and Suchocki’s development of the eschatological (concerning the end of history) consequent nature can stand or fall on their own terms. None of them is required or forbidden here.
+No part has experienced every event. Time has no first moment (§4.2.2), and whatever one phase builds is pressed down at the next squeeze (*Every squeeze ends in the same packed state*, §4.6.3). A living person is built, so any person alive now began after the last bounce, with endless events already past.
 
-The second question is whether such a being could be what classical theism wanted God to be: the necessary ground of the three structural conditions rather than a configuration within them. On this the present argument isn’t silent, but its conclusion is limited. A process-theistic God clearly realizes temporal, relational, and active roles. Ultimacy from beyond Nature, or as an addition within it, is ruled out, since if a God realizes these roles concretely, that God is temporality, spatiality, and substantiality together in determinate operation (§2.9.2). Internal priority, scope, value, and religious significance remain open and depend on the further theory of grounding and aseity (a being’s existing independently of anything else) that the process theist offers.
+Neither the whole nor any part is the person process theology describes.
+
+The second question is whether such a being could be what classical theism wanted God to be: the necessary ground of the three structural conditions rather than a configuration within them. On this the present argument isn’t silent, but its conclusion is limited. A process-theistic God clearly realizes temporal, relational, and active roles. Ultimacy from beyond Nature, or as an addition within it, is ruled out, since if a God realizes these roles concretely, that God is temporality, spatiality, and substantiality together in determinate operation (§2.9.2). No further theory of grounding or aseity (a being’s existing independently of anything else) changes that.
 
 *Which pole grounds.* Dipolar theism is the test case. In Whitehead’s version, the primordial nature grasps the eternal possibilities timelessly, and the consequent nature grows with the world’s becoming. Hartshorne gives up the eternal possibilities, holding that new universals emerge as the world goes on. His first pole is God’s abstract, unchanging character, included in each concrete state (Hartshorne 1970).
 
@@ -21391,9 +21395,9 @@ Cobb and Griffin’s reply (1976) is that the dipolar God is the ground of the *
 
 *Creativity.* Process theists have a stronger answer: God was never meant to ground the conditions. What is ultimate in Whitehead’s scheme is *creativity*, in which many things become one new thing and the many are increased by it. God is its “primordial, non-temporal accident” (Whitehead 1929, pt. I, chs. 1–2). Creativity isn’t an agent and doesn’t produce anything. It is the character every actual thing has, with God as its chief example.
 
-Taken at its word, the answer agrees with the result here. Whatever becomes, God included, does so under conditions that belong to becoming as such. And creativity, as Whitehead describes it, already has those conditions in it. There is a before and an after, there are many things distinct from one another, and there is something that gathers them and is there to be gathered in its turn. Becoming is change, so these are time, space, and substance (§2.4). With this answer, the process theist has placed the ultimate where the argument places it. What remains between the two views is whether creativity’s chief example exists, and that is the first question, about what Nature contains.
+Taken at its word, the answer agrees with the result here. Whatever becomes, God included, does so under conditions that belong to becoming as such. And creativity, as Whitehead describes it, already has those conditions in it. There is a before and an after, there are many things distinct from one another, and there is something that gathers them and is there to be gathered in its turn. Becoming is change, so these are time, space, and substance (§2.4). With this answer, the process theist has placed the ultimate where the argument places it. What separates the two views is creativity’s chief example, and the first question has its answer: there is no such person.
 
-*One God, two poles.* On the dipolar account, a relation between the two poles makes them *poles of one God*. The consequent nature prehends, includes, and grows from the primordial nature, and the primordial nature is the abstract ground the consequent nature concretely actualizes.
+*One God, two poles.* On the dipolar account, a relation between the two poles makes them *poles of one God*. The consequent nature prehends (Whitehead’s term for a non-cognitive grasping), includes, and grows from the primordial nature, and the primordial nature is the abstract ground the consequent nature concretely actualizes.
 
 In that relation the two natures don’t simply sit side by side; one depends on the other in a definite direction: for Whitehead, grounding and prehension run from the primordial ordering of possibilities to the consequent nature’s concrete inclusion of the world. For Hartshorne, the dependence runs the other way, since the abstract character is had only by the concrete states that include it.
 
@@ -21409,21 +21413,21 @@ The primordial and consequent natures are poles of *one* God only by standing in
 
 *Perfection as responsiveness.* The same order, difference, and bearing apply when perfection is reconceived dipolarly, as responsiveness. To include the world perfectly, and to be affected by it, takes determinate receptivity and relation. This locates the divine consequent nature within a structured process, but it doesn’t by itself settle whether that process can be metaphysically fundamental.
 
-Hartshorne’s God avoids the classical tensions of timeless simplicity by instantiating the structural roles at both poles and in their relation. The remaining question is whether such a God is merely one inhabitant of the process order or a necessary one. It isn’t co-constitutive with that order. If time, space, and substance needed God as God needs them, God would be a fourth condition, and there is no fourth (§2.6.11).
+Hartshorne’s God avoids the classical tensions of timeless simplicity by instantiating the structural roles at both poles and in their relation. Could such a God help make up the process order? If time, space, and substance needed God as God needs them, God would be a fourth condition, and there is no fourth (§2.6.11).
 
-Process theology answers the charge that its God has no definite place in time, no relations, and no activity: its God has all three. Process theology gives up aseity, the classical claim that God depends on nothing. A God in time and in relation is time, space, and substance at work (§2.9.2), and so depends on the conditions of the world process it takes part in. Process theists may answer by revising aseity rather than denying the dependence. The revision leaves a God who stands within Nature rather than grounding it.
+Process theology answers the charge that its God has no definite place in time, no relations, and no activity: its God has all three. Process theology gives up aseity, the classical claim that God depends on nothing. A God in time and in relation is time, space, and substance at work (§2.9.2), and so depends on the conditions of the world process it takes part in. Process theists may answer by revising aseity rather than denying the dependence. The revision gives up the ground, and with it what the word *God* was for.
 
-*Later developments.* Suchocki’s eschatological development of the consequent nature doesn’t change this: an eschatological consummation is still a temporally extended event, and if a God is consummated in it, that God still realizes temporal roles.
+*Later developments.* Suchocki’s eschatological (concerning the end of history) development of the consequent nature doesn’t change this: an eschatological consummation is still a temporally extended event, and if a God is consummated in it, that God still realizes temporal roles.
 
 Bracken’s social-trinitarian extension multiplies the divine persons but doesn’t relocate them outside Nature. Oord’s essential kenosis specifies how God can and can’t act without changing where God stands. Each contemporary development of process theology preserves the central commitment (God is temporal, related, changing). On the present analysis, each also preserves the consequence: such a God instantiates the three conditions and owes the same account of whether its relation to them is dependence or identity.
 
 *A kindred position.* Open theism (Pinnock et al., *The Openness of God* 1994; Hasker, *God, Time, and Knowledge* 1989) shares two commitments with process theology. Both reject timeless omniscience and affirm real creaturely freedom. Open theism typically retains creation ex nihilo (out of nothing) and divine independence in ways process theology doesn’t. The present reply raises the same question. If an open-theist God exists in time and knows the past while leaving the future open, that God stands within the structure, and the theorist must explain how that is compatible with the proposed grounding role. The aseity question is the same question for both positions.
 
-Are the further commitments of process theology independently warranted? That question belongs to the philosophy of religion. It covers whether the consequent nature exists, whether divine persuasion is the right account of God’s action, and whether eschatological consummation is the right account of history. The first question is left open: whether such a person exists within Nature. On the second, the result is that such a God would be time, space, and substance in determinate operation, not their ground.
+Are the further commitments of process theology independently warranted? That question belongs to the philosophy of religion. It covers whether the consequent nature exists, whether divine persuasion is the right account of God’s action, and whether eschatological consummation is the right account of history. The first question is answered: no such person exists within Nature. On the second, the result is that such a God would be time, space, and substance in determinate operation, not their ground.
 
-*What holds.* If a process theologian accepts the structural argument, what they keep is a God who realizes temporal, relational, and active roles at maximum scope. This isn’t the classical aseity claim. The position can keep a revised kind of ultimacy, and it is internal: priority, scope, value, or religious significance within Reality–Nature, not a second ground of the whole. The position gives up a claim process theists do make: the primordial nature as the ground of possibility and order, the source of every occasion’s initial aim. On the structural account that role belongs to Nature’s own modal standing, and the primordial nature, so far as it does that work, is Nature’s structure rather than a divine pole beside it. Hartshorne’s move is therefore a real theological revision, not a mere preservation of the classical project.
+*What holds.* If a process theologian accepts the structural argument, what they keep is that time, change, and relation are real. They don’t keep a person who experiences every event, or a second ground of the whole. The position gives up a claim process theists do make: the primordial nature as the ground of possibility and order, the source of every occasion’s initial aim. On the structural account that role belongs to Nature’s own modal standing, and the primordial nature, so far as it does that work, is Nature’s structure rather than a divine pole beside it. Hartshorne’s move is therefore a real theological revision, not a mere preservation of the classical project.
 
-Philosophy of religion can still ask whether that revised religious and metaphysical picture is preferable on its own merits. It is no longer open whether the picture recovers a grounding role beyond Nature.
+The revised picture recovers neither a ground beyond Nature nor a God within it.
 
 **Notes to §10.3.3**
 
@@ -21754,9 +21758,9 @@ Under analytic idealism (Kastrup, *The Idea of the World* 2019), the cosmic ment
 
 Each framework locates the three conditions in its own terms. None of these frameworks removes the structural difficulty for the classical God.
 
-*The embedded-deity concession.* Not every conceivable theology is ruled out. Process theism, open theism, and some forms of panentheism posit a temporally [embedded deity](https://inversionofgreatness.org/glossary) with real causal power operating within Nature. Such a being instantiates the three conditions and therefore doesn’t collapse into Absolute Absence.
+*The embedded deity.* Process theism, open theism, and some forms of panentheism posit a temporally [embedded deity](https://inversionofgreatness.org/glossary) with real causal power operating within Nature. Such a being would instantiate the three conditions, so it wouldn’t collapse into Absolute Absence. It wouldn’t be a God either, since nothing within Nature is its ground (§11.10.4).
 
-Hartshorne’s dipolar theism is a distinct sub-position within this family. For Hartshorne, God’s abstract pole is the necessary, eternal, essential nature. It is atemporal and immutable. The concrete pole comprises God’s actual, contingent states of experience and response. It is temporal, cumulative, and really affected by creaturely events (*The Divine Relativity* Hartshorne 1948; *Man’s Vision of God* Hartshorne 1941). The split between abstract and concrete is designed to retain the classical honors at the level of essence while accepting temporal embedding at the level of actuality. The relevant attribute sections (§11.3.1, §11.3.2, §11.3.3, §11.3.4, §11.7.2, §11.7.4, §11.9.1) test that split. Two poles make one God only through an ordered dependence between them (§10.3.3). The abstract pole, however atemporal and immutable, then stands in a relation to the pole that acts, and the God who has both stands within Nature rather than grounding it.
+Hartshorne’s dipolar theism is a distinct sub-position within this family. For Hartshorne, God’s abstract pole is the necessary, eternal, essential nature. It is atemporal and immutable. The concrete pole comprises God’s actual, contingent states of experience and response. It is temporal, cumulative, and really affected by creaturely events (*The Divine Relativity* Hartshorne 1948; *Man’s Vision of God* Hartshorne 1941). The split between abstract and concrete is designed to retain the classical honors at the level of essence while accepting temporal embedding at the level of actuality. The relevant attribute sections (§11.3.1, §11.3.2, §11.3.3, §11.3.4, §11.7.2, §11.7.4, §11.9.1) test that split. Two poles make one God only through an ordered dependence between them (§10.3.3). The abstract pole, however atemporal and immutable, then stands in a relation to the pole that acts. A being with both would be within Nature, not its ground, and no such person exists there (§10.3.3).
 
 Any such being does forfeit classical exterior aseity: existence *from itself*, dependent on nothing more basic for its being (Latin *a se*, ‘from itself’), because the conditions are constitutively prior to the embedded being. Being prior to other things within Nature wouldn’t restore the classical grounding claim. Nor is such a being co-constitutive with the conditions. If time, space, and substance needed that being as it needs them, it would be a fourth condition, and there is no fourth (§2.6.11).
 
@@ -21764,7 +21768,7 @@ Any such being does forfeit classical exterior aseity: existence *from itself*, 
 
 **A god who acts within Nature depends on it** · *Theorem*
 
-If a deity acts within Nature, embedded in temporal, relational, and active roles, it escapes collapse into Absolute Absence but thereby forfeits *classical exterior aseity*: it depends constitutively on the structural conditions required for its existence and operation and therefore cannot be their independent ground. That consequence is categorical once the embedding is granted. Such a being may still be uncaused within Nature, or may retain a revisionary use of *aseity*, but neither restores independence from Nature’s conditions. It is a configuration within Nature, or else the name *God* is applied to Nature itself; the latter relabeling does not by itself establish personhood, agency, or intentionality. The result does not make every revised theology contradictory. It fixes exactly which classical claim the revision has surrendered.
+If a deity acts within Nature, embedded in temporal, relational, and active roles, it escapes collapse into Absolute Absence but thereby forfeits *classical exterior aseity*: it depends constitutively on the structural conditions required for its existence and operation and therefore cannot be their independent ground. That consequence is categorical once the embedding is granted. Calling such a being uncaused, or keeping a revised sense of *aseity*, does not restore independence from Nature’s conditions. It is a configuration within Nature, or else the name *God* is applied to Nature itself; the latter relabeling does not by itself establish personhood, agency, or intentionality. The result does not make every revised theology contradictory. It fixes exactly which classical claim the revision has surrendered.
 
 *Scope.* The theorem is conditional on the deity’s being embedded in temporal, relational, and active roles.
 
@@ -21772,7 +21776,7 @@ If a deity acts within Nature, embedded in temporal, relational, and active role
 
 The concrete-bearer route comes from what concrete existence requires (§2.9.2): anything concrete occupies the modal structure. The identity of §2.6.10 supplies the classification route: the three roles jointly constitute one Nature rather than three separate containers. Together with the structural analysis developed across Chapter 11, they place an embedded deity within the conditions on which its concrete existence and operation depend. The priority isn’t temporal, as if the conditions preceded the being in a sequence, but constitutive: they are preconditions of the embedded being’s existence rather than effects of its concrete activity. Step five of the Creator Dilemma applies the result to the Thomist account of divine conservation (§11.10.2).
 
-If God is real, God is part of Reality. If God is part of Reality, God is inside Nature. If a God is redefined to instantiate the structural conditions, that God is a configuration within Nature, subject to the same structural constraints as any other, and no longer the classical target.
+If God is real, God is part of Reality. If God is part of Reality, God is inside Nature. But nothing inside Nature is its ground. A being redefined to instantiate the structural conditions is one more configuration within Nature, subject to the same structural constraints as any other, and calling it *God* doesn’t make it one.
 
 The Spinozist or panentheist relabeling (the necessary structure is God rather than Nature) doesn’t alter the result. It establishes, at most, that what is ultimate is necessary, all-encompassing, and explanatorily basic. The God of theism is supposed to be personal, agential, provident, and in some sense capable of care. Nature, as shown, is the necessary condition of all possible occupancy and exchange, not thereby a person, not thereby a center of concern, not thereby an object of worship. Relabeling Nature as God changes the word while conceding the substance. The survivor isn’t classical theism repaired but theology thinned into a metaphysical honorific for Nature.
 
@@ -21816,7 +21820,7 @@ The doctrine of the Trinity (Athanasian Creed, Augustine, *De Trinitate* [400–
 
 Each formulation tries to keep divine identity from being one more identity among identities. Each is defended in contemporary form (Stump 2003; Stump 2016; Dolezal 2011; Dolezal 2017; Brower 2009) as expressing not a property but the *condition* under which a being can be without dependence. On this formulation, the doctrine names a being whose identity rests on nothing prior, because there is no internal structure to rest on and no external structure to depend on.
 
-Classical simplicity isn’t the only target in the neighborhood. The temporalist repair (drop simplicity and keep a temporal, personal God) belongs to §11.7.3, and the embedded-deity concession to §11.1. Strong simplicity is therefore not treated here as the only option.
+Classical simplicity isn’t the only target in the neighborhood. The temporalist repair (drop simplicity and keep a temporal, personal God) belongs to §11.7.3, and the embedded deity to §11.1. Strong simplicity is therefore not treated here as the only option.
 
 The doctrine’s full treatment, run end-to-end against nine questions, is given in §10.2.1. Here simplicity is pressed as a great-making attribute, drawing on that treatment. That treatment takes up whether a simple being can be an ultimate ground: distinct from, really related to, and operative upon what it grounds. The question here is whether simplicity is a perfection, and whether the predicates it identifies stay distinct.
 
@@ -22313,7 +22317,7 @@ Stump (2003) defends the position by treating *now* as applied analogically rath
 
 **Q4.** *How does endless time put a being beyond time?* Wolterstorff (1975), Hasker (1989), and Mullins (2016) develop the alternative tradition: God is everlasting, not timeless. God exists through time, with infinite duration, and the divine being is really affected by, and responsive to, what occurs at each temporal moment. The position preserves the relational vocabulary the doctrine uses (the direct question of causality, §11.7.2). It also places God within the temporal manifold the classical doctrine had placed God beyond.
 
-The concern runs parallel to those raised in §11.3.3 and §11.4.2: a being within time has temporally located acts and knowledge. This revises strict atemporality and, as shown in §11.1, forfeits classical exterior aseity (existing independently of everything else). An everlasting God is a configuration within Nature, whatever revisionary transcendence or ultimacy it keeps.
+The concern runs parallel to those raised in §11.3.3 and §11.4.2: a being within time has temporally located acts and knowledge. This revises strict atemporality and, as shown in §11.1, forfeits classical exterior aseity (existing independently of everything else). An everlasting person would be a configuration within Nature, and none outlasts the squeeze (§4.6.3).
 
 **[Disjunction]**
 
@@ -24264,13 +24268,13 @@ A classical theologian may instead construe divine causation and cognition as at
 
 Those models matter to cosmological arguments, but they don’t decide the constitutive analysis. The cosmological side belongs to §4.6. A rival analysis of change must get past the argument that change requires all three conditions (§2.4), which derives from change an ordered succession, parts that stand apart, and something that lasts from one to the next. If it proposes a further condition, it must also show that the addition doesn’t reduce to these three (§2.6.11).
 
-**Content retained through revision.** If God is redescribed as a being who exists temporally, enters reciprocal relations, and performs concrete acts, the personal predicates retain recognizable application. That redescription revises strict classical atemporality and exterior aseity (existing from itself), but revision isn’t dissolution. Such a God could hear a prayer and answer it. Hearing and answering take time, space, and something that lasts, which makes that God an aspect of Nature: not its source, and not an extra constituent placed inside it.
+**Content retained through revision.** If God is redescribed as a being who exists temporally, enters reciprocal relations, and performs concrete acts, the personal predicates retain recognizable application. That redescription revises strict classical atemporality and exterior aseity (existing from itself), but revision isn’t dissolution. Hearing a prayer and answering it take time, space, and something that lasts. Any person doing both is an aspect of Nature: not its source, not an extra constituent placed inside it, and not a God (§11.10.4).
 
-The pantheist identifies deity with Nature and makes a different proposal: Nature is necessary, all-encompassing, and explanatorily basic, but those roles don’t by themselves establish personality, agency, intention, or worship-worthiness (§10.3.1). A pantheist or cosmopsychist may add that the triconditional structure is conscious (a cosmopsychist holds that the universe as a whole is conscious). No such inference follows from the three conditions alone (§5.1). Consciousness appears where organization realizes the relevant integrated sensitivity, and its character depends on that organization. A cosmic subject therefore requires a further argument for its unity and for what realizes it. Even if supplied, it wouldn’t yet establish the intentional and responsive predicates of a devotional God, or the second-personal ones that let God be addressed as *you*.
+The pantheist identifies deity with Nature and makes a different proposal: Nature is necessary, all-encompassing, and explanatorily basic, but those roles don’t by themselves establish personality, agency, intention, or worship-worthiness (§10.3.1). A pantheist or cosmopsychist may add that the triconditional structure is conscious (a cosmopsychist holds that the universe as a whole is conscious). No such inference follows from the three conditions alone (§5.1). Consciousness appears where organization realizes the relevant integrated sensitivity, and its character depends on that organization. A conscious being has something at stake, and nothing is at stake for the whole (§10.3.3). Nature has conscious beings in it and isn’t one, so it has none of the intentional and responsive predicates of a devotional God, or the second-personal ones that let God be addressed as *you*.
 
-Process theism and open theism escape the charge that a God with no determinate content is like absolute nothing, which could never be. They thereby forfeit classical exterior aseity: if a God exists in time and acts, that God is a determinate operation of Nature and can’t be its independently constituted ground. A theologian may still propose that this personal configuration is uncaused or locally prior. Those are internal structural claims requiring their own arguments; neither restores an extra bearer behind Nature or the classical independence already surrendered.
+Process theism and open theism escape the charge that a God with no determinate content is like absolute nothing, which could never be. They thereby forfeit classical exterior aseity: if a God exists in time and acts, that God is a determinate operation of Nature and can’t be its independently constituted ground. A theologian may still call this person everlasting or uncaused. But a living person is built, and whatever one phase builds is pressed down at the next squeeze (§4.6.3). Neither word would restore an extra bearer behind Nature or the classical independence already surrendered.
 
-Swinburne’s theistic personalism is a developed revisionary candidate (*The Coherence of Theism*, 1977; *The Existence of God*, 1979; 2004; *The Christian God*, 1994). In it, God is an everlasting person whose simplicity is having no limits (infinite power, knowledge, and freedom) rather than strong Thomistic non-composition. Many of the pressures therefore don’t apply to Swinburne’s God. Like the temporalist’s, his everlasting, acting God forfeits classical exterior aseity (§11.1), and, being posterior to the conditions’ obtaining, can’t be their creator or sustainer (No Creator of Nature). The rest is comparative. His proposal attributes knowledge, will, freedom, and purposive selection to a configuration of Nature; those personal features aren’t inferred from the necessary frame.
+Swinburne’s theistic personalism is a developed revisionary candidate (*The Coherence of Theism*, 1977; *The Existence of God*, 1979; 2004; *The Christian God*, 1994). In it, God is an everlasting person whose simplicity is having no limits (infinite power, knowledge, and freedom) rather than strong Thomistic non-composition. Many of the pressures therefore don’t apply to Swinburne’s God. Like the temporalist’s, his everlasting, acting God forfeits classical exterior aseity (§11.1), and, being posterior to the conditions’ obtaining, can’t be their creator or sustainer (No Creator of Nature). Nor could any person within Nature be everlasting, since none outlasts the squeeze (§4.6.3). His proposal attributes knowledge, will, freedom, and purposive selection to a configuration of Nature; those personal features aren’t inferred from the necessary frame.
 
 Bayesian comparison can rank articulated hypotheses within a fixed possibility space; it can’t establish that space without presupposing some modal structure. That limitation doesn’t make the personal description incoherent. Rather, each attributed feature and its explanatory work must be earned; none is an ontological addition to the modal structure.
 
@@ -24454,7 +24458,7 @@ One question comes first: what could the word *God* refer to? In the sense the w
 
 The nearest precedent is A. J. Ayer’s, who held that ‘God exists’ is neither true nor false: the atheist’s denial is as empty as the theist’s assertion, and the agnostic errs in treating the question as genuine but unanswerable (1936). His ground was a theory of meaning: a sentence no experience could verify says nothing, so on his view there was never a question to ask. The result here doesn’t rest on verificationism, and it doesn’t say the question is empty. Asking what *God* refers to is a fair question, and Chapters 10 and 11 ask it in full. What fails is the answer. The question is meaningful; the term, pressed for a referent, names no God, because anything it could refer to needs a determinate way to be, and that places it within Nature. The position is sometimes called *igtheism*. That label concerns the theistic question alone: what becomes of the word *God*, not what exists. What exists is Nature, and on that question the position is naturalism.
 
-This is a real disagreement with Oppy’s naturalism, not a dispute about words. Oppy takes the word to have content and the claim that God exists to be false, weighed against naturalism’s theoretical virtues (2018b). The argument here agrees with him about where everything real is. It disagrees about how far the theist’s claim gets. Oppy sets a theory with God in it beside one without, and the theory without God comes out ahead. Here the comparison never starts, because nothing could be a ground other than Nature. To say that there is one is false for that reason, before any weighing. A powerful person living within Nature is a different claim. Nothing shown here rules one out, and that claim is weighed against the evidence like any other about what Nature contains.
+This is a real disagreement with Oppy’s naturalism, not a dispute about words. Oppy takes the word to have content and the claim that God exists to be false, weighed against naturalism’s theoretical virtues (2018b). The argument here agrees with him about where everything real is. It disagrees about how far the theist’s claim gets. Oppy sets a theory with God in it beside one without, and the theory without God comes out ahead. Here the comparison never starts, because nothing could be a ground other than Nature. To say that there is one is false for that reason, before any weighing. A powerful person living within Nature is a different claim, and such a person wouldn’t be a God. Nothing shown here rules one out, and that claim is weighed against the evidence like any other about what Nature contains.
 
 **[Disjunction]**
 
@@ -28053,7 +28057,7 @@ Bottleneck lines 1–5 fix what Reality and real possibility are; line 6 derives
     - *Reach and contact:* presence (§11.8.1), relatability (§11.8.2), describability (§11.8.3), and revelation (§11.8.4).
     - *Moral act:* benevolence (§11.9.1) and righteousness (§11.9.2).
 
-22. **A god who acts within Nature depends on it** (Conditional Theorem from *To exist is to occupy time, space, and substance* and the theorem that Nature is time, space, and substance). Given a deity embedded in temporal, relational, and active roles, T, S, and Φ are ontologically prior to it. The priority is structural, not temporal: structure is the precondition of the embedded being’s existence, and not the reverse. Therefore no such deity (process, open, panentheist) possesses classical exterior aseity or can be the independent ground of the conditions it requires. It may be uncaused within Nature or retain a revisionary use of *aseity*, but that doesn’t recover the classical claim. The relabeling move, “the necessary structure is God,” changes the word and concedes the substance. A structure can be necessary, all-encompassing, and basic to explanation, and none of that entails personhood, agency, or intentionality. Classical theism can’t be repaired by redescription alone (§11.1, §11.10).
+22. **A god who acts within Nature depends on it** (Conditional Theorem from *To exist is to occupy time, space, and substance* and the theorem that Nature is time, space, and substance). Given a deity embedded in temporal, relational, and active roles, T, S, and Φ are ontologically prior to it. The priority is structural, not temporal: structure is the precondition of the embedded being’s existence, and not the reverse. Therefore no such deity (process, open, panentheist) possesses classical exterior aseity or can be the independent ground of the conditions it requires. Calling it uncaused, or keeping a revised sense of *aseity*, doesn’t recover the classical claim. The relabeling move, “the necessary structure is God,” changes the word and concedes the substance. A structure can be necessary, all-encompassing, and basic to explanation, and none of that entails personhood, agency, or intentionality. Classical theism can’t be repaired by redescription alone (§11.1, §11.10).
 
 23. **Conditional Closure** (Proposition). Given the defended role analysis, a structured classical active ground has two options and no third. If it keeps determinate active predicates, it names Nature or one of its articulations, and exterior aseity is revised. If it withdraws every differentiating feature, it fails specification as ∅ does. If an opponent rejects universal structural conditioning, that challenges the proposition’s premise. It doesn’t supply a third ontological location. The strict conception with no content is impossible under the analysis. Revised descriptions may survive as natural articulations but not as additions to Nature (§11.10).
 
@@ -29806,7 +29810,7 @@ These symbols retain established meanings within the indicated technical example
 
 **Resolution** · *Concept.* The level of detail at which a claim is made and defended. One thing can be described at more than one, so a rough characterization and a formal derivation may fix the same ground (§1.2); a conclusion carries only at the resolution of the argument that earned it.
 
-**Revised God** · *Concept.* An umbrella category for theological candidates that revise the classical conception by placing divine life within temporal, relational, or otherwise structurally embedded roles. Process, open, and panentheist theologies supply different versions; the label does not treat them as one doctrine. Such a candidate may remain theologically significant while incurring dependence on the structure it inhabits. *See also* Classical God; Scriptural God; Three Conceptions of God. Developed in §10.3.3 and §11.10.
+**Revised God** · *Concept.* An umbrella category for theological candidates that revise the classical conception by placing divine life within temporal, relational, or otherwise structurally embedded roles. Process, open, and panentheist theologies supply different versions; the label does not treat them as one doctrine. Such a candidate depends on the structure it inhabits, so it isn’t the ground of that structure, and calling it *God* doesn’t make it one. *See also* Classical God; Scriptural God; Three Conceptions of God. Developed in §10.3.3 and §11.10.
 
 **S5 Axiom** · *Principle.* In standard modal logic, the system in which ◇□P ↔ □P and ◇P ↔ □◇P both hold, usually taken as the logic of metaphysical necessity. The argument doesn’t assume it. It derives the invariance S5 encodes as the theorem that possibility and impossibility never vary (§2.1.3, §2.1.5), and applies it to change, giving □◇C (§2.3). Rejecting S5 has to reject one of its grounds: every claim is possible or not, real possibility is Reality’s complete modal maximum, or Reality has no beyond. Each holds (§2.1.7).
 
@@ -33041,7 +33045,7 @@ A passage may cite a result by a shorter name than the one its box carries. Look
 - **Statement:** The compression bound is the state where nothing is apart: no space is left between the contents of the universe, and nothing can be pulled any closer. Because that criterion names no content, every arrival meets one and the same bound: while space remains anywhere between contents, pull continues, and any stall against pressure or spin is a pause rather than a phase (§4.6.5). At the bound everything is together, each part against the rest, at one density, with one way left to change. Every such arrival realizes one bounce type, however the later histories differ. *Outward departure.* At the bound no space is left between the contents. The pull is still there, but nothing is apart, so nothing can move closer: everything is in the way of everything else, and all of the pull becomes pressing against. The harder the press, the harder everything pushes back, and nothing outside the whole holds it in. Change can’t stop there: no stretch of time passes without change (§2.4.9). Nothing can pass another, since passing takes space between, and none is left; where contents are alike, trading places changes nothing (§2.4.8); and nothing can shrink, since shrinking would be further packing. The push has one way to go: apart. Coming apart among contents that fill the whole makes the whole larger. Departure is outward, and it isn’t a chance: the approach that closed every gap is what leaves expansion as the only change available, as a compressed spring already pushes back at the instant it stops moving in. What was possible at the bound becomes actual, and convergence stays possible through the expansion that follows, since neither directional capacity can be lost (§4.6). How the coming apart spreads across the whole, and how energy is carried through the turn, is physics’ description. *As simple as possible.* Building takes space between, and at the bound none is left. Whatever the phase before built is pressed down into what can’t be pressed further: atoms lose their electrons, and as a neutron star forms, most of its protons capture electrons and become neutrons. Complexity has room to grow, but simplicity has a limit, and the bound reaches it: the contents there are as simple as possible. The laws set that limit (§3.5), not the phase before, so every arrival reaches the same limit and holds the same contents. Complexity stays possible, and coming apart gives it room again: each new phase builds its kinds from those contents by the same laws. Laws stay invariant across phases because a law says what a thing is and every realization carries its profile’s invariants (§3.5, §2.8). No clump, density contrast, or directional anisotropy survives arrival at a state where nothing can be packed further, since each needs more space between contents in one region or direction than in another, and none is left. Arrivals that then differ in nothing that settles what comes next are one type (§2.4.8). Every arrival is smooth. That supplies the low gravitational entropy of the bounce and leaves the dynamical entropy-accounting mechanism to physics. *Scope.* What the contents bear is real structure (§2.4.8), not an idle label. Every arrival holds the same contents unless something built in one phase could pass through the bound unpressed. Every observed compression runs the other way and breaks what was built into simpler parts. Squeezing and heating can also make new particles, such as pairs of electrons and positrons, but the laws and the conditions there decide which ones appear, not what the phase before had built. A field’s value at the bound is among the contents too. Whether anything built comes through unpressed is physics’ to test.
 - **Trace:** Start upstream: Every bounce of the same kind brings an expansion (§4.6.3). Stated at §4.6 (4.6 Singularity).
 - **Depends On:** Every bounce of the same kind brings an expansion (§4.6.3); for outward departure; Moments differ only by what fills them (§2.4.9); Reality can always draw together and spread apart (§4.6); for the simplest contents; What tells things apart is structure (§2.4.8); Triconditional Necessity - All the Way Down (§3.2); for the laws; Physics cannot vary apart from its invariants (§3.5); Reality is Nature (§2.8)
-- **Used By:** A contraction came before the bounce; Each cycle restores the gradients the last one spent; If the whole contracts, something physical does the contracting; No first cycle; No past-eternal phase; No stable zero-extension; Productive change always comes again; The bounce comes again, with no first and no last; The Far-Future Partition; The present expansion ends as earlier ones did; The same kind of phase recurs, not the same contents; The whole has finitely many phases, each with one successor
+- **Used By:** *foundational: 13 dependents, enumeration omitted here; walk **Depends On** from any downstream result to trace a specific path.*
 - **Established By:** 4.6 Singularity
 
 ### The Big Bang is not a beginning of time
@@ -35822,7 +35826,7 @@ A passage may cite a result by a shorter name than the one its box carries. Look
 - **Type:** Theorem
 - **Section:** §11.1 (11.1 Greatness)
 - **Chapter:** 11 Reclaiming Greatness
-- **Statement:** If a deity acts within Nature, embedded in temporal, relational, and active roles, it escapes collapse into Absolute Absence but thereby forfeits *classical exterior aseity*: it depends constitutively on the structural conditions required for its existence and operation and therefore cannot be their independent ground. That consequence is categorical once the embedding is granted. Such a being may still be uncaused within Nature, or may retain a revisionary use of *aseity*, but neither restores independence from Nature’s conditions. It is a configuration within Nature, or else the name *God* is applied to Nature itself; the latter relabeling does not by itself establish personhood, agency, or intentionality. The result does not make every revised theology contradictory. It fixes exactly which classical claim the revision has surrendered. *Scope.* The theorem is conditional on the deity’s being embedded in temporal, relational, and active roles. **Dependency routes:** concrete embedded bearer: To exist is to occupy time, space, and substance (§2.9.2); one-Nature classification: Nature is time, space, and substance (§2.6.10)
+- **Statement:** If a deity acts within Nature, embedded in temporal, relational, and active roles, it escapes collapse into Absolute Absence but thereby forfeits *classical exterior aseity*: it depends constitutively on the structural conditions required for its existence and operation and therefore cannot be their independent ground. That consequence is categorical once the embedding is granted. Calling such a being uncaused, or keeping a revised sense of *aseity*, does not restore independence from Nature’s conditions. It is a configuration within Nature, or else the name *God* is applied to Nature itself; the latter relabeling does not by itself establish personhood, agency, or intentionality. The result does not make every revised theology contradictory. It fixes exactly which classical claim the revision has surrendered. *Scope.* The theorem is conditional on the deity’s being embedded in temporal, relational, and active roles. **Dependency routes:** concrete embedded bearer: To exist is to occupy time, space, and substance (§2.9.2); one-Nature classification: Nature is time, space, and substance (§2.6.10)
 - **Trace:** Start upstream: To exist is to occupy time, space, and substance (§2.9.2). Stated at §11.1 (11.1 Greatness).
 - **Depends On:** To exist is to occupy time, space, and substance (§2.9.2); Nature is time, space, and substance (§2.6.10)
 - **Used By:** No Creator of Nature
@@ -37187,7 +37191,7 @@ the inferential direction.
  "about": "Reference companion to the full text below: every section with its address and the sections it cites, plus where each named result is stated and mentioned. A citation may mark a premise, later defense, objection, comparison, or downstream development; consult the manuscript to determine its direction.",
  "counts": {
   "sections": 497,
-  "referenceEdges": 4523,
+  "referenceEdges": 4530,
   "namedResults": 546
  },
  "sections": [
@@ -44174,7 +44178,11 @@ the inferential direction.
    "references": [
     "2.4",
     "2.6.11",
-    "2.9.2"
+    "2.9.1",
+    "2.9.2",
+    "4.2.2",
+    "4.6.3",
+    "5.1"
    ]
   },
   {
@@ -44454,7 +44462,8 @@ the inferential direction.
     "2.4",
     "2.4.7",
     "2.6.6",
-    "2.9.2"
+    "2.9.2",
+    "4.6.3"
    ]
   },
   {
@@ -44896,6 +44905,7 @@ the inferential direction.
     "10.1.6",
     "10.2.2",
     "10.3.1",
+    "10.3.3",
     "10.4",
     "11.1",
     "11.2",
@@ -44916,6 +44926,7 @@ the inferential direction.
     "3.1",
     "3.2.5",
     "4.6",
+    "4.6.3",
     "4.9",
     "5.1",
     "5.4",
@@ -45938,6 +45949,7 @@ the inferential direction.
     "10.1.5",
     "10.2.2",
     "10.3.1",
+    "10.3.3",
     "11.3.1",
     "11.10"
    ]
@@ -46492,6 +46504,20 @@ the inferential direction.
    ]
   },
   {
+   "name": "Time has no first moment",
+   "kind": "proposition",
+   "statedAt": "4.2.2",
+   "mentionedAt": [
+    "3.7",
+    "4.2.5",
+    "4.6",
+    "4.6.5",
+    "10.1.5",
+    "10.3.3",
+    "10.4"
+   ]
+  },
+  {
    "name": "Movement is really possible",
    "kind": "premise",
    "statedAt": "2.4.2",
@@ -46541,19 +46567,6 @@ the inferential direction.
     "6.7",
     "6.10",
     "10.3.4"
-   ]
-  },
-  {
-   "name": "Time has no first moment",
-   "kind": "proposition",
-   "statedAt": "4.2.2",
-   "mentionedAt": [
-    "3.7",
-    "4.2.5",
-    "4.6",
-    "4.6.5",
-    "10.1.5",
-    "10.4"
    ]
   },
   {
@@ -46689,6 +46702,18 @@ the inferential direction.
     "4.6.5",
     "8.2.1",
     "10.1.5"
+   ]
+  },
+  {
+   "name": "Every squeeze ends in the same packed state",
+   "kind": "theorem",
+   "statedAt": "4.6.3",
+   "mentionedAt": [
+    "4.6",
+    "4.6.2",
+    "4.6.4",
+    "4.6.5",
+    "10.3.3"
    ]
   },
   {
@@ -46837,17 +46862,6 @@ the inferential direction.
     "7.2.8",
     "10.1.9",
     "10.4"
-   ]
-  },
-  {
-   "name": "Every squeeze ends in the same packed state",
-   "kind": "theorem",
-   "statedAt": "4.6.3",
-   "mentionedAt": [
-    "4.6",
-    "4.6.2",
-    "4.6.4",
-    "4.6.5"
    ]
   },
   {
@@ -47039,6 +47053,16 @@ the inferential direction.
     "5.2",
     "5.4",
     "5.16"
+   ]
+  },
+  {
+   "name": "Only a self-producing system has a stake",
+   "kind": "argument",
+   "statedAt": "5.1",
+   "mentionedAt": [
+    "5.4",
+    "5.13.5",
+    "10.3.3"
    ]
   },
   {
@@ -47236,15 +47260,6 @@ the inferential direction.
    "mentionedAt": [
     "5.4",
     "10.1.10"
-   ]
-  },
-  {
-   "name": "Only a self-producing system has a stake",
-   "kind": "argument",
-   "statedAt": "5.1",
-   "mentionedAt": [
-    "5.4",
-    "5.13.5"
    ]
   },
   {
