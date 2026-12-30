@@ -1,13 +1,28 @@
 # The Inversion of Greatness: Obsidian Edition
 
-**Whatever is possible, its possibility is necessary.** The book starts there and asks what follows.
+## The S5 Bottleneck
 
-1. Something changes. Even doubting it is a change.
-2. So change is possible, and its possibility is necessary.
-3. The possibility of change requires time, space and substance.
-4. So time, space and substance are necessary.
+1. Real or not real; no third option.
+2. ∴ There is no beyond Reality.
+3. To be possible is to have a real way to be.
+4. If Reality has the capacity for something, it’s possible, whether it’s within reach or not.
+5. There is no real way to be except in Reality.
+6. ∴ What is and isn’t possible cannot vary.
+7. **∴ Whatever is possible, its possibility is necessary.**
 
-The book argues that these three are what Nature is: Nature is necessary, and nothing made it. It follows that through God, physics, minds, rights and politics.
+## The Cogito-to-S5 Pipeline
+
+8. Change is happening.
+9. ∴ Change is possible.
+10. ∴ The possibility of change is necessary.
+11. Without time, space, or substance, there is no possibility of change.
+12. ∴ Time, space, and substance are necessary.
+13. Nature is time, space, and substance, working as one.
+14. ∴ Absolute Absence never was and never could be.
+15. ∴ Reality is Nature.
+16. ∴ Reality is Nature, and Nature is necessary.
+
+The [Outline](../Outline.md) gives the reason under each line, and carries on through the universe, minds, morality and rights.
 
 A computer has [checked](https://github.com/thinkmischief/inversion-of-greatness-lean) that the conclusions of the core argument follow from its premises. The premises are open to challenge. If a step fails, [open an Issue](https://github.com/thinkmischief/inversion-of-greatness-obsidian/issues) and say which one.
 
