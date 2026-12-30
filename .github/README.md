@@ -1,5 +1,18 @@
 # The Inversion of Greatness: Obsidian Edition
 
+**Whatever is possible, its possibility is necessary.** The book starts there and asks what follows.
+
+1. Something changes. Even doubting it is a change.
+2. So change is possible, and its possibility is necessary.
+3. The possibility of change requires time, space and substance.
+4. So time, space and substance are necessary.
+
+The book argues that these three are what Nature is: Nature is necessary, and nothing made it. It follows that through God, physics, minds, rights and politics.
+
+A computer has [checked](https://github.com/thinkmischief/inversion-of-greatness-lean) that the conclusions of the core argument follow from its premises. The premises are open to challenge. If a step fails, [open an Issue](https://github.com/thinkmischief/inversion-of-greatness-obsidian/issues) and say which one.
+
+## This edition
+
 The whole book as an [Obsidian](https://obsidian.md) vault, laid out for reading and research: a contents panel, search led by the Glossary, Index, named results and symbols, side-by-side reference pages, margin notes of your own, and every named result's dependencies one click away.
 
 The website edition is at [inversionofgreatness.org](https://inversionofgreatness.org). Each release is archived with a DOI on Zenodo; see the site's [How to Cite](https://inversionofgreatness.org/site/how-to-cite.html).
