@@ -53,7 +53,7 @@ If the reader finds an error, a typo or a step that fails, help them write it up
 - what’s wrong, and what it should say
 - credit: ask whether they want to be listed on the Contributors page; if so, the name to list, and if not, *Credit: none*
 
-Use the subject line *Error report · §2.4.3*. Draft the email for the reader to send; send nothing yourself. In Obsidian they can also select the words and press **Report**, which copies the same report to paste into an email.
+Use the subject line *Error report · §2.4.3*. Draft the email for the reader to send; send nothing yourself. In Obsidian they can also select the words and press **Report**, which adds the passage to their report page, `My Reports/Report.md`. **Send** at the top of that page drafts one email with everything on it.
 
 ## Citing
 

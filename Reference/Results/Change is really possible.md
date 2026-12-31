@@ -1,7 +1,7 @@
 > [!premise]
 > **Change is really possible** · *Premise*
 >
-> Change is really possible. Thinking is already a passage from one state to the next. ◇C.
+> Thinking is already a change, a passage from one state to the next. ◇C.
 >
 > *Predecessor* (taken): the doubting act had an actual predecessor, a state in which the doubt was not held. Its denial is self-defeating to argue, though not impossible to occupy ([[2.2 Cartesian Certainty#2.2.4 Testing the Witness|§2.2.4]]). ◇C also has an independent witness in actual displacement ([[2.4 What Change Needs#2.4.6 From Movement|§2.4.6]]).
 

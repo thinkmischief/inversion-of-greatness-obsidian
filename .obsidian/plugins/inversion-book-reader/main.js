@@ -164,6 +164,9 @@ const resultType = hit => {
   const name = normalize(((hit && hit.boxType) || '').split(';')[0]);
   return RESULT_TYPES.find(type => new RegExp('\\b' + type + '\\b', 'u').test(name)) || 'other';
 };
+// The colour a card or row takes is its page box's: an Identification is filed with the definitions, but its box
+// has a colour of its own, on the page and the website (one look on every surface: author, 2026-12-18).
+const boxTone = hit => /\bidentification\b/iu.test((hit && hit.boxType) || '') ? 'identification' : resultType(hit);
 // A glossary entry names its kind after the word, in full (author, 2026-12-12).
 // Entries glossing a foreign word carry no kind of their own and read as a Term.
 const GLOSSARY_SHORT = { definition: 'Definition', concept: 'Concept', identification: 'Identification', principle: 'Principle', condition: 'Condition', premise: 'Premise', notation: 'Notation', bearer: 'Bearer' };
@@ -309,7 +312,7 @@ function normalizeSpace(text) { return String(text || '').normalize('NFKC').repl
 // endings, as sync-reader-repo.cjs does.
 const EDITION_FILE = 'edition.json';
 const CYCLE_PAGE = /(^|\/)4\.6 Singularity\.md$/u;
-const EDITION_TEXT = /\.(md|css|js|json|txt|svg|cff|yml|yaml)$/iu;
+const EDITION_TEXT = /\.(md|css|js|json|txt|svg|cff|yml|yaml|bib)$/iu;
 // A page the reader changed (a translation, their own wording) is never replaced: the new
 // edition's page goes beside it in this folder, with a list of what the book changed.
 const EDITION_UPDATES = 'My Research/New edition';
@@ -362,7 +365,7 @@ function noteFile({ page, line, key, quote, mark, highlight, created, text }) {
 const isBareHighlight = note => note.highlight && !note.text;
 // Wraps the first run of `words` in the block's own text (not its margin) in <mark> elements.
 
-function paintWords(block, words, cls, onClick, hint) {
+function paintWords(block, words, cls, onClick, onHover) {
   const pattern = words.trim().split(/\s+/u).map(w => w.replace(/[.*+?^${}()|[\]\\]/gu, '\\$&')).join('\\s+');
   if (!pattern) return false;
   const nodes = [];
@@ -383,7 +386,7 @@ function paintWords(block, words, cls, onClick, hint) {
     if (to < end) piece.splitText(to - Math.max(from, start));
     const mark = document.createElement('mark');
     mark.className = cls;
-    if (hint) mark.title = hint;
+    if (onHover) onHover(mark);
     if (onClick) mark.addEventListener('click', onClick);
     piece.replaceWith(mark);
     mark.appendChild(piece);
@@ -535,7 +538,7 @@ const symbolChars = text => [...new Set(text.normalize('NFKC').replace(/[\p{L}\p
 function plain(text) {
   return text.split(/(\$[^$]+\$)/u).map((part, i) => i % 2 ? part : part.replace(/!?(\[([^\]]+)\])\([^)]+\)/g, '$2')
     .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, target, label) => label || target)
-    .replace(/<[^>]+>/g, '').replace(/[*`]/g, '')).join('').replace(/\s+/g, ' ').trim();
+    .replace(/<[^>]+>/g, '').replace(/[*`]/g, '').replace(/\\&/g, '&')).join('').replace(/\s+/g, ' ').trim();
 }
 
 const normalize = text => text.normalize('NFKC').toLowerCase();
@@ -3247,7 +3250,7 @@ class SearchView extends ItemView {
     if (hit.kind === 'footnote') { this.footnoteRow(parent, hit); return; }
     const card = parent.createDiv({ cls: `inversion-book-card is-${hit.kind}` });
     // A named result carries its box's colour, as in the book (author, 2026-12-12).
-    if (hit.kind === 'reference' && hit.boxType) card.style.setProperty('--row-tone', `var(--box-${resultType(hit)}, var(--box-neutral))`);
+    if (hit.kind === 'reference' && hit.boxType) card.style.setProperty('--row-tone', `var(--box-${boxTone(hit)}, var(--box-neutral))`);
     this.drawCard(card, hit);
     const head = card.querySelector('.inversion-book-card-head');
     if (!['reference','glossary','symbol','index','bibliography'].includes(hit.kind)) {
@@ -4480,7 +4483,7 @@ class InversionBookReader extends Plugin {
       ? shownLabel(hit.preprintLabel) || hit.bookCode || RESULT_SHORT[resultType(hit)] || sourceLabel(hit)
       : hit.kind === 'glossary' || hit.kind === 'symbol' ? '' : hit.kind === 'question' ? hit.code
       : hit.kind === 'footnote' ? 'Footnote ' + hit.number : sourceLabel(hit);
-    layer.style.setProperty('--float-tone', 'var(--box-' + resultType(hit) + ', var(--box-neutral))');
+    layer.style.setProperty('--float-tone', 'var(--box-' + boxTone(hit) + ', var(--box-neutral))');
     // A window's top bar, solid in the card's colour, holds move, the section link, pin and close.
     // The code (THM 2) stays in front of the claim on the row beneath it (author, 2026-12-18).
     const bar = layer.createDiv({ cls: 'inversion-float-bar' });
@@ -4732,16 +4735,39 @@ class InversionBookReader extends Plugin {
     tip.el.remove();
   }
 
+  // Hovering a highlight shows its note, in the card a footnote hover uses (author, 2026-12-12). A short wait,
+  // since a highlight can be a whole sentence under a passing pointer; one highlight's pieces share the card.
+  hoverNote(mark, note) {
+    let wait;
+    const host = { path: note.path || '' };
+    mark.addEventListener('mouseenter', event => {
+      window.clearTimeout(wait);
+      if (event.buttons) return;
+      if (this.notePreview?.path === host.path) { window.clearTimeout(this.notePreview.timer); return; }
+      wait = window.setTimeout(() => {
+        const live = (this.notes && this.notes.get(note.path)) || note;
+        if (!live.text || !mark.isConnected || this.selectionBar?.isConnected) return;
+        this.previewFootnote(mark, { ...host, text: live.text });
+      }, 200);
+    });
+    mark.addEventListener('mouseleave', () => {
+      window.clearTimeout(wait);
+      if (this.notePreview?.path === host.path) this.notePreview.leave();
+    });
+    mark.addEventListener('mousedown', () => window.clearTimeout(wait));
+  }
+
   previewFootnote(sup, host) {
     if (this.notePreview?.sup === sup) { window.clearTimeout(this.notePreview.timer); return; }
     this.dismissFootnote();
     const component = new Component();
     this.addChild(component);
     const el = document.body.createDiv({ cls: 'inversion-note-preview', attr: { 'data-path': host.path, role: 'note' } });
-    const tip = this.notePreview = { el, component, sup };
+    const tip = this.notePreview = { el, component, sup, path: host.n ? null : host.path };
     const leave = () => { window.clearTimeout(tip.timer); tip.timer = window.setTimeout(() => {
       if (this.notePreview === tip && !el.matches(':hover') && !sup.matches(':hover')) this.dismissFootnote();
     }, 180); };
+    tip.leave = leave;
     component.registerDomEvent(sup, 'mouseleave', leave);
     component.registerDomEvent(el, 'mouseleave', leave);
     component.registerDomEvent(el, 'mouseenter', () => window.clearTimeout(tip.timer));
@@ -4759,9 +4785,9 @@ class InversionBookReader extends Plugin {
     component.registerDomEvent(document, 'scroll', event => {
       if (!el.contains(event.target)) this.dismissFootnote();
     }, { capture: true });
-    el.createSpan({ cls: 'inversion-float-code', text: '[' + host.n + ']' });
+    if (host.n) el.createSpan({ cls: 'inversion-float-code', text: '[' + host.n + ']' });
     const body = el.createDiv();
-    void MarkdownRenderer.render(this.app, tidyCitations(host.text), body, host.path, component);
+    void MarkdownRenderer.render(this.app, host.n ? tidyCitations(host.text) : host.text, body, host.path, component);
     place();
   }
 
@@ -5906,7 +5932,7 @@ class InversionBookReader extends Plugin {
     for (const note of notes) {
       if (!note.mark) continue;
       paintWords(el, note.mark, note.highlight ? 'inversion-highlight' : 'inversion-quoted',
-        note.highlight ? event => { event.stopPropagation(); this.showSelectionBar(event.target, { highlight: note, block: el }); } : null, note.highlight && note.text);
+        note.highlight ? event => { event.stopPropagation(); this.showSelectionBar(event.target, { highlight: note, block: el }); } : null, note.highlight ? mark => this.hoverNote(mark, note) : null);
     }
     el.toggleClass('has-notes', margin.childElementCount > 0);
     if (margin.childElementCount) this.refitMargins();

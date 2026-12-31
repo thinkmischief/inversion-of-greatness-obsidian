@@ -1,7 +1,7 @@
 > [!argument]
 > **Time, space, and substance are necessary** · *From Movement*
 >
-> 1. Movement is really possible. ◇M (*[[Movement is really possible]]*, [[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]])
+> 1. [[Movement is really possible]]. ◇M ([[2.4 What Change Needs#2.4.2 Here and There Need Space|§2.4.2]])
 > 1. Whatever is really possible, its possibility is necessary. ◇P → □◇P (*[[Possibility and impossibility never vary]]*, [[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]])
 > 1. From (1) and (2): the possibility of movement is necessary. □◇M
 > 1. A displacement occupies a before and an after (T), crosses an interval between positions (S), and is undergone by what persists across it (Φ). Necessarily, if movement is really possible, the three conditions hold. □(◇M → T ∧ S ∧ Φ) (*Containment*, by *[[Capacity is the structure that allows a change]]*)

@@ -1,6 +1,6 @@
 ## Real or not real: there’s no third option
 
-Something is either real, or it isn’t. Two options. There’s no partly or differently real.
+Something is either real, or it isn’t. There’s no partly or differently real.
 
 Reality is the whole within which any real thing can be real at all; matter or mind, one world or many, created or not. If God is real, he’s in here with us. It doesn’t matter if you’re living in a physical world, a dream, or even a simulation. If it were a dream, you’d have to *really* be dreaming, and if it were a simulation, you’d have to *really* be running through a simulation.
 
@@ -10,7 +10,7 @@ To *be*, whatever the case might be, is to occupy Reality. And for anything to o
 
 ## Whatever is possible, its possibility is necessary
 
-Plug in anything you like. If physical stuff is all there is, whatever allows *that* possibility is necessary. If everything was spoken into existence by a God, whatever makes *that* possible would be necessary too.
+Plug in anything you like. If physical stuff is all there is, whatever *that* possibility requires is necessary. If everything was spoken into existence by a God, whatever *that* possibility requires would be necessary too.
 
 How do we know the scope of what is or isn’t possible, though? We can imagine all kinds of scenarios, but imagination alone doesn’t put money in the bank.
 
@@ -70,7 +70,7 @@ Life runs on the same push and pull, turned inward. Food and sunlight keep pulli
 
 Consciousness is what a living body is like from within, tracking the possibilities around it. Drive pulls it toward what is necessary to go on, and away from what threatens it. Feeling registers the meaning of a situation before a thought has anything to grab. The noise in the bush could be anything, but your adrenaline is already telling you to run. What the body feels now can change what it notices later.
 
-The *I* doing the noticing gets built along the way, and it’s still one life. Forgetting your fifth birthday doesn’t mean it happened to someone else. Knowing that someday you’ll die changes what everything else is worth. Free will doesn’t need to break cause and effect; it needs real options and a clear look at them. And whatever happens inside one of us can be shared: an idea, a joke, a song, a tool. Whatever any of us has actually done stays possible for all of us, for good. Some called the four-minute mile impossible. Then someone ran one. It had been possible all along. Where some imagine mind, spirit, and being somewhere above Nature, consciousness runs through Nature, not upward.
+The *I* doing the noticing gets built along the way, and it’s still one life. Forgetting your fifth birthday doesn’t mean it happened to someone else. Knowing that someday you’ll die changes what everything else is worth. Free will doesn’t need to break cause and effect; it needs real options and a clear look at them. And whatever happens inside one of us can be shared: an idea, a joke, a song, a tool. Whatever any of us has actually done stays possible, for good, even when it’s out of reach for most of us. Some called the four-minute mile impossible. Then someone ran one. It had been possible all along. Where some imagine mind, spirit, and being somewhere above Nature, consciousness runs through Nature, not upward.
 
 ## What every person needs
 

@@ -1,7 +1,7 @@
 > [!premise]
 > **Movement is really possible** · *Premise*
 >
-> Movement is really possible: ◇M. Displacement occurs, and what is actual is possible ([[1.2 Modal Status#1.2.4 Actuality|§1.2.4]]).
+> Displacement occurs, and what is actual is possible ([[1.2 Modal Status#1.2.4 Actuality|§1.2.4]]). ◇M.
 >
 > Since moving is one kind of change, ◇M entails ◇C. The argument for spatiality can draw on this narrower witness, and *From Movement* ([[2.4 What Change Needs#2.4.6 From Movement|§2.4.6]]) uses it for all three conditions.
 

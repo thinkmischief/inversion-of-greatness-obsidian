@@ -30,12 +30,10 @@ To say something is really possible is to say there’s a *way* for it to be the
 
 **Probabilistic.** If something can possibly happen, does that mean it probably will? A buried chest in Central Park is wildly unlikely, and being unlikely doesn’t make it any less possible. Whether something is possible comes first; real chance only weighs what is already possible, which is why nothing can be probable without first being possible. Credence is a different animal: we can be confident about something that turns out impossible, because we didn’t know its modal status. Probability measures either chance or uncertainty. It never manufactures possibility.
 
-Logic rules out only contradictions, imagination runs where it likes, evidence shifts as we learn, occasions come and go, laws distinguish physical ranges, and odds rise and fall. None of those changes answers the first question.
-
 > [!note]
 > **Possible ([§1.2](../1.%20Groundwork/1.2%20Modal%20Status.md)).** Something is possible when it is a way Reality can be. *Possible* does not mean merely logically consistent, conceivable, not yet ruled out by what we know, permitted by the actual laws of nature, or likely to occur. Those distinctions can matter, but none defines the possibility the argument uses.
 
-That matters more than any other distinction here, because the argument declines to enter a dispute that is conducted largely in conceptual terms: the Anselm–Plantinga–Oppy exchange asks what can be *conceived* as possible ([§7.1](../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md)). The argument starts elsewhere. It asks what Reality has the capacity for, whether or not anyone can picture it.
+The argument declines to enter a dispute that is conducted largely in conceptual terms: the Anselm–Plantinga–Oppy exchange asks what can be *conceived* as possible ([§7.1](../7.%20Modality/7.1%20Modal%20Semantics%20and%20Its%20Skeptics.md)). The argument starts elsewhere. It asks what Reality has the capacity for, whether or not anyone can picture it.
 
 ### What real possibility means
 
@@ -76,7 +74,7 @@ With the operators fixed, the five modal statuses can be set out together. Possi
 | Contingent | Reality has the capacity both for it and for its failure | ◇P ∧ ◇¬P  |
 | Actual     | it is the case                                           | P         |
 
-The five statuses aren’t mutually exclusive slots, and reading them that way is the first mistake to avoid.
+The five statuses aren’t mutually exclusive slots.
 
 Under the premise that every claim is possible or not ([§2.1.1](../2.%20The%20Argument/2.1%20The%20S5%20Bottleneck.md#2.1.1%20Possible%20or%20Not)), which the argument defends and Part 2 sets out, the genuine partition is **necessary**, **impossible**, and **contingent**: every determinate proposition falls into exactly one of them. *The modal square* names their interdefinability. P is necessary if and only if ¬P is impossible, and contingent if and only if Reality has the capacity both for P and for ¬P.
 
@@ -149,7 +147,7 @@ Standard Kripkean semantics represents modal claims using possible worlds. A *po
 
 That semantics is powerful, and it helped standardize the notation adopted here. But the semantics is representational here. A world depicts a configuration Reality has the capacity to admit; a relation between worlds does not create that capacity or explain why the configuration is really possible. The newcomer can therefore learn the modal vocabulary without first adopting an ontology of worlds.
 
-Three disputes run through the field. A newcomer will hear them referenced; a specialist will want to know where the argument stands. Here they are as *open questions*, with the capacity-first answer from Part 2 kept in view.
+Three disputes run through the field. They are set out here as *open questions*, with the capacity-first answer from Part 2 kept in view.
 
 ### Debate 1: Are possible worlds real?
 
@@ -193,13 +191,13 @@ The word *Euclidean* is only a technical label for that relational condition. It
 
 Put together, these make modal status world-invariant and collapse iterated modalities (□□P ≡ □P, ◇◇P ≡ ◇P). That invariance is exactly what is wanted if metaphysical possibility and necessity are features of the space of possibilities as such, rather than facts that change from standpoint to standpoint. Williamson <sup>[[Bibliography#^ref-williamson2013|5]]</sup> presses the line, arguing S5 is the correct logic of metaphysical modality.
 
-The honest assessment of that *standard intuition-based route*: the whole case leans on one premise, that modal status is non-contingent, and the premise is deniable. Three ways to deny it are available.
+That *standard intuition-based route* leans on one premise, that modal status is non-contingent, and the premise is deniable. Three ways to deny it are available.
 
 An opponent can dig in at S4, keeping necessity-of-necessity while rejecting the Euclidean axiom. Or hold outright that some possibilities are themselves contingent: that P might be reachable here yet unreachable from some other represented world. Or go further and admit *non-normal* worlds, at which the ordinary evaluation rules lapse and modal formulas are settled by stipulation. That last is the standard technical device for invalidating necessitation, and a semantic route to blocking the lift; it is engaged in [§7.3.1](../7.%20Modality/7.3%20Modal%20Logic%20and%20Modal%20Knowledge.md#7.3.1%20Impossible%20Worlds%20and%20Relative%20Modality).
 
 On a fit-based argument there is no non-question-begging way to force such an opponent up to S5.
 
-This is precisely why S5 is not rested on fit. Part 2 begins with the negative boundary instead: if P is really impossible, no real evaluation admits P. An alleged exception is either real, in which case it already belongs to R’s complete admissible range and P was never impossible, or unreal, in which case it can’t revise that range. The same evaluation-invariance of Reality’s capacity, applied to ◇P, holds possibility fixed; every claim is possible or not, and that premise does no more than make the two verdicts exhaustive. The S5 forms are therefore framework results about Reality’s modal maximum, not merely a preference for a strong system.
+S5 isn’t rested on fit here. Part 2 begins with the negative boundary instead, and derives both directions from the evaluation-invariance of Reality’s capacity. The S5 forms are therefore framework results about Reality’s modal maximum, not merely a preference for a strong system.
 
 #### The argument’s models
 
@@ -228,7 +226,7 @@ Both are valid in S5 on constant domains and fail on variable ones, which is why
 
 What turns on it is whether merely possible things must in some sense already be there. Read the Barcan formula left to right: if there could have been something that φs, then there already is something that could φ.
 
-Constant domains keep the logic clean and validate both directions. The commitment is one a newcomer should feel: a fixed stock of individuals, so that a possible extra person isn’t a genuine addition to what exists but something already in the domain, merely not concrete. Variable domains honor the ordinary thought that different things could have existed, but the logician accepts messier quantifier rules and the loss of the Barcan directions.
+Constant domains keep the logic clean and validate both directions. They also commit to a fixed stock of individuals, so that a possible extra person isn’t a genuine addition to what exists but something already in the domain, merely not concrete. Variable domains honor the ordinary thought that different things could have existed, but the logician accepts messier quantifier rules and the loss of the Barcan directions.
 
 Part 4 takes up how each commitment is avoided.
 
@@ -317,7 +315,7 @@ The Cogito-to-S5 Pipeline then feeds change through it:
 >
 > 11. **Without time, space, or substance, there is no possibility of change.** □(◇C → (T ∧ S ∧ Φ)) ([*Change requires time, space, and substance*](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.5%20Possible%20Change%20Needs%20All%20Three): Time is ordered succession; Space is relational distinctness, met by displacement (*From Displacement*, [§2.4.2](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md#2.4.2%20Here%20and%20There%20Need%20Space)); Substance is cross-interval persistence; and Capacity is the structure that allows a change, [§2.4](../2.%20The%20Argument/2.4%20What%20Change%20Needs.md))
 >
-> 12. **Therefore, time, space, and substance are necessary.** □(T ∧ S ∧ Φ) ([*Time, space, and substance are necessary*](../2.%20The%20Argument/2.5%20Triconditional%20Necessity.md), from 10 and 11: what a necessary truth necessarily brings is necessary too, [§2.5](../2.%20The%20Argument/2.5%20Triconditional%20Necessity.md))
+> 12. **Therefore, time, space, and substance are necessary.** □(T ∧ S ∧ Φ) (from 10 and 11: what a necessary truth necessarily brings is necessary too, [§2.5](../2.%20The%20Argument/2.5%20Triconditional%20Necessity.md))
 >
 > 13. **Nature is the one structure the three conditions make together.** Given the premise that formal descriptions depend on operative work, wherever the three operate in a concrete change they are three sides of that structure, each bringing the other two, not three requirements that happen to coincide. The naming is definitional ([§1.4.4](../1.%20Groundwork/1.4%20Three%20Conditions.md#1.4.4%20Triconditional%20Structure)); the premise is stated in [§2.6.1](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.1%20Three%20Conditions%2C%20One%20Nature) ([*Nature is time, space, and substance*](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.10%20Not%20Three%20Facts%20but%20One), [§2.6.10](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.10%20Not%20Three%20Facts%20but%20One))
 >

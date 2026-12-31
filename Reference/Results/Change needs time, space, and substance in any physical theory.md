@@ -1,7 +1,7 @@
 > [!proposition]
 > **Change needs time, space, and substance in any physical theory** · *Proposition*
 >
-> Change requires time, space, and substance whichever physical theory turns out true. The conditional ◇C → (T ∧ S ∧ Φ) holds in every adequate theory of Reality **provided its stated premises are true**: time is ordered succession, space is relational distinctness (with *Movement is really possible*), substance is cross-interval persistence, and capacity is the structure that allows a change ([[2.4 What Change Needs|§2.4]]).
+> Change requires time, space, and substance whichever physical theory turns out true. The conditional ◇C → (T ∧ S ∧ Φ) holds in every adequate theory of Reality **provided its stated premises are true**: time is ordered succession, space is relational distinctness (and movement is really possible), substance is cross-interval persistence, and capacity is the structure that allows a change ([[2.4 What Change Needs|§2.4]]).
 >
 > A timeless quantum-gravity program still needs ordered transitions between states that can be told apart, however it expresses them. An information-only substrate still needs definite rules for exchanging informational states. A purely relational ontology still needs ordered dependence among its terms. Each may remove a familiar physical realizer.
 >

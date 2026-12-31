@@ -4,6 +4,9 @@ Aalberg, Toril, Peter van Aelst, and James Curran. 2010. “Media Systems and th
 Aaronson, Daniel, Daniel Hartley, and Bhashkar Mazumder. 2021. “The Effects of the 1930s HOLC “Redlining” Maps.” *American Economic Journal: Economic Policy* 13 (4): 355–392.
 ^ref-aaronson2021
 
+Abbott, B. P.; LIGO Scientific Collaboration; Virgo Collaboration. 2016. “Observation of Gravitational Waves from a Binary Black Hole Merger.” *Physical Review Letters* 116 (6): 061102.
+^ref-abbottEtAl2016
+
 Abizadeh, Arash. 2008. “Democratic Theory and Border Coercion: No Right to Unilaterally Control Your Own Borders.” *Political Theory*.
 ^ref-abizadeh2008
 
@@ -57,6 +60,9 @@ Adams, Robert Merrihew. 2002. “Responses.” *Philosophy and Phenomenological 
 
 Adamson, Peter. 2013. “From the Necessary Existent to God.” In Interpreting Avicenna: Critical Essays, ed. Peter Adamson, 170–189. Cambridge University Press.
 ^ref-adamson2013
+
+Adelberger, E. G.; García, A.; Robertson, R. G. Hamish; et al. 2011. “Solar Fusion Cross Sections. II. The pp Chain and CNO Cycles.” *Reviews of Modern Physics* 83 (1): 195–245.
+^ref-adelbergerEtAl2011
 
 Adler, Emanuel, and Michael Barnett. 1998. *Security Communities*. Cambridge University Press.
 ^ref-adlerBarnett1998
@@ -415,6 +421,9 @@ Balashov, Yuri, and Michel Janssen. 2003. “Presentism and Relativity.” *The 
 Baldwin, Thomas. 1996. “There Might Be Nothing.” *Analysis*.
 ^ref-baldwin1996
 
+Bali, Gunnar S.; Neff, Hartmut; Düssel, Thomas; Lippert, Thomas; Schilling, Klaus. 2005. “Observation of String Breaking in QCD.” *Physical Review D* 71 (11): 114513.
+^ref-baliEtAl2005
+
 Balko, Radley. 2013. *Rise of the Warrior Cop: The Militarization of America’s Police Forces*. PublicAffairs.
 ^ref-balko2013
 
@@ -708,6 +717,9 @@ Blackburn, Simon. 1993. *Essays in Quasi-Realism*. Oxford University Press (New 
 
 Blackburn, Simon. 1998. *Ruling Passions: A Theory of Practical Reasoning*. Oxford University Press.
 ^ref-blackburn1998
+
+Blackiston, Douglas J.; Silva Casey, Elena; Weiss, Martha R. 2008. “Retention of Memory through Metamorphosis: Can a Moth Remember What It Learned As a Caterpillar?” *PLoS ONE* 3 (3): e1736.
+^ref-blackistonCaseyWeiss2008
 
 Blau, Francine D., and Lawrence M. Kahn. 2017. “The Gender Wage Gap: Extent, Trends, and Explanations.” *Journal of Economic Literature* 55 (3): 789–865.
 ^ref-blauKahn2017
@@ -3688,6 +3700,9 @@ Joyce, Richard. 2006. *The Evolution of Morality*. MIT Press.
 Joyce, Helen. 2021. *Trans: When Ideology Meets Reality*. Oneworld Publications.
 ^ref-joyce2021
 
+Jung, M.; Bosch, F.; Beckert, K.; Eickhoff, H.; Folger, H.; Franzke, B.; Gruber, A.; Kienle, P.; Klepper, O.; Koenig, W.; Kozhuharov, C.; Mann, R.; Moshammer, R.; Nolden, F.; Schaaf, U.; Soff, G.; Spädtke, P.; Steck, M.; Stöhlker, Th.; Sümmerer, K. 1992. “First Observation of Bound-State β⁻ Decay.” *Physical Review Letters* 69 (15): 2164–2167.
+^ref-jungEtAl1992
+
 Kaba, Fatos, Andrea Lewis, Sarah Glowa-Kollisch, et al. 2014. “Solitary Confinement and Risk of Self-Harm Among Jail Inmates.” *American Journal of Public Health* 104 (3): 442–447.
 ^ref-kaba2014
 
@@ -5139,6 +5154,9 @@ O’Hanlon, James C., Gregory I. Holwell, and Marie E. Herberstein. 2014. “Pol
 
 Oktaviana, Adhi Agus et al. 2024. “Narrative Cave Art in Indonesia by 51,200 Years Ago.” Nature 631: 814-818.
 ^ref-oktaviana2024
+
+Okun’, L. B. 1989. “The Concept of Mass (Mass, Energy, Relativity).” *Soviet Physics Uspekhi* 32 (7): 629–638.
+^ref-okun1989
 
 Olson, Mancur. 1982. *The Rise and Decline of Nations: Economic Growth, Stagflation, and Social Rigidities*. Yale University Press.
 ^ref-olson1982
@@ -7278,6 +7296,9 @@ Webster, John. 2004. *Karl Barth*. London: Continuum.
 
 Weinandy, Thomas G. 2000. *Does God Suffer?* University of Notre Dame Press.
 ^ref-weinandy2000
+
+Weinberg, Steven. 1967. “A Model of Leptons.” *Physical Review Letters* 19 (21): 1264–1266.
+^ref-weinberg1967
 
 Weinberg, Steven. 1979. “Baryon- and Lepton-Nonconserving Processes.” *Physical Review Letters* 43: 1566–1570.
 ^ref-weinberg1979

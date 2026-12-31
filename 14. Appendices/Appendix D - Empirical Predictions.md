@@ -4,11 +4,11 @@ The classifications are therefore:
 
 1. **Structural framework claims**: claims about the role vocabulary and the modal model. They aren’t empirical predictions by themselves.
 
-1. **Framework-guided hypotheses**: claims combining the framework with abductive, theoretical, or empirical auxiliary assumptions. Read their Basis and Status fields first.
+1. **Framework-guided hypotheses**: claims combining the framework with abductive, theoretical, or empirical auxiliary assumptions. The Basis and Status fields say what each one adds.
 
 1. **Empirical predictions**: claims testable by ongoing research programs; the Status field records their standing.
 
-The final list records positions treated as under pressure within the framework. It shouldn’t be read as a list of positions refuted by empirical evidence alone. The framework is exposed to empirical contact through its auxiliary hypotheses and identifications, but that exposure must be stated at the appropriate level.
+The final list records positions treated as under pressure within the framework. It shouldn’t be read as a list of positions refuted by empirical evidence alone.
 
 ## How evidence counts
 
@@ -27,7 +27,7 @@ A failure reaches only the claims that depend on what failed. Evidence against a
 - **At full instantiation, each condition requires the other two in the same realizer, through the succession, extension, and persistence routes.** *Source: [§§2.6.2](../2.%20The%20Argument/2.6%20Three%20Conditions%2C%20One%20Change.md#2.6.2%20Succession%E2%80%99s%20Two%20Conditions)–2.6.7 · Status: the theorem that each condition brings the other two, within its stated scope.*
 - **Laws divide by status: profile-constitutive invariants, effective laws, and regularities without a sufficiency proof.** *Source: [§3.5](../3.%20Convergence/3.5%20What%20Math%20and%20Physics%20Confirm.md) · Status: the Physics cannot vary apart from its invariants theorem. Nomological necessity is stated within the one modal structure as □(L → Q), where the antecedent marks the profile held fixed, and not as quantification over worlds whose laws vary.* This is a claim about how a law’s necessity is stated and what carries it. It isn’t a prediction that any particular law is invariant. Physics and proof settle which laws are profile-constitutive, not the framework.
 
-Cosmological, physical, origin-of-life, quantum, and consciousness claims don’t belong in this tier. Each combines the framework with auxiliary assumptions and is classified in Tier 2 or Tier 3. A failure in those bridges counts against the application, not automatically against the formal spine.
+Cosmological, physical, origin-of-life, quantum, and consciousness claims don’t belong in this tier. Each combines the framework with auxiliary assumptions and is classified in Tier 2 or Tier 3.
 
 ## Tier 2: Framework-guided hypotheses
 
@@ -206,7 +206,7 @@ The seven evidence assessments below trace the evidence for the predictions made
 
 ### Environment prediction specifications
 
-The eight predictions in [§6.6.3](../6.%20Maximum%20Possibility/6.6%20Environment.md#6.6.3%20Predictions) keep their full mechanisms, comparators, and failure conditions here, beside the evidence assessments. These are conditional political-empirical claims, not consequences of the Chapter 2 modal proof.
+The eight predictions in [§6.6.3](../6.%20Maximum%20Possibility/6.6%20Environment.md#6.6.3%20Predictions) keep their full mechanisms, comparators, and failure conditions here, beside the evidence assessments.
 
 *First.* Delay in climate action is predicted to track the fossil-fuel industry’s political weight, not the climate-science record alone. The test is whether the magnitude and pace of delay in climate policy vary with that weight across comparable jurisdictions. The Oreskes–Conway *Merchants of Doubt* pattern <sup>[[Bibliography#^ref-oreskesconway2010|63]]</sup> documents organized denial before this framework was formulated; it identifies a mechanism, not the comparative result.
 
@@ -288,7 +288,7 @@ The eight assessments below test the predictions in [§6.6.3](../6.%20Maximum%20
 
   - Pressure: The chemoton application predicts functional coupling before a system counts as fully living, but allows staged chemical precursors. Metabolism-first and replicator-first programs remain viable accounts of that staging unless an independently living isolated cycle is required.
 
-If a reader finds that an empirical result defeats a stated auxiliary hypothesis, identification, or application, that reader is reading correctly. The framework isn’t protected from empirical contact, but the target of a result must be identified precisely. A cosmological, biological, or consciousness hypothesis may fail without automatically refuting the global-capacity modal framework. Conversely, repeated failure of its best applications would substantially weaken its broader explanatory ambitions.
+If a reader finds that an empirical result defeats a stated auxiliary hypothesis, identification, or application, that reader is reading correctly. Repeated failure of the framework’s best applications would substantially weaken its broader explanatory ambitions.
 
 
 ← [Appendix C: Derivation Map](Appendix%20C%20-%20Derivation%20Map.md) | [Appendix E: Mathematical Research Program](Appendix%20E%20-%20Mathematical%20Research%20Program.md) →

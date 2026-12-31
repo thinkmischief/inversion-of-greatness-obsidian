@@ -46,7 +46,7 @@ The **S5** system of modal logic sets the rules for weighing possibilities: what
    *From 2 and 4; 3 exhausts the cases; 5 explains the boundary · (◇P → □◇P) ∧ (¬◇P → □¬◇P) · [[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]], [[2.1 The S5 Bottleneck#2.1.6 Local Horizons|§2.1.6]] · Lean `modalStatusInvariant`, `possibilityInvariantOverOneRange`*
 
 7. **∴ Whatever is possible, its possibility is necessary.**  
-   Whether physical stuff is all there is or was spoken into being by a creator, whatever makes it possible is necessary. If something can happen, it is really possible, and there’s no real way for that to change. Even if a particular possibility falls outside of reach, the capacity itself remains.  
+   Whether physical stuff is all there is or was spoken into being by a creator, whatever that possibility requires is necessary. If something can happen, it is really possible, and there’s no real way for that to change. Even if a particular possibility falls outside of reach, the capacity itself remains.  
    *◇P → □◇P*, where *P* could be: Nature alone; God and Nature; God created Nature; mind alone; or any account not yet given.  
    *From 6 · [[2.1 The S5 Bottleneck#2.1.5 Necessary Possibility|§2.1.5]] · Lean `modalStatusInvariant`*
 

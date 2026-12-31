@@ -1,4 +1,4 @@
-[Appendix E](Appendix%20E%20-%20Mathematical%20Research%20Program.md) states a research program. This appendix states what the program has so far proved, and nothing else. The standard of admission is narrow and deliberate: a result appears here only if it has a proof. Research material stays outside these appendices: conjectures, formal targets, partial constructions, and the reasoning that failed.
+[Appendix E](Appendix%20E%20-%20Mathematical%20Research%20Program.md) states a research program. This appendix states what the program has so far proved, and nothing else: a result appears here only if it has a proof.
 
 These results concern one question. The three conditions can be described *pairwise*: recording what happens temporally and spatially, temporally and substantially, spatially and substantially, but never all three together. A description of that kind is not obviously deficient; a great deal of ordinary theorizing has exactly that shape. The question is whether anything is lost, and if so how much.
 
@@ -30,7 +30,7 @@ $$
 
 Both positions are occupied at every time in both. Each bearer visits both positions in both. Every pairwise fact is identical, and the histories are not: they differ over **which bearer followed which trajectory**, and no pairwise view records it.
 
-This is worth distinguishing from a superficially similar failure. An unstructured ternary relation (three coordinates with no types) also resists pairwise reconstruction, by a parity construction symmetric in all three coordinates and present at the smallest size. That failure is not this one. The obstruction here is asymmetric between the axes, absent in the smallest cases, and concerns identity across the order rather than three-way co-occurrence. Typing the conditions changes which failure appears, which is the first indication that a precise version at this level of detail tracks the argument rather than its shadow.
+An unstructured ternary relation (three coordinates with no types) also resists pairwise reconstruction, by a parity construction symmetric in all three coordinates and present at the smallest size. That failure is not this one. The obstruction here is asymmetric between the axes, absent in the smallest cases, and concerns identity across the order rather than three-way co-occurrence. Typing the conditions changes which failure appears.
 
 ## Where nothing is lost
 
@@ -47,7 +47,7 @@ This is worth distinguishing from a superficially similar failure. An unstructur
 
 With two bearers at two times, write them as ordered pairs $(x_1,y_1)$ and $(x_2,y_2)$. The bearer-position shadow fixes each bearer’s position-set, so any alternative registration reverses some subset of the bearers, and the temporal-spatial shadow fixes $X=\{x_1,x_2\}$ and $Y=\{y_1,y_2\}$. Reversing one bearer alone, say the first, requires $\{y_1,x_2\}=\{x_1,x_2\}$; since $y_1\neq x_1$, the equality forces $y_1=x_2$. The left-hand set is then the singleton $\{x_2\}$, so $x_1=x_2=y_1$, a contradiction. Reversing both gives $X'=Y$ and $Y'=X$, so the shadows survive only when $X=Y$; the pairing $y_1=x_1$ is excluded, leaving $y_1=x_2$ and $y_2=x_1$, which is the transposition of the two bearers. That labeled registration differs, but only by the exchange symmetry under which the crossing classes are counted, so it is not a second class. ∎
 
-The result is stated because it locates the phenomenon rather than because it is difficult. The shortfall is not a general feature of pairwise description. Beyond exchange of the bearers, it requires both a plurality of bearers and more than one transition. That is, it requires the conditions under which the question *which one is this?* can arise at all. With one bus on the route, every sighting is the same bus.
+The shortfall is not a general feature of pairwise description. Beyond exchange of the bearers, it requires both a plurality of bearers and more than one transition. That is, it requires the conditions under which the question *which one is this?* can arise at all. With one bus on the route, every sighting is the same bus.
 
 ## How much is lost
 
@@ -72,7 +72,7 @@ For maximality at arbitrary $k$: the temporal-spatial shadow fixes the occupied 
 
 *The three conditions are not interchangeable as the proof derives them.* That is the sharper form of the same point. The deficit is indexed to temporality and repaired by substantiality. Spatiality enters only by supplying the two positions the deficit needs, and more positions don’t help. If a formalism treats the three as three columns of one table, it cannot exhibit this, because it cannot tell the columns apart. The asymmetry is visible only once each condition is given the logical type assigned to it.
 
-None of this establishes that the conditions are necessary, which is Chapter 2’s work and not an appendix’s. The results establish something narrower and worth having on its own: that the third condition is not ornamental, and that the work it does can be counted.
+None of this establishes that the conditions are necessary, which is Chapter 2’s work and not an appendix’s. The results establish something narrower: that the third condition is not ornamental, and that the work it does can be counted.
 
 ## What is not here
 
@@ -84,7 +84,7 @@ A separate body of results concerns the *unstructured* ternary encoding: the int
 
 One further proved result sits outside this appendix for a different reason. *Decoration is not derivation*, stated at [Appendix E](Appendix%20E%20-%20Mathematical%20Research%20Program.md), establishes that freely adjoining T, S, and Φ to a base transition theory is conservative over the base language. That conservativeness is a constraint on what the program must supply rather than a result about what pairwise description loses, so it belongs with the program it constrains.
 
-A live objection to the Φ-limb is an open question: whether the crossing obstruction is the same obstruction that the physics of identical particles resolves by denying there is a fact of the matter. The question is not settled here, and it is not settled by any result in this appendix.
+A live objection to the Φ-limb is an open question: whether the crossing obstruction is the same obstruction that the physics of identical particles resolves by denying there is a fact of the matter. No result in this appendix settles it.
 
 
 ← [Appendix E: Mathematical Research Program](Appendix%20E%20-%20Mathematical%20Research%20Program.md) | [Symbols](../15.%20Back%20Matter/Symbols.md) →

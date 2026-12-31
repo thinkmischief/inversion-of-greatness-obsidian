@@ -677,8 +677,9 @@ body.inversion-book-reader { --box-principle: color-mix(in oklch, var(--box-iden
 /* The preprint label between a result's name and its type (author, 2026-12-11). */
 .inversion-book-reader .callout-content > p:first-child > .inversion-preprint-tag { font-family: var(--font-interface); font-size: var(--iog-relativeSmall); font-weight: 600; letter-spacing: .02em; color: var(--book-muted); }
 
-/* Box footers: Depends on, Dependency routes, Dissolves. */
-.inversion-book-reader .callout-content > p:not(:first-child):has(> strong:first-child) {
+/* Box footers: Depends on, Dependency routes, Dissolves. Result boxes mark their own footers, so this stays off
+   them: a claim whose first bold words sit mid-sentence, as a formula does, was set small and grey (2026-12-28). */
+.inversion-book-reader .callout-content:where(:not(:is(.inversion-book-result, .inversion-floating-result) > *)) > p:not(:first-child):has(> strong:first-child) {
   margin: .3em 0 0; color: var(--book-muted); font-size: var(--iog-relativeSmall); line-height: 1.5;
 }
 
@@ -2631,6 +2632,15 @@ body.inversion-book-reader { --book-box-rule-strength: 28%; }
 .inversion-float :is(.inversion-deps-label, .inversion-card-footer > strong:first-child) {
   font: inherit; color: var(--book-muted); font-weight: var(--bold-weight, 600); margin-right: .3em;
   letter-spacing: normal; text-transform: none;
+}
+/* Scope is the book's own writing, so it keeps the book's font and ink, a little smaller than the claim; only
+   the labelled lines (Depends on and the rest) are small and plain. Its label is bold like theirs (author, 2026-12-28). */
+.inversion-book-reader .callout:is(.inversion-book-result, .inversion-floating-result) > .callout-content > p.inversion-card-footer:not(.inversion-proof-links):not(:has(> strong:first-child)),
+.inversion-book-reader .inversion-float p.inversion-card-footer:not(.inversion-proof-links):not(:has(> strong:first-child)) {
+  font: 400 var(--iog-relativeBody)/1.55 var(--book-reading-font, var(--book-font)); color: var(--book-ink);
+}
+.inversion-book-reader :is(.inversion-book-result, .inversion-floating-result, .inversion-float) p.inversion-card-footer:not(.inversion-proof-links):not(:has(> strong:first-child)) > em:first-child {
+  font-style: normal; font-weight: var(--bold-weight, 600);
 }
 /* One header, one footer gap, one code style (author, 2026-12-18): the page box and the floating card
    used .6em and .5em under the header, .8em and .7em above the footer, .8em and .6em between code and
